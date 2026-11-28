@@ -34,6 +34,7 @@ from app import fallback_read                               # noqa: E402
 from app import fallback_many                               # noqa: E402
 from app import channel_spelling                            # noqa: E402
 from app import played                                      # noqa: E402
+from app import etalon_live                                 # noqa: E402
 from app import etalon_prev                                 # noqa: E402
 from app.parsers import get as parser_for                   # noqa: E402
 from app.parsers import flashscore_mobi                     # noqa: E402
@@ -203,6 +204,10 @@ def add_reference(programs: list, reference: list,
                 "league": (prg.league_raw or "").strip(),
                 "fs_id": (prg.extra or {}).get("fs_id", ""),
                 "start_kyiv": begin.strftime("%Y-%m-%dT%H:%M"),
+                # книга 186, Ж4: идущий матч, начало которого неизвестно
+                # (стоит время разбора), — пометка едет в итог сбора
+                **({etalon_live.NO_CLOCK: True}
+                   if (prg.extra or {}).get(etalon_live.NO_CLOCK) else {}),
             })
 
 
@@ -1141,23 +1146,7 @@ def next_tie_games(found: list, reference_full: list) -> int:
     Строки правил 4 и 5а, стоящие в часы встречи по эталону, помечаются её
     показом (`same_tie`) — их сводит в одну игру `fold_ties`.
     Меняет строки `found` на месте, возвращает число строк по правилу 5."""
-    ties = []
-    for ref in reference_full or []:
-        name = broadcast.team_tournament(ref.get("league") or "") \
-            if ref.get("sport") == "T" else ""
-        countries = {c for c in (names.country_of(ref.get("home") or ""),
-                                 names.country_of(ref.get("away") or "")) if c}
-        if not name or len(countries) != 2:
-            continue
-        try:
-            start = datetime.fromisoformat(ref.get("start_kyiv") or "")
-        except ValueError:
-            continue
-        ties.append({"турнир": name, "лига": ref.get("league") or "",
-                     # книга 165: пометки пола и возраста сборных у эталона («W»)
-                     "метки": names.category(ref.get("home") or ""),
-                     "страны": countries, "начало": start,
-                     "ключ": broadcast.tie_key(ref)})
+    ties = team_ties(reference_full)
     if not ties:
         return 0
     shows: dict[str, list] = {}
@@ -1196,6 +1185,94 @@ def next_tie_games(found: list, reference_full: list) -> int:
                                                     "эталон": True}
             turned += 1
     return turned
+
+
+def team_ties(reference_full: list) -> list[dict]:
+    """Книга 149: встречи командных теннисных турниров в эталоне — записи
+    турнира (`broadcast.team_tournament`), у которых обе стороны — страны.
+    На встречу: турнир, лига, пометки сборных («W»), две страны, начало
+    (наивное киевское время) и ключ (`broadcast.tie_key`)."""
+    ties = []
+    for ref in reference_full or []:
+        name = broadcast.team_tournament(ref.get("league") or "") \
+            if ref.get("sport") == "T" else ""
+        countries = {c for c in (names.country_of(ref.get("home") or ""),
+                                 names.country_of(ref.get("away") or "")) if c}
+        if not name or len(countries) != 2:
+            continue
+        try:
+            start = datetime.fromisoformat(ref.get("start_kyiv") or "")
+        except ValueError:
+            continue
+        ties.append({"турнир": name, "лига": ref.get("league") or "",
+                     # книга 165: пометки пола и возраста сборных у эталона («W»)
+                     "метки": names.category(ref.get("home") or ""),
+                     "страны": countries, "начало": start,
+                     "ключ": broadcast.tie_key(ref)})
+    return ties
+
+
+def _row_title(r) -> str:
+    """Что сайт написал о строке сам: заголовок, лига, рубрика — по ним
+    узнаётся командный турнир (`broadcast.team_show`)."""
+    return " ".join(x for x in (r.program.title, r.program.league_raw,
+                                r.program.sport_raw) if x)
+
+
+def unnamed_rival(found: list, reference_full: list) -> tuple[int, int]:
+    """Книга 187: строка командного турнира с необъявленным соперником.
+
+    Находка 28.11 (проверка сбора 16:15): рядом с финалом Кубка Дэвиса
+    «Italy — Spain» 29.11 16:00 встала лишняя игра «Czechia — À communiquer»
+    (TVA Sports 2, tvpassport.com) — сайт заранее вписал в финал Чехию, а она
+    проиграла полуфинал. Вторая строка того же сайта, «Final: Czechia vs.
+    TBA» (TSN2), снималась «угаданным эфиром без эталона», и финал остался
+    без обоих каналов. В командном теннисном турнире играют страны, и строка
+    «страна — соперник не объявлен» — показ турнира, а не новая пара. Правила:
+      1. только теннис; у строки пара, вторая сторона не служебная; хоть
+         одна сторона — «соперник не объявлен» (`names.is_placeholder`:
+         «TBA», «À communiquer», словарь на языках сайтов); обе такие
+         («TBD vs TBD») — тем более;
+      2. сайт называет командный турнир (`broadcast.team_show`, К1–К3).
+         Строку одиночного турнира («Sinner — TBD») не трогаем;
+      3. названную страну эталон знает во встрече турнира рядом с показом
+         (`_tie_of`) — сайт назвал участника верно: строку ведёт книга 149
+         (`next_tie_games`), здесь не трогаем;
+      4. иначе названная сторона — догадка сайта или пары ещё нет, и строка
+         судится как строка без пары. В час показа у турнира по эталону
+         ровно одна встреча (`broadcast.team_tie`, К4–К5) — строка показывает
+         её: пара и лига из эталона, пометка `same_tie` (эфир подтверждён
+         эталоном — фильтр «угаданный эфир без эталона» строку не снимает,
+         `fold_ties` сводит её в игру встречи);
+      5. встречи в эталоне нет — название турнира и служебная сторона
+         (`broadcast.SESSION`), лига турнира: сайты сходятся в одну строку
+         «Davis Cup», как прочие строки турнира без пары (книга 176).
+    Меняет строки `found` на месте. Возвращает (строк по правилу 4, строк
+    по правилу 5)."""
+    ties = team_ties(reference_full)
+    к_встрече = без_пары = 0
+    for _domain, r in found:
+        if r.sport != "T" or not r.home or not r.away \
+                or r.away == broadcast.SESSION:                           # 1
+            continue
+        if not (names.is_placeholder(r.home) or names.is_placeholder(r.away)):   # 1
+            continue
+        турнир, лига = broadcast.team_show(_row_title(r), reference_full)  # 2
+        if not турнир:
+            continue
+        if _tie_of(r, ties) is not None:                                  # 3
+            continue
+        встреча = broadcast.team_tie(турнир, r.start_kyiv, reference_full)
+        if встреча:                                                       # 4
+            r.home, r.away = встреча.get("home") or "", встреча.get("away") or ""
+            r.league = встреча.get("league") or лига
+            same_tie(r, broadcast.tie_key(встреча), турнир, эталон=True)
+            к_встрече += 1
+        else:                                                             # 5
+            r.home, r.away = турнир, broadcast.SESSION
+            r.league = лига
+            без_пары += 1
+    return к_встрече, без_пары
 
 
 def show_key(domain: str, r) -> tuple:
@@ -1515,10 +1592,20 @@ def main() -> int:
                                  set()).add(prg.start)
         разошлись = sum(1 for k, v in прочтения.items() if k and len(v) > 1)
         settled = flashscore_mobi.settle(fs_programs)
+        # Книга 186 (`app/etalon_live.py`, Ж2–Ж4): идущий матч стоит на
+        # странице с минутой игры вместо часов — начало ему возвращает
+        # эталон прошлого полного сбора; не нашлось — запись помечается
+        # «без часов» и время игре не диктует
+        вернули, без_часов = etalon_live.restore(
+            settled, прошлый_итог.get("эталон"))
         add_reference(settled, reference, reference_full)
         print(f"эталон flashscore: строк со страниц {len(fs_programs)}, "
               f"матчей {len(settled)}; у {разошлись} страницы разошлись "
               f"во времени — оставлено одно (flashscore_mobi.settle)")
+        if вернули or без_часов:
+            print(f"идущие матчи без часов начала: {вернули + без_часов} — "
+                  f"начало взято у эталона прошлого сбора: {вернули}, "
+                  f"осталось без часов (время игре не диктуют): {без_часов}")
 
     # Книга 184 (`app/etalon_prev.py`): обход по списку сайтов (`--only`)
     # страниц эталона не качает — берёт эталон прошлого полного сбора
@@ -1890,6 +1977,14 @@ def main() -> int:
     if следующих:
         print(f"командные встречи в теннисе: следующих игр встречи строкой "
               f"турнира — {следующих}")
+    # книга 187: строка командного турнира с необъявленным соперником
+    # («Czechia vs. TBA», «Czechia contre À communiquer») — показ встречи,
+    # которая идёт в этот час по эталону, либо строка турнира без пары
+    к_встрече, без_пары = unnamed_rival(found, reference_full)
+    if к_встрече or без_пары:
+        print(f"командные турниры: строк с необъявленным соперником — "
+              f"{к_встрече + без_пары}: сведено со встречей эталона {к_встрече}, "
+              f"строкой турнира без пары {без_пары}")
 
     # Топовая лига от «угадаек» без подтверждения эталоном — запись.
     # Повторы АПЛ/ЛаЛиги/ЛЧ крутят днём все европейские пакеты (Spurs -

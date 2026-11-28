@@ -2873,5 +2873,35 @@
   "студия": [
    "la pista del tenis"
   ]
+ },
+ "rival_unknown": {
+  "_": "Книга 187 (слово владельца 28.11.2026): «соперник не объявлен» на языках сайтов — то, что сайт пишет ВМЕСТО имени команды, пока пара не известна (`names.is_placeholder`). Сравнивается сторона пары ЦЕЛИКОМ, без регистра и надстрочных знаков, а не кусок заголовка; перед фразой может стоять слово из раздела «перед» («Teams TBA», «Adversário a Designar», «équipes à communiquer»). Такую сторону не переводим, не учим в словарь и не спрашиваем у владельца. Видели вживую (сборы 09–28.11.2026): «À communiquer», «équipes à communiquer», «Teams TBA» (tvpassport.com), «TBC» (movistarplus.es), «TBD» (raiplay.it), «Adversário a Designar» (rtp.pt); остальное — обычные обороты тех же слов на языках сайтов. Одиночные обычные слова не класть: сторона «Später» или «Naknadno» может оказаться названием передачи. Формы «Winner QF1», «Победитель пары…» ведёт шаблон в `app/names.py`. Новое написание ловит самопроверка (проверка 14 `scripts/audit_run.py`).",
+  "фразы": {
+   "английский": ["tbc", "tbd", "tba", "to be confirmed", "to be determined", "to be announced", "to be decided", "to be defined"],
+   "французский": ["à communiquer", "à déterminer", "à définir", "à confirmer", "à désigner", "à préciser"],
+   "португальский": ["a designar", "a definir", "a determinar", "a confirmar", "por definir", "por designar"],
+   "испанский": ["por determinar", "a determinar", "por confirmar", "por definir", "por designar", "por decidir"],
+   "итальянский": ["da definire", "da determinare", "da stabilire", "da designare", "da destinarsi", "da confermare"],
+   "немецкий": ["noch offen", "noch nicht bekannt", "steht noch nicht fest", "wird noch bekannt gegeben", "n.n."],
+   "нидерландский": ["nog niet bekend", "nader te bepalen", "nog te bepalen", "n.n.b.", "n.t.b."],
+   "польский": ["do ustalenia", "do potwierdzenia", "jeszcze nieznany"],
+   "чешский": ["bude určen", "bude určeno", "bude upřesněno", "zatím neznámý"],
+   "словацкий": ["bude určený", "bude určené", "bude upresnené"],
+   "сербский, хорватский, боснийский": ["bit će određen", "biće određen", "biće naknadno određen", "bit će naknadno određen", "još nije poznat", "nije poznat"],
+   "венгерский": ["később dől el", "még nem ismert", "később jelölik ki"],
+   "румынский": ["va fi anunțat", "va fi stabilit", "de stabilit", "urmează a fi stabilit"],
+   "турецкий": ["belli değil", "henüz belli değil", "daha sonra belirlenecek", "sonra açıklanacak"],
+   "греческий": ["θα ανακοινωθεί", "θα ανακοινωθούν", "θα οριστεί", "υπό καθορισμό"],
+   "русский": ["будет определён", "будет объявлен", "будет известен позже", "не определён", "уточняется позже"],
+   "украинский": ["буде визначено", "буде оголошено", "буде відомо пізніше"],
+   "болгарский": ["ще бъде определен", "ще бъде обявен", "предстои да бъде определен"],
+   "шведский": ["ej klart", "ej fastställt", "meddelas senare"],
+   "датский": ["ikke fastlagt", "offentliggøres senere"],
+   "норвежский": ["ikke klart", "ikke bestemt", "kunngjøres senere"],
+   "албанский": ["do të caktohet", "do të njoftohet", "ende i pacaktuar"],
+   "иврит": ["טרם נקבע", "טרם נקבעה", "ייקבע בהמשך"],
+   "арабский": ["لم يحدد", "لم يحدد بعد", "يحدد لاحقا", "سيحدد لاحقا"]
+  },
+  "перед": ["opponent", "rival", "team", "teams", "équipe", "équipes", "adversaire", "adversário", "adversario", "avversario", "equipo", "equipos", "equipa", "equipas", "squadra", "squadre", "gegner", "tegenstander", "przeciwnik", "rywal", "soupeř", "súper", "protivnik", "ellenfél", "adversar", "rakip", "αντίπαλος", "соперник", "суперник", "съперник", "motståndare", "modstander", "motstander", "kundërshtar", "יריבה", "יריב", "المنافس"]
  }
 }

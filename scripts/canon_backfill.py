@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from app import broadcast, canon, db, dictionary, names, store  # noqa: E402
+from app import broadcast, canon, db, dictionary, etalon_live, names, store  # noqa: E402
 from parse_live import REPEAT_GUESS_DOMAINS   # noqa: E402
 
 DEFAULT = ROOT / "results" / "games.json"
@@ -564,6 +564,11 @@ def main() -> int:
         from zoneinfo import ZoneInfo as _Z
         times_by_flag: dict[str, list] = {}
         for e in reference:
+            if not etalon_live.knows_start(e):
+                # книга 186 (`app/etalon_live.py`, Ж5): идущий матч, начало
+                # которого эталон не знает (в записи — время разбора), —
+                # у события остаётся прежнее время
+                continue
             try:
                 t = _dt.fromisoformat(e.get("start_kyiv") or "")
             except ValueError:
