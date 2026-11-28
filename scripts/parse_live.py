@@ -35,6 +35,7 @@ from app import fallback_many                               # noqa: E402
 from app import channel_spelling                            # noqa: E402
 from app import played                                      # noqa: E402
 from app import etalon_live                                 # noqa: E402
+from app import mojibake                                    # noqa: E402
 from app import etalon_prev                                 # noqa: E402
 from app.parsers import get as parser_for                   # noqa: E402
 from app.parsers import flashscore_mobi                     # noqa: E402
@@ -1472,12 +1473,15 @@ def main() -> int:
         if setting.get("include"):
             extra["channels"] = setting["include"]
         day = _date.fromisoformat(row["day"]) if row.get("day") else None
+        # книга 188 (`app/mojibake.py`): страница читается один раз, битые знаки
+        # (текст, который сайт отдал в двойной кодировке) чинятся до разбора
+        page = mojibake.read_page(folder / name, _bare_domain(row["domain"]))
         try:
             programs = parse(
-                (folder / name).read_text(encoding="utf-8", errors="replace"),
+                page,
                 day=day, tz=setting.get("tz"), url=row["url"], **extra)
         except TypeError:                 # парсер без фильтра каналов
-            programs = parse((folder / name).read_text(encoding="utf-8", errors="replace"),
+            programs = parse(page,
                              day=day, tz=setting.get("tz"), url=row["url"])
         except Exception as e:            # noqa: BLE001
             # Один сломавшийся парсер не должен уносить весь отчёт: сайт
@@ -1507,7 +1511,7 @@ def main() -> int:
                     and bare not in ("sporteventz.com", "flashscore.mobi")):
                 fallback_many.shadow(
                     память_многих, тень_многих, row["domain"], row["url"],
-                    (folder / name).read_text(encoding="utf-8", errors="replace"),
+                    page,
                     day or сегодня_киев, setting.get("tz"), programs, setting.get("include"))
         elif (row.get("итог") == "расписание есть" and row["domain"] not in FS_LOCALES
               and bare not in ("sporteventz.com", "flashscore.mobi")):
@@ -1519,7 +1523,7 @@ def main() -> int:
             # разборщика) — для него это штатный второй способ, без счёта
             свой_канал, свой_пояс = fallback_read.declared(parse)
             прочитано = fallback_read.read(
-                (folder / name).read_text(encoding="utf-8", errors="replace"),
+                page,
                 day or сегодня_киев, setting.get("tz") or свой_пояс,
                 канал or свой_канал, row["url"])
             # книга 171, М5: канал страницы неизвестен, но страница в памяти
@@ -1528,7 +1532,7 @@ def main() -> int:
                       память_многих.get(fallback_read.page_key(row["domain"], row["url"])))
             if многие:
                 прочитано = fallback_many.read(
-                    (folder / name).read_text(encoding="utf-8", errors="replace"),
+                    page,
                     day or сегодня_киев, setting.get("tz"), многие, row["url"],
                     setting.get("include"), row["domain"])
                 fallback_read.count(запасное, bare, len(прочитано), "несколько каналов")
@@ -1581,6 +1585,9 @@ def main() -> int:
         if старых:
             прошедшие[bare] = прошедшие.get(bare, 0) + старых
         pages.append((row["domain"], programs))
+
+    if mojibake.stats_line():
+        print(mojibake.stats_line())                 # книга 188
 
     # Эталон flashscore: один матч — одна запись и одно время (сбор #205:
     # 103 матча стояли дважды с разницей в сутки, и живой эфир Instituto —
