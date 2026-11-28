@@ -21,7 +21,7 @@ from datetime import datetime, timedelta
 
 from rapidfuzz import fuzz
 
-from . import dictionary, names, site_lang
+from . import dictionary, etalon_live, names, site_lang
 
 #: с этого сходства пишем в библиотеку молча (порог склейки проекта)
 SURE = names.SIMILAR_ENOUGH
@@ -1635,6 +1635,10 @@ def retime(aligned: dict) -> int:
         sites = {(e.get("source") or "").strip().lower()
                  for e in game.get("entries") or []}
         if len(sites - {""}) > 2:
+            continue
+        if not etalon_live.knows_start(ref):
+            # книга 186, Ж5: идущий матч, начало которого эталон не знает
+            # (в записи — время разбора), время игре не диктует
             continue
         ours, its = _parse(game.get("start_kyiv") or ""), \
             _parse(ref.get("start_kyiv") or "")

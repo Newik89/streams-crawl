@@ -74,6 +74,15 @@ r"""Самопроверка прогона: ищет ИЗВЕСТНЫЕ кла�
      с другого сайта — не потеря (Prima Sport 1: primaplay.ro и
      programetv.ro). Первый же прогон на сборе #249 нашёл movistarplus:
      эфир ЛЧ с 19:38 снимался как «не на ровной минуте».
+ 14. СТОРОНА КОМАНДНОГО ТУРНИРА — НЕ СТРАНА. В командном теннисном турнире
+     (Кубок Дэвиса) играют страны. Строка с парой, чей заголовок называет
+     такой турнир, а сторона — не страна справочника, не «соперник не
+     объявлен» (`names.is_placeholder`) и не слово турнира или стадии: это
+     новое написание «соперник не объявлен» (в раздел `rival_unknown`
+     `markers.json`) либо страна на языке, которого нет в справочнике
+     (`data/countries.json`). (28.11: «Czechia — À communiquer» у
+     tvpassport.com встала лишней игрой рядом с финалом — книга 187;
+     27.11: «Italie — Tchéquie» — книга 181.)
 
 Правила:
   * подозрение — строка «сайт: что не так — пример»; решение принимает
@@ -602,6 +611,42 @@ def check_women_leagues(sites: dict[str, Site], games: dict | None) -> list[str]
         out.append(f"{domain}: {len(rows)} строк(и) лиги «{_plain_league(league)}» шли мужскими, "
                    f"а эталон знает их женскими ({league}) — турнир в _WOMEN_LEAGUES "
                    f"(app/leagues.py) — {ex}")
+    return out
+
+
+def check_team_sides(sites: dict[str, Site], games: dict | None) -> list[str]:
+    # 14 (книга 187): в командном теннисном турнире играют страны. Правила:
+    #   1. строка — теннис, с парой (вторая сторона не служебная);
+    #   2. её заголовок, лига или рубрика называют командный турнир
+    #      (`broadcast.team_show` — словарь лиг и эталон сбора);
+    #   3. сторона — не страна (`names.country_of`), не «соперник не
+    #      объявлен» (`names.is_placeholder`) и не слово турнира или стадии
+    #      (`broadcast.no_pair` — такую строку разбор сводит сам);
+    #   4. подозрение — одно на (сайт, турнир, сторона), с числом строк.
+    if games is None or not games.get("эталон"):
+        return []
+    from app import broadcast
+    reference = games.get("эталон") or []
+    found: dict = collections.defaultdict(list)
+    for domain, s in sorted(sites.items()):
+        for r, _ in s.rows:
+            if r.sport != "T" or not r.home or not r.away \
+                    or r.away == broadcast.SESSION:                            # 1
+                continue
+            if broadcast.no_pair(r.home, r.away):                              # 3
+                continue
+            турнир, _лига = broadcast.team_show(parse_live._row_title(r), reference)   # 2
+            if not турнир:
+                continue
+            for side in (r.home, r.away):
+                if not names.country_of(side) and not names.is_placeholder(side):   # 3
+                    found[(domain, турнир, side)].append(r)
+    out = []
+    for (domain, турнир, side), rows in sorted(found.items()):                 # 4
+        ex = "; ".join(f"{r.start_kyiv:%d.%m %H:%M} «{r.home} — {r.away}»" for r in rows[:EXAMPLES])
+        out.append(f"{domain}: {len(rows)} строк(и) турнира «{турнир}» со стороной «{side}» — не страна и не "
+                   f"«соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), "
+                   f"страна на новом языке — в data/countries.json — {ex}")
     return out
 
 
@@ -1446,6 +1491,8 @@ def main() -> int:
          check_women_leagues(sites, games)),
         ("13. Сайт показал матч эталона в эфир, а канала у игры на витрине нет",
          seen_lines),
+        ("14. Командный турнир: сторона пары — не страна и не «соперник не объявлен»",
+         check_team_sides(sites, games)),
     ]
     errors = [f"{d}: {e}" for d, s in sorted(sites.items()) for e in s.errors[:2]]
     if errors:

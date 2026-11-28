@@ -734,11 +734,78 @@ def is_country(name: str) -> bool:
                            or ключ in {v.upper() for v in экзонимы.values()})
 
 
+#: Книга 187: словарь «соперник не объявлен» на языках сайтов — раздел
+#: `rival_unknown` файла маркеров (описание правил — там же, в поле «_»)
+RIVAL_UNKNOWN_FILE = ROOT / "data" / "markers.json"
+RIVAL_UNKNOWN_KEY = "rival_unknown"
+
+
+def _fold(text: str) -> str:
+    """Для сравнения фраз словаря: строчные буквы без надстрочных знаков
+    («À communiquer» = «a communiquer», «Adversário» = «adversario»), пробелы
+    — по одному."""
+    plain = "".join(ch for ch in unicodedata.normalize("NFKD", text or "")
+                    if not unicodedata.combining(ch))
+    return " ".join(plain.lower().split())
+
+
+def _words_of(node) -> list[str]:
+    """Все строки раздела словаря (списки и вложенные кучки по языкам);
+    поле «_» — описание для человека, его не берём."""
+    if isinstance(node, str):
+        return [node]
+    if isinstance(node, list):
+        return [w for x in node for w in _words_of(x)]
+    if isinstance(node, dict):
+        return [w for k, v in node.items() if k != "_" for w in _words_of(v)]
+    return []
+
+
+@lru_cache(maxsize=2)
+def _rival_unknown(path: Path | None = None) -> re.Pattern | None:
+    """Шаблон «соперник не объявлен» из словаря (книга 187): сторона ЦЕЛИКОМ
+    — фраза раздела «фразы», перед которой может стоять одно слово раздела
+    «перед» («Teams TBA», «équipes à communiquer»). Словаря или раздела нет
+    — None (работает только шаблон `_PLACEHOLDER_RE`)."""
+    try:
+        data = json.loads((path or RIVAL_UNKNOWN_FILE).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    node = data.get(RIVAL_UNKNOWN_KEY) if isinstance(data, dict) else None
+    if not isinstance(node, dict):
+        return None
+
+    def body(words) -> str:
+        folded = sorted({_fold(w) for w in words if _fold(w)}, key=len, reverse=True)
+        return "|".join(re.escape(w).replace(r"\ ", r"\s+") for w in folded)
+
+    phrases, lead = body(_words_of(node.get("фразы"))), body(_words_of(node.get("перед")))
+    if not phrases:
+        return None
+    return re.compile(rf"^(?:(?:{lead})\s+)?(?:{phrases})$" if lead
+                      else rf"^(?:{phrases})$")
+
+
 def is_placeholder(name: str) -> bool:
     """Строка вместо имени: соперник ещё не определён. Такую сторону не
-    переводим, не закрепляем в словаре и не спрашиваем у владельца."""
-    bare = _AGE_RE.sub(" ", _WOMEN_RE.sub(" ", (name or "")))
-    return bool(_PLACEHOLDER_RE.match(" ".join(bare.split())))
+    переводим, не закрепляем в словаре и не спрашиваем у владельца.
+    Правила:
+      1. шаблон `_PLACEHOLDER_RE`: «TBC», «Winner QF1», «Победитель пары…»;
+      2. (книга 187) фраза словаря «соперник не объявлен» на языках сайтов
+         (`_rival_unknown`): «À communiquer», «Adversário a Designar».
+    Пометки пола и возраста («TBC W», «TBD U19») перед сравнением снимаются.
+    Ответ по имени запоминается (`_is_placeholder`): сверка пар зовёт
+    правило сотни тысяч раз за сбор на одних и тех же именах."""
+    return _is_placeholder(name or "")
+
+
+@lru_cache(maxsize=65536)
+def _is_placeholder(name: str) -> bool:
+    bare = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", name)).split())
+    if _PLACEHOLDER_RE.match(bare):                                       # 1
+        return True
+    words = _rival_unknown()
+    return bool(words and words.match(_fold(bare)))                       # 2
 
 
 def category(name: str) -> str:

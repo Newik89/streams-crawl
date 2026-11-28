@@ -33,6 +33,7 @@ sys.path.insert(0, str(ROOT))
 from app import (canon, db, dictionary, health, miss, names,  # noqa: E402
                  redo, silence, site_move, sport_question, store, unconfirmed,
                  watch)
+from app import etalon_live                                   # noqa: E402
 from app import fallback_read                                 # noqa: E402
 from app import moved                                         # noqa: E402
 from app import plan_push                                     # noqa: E402
@@ -185,7 +186,11 @@ def main() -> int:
             for game, ref, _ in aligned["sure"]:
                 if ref.get("fs_id"):
                     game["fs_id"] = ref["fs_id"]
-                    game["fs_start"] = ref.get("start_kyiv") or ""
+                    # книга 186 (`app/etalon_live.py`, Ж5): идущий матч,
+                    # начало которого эталон не знает (в записи — время
+                    # разбора), время не диктует — остаётся прежнее время базы
+                    game["fs_start"] = (ref.get("start_kyiv") or "") \
+                        if etalon_live.knows_start(ref) else ""
                 # подпись лиги у сайта — ошибка сайта (книга 095): в базу
                 # едет лига эталона, а не «Чемпионат Дании» у St. Gallen
                 game["league"] = canon.reference_league(game, ref)

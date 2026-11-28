@@ -161,8 +161,16 @@ _PAIR_EDGE = " - "
 #: блок матча: время (или живая минута), пара, ссылка со статусом
 #: у ссылки матча бывает хвост запроса (`/match/pdmRhdwH/?s=1` — появился
 #: 02.09 и сломал разбор, поймано обкаткой) — берём id до слэша, хвост не важен
+#: Книга 186 (Ж1): у идущего матча подпись — не только минута (`62'`), но и
+#: слова: `Half Time`, `2nd Quarter`, `Ημίχρονο`, `Forlænget spilletid`
+#: (замер по сбору 28.11 16:15: 233 строки всех версий сайта, на английской
+#: — 18 футбольных и 26 баскетбольных). Шаблон брал подпись до 7 знаков, и
+#: матч в перерыве пропадал из эталона целиком. Длинной подпись бывает
+#: только у идущего матча (`class="live"`); время начала — до 7 знаков
+ПОДПИСЬ_ИДУЩЕГО = 40
 _ROW = re.compile(
-    r"<span(?: class=\"(?P<live>live)\")?>(?P<time>[^<]{1,7})</span>"
+    r"<span(?:>(?P<time>[^<]{1,7})"
+    r"| class=\"live\">(?P<minute>[^<]{1,%d}))</span>" % ПОДПИСЬ_ИДУЩЕГО +
     r"(?P<pair>[^<]{3,120}?)"
     # у языковых версий слово в пути своё: `/match/` (en, el, bg),
     # `/meci/` (ro), `/mac/` (tr) — само слово не важно, важен id за ним
@@ -227,8 +235,9 @@ def _block(league: str, rows: list, day: _date, sport: str, url: str,
     время — по часам версии сайта `zone`."""
     # у идущего матча вместо времени минута (`8'`): в счёт полуночей она
     # не идёт — пустое время walk_day пропускает, оставляя место в списке
-    clock = [m.group("time").strip() if _TIME.match(m.group("time").strip())
-             else "" for m in rows]
+    # (книга 186: подпись идущего матча лежит в группе `minute`)
+    signs = [(m.group("time") or m.group("minute") or "").strip() for m in rows]
+    clock = [sign if _TIME.match(sign) else "" for sign in signs]
     moments = daytime.walk_day(clock, day, zone, overlap=ПОЛНОЧЬ_ЛЮБОЙ_ШАГ,
                                window=(ОКНО_С, ОКНО_ДО))
     # дата — по настенным часам страницы (walk_day), а сдвиг — сегодняшний
@@ -244,8 +253,11 @@ def _block(league: str, rows: list, day: _date, sport: str, url: str,
         home, _, away = pair.partition(" - ")
         status = m.group("status")
         if begin is None and status == "live":
-            # старт восстанавливать не из чего, ставим «сейчас», допуска
-            # эталона (±3 часа) этого достаточно
+            # старт на странице не написан, ставим «сейчас»: допуска эталона
+            # (±3 часа) для сверки этого достаточно. Настоящее начало потом
+            # возвращает эталон прошлого сбора, а без него запись помечается
+            # «без часов» и время игре не диктует (книга 186,
+            # `app/etalon_live.py`)
             begin = datetime.now(tz=ZoneInfo(zone))
         elif begin is None:
             continue
@@ -306,6 +318,11 @@ def settle(programs: list[Program]) -> list[Program]:
             keep.start = begin
             keep.raw_time = begin.strftime("%H:%M")
             keep.extra = {**keep.extra, "day": begin.date().isoformat()}
+        # книга 186 (`app/etalon_live.py`, Ж1): есть ли у матча часы начала
+        # хоть на одной странице — у оставленной записи; идущий матч, чьи
+        # строки все с минутой игры, остаётся «без часов» (время — «сейчас»)
+        keep.extra = {**keep.extra,
+                      "clock": any(p.extra.get("clock", True) for p in same)}
         out.append(keep)
     return out
 
