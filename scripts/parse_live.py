@@ -264,6 +264,12 @@ def local_reference_time(home: str, away: str, start, sport: str,
     return best
 
 
+#: Книга 189: два матча одной пары по эталону — РАЗНЫЕ матчи, если их начала
+#: дальше друг от друга, чем столько (чемпионат 30.11 и кубок 03.12 у
+#: Universitatea Craiova — Dinamo). Показ сверяется только с показами своего
+#: матча: ближе полусуток одна пара дважды не играет
+MATCH_APART = timedelta(hours=12)
+
 #: показы одной пары у сайта, начавшиеся почти одновременно (разные каналы
 #: одного вещателя ведут один эфир) — одинаково близки к матчу
 SAME_SHOW = timedelta(minutes=15)
@@ -325,6 +331,12 @@ def nearest_shows(found: list, kickoff_of, guessed_of,
        (Rai Sport 17:25 при матче 19:15) — запись. При ЧЕСТНОМ лучшем
        показе правило не действует: угаданная студия 19:30 рядом с честным
        эфиром 19:55 — запись (правило 1).
+    5. (книга 189, жалоба владельца 28.11: кубковый Universitatea Craiova —
+       Dinamo 03.12 снимался из-за показа матча чемпионата 30.11.) Показы
+       пары сравниваются только внутри ОДНОГО матча эталона: показы, чьи
+       начала матча (`kickoff_of`) разошлись больше чем на `MATCH_APART`,
+       — показы разных матчей, каждый судится в своей группе
+       (`_by_match`).
     Возвращает (оставленные, снятые с текстом причины)."""
     key_of = key_of or show_key
     groups: dict[tuple, list] = {}
@@ -335,7 +347,7 @@ def nearest_shows(found: list, kickoff_of, guessed_of,
             groups.setdefault(key_of(domain, r), []).append(
                 (abs(r.start_kyiv - kick), item, kick))
     drop: dict[int, str] = {}
-    for rows in groups.values():
+    for rows in (part for group in groups.values() for part in _by_match(group)):   # 5
         if len(rows) < 2:
             continue
         best = min(rows, key=lambda x: x[0])
@@ -361,6 +373,20 @@ def nearest_shows(found: list, kickoff_of, guessed_of,
     kept = [item for item in found if id(item) not in drop]
     gone = [(item, drop[id(item)]) for item in found if id(item) in drop]
     return kept, gone
+
+
+def _by_match(rows: list) -> list[list]:
+    """Книга 189, правило 5 `nearest_shows`: показы пары у сайта — по матчам
+    эталона. `rows` — (разрыв до начала матча, показ, начало матча); показы
+    идут в одну часть, пока начала их матчей не дальше `MATCH_APART` друг
+    от друга (по порядку начал)."""
+    parts: list[list] = []
+    for row in sorted(rows, key=lambda x: x[2]):
+        if parts and row[2] - parts[-1][-1][2] <= MATCH_APART:
+            parts[-1].append(row)
+        else:
+            parts.append([row])
+    return parts
 
 
 def mark_borrowed(programs: list, borrowed: str) -> None:
@@ -1301,16 +1327,29 @@ def first_shows(found: list) -> dict[tuple, datetime]:
     return firsts
 
 
-def late_show(domain: str, r, firsts: dict[tuple, datetime]) -> datetime | None:
+def late_show(domain: str, r, firsts: dict[tuple, datetime],
+              kickoff_of=None) -> datetime | None:
     """Угаданный эфир позже первого показа той же пары у сайта — запись:
-    вернёт время первого показа (`firsts` — из `first_shows`). Строку,
-    которую сайт пометил сам, первый показ и показ, признанный тем же эфиром
-    на соседнем канале (`nearest_shows`, правило 4: Al Kass One 17:30 после
-    Eight 17:00 — не поздний показ), не трогаем — None."""
-    if not guessed(domain, r) or _extra(r).get("same_show"):
+    вернёт время первого показа (`firsts` — из `first_shows`). Не трогаем
+    (None):
+      1. строку, которую сайт пометил сам;
+      2. первый показ пары;
+      3. показ, признанный тем же эфиром на соседнем канале (`nearest_shows`,
+         правило 4: Al Kass One 17:30 после Eight 17:00 — не поздний показ);
+      4. (книга 189) показ у начала СВОЕГО матча: у него есть начало матча
+         по эталону (`kickoff_of`), а первый показ пары у сайта начался
+         раньше этого матча больше чем на `MATCH_APART` — тот показ был
+         показом другого матча этой пары (чемпионат 30.11 перед кубком
+         03.12) или записью, этому матчу он не «первый»."""
+    if not guessed(domain, r) or _extra(r).get("same_show"):             # 1, 3
         return None
     first = firsts[show_key(domain, r)]
-    return first if r.start_kyiv > first else None
+    if r.start_kyiv <= first:                                            # 2
+        return None
+    kick = kickoff_of(r) if kickoff_of is not None else None
+    if kick is not None and kick - first > MATCH_APART:                  # 4
+        return None
+    return first
 
 
 def _marks(game) -> set:
@@ -2196,7 +2235,7 @@ def main() -> int:
         # их сайт одинаково («Tenis ATP Torino 2026», ipko.tv)
         if ((r.program.extra or {}).get(pipeline.TOURNAMENT) or {}).get("эталон"):
             return False
-        first = late_show(domain, r, firsts)
+        first = late_show(domain, r, firsts, _kickoff)      # книга 189: свой матч
         if first is None:
             return False
         снято.append(removed_row(
