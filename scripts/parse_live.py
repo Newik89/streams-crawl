@@ -35,6 +35,7 @@ from app import fallback_many                               # noqa: E402
 from app import channel_spelling                            # noqa: E402
 from app import played                                      # noqa: E402
 from app import etalon_live                                 # noqa: E402
+from app import mojibake                                    # noqa: E402
 from app import etalon_prev                                 # noqa: E402
 from app.parsers import get as parser_for                   # noqa: E402
 from app.parsers import flashscore_mobi                     # noqa: E402
@@ -263,6 +264,12 @@ def local_reference_time(home: str, away: str, start, sport: str,
     return best
 
 
+#: Книга 189: два матча одной пары по эталону — РАЗНЫЕ матчи, если их начала
+#: дальше друг от друга, чем столько (чемпионат 30.11 и кубок 03.12 у
+#: Universitatea Craiova — Dinamo). Показ сверяется только с показами своего
+#: матча: ближе полусуток одна пара дважды не играет
+MATCH_APART = timedelta(hours=12)
+
 #: показы одной пары у сайта, начавшиеся почти одновременно (разные каналы
 #: одного вещателя ведут один эфир) — одинаково близки к матчу
 SAME_SHOW = timedelta(minutes=15)
@@ -324,6 +331,12 @@ def nearest_shows(found: list, kickoff_of, guessed_of,
        (Rai Sport 17:25 при матче 19:15) — запись. При ЧЕСТНОМ лучшем
        показе правило не действует: угаданная студия 19:30 рядом с честным
        эфиром 19:55 — запись (правило 1).
+    5. (книга 189, жалоба владельца 28.11: кубковый Universitatea Craiova —
+       Dinamo 03.12 снимался из-за показа матча чемпионата 30.11.) Показы
+       пары сравниваются только внутри ОДНОГО матча эталона: показы, чьи
+       начала матча (`kickoff_of`) разошлись больше чем на `MATCH_APART`,
+       — показы разных матчей, каждый судится в своей группе
+       (`_by_match`).
     Возвращает (оставленные, снятые с текстом причины)."""
     key_of = key_of or show_key
     groups: dict[tuple, list] = {}
@@ -334,7 +347,7 @@ def nearest_shows(found: list, kickoff_of, guessed_of,
             groups.setdefault(key_of(domain, r), []).append(
                 (abs(r.start_kyiv - kick), item, kick))
     drop: dict[int, str] = {}
-    for rows in groups.values():
+    for rows in (part for group in groups.values() for part in _by_match(group)):   # 5
         if len(rows) < 2:
             continue
         best = min(rows, key=lambda x: x[0])
@@ -360,6 +373,20 @@ def nearest_shows(found: list, kickoff_of, guessed_of,
     kept = [item for item in found if id(item) not in drop]
     gone = [(item, drop[id(item)]) for item in found if id(item) in drop]
     return kept, gone
+
+
+def _by_match(rows: list) -> list[list]:
+    """Книга 189, правило 5 `nearest_shows`: показы пары у сайта — по матчам
+    эталона. `rows` — (разрыв до начала матча, показ, начало матча); показы
+    идут в одну часть, пока начала их матчей не дальше `MATCH_APART` друг
+    от друга (по порядку начал)."""
+    parts: list[list] = []
+    for row in sorted(rows, key=lambda x: x[2]):
+        if parts and row[2] - parts[-1][-1][2] <= MATCH_APART:
+            parts[-1].append(row)
+        else:
+            parts.append([row])
+    return parts
 
 
 def mark_borrowed(programs: list, borrowed: str) -> None:
@@ -1300,16 +1327,29 @@ def first_shows(found: list) -> dict[tuple, datetime]:
     return firsts
 
 
-def late_show(domain: str, r, firsts: dict[tuple, datetime]) -> datetime | None:
+def late_show(domain: str, r, firsts: dict[tuple, datetime],
+              kickoff_of=None) -> datetime | None:
     """Угаданный эфир позже первого показа той же пары у сайта — запись:
-    вернёт время первого показа (`firsts` — из `first_shows`). Строку,
-    которую сайт пометил сам, первый показ и показ, признанный тем же эфиром
-    на соседнем канале (`nearest_shows`, правило 4: Al Kass One 17:30 после
-    Eight 17:00 — не поздний показ), не трогаем — None."""
-    if not guessed(domain, r) or _extra(r).get("same_show"):
+    вернёт время первого показа (`firsts` — из `first_shows`). Не трогаем
+    (None):
+      1. строку, которую сайт пометил сам;
+      2. первый показ пары;
+      3. показ, признанный тем же эфиром на соседнем канале (`nearest_shows`,
+         правило 4: Al Kass One 17:30 после Eight 17:00 — не поздний показ);
+      4. (книга 189) показ у начала СВОЕГО матча: у него есть начало матча
+         по эталону (`kickoff_of`), а первый показ пары у сайта начался
+         раньше этого матча больше чем на `MATCH_APART` — тот показ был
+         показом другого матча этой пары (чемпионат 30.11 перед кубком
+         03.12) или записью, этому матчу он не «первый»."""
+    if not guessed(domain, r) or _extra(r).get("same_show"):             # 1, 3
         return None
     first = firsts[show_key(domain, r)]
-    return first if r.start_kyiv > first else None
+    if r.start_kyiv <= first:                                            # 2
+        return None
+    kick = kickoff_of(r) if kickoff_of is not None else None
+    if kick is not None and kick - first > MATCH_APART:                  # 4
+        return None
+    return first
 
 
 def _marks(game) -> set:
@@ -1472,12 +1512,15 @@ def main() -> int:
         if setting.get("include"):
             extra["channels"] = setting["include"]
         day = _date.fromisoformat(row["day"]) if row.get("day") else None
+        # книга 188 (`app/mojibake.py`): страница читается один раз, битые знаки
+        # (текст, который сайт отдал в двойной кодировке) чинятся до разбора
+        page = mojibake.read_page(folder / name, _bare_domain(row["domain"]))
         try:
             programs = parse(
-                (folder / name).read_text(encoding="utf-8", errors="replace"),
+                page,
                 day=day, tz=setting.get("tz"), url=row["url"], **extra)
         except TypeError:                 # парсер без фильтра каналов
-            programs = parse((folder / name).read_text(encoding="utf-8", errors="replace"),
+            programs = parse(page,
                              day=day, tz=setting.get("tz"), url=row["url"])
         except Exception as e:            # noqa: BLE001
             # Один сломавшийся парсер не должен уносить весь отчёт: сайт
@@ -1507,7 +1550,7 @@ def main() -> int:
                     and bare not in ("sporteventz.com", "flashscore.mobi")):
                 fallback_many.shadow(
                     память_многих, тень_многих, row["domain"], row["url"],
-                    (folder / name).read_text(encoding="utf-8", errors="replace"),
+                    page,
                     day or сегодня_киев, setting.get("tz"), programs, setting.get("include"))
         elif (row.get("итог") == "расписание есть" and row["domain"] not in FS_LOCALES
               and bare not in ("sporteventz.com", "flashscore.mobi")):
@@ -1519,7 +1562,7 @@ def main() -> int:
             # разборщика) — для него это штатный второй способ, без счёта
             свой_канал, свой_пояс = fallback_read.declared(parse)
             прочитано = fallback_read.read(
-                (folder / name).read_text(encoding="utf-8", errors="replace"),
+                page,
                 day or сегодня_киев, setting.get("tz") or свой_пояс,
                 канал or свой_канал, row["url"])
             # книга 171, М5: канал страницы неизвестен, но страница в памяти
@@ -1528,7 +1571,7 @@ def main() -> int:
                       память_многих.get(fallback_read.page_key(row["domain"], row["url"])))
             if многие:
                 прочитано = fallback_many.read(
-                    (folder / name).read_text(encoding="utf-8", errors="replace"),
+                    page,
                     day or сегодня_киев, setting.get("tz"), многие, row["url"],
                     setting.get("include"), row["domain"])
                 fallback_read.count(запасное, bare, len(прочитано), "несколько каналов")
@@ -1581,6 +1624,9 @@ def main() -> int:
         if старых:
             прошедшие[bare] = прошедшие.get(bare, 0) + старых
         pages.append((row["domain"], programs))
+
+    if mojibake.stats_line():
+        print(mojibake.stats_line())                 # книга 188
 
     # Эталон flashscore: один матч — одна запись и одно время (сбор #205:
     # 103 матча стояли дважды с разницей в сутки, и живой эфир Instituto —
@@ -2189,7 +2235,7 @@ def main() -> int:
         # их сайт одинаково («Tenis ATP Torino 2026», ipko.tv)
         if ((r.program.extra or {}).get(pipeline.TOURNAMENT) or {}).get("эталон"):
             return False
-        first = late_show(domain, r, firsts)
+        first = late_show(domain, r, firsts, _kickoff)      # книга 189: свой матч
         if first is None:
             return False
         снято.append(removed_row(

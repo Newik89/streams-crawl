@@ -83,6 +83,12 @@ r"""Самопроверка прогона: ищет ИЗВЕСТНЫЕ кла�
      (`data/countries.json`). (28.11: «Czechia — À communiquer» у
      tvpassport.com встала лишней игрой рядом с финалом — книга 187;
      27.11: «Italie — Tchéquie» — книга 181.)
+ 15. БИТЫЕ ЗНАКИ. В подписи передачи остались знаки, которых в обычном тексте
+     не бывает: знак-заглушка «�», управляющие знаки, начало «â€» — сайт отдал
+     текст в сломанной кодировке, и починка (`app/mojibake.py`) его не взяла.
+     Из такой подписи разбор может не взять пару. (28.11: «Cupa Romaniei:
+     Universitatea Craiova â▯▯ Dinamo» у digisport.ro — тире битое, матч не
+     взят; эту запись поломки починка читает — книга 188.)
 
 Правила:
   * подозрение — строка «сайт: что не так — пример»; решение принимает
@@ -113,7 +119,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from app import leagues, live, names, pipeline, site_lang, sport   # noqa: E402
+from app import leagues, live, mojibake, names, pipeline, site_lang, sport   # noqa: E402
 from app.canon import _pair_score, _script                # noqa: E402
 from app.reference import MARKS_HOW, Reference            # noqa: E402
 from app.canon import _sides as _local_sides              # noqa: E402
@@ -491,7 +497,8 @@ def collect(folder: Path, markers, sports) -> dict[str, Site]:
         name = row.get("файл")
         if not name or not (folder / name).exists():
             continue
-        text = (folder / name).read_text(encoding="utf-8", errors="replace")
+        # книга 188: битые знаки чинятся до разбора — как в `parse_live`
+        text = mojibake.read_page(folder / name)
         site.by_content[hashlib.md5(text.encode("utf-8")).hexdigest()].append(
             (row.get("day") or "", row.get("channel") or "", name))
         site.flags.update(raw_flags(text, markers))
@@ -647,6 +654,30 @@ def check_team_sides(sites: dict[str, Site], games: dict | None) -> list[str]:
         out.append(f"{domain}: {len(rows)} строк(и) турнира «{турнир}» со стороной «{side}» — не страна и не "
                    f"«соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), "
                    f"страна на новом языке — в data/countries.json — {ex}")
+    return out
+
+
+def check_broken_signs(sites: dict[str, Site]) -> list[str]:
+    # 15 (книга 188): битые знаки в подписях передач после починки. Правила:
+    #   1. смотрим все передачи сайта со временем (`shows`, до отсева):
+    #      заголовок, лига, строка пары;
+    #   2. битое — что находит `mojibake.leftovers` (Б5): знак-заглушка,
+    #      управляющие знаки, начало «â€»;
+    #   3. подозрение — одно на сайт: сколько передач, какие знаки, примеры.
+    out = []
+    for domain, s in sorted(sites.items()):
+        bad, signs = [], collections.Counter()
+        for p in s.shows:                                                      # 1
+            text = " ".join(str(x) for x in (p.title, p.league_raw, p.match_raw) if x)
+            found = mojibake.leftovers(text)                                   # 2
+            if found:
+                bad.append(p)
+                signs.update(ascii(x) for x in found)
+        if bad:                                                                # 3
+            ex = "; ".join(f"{p.start:%d.%m %H:%M} «{(p.title or '')[:60]}»" for p in bad[:EXAMPLES])
+            out.append(f"{domain}: {len(bad)} передач(и) с битыми знаками в подписи "
+                       f"({', '.join(f'{k} × {n}' for k, n in signs.most_common(4))}) — сайт отдал текст в "
+                       f"сломанной кодировке, починка её не знает (app/mojibake.py) — {ex}")
     return out
 
 
@@ -1493,6 +1524,8 @@ def main() -> int:
          seen_lines),
         ("14. Командный турнир: сторона пары — не страна и не «соперник не объявлен»",
          check_team_sides(sites, games)),
+        ("15. Битые знаки в подписях передач (сломанная кодировка сайта)",
+         check_broken_signs(sites)),
     ]
     errors = [f"{d}: {e}" for d, s in sorted(sites.items()) for e in s.errors[:2]]
     if errors:
