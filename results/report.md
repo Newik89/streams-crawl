@@ -1,6 +1,6 @@
 # Итог обхода
 
-Режим: полный обход, окно 6 суток. Запросов: 1628. Заняло 4821 с.
+Режим: полный обход, окно 6 суток. Запросов: 1628. Заняло 5051 с.
 
 | Сайт | Результат |
 |---|---|
@@ -21,36 +21,36 @@
 | dr.dk | расписание есть — 6 |
 | epg.cyta.com.cy | расписание есть — 1 |
 | ert.gr | расписание есть — 6 |
-| flashscore.mobi | расписание есть — 18, пусто — 3 |
+| flashscore.mobi | расписание есть — 17, пусто — 4 |
 | football-tv.ru | расписание есть — 1 |
 | ipko.tv | расписание есть — 174 |
-| jupiter.err.ee | расписание есть — 18 |
+| jupiter.err.ee | расписание есть — 1, не открылась — 17 |
 | kanal1sport.sk | расписание есть — 1 |
 | livesoccertv.com | расписание есть — 29 |
-| m.eredmenyek.com | расписание есть — 11, пусто — 3 |
+| m.eredmenyek.com | расписание есть — 10, пусто — 4 |
 | m.flashscore.bg | расписание есть — 7 |
-| m.flashscore.com.tr | расписание есть — 16, пусто — 2 |
+| m.flashscore.com.tr | расписание есть — 15, пусто — 3 |
 | m.flashscore.de | расписание есть — 12 |
 | m.flashscore.dk | расписание есть — 6 |
 | m.flashscore.es | расписание есть — 6 |
 | m.flashscore.fr | расписание есть — 6 |
-| m.flashscore.gr | расписание есть — 18, пусто — 3 |
+| m.flashscore.gr | расписание есть — 17, пусто — 4 |
 | m.flashscore.it | расписание есть — 6 |
 | m.flashscore.nl | расписание есть — 6 |
-| m.flashscore.pl | расписание есть — 10, пусто — 2 |
+| m.flashscore.pl | расписание есть — 9, пусто — 3 |
 | m.flashscore.pt | расписание есть — 6 |
-| m.flashscore.ro | расписание есть — 10, пусто — 2 |
+| m.flashscore.ro | расписание есть — 9, пусто — 3 |
 | m.flashscore.ru | расписание есть — 15, пусто — 3 |
 | m.flashscore.se | расписание есть — 6 |
-| m.flashscore.sk | расписание есть — 10, пусто — 2 |
-| m.flashscore.ua | расписание есть — 10, пусто — 2 |
-| m.livesport.cz | расписание есть — 10, пусто — 2 |
+| m.flashscore.sk | расписание есть — 9, пусто — 3 |
+| m.flashscore.ua | расписание есть — 9, пусто — 3 |
+| m.livesport.cz | расписание есть — 9, пусто — 3 |
 | m.rezultati.com | расписание есть — 14 |
 | magentatv.de | расписание есть — 18 |
 | maxsport.live | расписание есть — 1 |
 | mediaklikk.hu | расписание есть — 6 |
 | movistarplus.es | расписание есть — 210 |
-| news.by | расписание есть — 1 |
+| news.by | пусто — 1 |
 | nova.bg | расписание есть — 24 |
 | novasports.gr | расписание есть — 6 |
 | npo.nl | расписание есть — 18 |
@@ -95,7 +95,7 @@
 | tv2.no | расписание есть — 6 |
 | tv24.co.uk | расписание есть — 24 |
 | tv3.lt | расписание есть — 90, пусто — 6 |
-| tv8.com.tr | расписание есть — 2, пусто — 4 |
+| tv8.com.tr | расписание есть — 1, пусто — 5 |
 | tvarenasport.ba | расписание есть — 1 |
 | tvarenasport.com | расписание есть — 1 |
 | tvarenasport.hr | расписание есть — 1 |
@@ -113,10 +113,32 @@
 | yallakora.com | расписание есть — 2 |
 | ziggosport.nl | расписание есть — 6 |
 
+## Не открылись — 17
+
+| Сайт | Канал | Что ответил | Ссылка |
+|---|---|---|---|
+| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=30&month=11&year=2026&channel=etv |
+| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=1&month=12&year=2026&channel=etv |
+| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=2&month=12&year=2026&channel=etv |
+| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=3&month=12&year=2026&channel=etv |
+| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=4&month=12&year=2026&channel=etv |
+| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=29&month=11&year=2026&channel=etvpluss |
+| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=30&month=11&year=2026&channel=etvpluss |
+| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=1&month=12&year=2026&channel=etvpluss |
+| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=2&month=12&year=2026&channel=etvpluss |
+| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=3&month=12&year=2026&channel=etvpluss |
+| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=4&month=12&year=2026&channel=etvpluss |
+| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=29&month=11&year=2026&channel=etv2 |
+| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=30&month=11&year=2026&channel=etv2 |
+| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=1&month=12&year=2026&channel=etv2 |
+| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=2&month=12&year=2026&channel=etv2 |
+| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=3&month=12&year=2026&channel=etv2 |
+| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=4&month=12&year=2026&channel=etv2 |
+
 ## Третий заход — читалки
 
-- football-tv.ru: GitHub не пустили, взято через читалку api.microlink.io — 1 из 1 страниц
+- jupiter.err.ee: GitHub не пустили, взято через читалку r.jina.ai — 1 из 1 страниц
 
 ## Оценка
 
-- ✅ обход в норме: не открылись 0 из 1628 страниц (0%), сайтов без удачи 0 из 108 (0%)
+- ✅ обход в норме: не открылись 17 из 1628 страниц (1%), сайтов без удачи 0 из 108 (0%)
