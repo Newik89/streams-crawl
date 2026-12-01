@@ -1,8 +1,8 @@
 {
- "когда": "2026-11-30",
+ "когда": "2026-12-01",
  "режим": "полный обход, окно 6 суток",
- "прогон": "46351000794",
- "начат_киев": "2026-11-30",
+ "прогон": "46573192126",
+ "начат_киев": "2026-12-01",
  "пояса": {
   "allente.no": "Europe/Oslo",
   "aspor.com.tr": "Europe/Istanbul",
@@ -120,9 +120,9 @@
    "domain": "sportklub.hr",
    "channel": "Sport Klub 1",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=556&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=556&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -130,18 +130,18 @@
    "headers": null,
    "итог": "расписание есть",
    "почему": "",
-   "байт": 137346,
+   "байт": 152023,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=556_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=556_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 10",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1075&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1075&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -152,15 +152,15 @@
    "байт": 149208,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1075_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1075_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 2",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=923&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=923&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -168,18 +168,18 @@
    "headers": null,
    "итог": "расписание есть",
    "почему": "",
-   "байт": 136122,
+   "байт": 138677,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=923_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=923_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 3",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=924&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=924&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -187,18 +187,18 @@
    "headers": null,
    "итог": "расписание есть",
    "почему": "",
-   "байт": 124910,
+   "байт": 126654,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=924_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=924_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 4",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=928&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=928&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -206,18 +206,18 @@
    "headers": null,
    "итог": "расписание есть",
    "почему": "",
-   "байт": 186868,
+   "байт": 200793,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=928_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=928_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 5",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=728&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=728&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -225,18 +225,18 @@
    "headers": null,
    "итог": "расписание есть",
    "почему": "",
-   "байт": 120926,
+   "байт": 121043,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=728_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=728_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 6",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=927&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=927&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -244,18 +244,18 @@
    "headers": null,
    "итог": "расписание есть",
    "почему": "",
-   "байт": 137912,
+   "байт": 141690,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=927_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=927_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 7",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1072&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1072&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -266,15 +266,15 @@
    "байт": 184362,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1072_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1072_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 8",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1073&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1073&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -285,15 +285,15 @@
    "байт": 202626,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1073_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1073_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   },
   {
    "domain": "sportklub.hr",
    "channel": "Sport Klub 9",
    "day_links": false,
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "locale": "en-GB",
-   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1074&fromTime=1795996800000&toTime=1796601599999&communityIdentifier=sk_hr&languageId=181",
+   "url": "https://api-web.ug-be.cdn.united.cloud/v1/public/events/epg?cid=1074&fromTime=1796083200000&toTime=1796687999999&communityIdentifier=sk_hr&languageId=181",
    "browser": false,
    "post": null,
    "warmup": "",
@@ -304,7 +304,7 @@
    "байт": 184734,
    "меток времени": 0,
    "чем": "requests",
-   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1074_fromTime=1795996800000_toTime=1796601599999_communityIdentifier=sk_hr_languageId=181.html"
+   "файл": "api-web.ug-be.cdn.united.cloud__v1_public_events_epg_cid=1074_fromTime=1796083200000_toTime=1796687999999_communityIdentifier=sk_hr_languageId=181.html"
   }
  ],
  "дозор": {
