@@ -1,6 +1,6 @@
 # Итог обхода
 
-Режим: полный обход, окно 6 суток. Запросов: 1628. Заняло 4862 с.
+Режим: полный обход, окно 6 суток. Запросов: 1628. Заняло 4772 с.
 
 | Сайт | Результат |
 |---|---|
@@ -21,30 +21,30 @@
 | dr.dk | расписание есть — 6 |
 | epg.cyta.com.cy | расписание есть — 1 |
 | ert.gr | расписание есть — 6 |
-| flashscore.mobi | расписание есть — 18, пусто — 3 |
+| flashscore.mobi | расписание есть — 17, пусто — 4 |
 | football-tv.ru | расписание есть — 1 |
 | ipko.tv | расписание есть — 174 |
 | jupiter.err.ee | расписание есть — 18 |
 | kanal1sport.sk | расписание есть — 1 |
 | livesoccertv.com | расписание есть — 29 |
-| m.eredmenyek.com | расписание есть — 11, пусто — 3 |
+| m.eredmenyek.com | расписание есть — 10, пусто — 4 |
 | m.flashscore.bg | расписание есть — 7 |
-| m.flashscore.com.tr | расписание есть — 16, пусто — 2 |
+| m.flashscore.com.tr | расписание есть — 15, пусто — 3 |
 | m.flashscore.de | расписание есть — 12 |
 | m.flashscore.dk | расписание есть — 6 |
 | m.flashscore.es | расписание есть — 6 |
 | m.flashscore.fr | расписание есть — 6 |
-| m.flashscore.gr | расписание есть — 18, пусто — 3 |
+| m.flashscore.gr | расписание есть — 17, пусто — 4 |
 | m.flashscore.it | расписание есть — 6 |
 | m.flashscore.nl | расписание есть — 6 |
-| m.flashscore.pl | расписание есть — 10, пусто — 2 |
+| m.flashscore.pl | расписание есть — 9, пусто — 3 |
 | m.flashscore.pt | расписание есть — 6 |
-| m.flashscore.ro | расписание есть — 10, пусто — 2 |
+| m.flashscore.ro | расписание есть — 9, пусто — 3 |
 | m.flashscore.ru | расписание есть — 15, пусто — 3 |
 | m.flashscore.se | расписание есть — 6 |
-| m.flashscore.sk | расписание есть — 10, пусто — 2 |
-| m.flashscore.ua | расписание есть — 10, пусто — 2 |
-| m.livesport.cz | расписание есть — 10, пусто — 2 |
+| m.flashscore.sk | расписание есть — 9, пусто — 3 |
+| m.flashscore.ua | расписание есть — 9, пусто — 3 |
+| m.livesport.cz | расписание есть — 9, пусто — 3 |
 | m.rezultati.com | расписание есть — 14 |
 | magentatv.de | расписание есть — 18 |
 | maxsport.live | расписание есть — 1 |
@@ -52,7 +52,7 @@
 | movistarplus.es | расписание есть — 210 |
 | news.by | расписание есть — 1 |
 | nova.bg | расписание есть — 24 |
-| novasports.gr | нет на этот день — 2, расписание есть — 4 |
+| novasports.gr | нет на этот день — 1, расписание есть — 5 |
 | npo.nl | расписание есть — 18 |
 | ntvplus.tv | расписание есть — 6 |
 | oneplay.cz | расписание есть — 6 |
@@ -89,13 +89,13 @@
 | trtavaz.com.tr | расписание есть — 6 |
 | trtspor.com.tr | расписание есть — 1 |
 | tv-program.aktuality.sk | расписание есть — 1 |
-| tv.dir.bg | расписание есть — 42 |
+| tv.dir.bg | не открылась — 42 |
 | tv.orf.at | расписание есть — 24 |
 | tv.sport1.de | расписание есть — 1 |
 | tv2.no | расписание есть — 6 |
 | tv24.co.uk | расписание есть — 24 |
 | tv3.lt | расписание есть — 90, пусто — 6 |
-| tv8.com.tr | расписание есть — 5, пусто — 1 |
+| tv8.com.tr | расписание есть — 4, пусто — 2 |
 | tvarenasport.ba | расписание есть — 1 |
 | tvarenasport.com | расписание есть — 1 |
 | tvarenasport.hr | расписание есть — 1 |
@@ -107,12 +107,59 @@
 | tvpassport.com | расписание есть — 54 |
 | tvsporten.dk | расписание есть — 6 |
 | tvtid.tv2.dk | расписание есть — 6 |
-| unian.tv | расписание есть — 5, пусто — 1 |
+| unian.tv | расписание есть — 4, пусто — 2 |
 | vsetv.com | расписание есть — 12 |
-| webtv.sk | расписание есть — 42 |
+| webtv.sk | расписание есть — 41, нет на этот день — 1 |
 | yallakora.com | расписание есть — 2 |
 | ziggosport.nl | расписание есть — 6 |
 
+## Не открылись — 42
+
+| Сайт | Канал | Что ответил | Ссылка |
+|---|---|---|---|
+| tv.dir.bg | BNT1 (БНТ1) | HTTP 500 | https://tv.dir.bg/load/programs?channel=57&day=2026-12-03 |
+| tv.dir.bg | BNT1 (БНТ1) | HTTP 500 | https://tv.dir.bg/load/programs?channel=57&day=2026-12-04 |
+| tv.dir.bg | BNT1 (БНТ1) | HTTP 500 | https://tv.dir.bg/load/programs?channel=57&day=2026-12-05 |
+| tv.dir.bg | BNT1 (БНТ1) | HTTP 500 | https://tv.dir.bg/load/programs?channel=57&day=2026-12-06 |
+| tv.dir.bg | BNT1 (БНТ1) | HTTP 500 | https://tv.dir.bg/load/programs?channel=57&day=2026-12-07 |
+| tv.dir.bg | BNT1 (БНТ1) | HTTP 500 | https://tv.dir.bg/load/programs?channel=57&day=2026-12-08 |
+| tv.dir.bg | BNT2 (БНТ2) | HTTP 500 | https://tv.dir.bg/load/programs?channel=99&day=2026-12-03 |
+| tv.dir.bg | BNT2 (БНТ2) | HTTP 500 | https://tv.dir.bg/load/programs?channel=99&day=2026-12-04 |
+| tv.dir.bg | BNT2 (БНТ2) | HTTP 500 | https://tv.dir.bg/load/programs?channel=99&day=2026-12-05 |
+| tv.dir.bg | BNT2 (БНТ2) | HTTP 500 | https://tv.dir.bg/load/programs?channel=99&day=2026-12-06 |
+| tv.dir.bg | BNT2 (БНТ2) | HTTP 500 | https://tv.dir.bg/load/programs?channel=99&day=2026-12-07 |
+| tv.dir.bg | BNT2 (БНТ2) | HTTP 500 | https://tv.dir.bg/load/programs?channel=99&day=2026-12-08 |
+| tv.dir.bg | BNT3 (БНТ3) | HTTP 500 | https://tv.dir.bg/load/programs?channel=82&day=2026-12-03 |
+| tv.dir.bg | BNT3 (БНТ3) | HTTP 500 | https://tv.dir.bg/load/programs?channel=82&day=2026-12-04 |
+| tv.dir.bg | BNT3 (БНТ3) | HTTP 500 | https://tv.dir.bg/load/programs?channel=82&day=2026-12-05 |
+| tv.dir.bg | BNT3 (БНТ3) | HTTP 500 | https://tv.dir.bg/load/programs?channel=82&day=2026-12-06 |
+| tv.dir.bg | BNT3 (БНТ3) | HTTP 500 | https://tv.dir.bg/load/programs?channel=82&day=2026-12-07 |
+| tv.dir.bg | BNT3 (БНТ3) | HTTP 500 | https://tv.dir.bg/load/programs?channel=82&day=2026-12-08 |
+| tv.dir.bg | BNT4 (БНТ4) | HTTP 500 | https://tv.dir.bg/load/programs?channel=64&day=2026-12-03 |
+| tv.dir.bg | BNT4 (БНТ4) | HTTP 500 | https://tv.dir.bg/load/programs?channel=64&day=2026-12-04 |
+| tv.dir.bg | BNT4 (БНТ4) | HTTP 500 | https://tv.dir.bg/load/programs?channel=64&day=2026-12-05 |
+| tv.dir.bg | BNT4 (БНТ4) | HTTP 500 | https://tv.dir.bg/load/programs?channel=64&day=2026-12-06 |
+| tv.dir.bg | BNT4 (БНТ4) | HTTP 500 | https://tv.dir.bg/load/programs?channel=64&day=2026-12-07 |
+| tv.dir.bg | BNT4 (БНТ4) | HTTP 500 | https://tv.dir.bg/load/programs?channel=64&day=2026-12-08 |
+| tv.dir.bg | Ring.bg (bTV Sport) | HTTP 500 | https://tv.dir.bg/load/programs?channel=59&day=2026-12-03 |
+| tv.dir.bg | Ring.bg (bTV Sport) | HTTP 500 | https://tv.dir.bg/load/programs?channel=59&day=2026-12-04 |
+| tv.dir.bg | Ring.bg (bTV Sport) | HTTP 500 | https://tv.dir.bg/load/programs?channel=59&day=2026-12-05 |
+| tv.dir.bg | Ring.bg (bTV Sport) | HTTP 500 | https://tv.dir.bg/load/programs?channel=59&day=2026-12-06 |
+| tv.dir.bg | Ring.bg (bTV Sport) | HTTP 500 | https://tv.dir.bg/load/programs?channel=59&day=2026-12-07 |
+| tv.dir.bg | Ring.bg (bTV Sport) | HTTP 500 | https://tv.dir.bg/load/programs?channel=59&day=2026-12-08 |
+| tv.dir.bg | bTV | HTTP 500 | https://tv.dir.bg/load/programs?channel=61&day=2026-12-03 |
+| tv.dir.bg | bTV | HTTP 500 | https://tv.dir.bg/load/programs?channel=61&day=2026-12-04 |
+| tv.dir.bg | bTV | HTTP 500 | https://tv.dir.bg/load/programs?channel=61&day=2026-12-05 |
+| tv.dir.bg | bTV | HTTP 500 | https://tv.dir.bg/load/programs?channel=61&day=2026-12-06 |
+| tv.dir.bg | bTV | HTTP 500 | https://tv.dir.bg/load/programs?channel=61&day=2026-12-07 |
+| tv.dir.bg | bTV | HTTP 500 | https://tv.dir.bg/load/programs?channel=61&day=2026-12-08 |
+| tv.dir.bg | bTV Action | HTTP 500 | https://tv.dir.bg/load/programs?channel=95&day=2026-12-03 |
+| tv.dir.bg | bTV Action | HTTP 500 | https://tv.dir.bg/load/programs?channel=95&day=2026-12-04 |
+| tv.dir.bg | bTV Action | HTTP 500 | https://tv.dir.bg/load/programs?channel=95&day=2026-12-05 |
+| tv.dir.bg | bTV Action | HTTP 500 | https://tv.dir.bg/load/programs?channel=95&day=2026-12-06 |
+| tv.dir.bg | bTV Action | HTTP 500 | https://tv.dir.bg/load/programs?channel=95&day=2026-12-07 |
+| tv.dir.bg | bTV Action | HTTP 500 | https://tv.dir.bg/load/programs?channel=95&day=2026-12-08 |
+
 ## Оценка
 
-- ✅ обход в норме: не открылись 0 из 1628 страниц (0%), сайтов без удачи 0 из 108 (0%)
+- ✅ обход в норме: не открылись 42 из 1628 страниц (3%), сайтов без удачи 1 из 108 (1%)
