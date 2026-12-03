@@ -1,15 +1,21 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-02 04:09",
- "подозрений": 1,
+ "собрано": "2026-12-03 04:07",
+ "подозрений": 4,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Rize» ≠ «Rizespor»? — 04.12 19:00 «Galatasaray — Rize» ↔ эталон «Galatasaray — Rizespor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
+    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 05.12 17:00 «Denizli — Bursa» ↔ эталон «Denizli Basket — Bursaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 05.12 12:00 «Erok — Karsiyaka» ↔ эталон «Esenler Erokspor — Karsiyaka» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Rize» ≠ «Rizespor»? — 04.12 19:00 «Galatasaray — Rize» ↔ эталон «Galatasaray — Rizespor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Samsun» ≠ «Samsunspor»? — 06.12 15:00 «Besiktas — Samsun» ↔ эталон «Besiktas — Samsunspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
    ]
   }
  ],
- "справка": [],
+ "справка": [
+  "sportklub.hr: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 1",
+  "sportklub.hr: «Trabzon» ≠ «Trabzonspor» — проверено, в словарь не кладём: есть и «1461 Trabzon» — одно слово сводило бы оба клуба (06.10)"
+ ],
  "показано_нет": []
 }
