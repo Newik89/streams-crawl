@@ -245,9 +245,11 @@ check("та_же_страна_вопрос_в_очередь",
       queued(conn) == [("Universitatea Craiova", "Univ. Craiova")],
       queued(conn))
 # и в сопоставителе такая пара остаётся «с сомнением», когда буквы не
-# решают между двумя кандидатами (тот же счёт 75 — лидера нет)
+# решают между двумя кандидатами (тот же счёт 75 — лидера нет) и оба
+# кандидата начинаются в окне эфира показа (книга 192, М4: два матча в
+# окне — значит не знаем, спрашиваем владельца)
 RO_SITE = "Liga 1 Superbet"
-TWIN = ref("Univ. Craiova", "FCSB", "2026-10-06T18:30", "F",
+TWIN = ref("Univ. Craiova", "FCSB", "2026-10-06T19:45", "F",
            "ROMANIA: Cup", "ro2")
 aligned = canon.align([game("Universitatea Craiova", "FCSB",
                             "2026-10-06T19:30", "F", RO_SITE)],
@@ -255,6 +257,17 @@ aligned = canon.align([game("Universitatea Craiova", "FCSB",
 check("та_же_страна_мост_держит_с_сомнением",
       [g["home"] for g, _, _ in aligned["ask"]] == ["Universitatea Craiova"],
       aligned)
+# тот же двойник за час ДО показа — вне окна эфира (показ не начинается
+# через час после матча): в окне один матч той же минуты и страны, одна
+# сторона дословно — решает правило книги 192, вопроса владельцу нет
+TWIN_EARLY = ref("Univ. Craiova", "FCSB", "2026-10-06T18:30", "F",
+                 "ROMANIA: Cup", "ro2")
+aligned = canon.align([game("Universitatea Craiova", "FCSB",
+                            "2026-10-06T19:30", "F", RO_SITE)],
+                      [CRAIOVA_REF, TWIN_EARLY], {RO_SITE: "ROMANIA: Liga 1"})
+check("та_же_страна_двойник_вне_окна_эфира_решает_минута",
+      [(r["fs_id"], g.get("канон_как")) for g, r, _ in aligned["sure"]]
+      == [("ro1", canon.HOW_MINUTE)] and not aligned["ask"], aligned)
 
 # ── правила по одному ───────────────────────────────────────────────────────
 
