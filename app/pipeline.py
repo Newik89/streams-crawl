@@ -304,8 +304,11 @@ def trim_by_reference(pairs: list[tuple[str, str]], reference: Reference | None,
           написание команды («Irland Der Countdown»);
       О2. срезы — только снаружи пары: начало хозяев, конец гостей;
       О3. срез принят, только если урезанную пару эталон подтвердил на это
-          время ЦЕЛИКОМ («пара»), и ВСЕ сошедшиеся срезы строки — один и тот
-          же матч. Разные срезы дали разные матчи — не гадаем, None;
+          время ЦЕЛИКОМ — «пара» либо «метки из эталона» (книга 191: сайт
+          не написал, что матч женский или юношеский, а обе стороны сошлись
+          и такой матч в окне один — правило 5 `Reference.confirm`), и ВСЕ
+          сошедшиеся срезы строки — один и тот же матч. Разные срезы дали
+          разные матчи — не гадаем, None;
       О4. строку эталон уже узнал «одной стороной» (`agree`) — срез обязан
           дать ТОТ ЖЕ матч, иначе None;
       О5. из принятых срезов (О9) берётся НАИМЕНЬШИЙ — у команды остаётся
@@ -368,7 +371,7 @@ def trim_by_reference(pairs: list[tuple[str, str]], reference: Reference | None,
             got = reference.confirm(leagues.with_category(new_home, league_category),
                                     leagues.with_category(new_away, league_category),
                                     start_kyiv)
-            if got is not None and got.how == "пара" \
+            if got is not None and got.how in ("пара", MARKS_HOW) \
                     and _exact_after(where, new_home, new_away, got) \
                     and not _cuts_name(where, cut, got):                      # О3, О9, О10
                 clean = " … ".join(part.strip(live._TRIM_EDGE) for part in cut.split(" … "))
@@ -519,7 +522,10 @@ def trim_over_pair(program: Program, verdict: live.Verdict,
     """Книги 133 и 136 для строки, пару которой отсев ПРИНЯЛ (эфир пометил
     сайт, `verdict.ok`). Порядок:
       1. пара сошлась «метками из эталона» (пол и возраст дописал эталон) —
-         не трогаем;
+         срез пробуем так же, как у пары, сошедшейся целиком (книга 191:
+         сравнение имён терпит лишние слова, и мусор оставался в имени —
+         «NOS WK-kwalificatie Voetbal Slovenië W»); срез обязан дать тот
+         же матч (О4), книга знаний такую строку не режет;
       2. срез по эталону (`trim_by_reference`) — берём его; если пара уже
          сходилась (целиком или одной стороной), срез обязан дать тот же
          матч (О1б, О4);
@@ -535,9 +541,7 @@ def trim_over_pair(program: Program, verdict: live.Verdict,
         got = reference.confirm(leagues.with_category(verdict.home, league_category),
                                 leagues.with_category(verdict.away, league_category),
                                 start_kyiv)
-        if got is not None and got.how == MARKS_HOW:                          # 1
-            return None
-        cut = trim_by_reference([(verdict.home, verdict.away)], reference,   # 2
+        cut = trim_by_reference([(verdict.home, verdict.away)], reference,   # 1, 2
                                 start_kyiv, league_category, agree=got, stop=stop)
         if cut is not None:
             home, away, _got, mark = cut

@@ -134,6 +134,11 @@ class Markers:
     #: окончательно: передача-студия может накрывать сам матч (`studio_cut`,
     #: `pipeline.studio_inside`). Языком сайта не делится: класс один
     studio: re.Pattern | None = None
+    #: книга 191: слова частей одной трансляции матча (`match_part`):
+    #: первая часть — сам матч (`cut_part`), следующая — продолжение того
+    #: же показа (`next_part`). Языком сайта не делятся: класс один
+    part_first: re.Pattern | None = None
+    part_next: re.Pattern | None = None
     #: сами слова по разделам — для словаря языка сайта (`for_langs`)
     words: dict = field(default_factory=dict, repr=False, compare=False)
     _by_langs: dict = field(default_factory=dict, repr=False, compare=False)
@@ -156,7 +161,8 @@ class Markers:
                           stop_title=pick("stop_title"),
                           stop_genre=pick("stop_genre"),
                           stop_lead=pick("stop_lead"), keep=self.keep,
-                          studio=self.studio)
+                          studio=self.studio, part_first=self.part_first,
+                          part_next=self.part_next)
             self._by_langs[key] = got
         return got
 
@@ -180,6 +186,7 @@ def load(path: Path | None = None, override: dict | None = None) -> Markers:
     data = json.loads((path or MARKERS_FILE).read_text(encoding="utf-8"))
     if override:
         data = {**data, **override}
+    parts = data.get("match_part") or {}
     words = {section: _flatten(data.get(section))
              for section in ("live", "not_live", "stop_title", "stop_genre", "stop_lead")}
     return Markers(live=_pattern(words["live"]),
@@ -189,6 +196,8 @@ def load(path: Path | None = None, override: dict | None = None) -> Markers:
                    stop_lead=_pattern(words["stop_lead"]),
                    keep=_pattern(_flatten(data.get("keep_names"))),
                    studio=_pattern(_flatten(data.get("studio_show"))),
+                   part_first=_pattern(_flatten(parts.get("первая"))),
+                   part_next=_pattern(_flatten(parts.get("следующая"))),
                    words=words)
 
 
@@ -717,6 +726,33 @@ def studio_cut(markers: Markers, text: str) -> str:
     return ": ".join(p for p in kept if p).strip(_TRIM_EDGE)         # Ч5
 
 
+#: книга 191, Ч2: причина отсева строки-продолжения
+NEXT_PART = "продолжение матча: "
+
+
+def next_part(markers: Markers, text: str) -> str:
+    """Книга 191, Ч2: в тексте стоит слово СЛЕДУЮЩЕЙ части матча («2e
+    helft») — строка продолжает показ, начатый строкой первой части, и
+    новой игрой не становится. Возвращает найденное слово или «»."""
+    return markers.found(markers.part_next, text)
+
+
+def cut_part(markers: Markers, text: str) -> str:
+    """Книга 191, Ч1: слово ПЕРВОЙ части матча («1e helft») вырезается —
+    строка первой части и есть показ матча. Остальной текст не меняется,
+    знаки с краёв счищаются. Слова нет — текст возвращается как был (в том
+    числе поле пары « » — «пары нет»)."""
+    if not text or markers.part_first is None:
+        return text
+    plain = greek_plain(text)
+    found = markers.part_first.search(plain)
+    if found is None:
+        return text
+    source = text if len(plain) == len(text) else plain
+    rest = source[:found.start()] + " " + source[found.end():]
+    return " ".join(rest.split()).strip(_TRIM_EDGE)
+
+
 @dataclass
 class Verdict:
     ok: bool                 # берём в ленту?
@@ -729,13 +765,21 @@ class Verdict:
 def check(program, markers: Markers) -> Verdict:
     """Решение по одной передаче. Порядок проверок важен — см. шапку модуля."""
     title = program.title or ""
+    match_raw = program.match_raw or ""
+    # книга 191: сайт режет одну трансляцию матча на части. Ч2: следующая
+    # часть — продолжение показа, не новая игра; Ч1: слово первой части
+    # вырезается, дальше строка читается как обычный показ матча
+    part = next_part(markers, title) or next_part(markers, match_raw)
+    if part:
+        return Verdict(False, f"{NEXT_PART}{part}")
+    title, match_raw = cut_part(markers, title), cut_part(markers, match_raw)
     stop = (markers.found(markers.stop_title, title)
-            or episode_code(title) or episode_code(program.match_raw or ""))
+            or episode_code(title) or episode_code(match_raw))
     if stop:
         return Verdict(False, f"стоп-слово в заголовке: {stop}")
     # книги 140 и 146: передача до или после матча — слово в начале части
     # заголовка или в начале поля пары
-    stop = lead_show(markers, title) or lead_show(markers, program.match_raw or "")
+    stop = lead_show(markers, title) or lead_show(markers, match_raw)
     if stop:
         return Verdict(False, f"стоп-слово в заголовке: {stop}")
 
@@ -757,7 +801,7 @@ def check(program, markers: Markers) -> Verdict:
     # «Studio Španělsko - Česko», и студия до и после матча шла на витрину
     # двумя лишними играми Испания — Чехия (регресс 02.10). Слово ищется
     # целиком (`_pattern`), «Estudiantes» не пострадает
-    pair_text = program.match_raw or ""
+    pair_text = match_raw
     bad = markers.found(markers.stop_title, pair_text) \
         or markers.found(markers.not_live, pair_text)
     if bad:
@@ -772,7 +816,7 @@ def check(program, markers: Markers) -> Verdict:
     # лезь» (polsatsport, teleman, novasports…): заголовок тут НЕ читаем.
     # Такую строку дальше спрашивает эталон (`pipeline.ask_reference`,
     # правило (в)) — он читает и заголовок, но каждую догадку подтверждает
-    pair = split_teams(program.match_raw or title)
+    pair = split_teams(match_raw or title)
     if not pair:
         return Verdict(False, "не видно пары команд", live_marker=live)
 
