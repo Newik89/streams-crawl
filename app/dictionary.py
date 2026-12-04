@@ -720,6 +720,30 @@ def league_overrides(conn: sqlite3.Connection) -> dict[str, str]:
             in league_alias_map(conn).items()}
 
 
+def league_label_countries(conn: sqlite3.Connection) -> dict[str, str]:
+    """Книга 192: страна ПОДПИСИ лиги — и там, где перевода подписи нет.
+
+    «Španjolska liga» у sportklub.hr — и футбольная LaLiga, и баскетбольная
+    ACB: подпись спорная, `league_alias_map` её не отдаёт (и правильно —
+    лигу по ней не назвать). Но страна у всех её лиг одна — SPAIN. Правила:
+      1. берутся ВСЕ лиги, у которых подпись записана написанием;
+      2. страна лиги — часть канона до двоеточия («SPAIN: ACB» → «SPAIN»);
+      3. у всех лиг подписи страна одна — это страна подписи;
+      4. страны разные или у какой-то лиги страны нет — подписи в ответе нет.
+    Возвращает {подпись: страна}."""
+    def build() -> dict[str, str]:
+        owners: dict[str, set[str]] = {}
+        for r in conn.execute(
+                "SELECT a.alias, l.canonical_name FROM league_aliases a "
+                "JOIN leagues l ON l.id = a.league_id"):
+            head, colon, _ = (r["canonical_name"] or "").partition(":")
+            owners.setdefault(r["alias"], set()).add(
+                head.strip().upper() if colon else "")
+        return {alias: next(iter(found)) for alias, found in owners.items()
+                if len(found) == 1 and "" not in found}
+    return _cached(conn, "league_aliases", build, extra="страна подписи")
+
+
 def channel_overrides(conn: sqlite3.Connection) -> dict[tuple[str, int | None], dict]:
     """Ключ — пара (написание, сайт). Именно пара, а не одно написание:
     `Nova Sport 1` на греческом и на чешском телегиде — разные каналы."""

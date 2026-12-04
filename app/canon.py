@@ -471,7 +471,8 @@ def _side_scores(game: dict, ref: dict) -> tuple[int, int]:
 
 
 def _firm_side_minute(game: dict, near: list, start: datetime,
-                      league_names: dict[str, str] | None) -> dict | None:
+                      league_names: dict[str, str] | None,
+                      label_countries: dict[str, str] | None = None) -> dict | None:
     """Книга 192 (жалоба #12928, слово владельца 04.12: «если будет баскетбол
     и будут такие команды, то это другие варианты названий команд, синонимы
     нужно запомнить»): сайт назвал клуб именем спонсора («Monbus» вместо
@@ -483,8 +484,12 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
     сразу:
 
       М1. у игры названы обе стороны, ни одна не заглушка («TBA»);
-      М2. страна лиги игры известна словарю (`_game_league` →
-          `_league_country`); лига словарю не знакома — правило молчит;
+      М2. страна лиги игры известна словарю: по переводу подписи
+          (`_game_league` → `_league_country`), а когда подпись общая для
+          нескольких лиг и перевода у неё нет («Španjolska liga» — и футбол,
+          и баскетбол) — по стране подписи (`label_countries`, её отдаёт
+          `dictionary.league_label_countries`: все лиги подписи одной
+          страны); страна не известна — правило молчит;
       М3. у матча эталона (того же вида спорта — `near` уже по виду) одна
           сторона ПО МЕСТАМ узнана твёрдо (`FIRM_SIDE`, английское и местные
           написания), и матч начинается в окне эфира показа: от
@@ -508,7 +513,8 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
     if not home or not away or names.is_placeholder(home) \
             or names.is_placeholder(away):
         return None                                           # М1
-    country = _league_country(_game_league(game, league_names))
+    country = _league_country(_game_league(game, league_names)) \
+        or (label_countries or {}).get((game.get("league") or "").strip(), "")
     if not country:
         return None                                           # М2
     firm = []
@@ -543,7 +549,8 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
 
 
 def _minute_pass(out: dict, by_sport: dict[str, list],
-                 league_names: dict[str, str] | None) -> None:
+                 league_names: dict[str, str] | None,
+                 label_countries: dict[str, str] | None = None) -> None:
     """Книга 192: последний ход сверки. Игры, которые все прежние правила
     оставили «мимо» или «с сомнением», спрашивают `_firm_side_minute`;
     нашлась пара — игра переходит в «уверенные» с пометкой `HOW_MINUTE`.
@@ -555,8 +562,8 @@ def _minute_pass(out: dict, by_sport: dict[str, list],
             start = _parse(game.get("start_kyiv") or "")
             near = [(r, s) for r, s in by_sport.get(game.get("sport") or "", [])
                     if start is not None and abs(start - s) <= WINDOW]
-            pick = _firm_side_minute(game, near, start, league_names) \
-                if near else None
+            pick = _firm_side_minute(game, near, start, league_names,
+                                     label_countries) if near else None
             if pick is None or foreign_league(game, pick):
                 left.append(item)
                 continue
@@ -1025,7 +1032,8 @@ def learn_by_id(conn: sqlite3.Connection, reference: list[dict]) -> tuple[int, i
 
 
 def align(games: list[dict], reference: list[dict],
-          league_names: dict[str, str] | None = None) -> dict:
+          league_names: dict[str, str] | None = None,
+          label_countries: dict[str, str] | None = None) -> dict:
     """Сопоставляет игры с эталоном. Возвращает
     {"sure": [(game, ref, score)], "ask": [...], "missed": [game, ...]}.
 
@@ -1052,7 +1060,11 @@ def align(games: list[dict], reference: list[dict],
          сторона твёрдо, матч в окне эфира у неё один, вид спорта и страна
          лиги те же (`_firm_side_minute`, книга 192) — `HOW_MINUTE`.
 
-    Пары ≥ `SURE` — решение букв, пометки нет."""
+    Пары ≥ `SURE` — решение букв, пометки нет.
+
+    `label_countries` — страна подписи лиги (`dictionary.
+    league_label_countries`), нужна только правилу 6; её передают заливка
+    (`games_import.py`) и сведение (`canon_backfill.py`)."""
     by_sport: dict[str, list] = {}
     for r in reference:
         start = _parse(r.get("start_kyiv") or "")
@@ -1246,7 +1258,7 @@ def align(games: list[dict], reference: list[dict],
         else:
             out["missed"].append(game)
     # книга 192: последний ход — «одна сторона твёрдо, та же минута и страна»
-    _minute_pass(out, by_sport, league_names)
+    _minute_pass(out, by_sport, league_names, label_countries)
     return out
 
 

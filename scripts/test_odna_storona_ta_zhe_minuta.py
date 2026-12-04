@@ -191,6 +191,32 @@ def main() -> int:
     проверка("М1: вместо соперника заглушка — правило молчит",
              итог(игра("TBA", "Bilbao"), [OBRADOIRO, СОСЕД])[1], None)
 
+    print("Страна подписи лиги, у которой нет перевода (словарь сервера)")
+    g = игра("Monbus", "Bilbao")
+    a = canon.align([g], [OBRADOIRO, СОСЕД], {}, {"Španjolska liga": "SPAIN"})
+    проверка("перевода подписи нет, страна подписи известна — пара сведена",
+             (где(a, g), пара(a, g), g.get("канон_как")),
+             ("sure", "n5mx85Bb", МИНУТА))
+    g = игра("Monbus", "Bilbao")
+    a = canon.align([g], [OBRADOIRO, СОСЕД], {}, {"Španjolska liga": "ITALY"})
+    проверка("страна подписи другая — «мимо»", (где(a, g), g.get("канон_как")),
+             ("missed", None))
+    conn = свежая_база()
+    for подпись, лига in (("Španjolska liga", "SPAIN: LaLiga"),
+                          ("Španjolska liga", "SPAIN: ACB"),
+                          ("Kup", "SPAIN: Copa del Rey"),
+                          ("Kup", "ITALY: Coppa Italia"),
+                          ("Liga włoska", "ITALY: Serie A")):
+        dictionary.remember_league(conn, подпись, лига)
+    conn.commit()
+    страны = dictionary.league_label_countries(conn)
+    проверка("подпись двух лиг одной страны — страна названа",
+             страны.get("Španjolska liga"), "SPAIN")
+    проверка("подпись лиг разных стран — страны нет", страны.get("Kup"), None)
+    проверка("подпись одной лиги — её страна", страны.get("Liga włoska"), "ITALY")
+    проверка("перевода у спорной подписи по-прежнему нет",
+             dictionary.league_overrides(conn).get("Španjolska liga"), None)
+
     print("Прежние решения сверки не тронуты")
     g = игра("Obradoiro CAB", "Bilbao")
     проверка("пара сошлась буквами — пометки нет",

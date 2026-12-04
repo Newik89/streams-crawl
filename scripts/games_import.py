@@ -174,7 +174,8 @@ def main() -> int:
             print(f"по fs_id локалей выучено: команд {learned_teams}, "
                   f"лиг {learned_leagues}")
             aligned = canon.align(games, reference,
-                                  dictionary.league_overrides(conn))
+                                  dictionary.league_overrides(conn),
+                                  dictionary.league_label_countries(conn))
             fixed, queued = canon.apply(conn, aligned)
             names.set_overrides(dictionary.team_overrides(conn))
             retimed = canon.retime(aligned)
