@@ -13367,6 +13367,15 @@
       ]
     },
     {
+      "name": "Amiraghyan A./Yesaian A. WO",
+      "country": null,
+      "aliases": [
+        "Αμιραγκιάν Α./Yesaian A. WO",
+        "Амирагян А./Yesaian A. WO",
+        "Амірагян А./Єсаян А. WO"
+      ]
+    },
+    {
       "name": "Amkar",
       "country": null,
       "aliases": [
@@ -24375,6 +24384,14 @@
       ]
     },
     {
+      "name": "Bacaloni A./Borrelli L. WO",
+      "country": null,
+      "aliases": [
+        "Μπακαλόνι Α./Μπορέλι Λ. WO",
+        "Бакалоні А./Борреллі Л. WO"
+      ]
+    },
+    {
       "name": "Bacaloni A./Knani O.",
       "country": null,
       "aliases": [
@@ -30443,6 +30460,7 @@
         "Behrmann T. (Αυτ)",
         "Behrmann T. (Авт)",
         "Berhmann",
+        "Μπέρμαν Τ. (Αυτ)",
         "Берманн Т."
       ]
     },
@@ -30450,6 +30468,7 @@
       "name": "Behrmann T./Vaisman T.",
       "country": null,
       "aliases": [
+        "Μπέρμαν Τ./Vaisman T.",
         "Берманн Т./Вайсман Т."
       ]
     },
@@ -34867,6 +34886,21 @@
         "Μπίντα Α. (Ιτα)",
         "Бинда А. (Ита)",
         "Бінда А."
+      ]
+    },
+    {
+      "name": "Binda A. (Ita) RETIRED",
+      "country": null,
+      "aliases": [
+        "Binda A. (Ita) FELADTA",
+        "Binda A. (Ita) GERI ÇEKILDI",
+        "Binda A. (Ita) KRECZ",
+        "Binda A. (Ita) RETRAS",
+        "Binda A. (Ita) SKREČ",
+        "Binda A. (Ita) SKREČ",
+        "Μπίντα Α. (Ιτα) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Бинда А. (Ита) ОТКАЗ",
+        "Бінда А. (Ita) ВІДМОВА"
       ]
     },
     {
@@ -45767,6 +45801,7 @@
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 13.HAFTA BURSASPOR",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 15.HAFTA  BURSASPOR",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 15.HAFTA BURSASPOR",
+        "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 17.HAFTA  BURSASPOR",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 7.HAFTA  BURSASPOR",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 7.HAFTA BURSASPOR",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 9.HAFTA  BURSASPOR",
@@ -50856,6 +50891,20 @@
       ]
     },
     {
+      "name": "Carballo M./Castro L. C. RETIRED",
+      "country": null,
+      "aliases": [
+        "Carballo M./Castro L. C. FELADTA",
+        "Carballo M./Castro L. C. GERI ÇEKILDI",
+        "Carballo M./Castro L. C. KRECZ",
+        "Carballo M./Castro L. C. RETRAS",
+        "Carballo M./Castro L. C. SKREČ",
+        "Carballo M./Castro L. C. SKREČ",
+        "Καρμπάλο Μ./Κάστρο Λ. Σ. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Карбальйо М./Кастро Л. С. ВІДМОВА"
+      ]
+    },
+    {
       "name": "Carballo M./Vazquez F. A.",
       "country": null,
       "aliases": [
@@ -52510,6 +52559,20 @@
         "Castro L. C. (Арг)",
         "Κάστρο Λ. Σ. (Αργ)",
         "Кастро Л. С."
+      ]
+    },
+    {
+      "name": "Castro L. C. (Arg) RETIRED",
+      "country": null,
+      "aliases": [
+        "Castro L. C. (Arg) FELADTA",
+        "Castro L. C. (Arg) GERI ÇEKILDI",
+        "Castro L. C. (Arg) KRECZ",
+        "Castro L. C. (Arg) RETRAS",
+        "Castro L. C. (Arg) SKREČ",
+        "Castro L. C. (Arg) SKREČ",
+        "Κάστρο Λ. Σ. (Αργ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Кастро Л. С. (Arg) ВІДМОВА"
       ]
     },
     {
@@ -62622,6 +62685,7 @@
       "country": null,
       "aliases": [
         "Columbus Crew",
+        "New England Revolution",
         "Κολόμπους Κρού",
         "Коламбус Крю",
         "Коламбус Крю",
@@ -64602,6 +64666,16 @@
         "Κορτέζ Λόρκα Λ./Τσβέτκοβιτς Α.",
         "Кортес Льорка Л./Цветкович А.",
         "Льорка Л./Cvetkovic A."
+      ]
+    },
+    {
+      "name": "Cortez Llorca L./Cvetkovic A. WO",
+      "country": null,
+      "aliases": [
+        "Cortez Llorca L./Cvetkovič A. WO",
+        "Κορτέζ Λόρκα Λ./Τσβέτκοβιτς Α. WO",
+        "Кортес Льорка Л./Цветкович А. WO",
+        "Льорка Л./Cvetkovic A. WO"
       ]
     },
     {
@@ -73416,6 +73490,21 @@
       ]
     },
     {
+      "name": "Desai Z. (Ind) RETIRED",
+      "country": null,
+      "aliases": [
+        "Desai Z. (Ind) FELADTA",
+        "Desai Z. (Ind) GERI ÇEKILDI",
+        "Desai Z. (Ind) KRECZ",
+        "Desai Z. (Ind) RETRAS",
+        "Desai Z. (Ind) SKREČ",
+        "Desai Z. (Ind) SKREČ",
+        "Ντεσάι Ζ. (Iνδ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Десаи З. (Инд) ОТКАЗ",
+        "Десай З. (Ind) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Desai Z./Weckerle M.",
       "country": null,
       "aliases": [
@@ -74325,6 +74414,15 @@
         "Ντίκερσον Ρ./Σαράιβα ντος Σάντος Π. Α.",
         "Дикерсон Р./Сарайва Дос Сантос П.",
         "Дікерсон Р./Сарайва Дос Сантос П. А."
+      ]
+    },
+    {
+      "name": "Dickerson R./Saraiva Dos Santos P. A. WO",
+      "country": null,
+      "aliases": [
+        "Ντίκερσον Ρ./Σαράιβα ντος Σάντος Π. Α. WO",
+        "Дикерсон Р./Сарайва Дос Сантос П. WO",
+        "Дікерсон Р./Сарайва Дос Сантос П. А. WO"
       ]
     },
     {
@@ -81579,6 +81677,7 @@
         "Εϊμπάρ",
         "Ейбар",
         "Ейбар",
+        "Ейбар",
         "Эйбар"
       ]
     },
@@ -84235,6 +84334,7 @@
       "country": null,
       "aliases": [
         "A. Erciyes 38",
+        "A. Erciyes 38 Futbol",
         "A. Erciyes 38 Futbol– Canlı",
         "Erciyes 38",
         "Ταλασγκούτσου",
@@ -109492,6 +109592,7 @@
         "А. Ирони Ришон",
         "Х. Іроні Рішон",
         "Хапоэль Ирони Ришон",
+        "הפועל ראשון לציון",
         "הפועל ראשל\"צ"
       ]
     },
@@ -125229,6 +125330,7 @@
         "Istanbulspor",
         "Istanbulspor",
         "TFF 1.LİG \" İstanbulspor A.Ş",
+        "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 17.HAFTA  İSTANBULSPOR",
         "İSTANBULSPOR",
         "İSTANBULSPOR A.Ş",
         "İstanbulspor",
@@ -161222,6 +161324,14 @@
       ]
     },
     {
+      "name": "Mali 3x3",
+      "country": null,
+      "aliases": [
+        "Μαλί 3x3",
+        "Мали 3x3"
+      ]
+    },
+    {
       "name": "Mali 3x3 W",
       "country": null,
       "aliases": [
@@ -175621,6 +175731,7 @@
         "Muğlaspor",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 12.HAFTA MUĞLASPOR KULÜBÜ",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 16.HAFTA MUĞLASPOR KULÜBÜ",
+        "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 17.HAFTA  MUĞLASPOR",
         "TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 8.HAFTA  MUĞLASPOR KULÜBÜ",
         "Trendyol 1.Lig Futbol Karşılaşması 12.Hafta Muğlaspor Kulübü",
         "Trendyol 1.Lig Futbol Karşılaşması 16.Hafta Muğlaspor Kulübü",
@@ -177331,6 +177442,7 @@
         "CD Nacional",
         "CD Nacional",
         "CD Nacional Funchal",
+        "Cd Nacional Madeira",
         "NACIONAL",
         "Nacional",
         "Nacional Funchal",
@@ -180863,6 +180975,7 @@
       "name": "New England Revolution",
       "country": null,
       "aliases": [
+        "Columbus Crew",
         "New England",
         "New England Revolution",
         "Νιού Ίνγκλαντ",
@@ -202061,6 +202174,7 @@
       "name": "Point Skyhawks W",
       "country": null,
       "aliases": [
+        "Point Skyhawks (Ж)",
         "Point Skyhawks Ž",
         "Point Skyhawks Γ"
       ]
@@ -210730,6 +210844,13 @@
       "country": null,
       "aliases": [
         "Раті А./Верма О."
+      ]
+    },
+    {
+      "name": "Rathi A./Verma O. WO",
+      "country": null,
+      "aliases": [
+        "Раті А./Верма О. WO"
       ]
     },
     {
@@ -219986,6 +220107,21 @@
       ]
     },
     {
+      "name": "Safta A. (Rou) RETIRED",
+      "country": null,
+      "aliases": [
+        "Safta A. (Rou) FELADTA",
+        "Safta A. (Rou) GERI ÇEKILDI",
+        "Safta A. (Rou) KRECZ",
+        "Safta A. (Rou) RETRAS",
+        "Safta A. (Rou) SKREČ",
+        "Safta A. (Rou) SKREČ",
+        "Safta A. (Рум) ОТКАЗ",
+        "Σάφτα Α. (Ρου) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Сафта А. (Rou) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Safta A./Todoni C. N.",
       "country": null,
       "aliases": [
@@ -226617,6 +226753,7 @@
       "name": "Scranton Royals W",
       "country": null,
       "aliases": [
+        "Scranton Royals (Ж)",
         "Scranton Royals F",
         "Scranton Royals Ž",
         "Σκράντον Ρόγιαλς Γ"
@@ -226901,6 +227038,20 @@
       "aliases": [
         "Sedysheva A./Смирнова К.",
         "Седишева А./Смірнова К."
+      ]
+    },
+    {
+      "name": "Sedysheva A./Smirnova K. RETIRED",
+      "country": null,
+      "aliases": [
+        "Sedysheva A./Smirnova K. FELADTA",
+        "Sedysheva A./Smirnova K. GERI ÇEKILDI",
+        "Sedysheva A./Smirnova K. KRECZ",
+        "Sedysheva A./Smirnova K. RETRAS",
+        "Sedysheva A./Smirnova K. SKREČ",
+        "Sedysheva A./Smirnova K. SKREČ",
+        "Sedysheva A./Smirnova K. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Седишева А./Смірнова К. ВІДМОВА"
       ]
     },
     {
@@ -235832,6 +235983,15 @@
       ]
     },
     {
+      "name": "Soto M. (Chi) WO",
+      "country": null,
+      "aliases": [
+        "Σότο Μ. (Χιλ) WO",
+        "Сото М. (Chi) WO",
+        "Сото М. (Чил) WO"
+      ]
+    },
+    {
       "name": "Soto Neira A.",
       "country": null,
       "aliases": [
@@ -239399,7 +239559,8 @@
       "name": "St. Ambrose",
       "country": null,
       "aliases": [
-        "Σεντ Αμπρόουζ"
+        "Σεντ Αμπρόουζ",
+        "Сент-Эмброуз"
       ]
     },
     {
@@ -243083,6 +243244,7 @@
       "aliases": [
         "Sumann E. (Αυτ)",
         "Sumann E. (Авт)",
+        "Ζούμαν Ε. (Αυτ)",
         "Зуманн Е."
       ]
     },
@@ -251898,6 +252060,15 @@
       ]
     },
     {
+      "name": "Tona M./Vogt M.",
+      "country": null,
+      "aliases": [
+        "Τόνα Μ./Βογκτ Μ.",
+        "Тона М./Vogt M.",
+        "Тона М./Фогт М."
+      ]
+    },
+    {
       "name": "Tonbridge",
       "country": null,
       "aliases": [
@@ -255215,6 +255386,17 @@
         "Туніс",
         "בוטסוונה",
         "תוניסיה"
+      ]
+    },
+    {
+      "name": "Tunisia 3x3",
+      "country": null,
+      "aliases": [
+        "Tunesien 3x3",
+        "Tunis 3x3",
+        "Tunus 3x3",
+        "Τυνησία 3x3",
+        "Тунис 3x3"
       ]
     },
     {
@@ -268997,6 +269179,7 @@
       "name": "Wagner A.",
       "country": null,
       "aliases": [
+        "Βάγκνερ Α. (Αυτ)",
         "Χούσαριτς Α. (Αυτ)",
         "Хусарич А. (Авт)",
         "Хусаріч А."
@@ -270469,7 +270652,8 @@
       "country": null,
       "aliases": [
         "Webber Int'l Ž",
-        "Ουέμπερ Ιντ'λ Γ"
+        "Ουέμπερ Ιντ'λ Γ",
+        "Уэббер Инт. (Ж)"
       ]
     },
     {
@@ -275395,6 +275579,21 @@
       ]
     },
     {
+      "name": "Yoruk I. (Tur) RETIRED",
+      "country": null,
+      "aliases": [
+        "Yoruk I. (Tur) FELADTA",
+        "Yoruk I. (Tur) GERI ÇEKILDI",
+        "Yoruk I. (Tur) KRECZ",
+        "Yoruk I. (Tur) RETRAS",
+        "Yoruk I. (Tur) SKREČ",
+        "Yoruk I. (Tur) SKREČ",
+        "Γιορούκ Ι. (Tου) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Йорук І. (Tur) ВІДМОВА",
+        "Йорук И. (Тур) ОТКАЗ"
+      ]
+    },
+    {
       "name": "Yoshida S.",
       "country": null,
       "aliases": [
@@ -280021,6 +280220,7 @@
       "sport": "F",
       "country": null,
       "aliases": [
+        "ANTIGUA &amp; BARBUDA: ABFA Premier League",
         "ANTIGUA A BARBUDA: ABFA Premier League",
         "ANTIGUA A BARBUDA: ABFA Premier League",
         "ANTIGUA E BARBUDA: Primeira Liga",
@@ -284571,6 +284771,33 @@
       ]
     },
     {
+      "name": "BRAZIL: Acreano Women - Play Offs",
+      "slug": "brazil-acreano-women-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "BRASIL: Acreano Femenino - Playoffs",
+        "BRASIL: Acreano Feminino - Playoffs",
+        "BRASILE: Acreano Donne - Play Off",
+        "BRASILIEN: Acreano - Frauen - Playoffs",
+        "BRASILIEN: Acreano D - Slutspel",
+        "BRASILIEN: Acreano Kvinder - Play Offs",
+        "BRAZIL: Acreano - Žene - Playoff",
+        "BRAZILIA: Acreano Feminin - Play-off",
+        "BRAZILIË: Acreano Vrouwen - Play-offs",
+        "BRAZYLIA: Acreano Kobiety - Play Offy",
+        "BRAZÍLIA: Acreano - női - Play Off",
+        "BRAZÍLIA: Acreano - ženy - Play off",
+        "BRAZÍLIE: Acreano ženy - Play Off",
+        "BREZİLYA: Acreano Kadınlar - Playofflar",
+        "BRÉSIL: Acreano - Femmes - Phase Finale",
+        "ΒΡΑΖΙΛΙΑ: Ακρεάνο Γυναίκες - Πλέι Οφς",
+        "БРАЗИЛІЯ: Акреано (Жінки) - Плей-оф",
+        "БРАЗИЛИЯ: Акреано - Женщины - Плей-офф",
+        "БРАЗИЛИЯ: Акреано - жени - Плейофи"
+      ]
+    },
+    {
       "name": "BRAZIL: Alagoano U20",
       "slug": "brazil-alagoano-u20",
       "sport": "F",
@@ -286019,6 +286246,33 @@
         "БРАЗИЛІЯ: Copinha Women",
         "БРАЗИЛИЯ: Copinha Women",
         "БРАЗИЛИЯ: Копиня - жени"
+      ]
+    },
+    {
+      "name": "BRAZIL: Copinha Women - Play Offs",
+      "slug": "brazil-copinha-women-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "BRASIL: Copinha Femenina - Playoffs",
+        "BRASIL: Taça de Juniores de São Paulo (Copinha) Feminina - Playoffs",
+        "BRASILE: Copinha Women - Play Off",
+        "BRASILIEN: Copinha - Frauen - Playoffs",
+        "BRASILIEN: Copinha Kvinder - Play Offs",
+        "BRASILIEN: Copinha Women - Slutspel",
+        "BRAZIL: Copinha Women - Playoff",
+        "BRAZILIA: Copinha Women - Play-off",
+        "BRAZILIË: Copinha Women - Play-offs",
+        "BRAZYLIA: Copinha Kobiety - Play Offy",
+        "BRAZÍLIA: Copinha - női - Play Off",
+        "BRAZÍLIA: Copinha Women - Play off",
+        "BRAZÍLIE: Copinha ženy - Play Off",
+        "BREZİLYA: Copinha Women - Playofflar",
+        "BRÉSIL: Copinha Women - Phase Finale",
+        "ΒΡΑΖΙΛΙΑ: Κοπίνια Γυναίκες - Πλέι Οφς",
+        "БРАЗИЛІЯ: Copinha Women - Плей-оф",
+        "БРАЗИЛИЯ: Copinha Women - Плей-офф",
+        "БРАЗИЛИЯ: Копиня - жени - Плейофи"
       ]
     },
     {
@@ -288510,6 +288764,7 @@
         "CHALLENGER MUŽI - ŠTVORHRY: Bogota 2 (Kolumbia), antuka",
         "CHALLENGER MĘŻCZYŹNI - DEBEL: Bogota 2 (Kolumbia), ziemna",
         "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΔΙΠΛΑ: Bogota 2 (Κολομβία), χώμα",
+        "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΔΙΠΛΑ: Μπογκοτά 2 (Κολομβία), χώμα",
         "ЧЕЛЛЕНДЖЕР МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: Bogota 2 (Колумбия), грунт",
         "ЧЕЛЛЕНДЖЕР ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: Bogota 2 (Колумбія), грунт"
       ]
@@ -288665,6 +288920,7 @@
         "CHALLENGER MUŽI - ŠTVORHRY: Chisinau 2 (Moldavsko), tvrdý povrch (hala)",
         "CHALLENGER MĘŻCZYŹNI - DEBEL: Chisinau 2 (Mołdawia), twarda (w hali)",
         "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΔΙΠΛΑ: Chisinau 2 (Μολδαβία), σκληρή (κλειστό)",
+        "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΔΙΠΛΑ: Κισινάου 2 (Μολδαβία), σκληρή (κλειστό)",
         "ЧЕЛЛЕНДЖЕР МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: Chisinau 2 (Молдова), хард (в помещении)",
         "ЧЕЛЛЕНДЖЕР ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: Chisinau 2 (Молдова), хард (indoor)"
       ]
@@ -289399,6 +289655,7 @@
         "CHALLENGER MUŽI - ŠTVORHRY: Trnava (Slovensko), tvrdý povrch (hala)",
         "CHALLENGER MĘŻCZYŹNI - DEBEL: Trnava (Słowacja), twarda (w hali)",
         "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΔΙΠΛΑ: Trnava (Σλοβακία), σκληρή (κλειστό)",
+        "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΔΙΠΛΑ: Τρνάβα (Σλοβακία), σκληρή (κλειστό)",
         "ЧЕЛЛЕНДЖЕР МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: Trnava (Словакия), хард (в помещении)",
         "ЧЕЛЛЕНДЖЕР ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: Trnava (Словаччина), хард (indoor)"
       ]
@@ -289586,6 +289843,7 @@
         "CHALLENGER MUŽI - DVOUHRY: Bogota 2 (Kolumbie), antuka",
         "CHALLENGER MĘŻCZYŹNI - SINGIEL: Bogota 2 (Kolumbia), ziemna",
         "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΜΟΝΑ: Bogota 2 (Κολομβία), χώμα",
+        "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΜΟΝΑ: Μπογκοτά 2 (Κολομβία), χώμα",
         "ЧЕЛЛЕНДЖЕР МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: Bogota 2 (Колумбия), грунт",
         "ЧЕЛЛЕНДЖЕР ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: Bogota 2 (Колумбія), грунт"
       ]
@@ -289893,6 +290151,7 @@
         "CHALLENGER MUŽI - DVOUHRY: Kišiněv 2 (Moldavsko), tvrdý povrch (hala)",
         "CHALLENGER MĘŻCZYŹNI - SINGIEL: Chisinau 2 (Mołdawia), twarda (w hali)",
         "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΜΟΝΑ: Chisinau 2 (Μολδαβία), σκληρή (κλειστό)",
+        "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΜΟΝΑ: Κισινάου 2 (Μολδαβία), σκληρή (κλειστό)",
         "ЧЕЛЛЕНДЖЕР МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: Chisinau 2 (Молдова), хард (в помещении)",
         "ЧЕЛЛЕНДЖЕР ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: Chisinau 2 (Молдова), хард (indoor)"
       ]
@@ -291295,6 +291554,7 @@
         "CHALLENGER MUŽI - DVOUHRY: Trnava (Slovensko), tvrdý povrch (hala)",
         "CHALLENGER MĘŻCZYŹNI - SINGIEL: Trnava (Słowacja), twarda (w hali)",
         "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΜΟΝΑ: Trnava (Σλοβακία), σκληρή (κλειστό)",
+        "ΤΣΑΛΕΝΤΖΕΡ ΑΝΔΡΕΣ - ΜΟΝΑ: Τρνάβα (Σλοβακία), σκληρή (κλειστό)",
         "ЧЕЛЛЕНДЖЕР МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: Trnava (Словакия), хард (в помещении)",
         "ЧЕЛЛЕНДЖЕР ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: Trnava (Словаччина), хард (indoor)"
       ]
@@ -293018,10 +293278,12 @@
         "КОЛУМБІЯ: Прімера А - Clausura - Quadrangular",
         "КОЛУМБИЯ: Примера А - Класура - четиристранен",
         "КОЛУМБИЯ: Примера А - Клаузура - Четырехугольный",
+        "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа A",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа A 4 тур",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа А 1 тур",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа А 2 тур",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа А 3 тур",
+        "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа В",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа В 1 тур",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа В 2 тур",
         "Колумбия Примера А Клаусура 2026 Полуфинальная стадия Группа В 3 тур",
@@ -303056,6 +303318,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Antalya 10 (Turecko), antuka",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Antalya 10 (Turcja), ziemna",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Antalya 10 (Τουρκία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Αττάλεια 10 (Τουρκία), χώμα",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Antalya 10 (Турция), грунт",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Antalya 10 (Туреччина), грунт"
       ]
@@ -303262,6 +303525,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Gwalior (India), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Gwalior (Indie), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Gwalior (Ινδία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Γκουάλιορ (Ινδία), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Gwalior (Индия), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Gwalior (Індія), хард"
       ]
@@ -303331,6 +303595,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Heraklion 13 (Grécko), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Heraklion 13 (Grecja), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Heraklion 13 (Ελλάδα), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Ηράκλειο 13 (Ελλάδα), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Heraklion 13 (Греция), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Heraklion 13 (Греція), хард"
       ]
@@ -303452,6 +303717,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Islamabad 3 (Pakistan), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Islamabad 3 (Pakistan), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Islamabad 3 (Πακιστάν), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Ισλαμαμπάντ 3 (Πακιστάν), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Islamabad 3 (Пакистан), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Islamabad 3 (Пакистан), хард"
       ]
@@ -303589,6 +303855,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Lima (Peru), antuka",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Lima (Peru), ziemna",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Lima (Περού), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: Μ15 Λίμα (Περού), χώμα",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Lima (Перу), грунт",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Lima (Перу), грунт"
       ]
@@ -303742,6 +304009,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Madrid 3 (Španielsko), antuka",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Madrid 3 (Hiszpania), ziemna",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Madrid 3 (Ισπανία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Μαδρίτη 3 (Ισπανία), χώμα",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Madrid 3 (Испания), грунт",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Madrid 3 (Іспанія), грунт"
       ]
@@ -303949,6 +304217,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Monastir 42 (Tunisko), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Monastir 42 (Tunezja), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Monastir 42 (Τυνησία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Μοναστίρ 42 (Τυνησία), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Monastir 42 (Тунис), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Monastir 42 (Туніс), хард"
       ]
@@ -304174,6 +304443,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 San Diego, CA 2 (USA), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 San Diego, CA 2 (USA), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 San Diego, CA 2 (ΗΠΑ), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Σαν Ντιέγκο, ΚΑ 2 (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 San Diego, CA 2 (США), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 San Diego, CA 2 (США), хард"
       ]
@@ -304242,6 +304512,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Santa Cruz 3 (Bolívia), antuka",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Santa Cruz 3 (Boliwia), ziemna",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Santa Cruz 3 (Βολιβία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: Μ15 Σάντα Κρουζ 3 (Βολιβία), χώμα",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Santa Cruz 3 (Боливия), грунт",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Santa Cruz 3 (Болівія), грунт"
       ]
@@ -304453,6 +304724,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Sharm ElSheikh 20 (Egypt), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Sharm ElSheikh 20 (Egipt), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Sharm ElSheikh 20 (Αίγυπτος), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Σαρμ Ελ Σεΐκ 20 (Αίγυπτος), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Sharm ElSheikh 20 (Египет), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Sharm ElSheikh 20 (Єгипет), хард"
       ]
@@ -304607,6 +304879,7 @@
         "ITF MUŽI - ŠTVORHRY: M15 Tallahassee, FL (USA), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M15 Tallahassee, FL (USA), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Tallahassee, FL (ΗΠΑ), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Ταλαχάσι, Φλόριντα (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Tallahassee, FL (США), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Tallahassee, FL (США), хард"
       ]
@@ -304762,6 +305035,7 @@
         "ITF MUŽI - ŠTVORHRY: M25 Barueri (Brazília), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M25 Barueri (Brazylia), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Barueri (Βραζιλία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Μπαρουέρι (Βραζιλία), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Barueri (Бразилия), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Barueri (Бразилія), хард"
       ]
@@ -305179,6 +305453,7 @@
         "ITF MUŽI - ŠTVORHRY: M25 Monastir 8 (Tunisko), tvrdý povrch",
         "ITF MĘŻCZYŹNI - DEBEL: M25 Monastir 8 (Tunezja), twarda",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Monastir 8 (Τυνησία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Μοναστίρ 8 (Τυνησία), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Monastir 8 (Тунис), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Monastir 8 (Туніс), хард"
       ]
@@ -305265,6 +305540,7 @@
         "ITF MUŽI - ŠTVORHRY: M25 Port St. Lucie, FL (USA), antuka",
         "ITF MĘŻCZYŹNI - DEBEL: M25 Port St. Lucie, FL (USA), ziemna",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Port St. Lucie, FL (ΗΠΑ), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Πορτ Σεντ Λούσι, ΦΛ (ΗΠΑ), χώμα",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Port St. Lucie, FL (США), грунт",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Port St. Lucie, FL (США), грунт"
       ]
@@ -305282,6 +305558,7 @@
         "ITF MUŽI - ŠTVORHRY: M25 Punta Cana (Dominikánska republika), antuka",
         "ITF MĘŻCZYŹNI - DEBEL: M25 Punta Cana (Dominikana), ziemna",
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Punta Cana (Δομινικανή Δημοκρατία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: Μ25 Πούντα Κάνα (Δομινικανή Δημοκρατία), χώμα",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Punta Cana (Доминиканская Республика), грунт",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Punta Cana (Домініканська Республіка), грунт"
       ]
@@ -305696,6 +305973,7 @@
         "ITF MUŽI - DVOUHRY: M15 Antalya 10 (Turecko), antuka",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Antalya 10 (Turcja), ziemna",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Antalya 10 (Τουρκία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Αττάλεια 10 (Τουρκία), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Antalya 10 (Турция), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Antalya 10 (Туреччина), грунт"
       ]
@@ -305903,6 +306181,7 @@
         "ITF MUŽI - DVOUHRY: M15 Gwalior (Indie), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Gwalior (Indie), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Gwalior (Ινδία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Γκουάλιορ (Ινδία), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Gwalior (Индия), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Gwalior (Індія), хард"
       ]
@@ -305973,6 +306252,7 @@
         "ITF MUŽI - DVOUHRY: M15 Heraklion 13 (Řecko), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Heraklion 13 (Grecja), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Heraklion 13 (Ελλάδα), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Ηράκλειο 13 (Ελλάδα), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Heraklion 13 (Греция), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Heraklion 13 (Греція), хард"
       ]
@@ -306094,6 +306374,7 @@
         "ITF MUŽI - DVOUHRY: M15 Islamabad 3 (Pákistán), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Islamabad 3 (Pakistan), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Islamabad 3 (Πακιστάν), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Ισλαμαμπάντ 3 (Πακιστάν), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Islamabad 3 (Пакистан), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Islamabad 3 (Пакистан), хард"
       ]
@@ -306233,6 +306514,7 @@
         "ITF MUŽI - DVOUHRY: M15 Lima (Peru), antuka",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Lima (Peru), ziemna",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Lima (Περού), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: Μ15 Λίμα (Περού), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Lima (Перу), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Lima (Перу), грунт"
       ]
@@ -306387,6 +306669,7 @@
         "ITF MUŽI - DVOUHRY: M15 Madrid 3 (Španělsko), antuka",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Madrid 3 (Hiszpania), ziemna",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Madrid 3 (Ισπανία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Μαδρίτη 3 (Ισπανία), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Madrid 3 (Испания), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Madrid 3 (Іспанія), грунт"
       ]
@@ -306595,6 +306878,7 @@
         "ITF MUŽI - DVOUHRY: M15 Monastir 42 (Tunisko), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Monastir 42 (Tunezja), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Monastir 42 (Τυνησία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Μοναστίρ 42 (Τυνησία), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Monastir 42 (Тунис), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Monastir 42 (Туніс), хард"
       ]
@@ -306822,6 +307106,7 @@
         "ITF MUŽI - DVOUHRY: M15 San Diego, CA 2 (USA), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 San Diego, CA 2 (USA), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 San Diego, CA 2 (ΗΠΑ), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Σαν Ντιέγκο, ΚΑ 2 (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 San Diego, CA 2 (США), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 San Diego, CA 2 (США), хард"
       ]
@@ -306890,6 +307175,7 @@
         "ITF MUŽI - DVOUHRY: M15 Santa Cruz 3 (Bolívie), antuka",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Santa Cruz 3 (Boliwia), ziemna",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Santa Cruz 3 (Βολιβία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: Μ15 Σάντα Κρουζ 3 (Βολιβία), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Santa Cruz 3 (Боливия), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Santa Cruz 3 (Болівія), грунт"
       ]
@@ -307104,6 +307390,7 @@
         "ITF MUŽI - DVOUHRY: M15 Sharm ElSheikh 20 (Egypt), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Sharm ElSheikh 20 (Egipt), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Sharm ElSheikh 20 (Αίγυπτος), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Σαρμ Ελ Σεΐκ 20 (Αίγυπτος), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Sharm ElSheikh 20 (Египет), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Sharm ElSheikh 20 (Єгипет), хард"
       ]
@@ -307259,6 +307546,7 @@
         "ITF MUŽI - DVOUHRY: M15 Tallahassee, FL (USA), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M15 Tallahassee, FL (USA), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Tallahassee, FL (ΗΠΑ), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Ταλαχάσι, Φλόριντα (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Tallahassee, FL (США), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Tallahassee, FL (США), хард"
       ]
@@ -307431,6 +307719,7 @@
         "ITF MUŽI - DVOUHRY: M25 Barueri (Brazílie), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M25 Barueri (Brazylia), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Barueri (Βραζιλία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Μπαρουέρι (Βραζιλία), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Barueri (Бразилия), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Barueri (Бразилія), хард"
       ]
@@ -307881,6 +308170,7 @@
         "ITF MUŽI - DVOUHRY: M25 Monastir 8 (Tunisko), tvrdý povrch",
         "ITF MĘŻCZYŹNI - SINGIEL: M25 Monastir 8 (Tunezja), twarda",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Monastir 8 (Τυνησία), σκληρή",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Μοναστίρ 8 (Τυνησία), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Monastir 8 (Тунис), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Monastir 8 (Туніс), хард"
       ]
@@ -307968,6 +308258,7 @@
         "ITF MUŽI - DVOUHRY: M25 Port St. Lucie, FL (USA), antuka",
         "ITF MĘŻCZYŹNI - SINGIEL: M25 Port St. Lucie, FL (USA), ziemna",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Port St. Lucie, FL (ΗΠΑ), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Πορτ Σεντ Λούσι, ΦΛ (ΗΠΑ), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Port St. Lucie, FL (США), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Port St. Lucie, FL (США), грунт"
       ]
@@ -307985,6 +308276,7 @@
         "ITF MUŽI - DVOUHRY: M25 Punta Cana (Dominikánská republika), antuka",
         "ITF MĘŻCZYŹNI - SINGIEL: M25 Punta Cana (Dominikana), ziemna",
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Punta Cana (Δομινικανή Δημοκρατία), χώμα",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: Μ25 Πούντα Κάνα (Δομινικανή Δημοκρατία), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Punta Cana (Доминиканская Республика), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Punta Cana (Домініканська Республіка), грунт"
       ]
@@ -308488,6 +308780,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Antalya 10 (Turecko), antuka",
         "ITF ŽENY - ŠTVORHRY: W15 Antalya 10 (Turecko), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Antalya 10 (Τουρκία), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Αττάλεια 10 (Τουρκία), χώμα",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Antalya 10 (Туреччина), грунт",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Antalya 10 (Турция), грунт"
       ]
@@ -308712,6 +309005,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Gurugram 2 (Indie), tvrdý povrch",
         "ITF ŽENY - ŠTVORHRY: W15 Gurugram 2 (India), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Gurugram 2 (Ινδία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Γκουρουγκράμ 2 (Ινδία), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Gurugram 2 (Індія), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Gurugram 2 (Индия), хард"
       ]
@@ -308832,6 +309126,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Lima (Peru), antuka",
         "ITF ŽENY - ŠTVORHRY: W15 Lima (Peru), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Lima (Περού), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Λίμα (Περού), χώμα",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Lima (Перу), грунт",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Lima (Перу), грунт"
       ]
@@ -308917,6 +309212,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch",
         "ITF ŽENY - ŠTVORHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Lousada 2 (Πορτογαλία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Λουζάντα 2 (Πορτογαλία), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Lousada 2 (Португалія), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Lousada 2 (Португалия), хард"
       ]
@@ -309071,6 +309367,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Melilla (Španělsko), antuka",
         "ITF ŽENY - ŠTVORHRY: W15 Melilla (Španielsko), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Melilla (Ισπανία), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Μελίγια (Ισπανία), χώμα",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Melilla (Іспанія), грунт",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Melilla (Испания), грунт"
       ]
@@ -309191,6 +309488,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Monastir 34 (Tunisko), tvrdý povrch",
         "ITF ŽENY - ŠTVORHRY: W15 Monastir 34 (Tunisko), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Monastir 34 (Τυνησία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Μοναστίρ 34 (Τυνησία), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Monastir 34 (Туніс), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Monastir 34 (Тунис), хард"
       ]
@@ -309506,6 +309804,7 @@
         "ITF ŽENY - ČTYŘHRY: W15 Sharm ElSheikh 22 (Egypt), tvrdý povrch",
         "ITF ŽENY - ŠTVORHRY: W15 Sharm ElSheikh 22 (Egypt), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Sharm ElSheikh 22 (Αίγυπτος), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Σαρμ Ελ Σεΐκ 22 (Αίγυπτος), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Sharm ElSheikh 22 (Єгипет), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Sharm ElSheikh 22 (Египет), хард"
       ]
@@ -309817,6 +310116,7 @@
         "ITF ŽENY - ČTYŘHRY: W35 Boca Raton, FL 4 (USA), antuka",
         "ITF ŽENY - ŠTVORHRY: W35 Boca Raton, FL 4 (USA), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W35 Boca Raton, FL 4 (ΗΠΑ), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W35 Μπόκα Ρατόν, ΦΛ 4 (ΗΠΑ), χώμα",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W35 Boca Raton, FL 4 (США), грунт",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W35 Boca Raton, FL 4 (США), грунт"
       ]
@@ -310530,6 +310830,7 @@
         "ITF ŽENY - ČTYŘHRY: W50 Heraklion 5 (Řecko), antuka",
         "ITF ŽENY - ŠTVORHRY: W50 Heraklion 5 (Grécko), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Heraklion 5 (Ελλάδα), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Ηράκλειο 5 (Ελλάδα), χώμα",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W50 Heraklion 5 (Греція), грунт",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W50 Heraklion 5 (Греция), грунт"
       ]
@@ -310670,6 +310971,7 @@
         "ITF ŽENY - ČTYŘHRY: W50 Punta Cana (Dominikánská republika), antuka",
         "ITF ŽENY - ŠTVORHRY: W50 Punta Cana (Dominikánska republika), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Punta Cana (Δομινικανή Δημοκρατία), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Πούντα Κάνα (Δομινικανή Δημοκρατία), χώμα",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W50 Punta Cana (Домініканська Республіка), грунт",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W50 Punta Cana (Доминиканская Республика), грунт"
       ]
@@ -310721,6 +311023,7 @@
         "ITF ŽENY - ČTYŘHRY: W50 Selva Gardena (Itálie), tvrdý povrch",
         "ITF ŽENY - ŠTVORHRY: W50 Selva Gardena (Taliansko), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Selva Gardena (Ιταλία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Σέλβα Γκαρντένα (Ιταλία), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W50 Selva Gardena (Італія), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W50 Selva Gardena (Италия), хард"
       ]
@@ -311219,6 +311522,7 @@
         "ITF ŽENY - DVOJHRY: W15 Antalya 10 (Turecko), antuka",
         "ITF ŽENY - DVOUHRY: W15 Antalya 10 (Turecko), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Antalya 10 (Τουρκία), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Αττάλεια 10 (Τουρκία), χώμα",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Antalya 10 (Туреччина), грунт",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Antalya 10 (Турция), грунт"
       ]
@@ -311444,6 +311748,7 @@
         "ITF ŽENY - DVOJHRY: W15 Gurugram 2 (India), tvrdý povrch",
         "ITF ŽENY - DVOUHRY: W15 Gurugram 2 (Indie), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Gurugram 2 (Ινδία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Γκουρουγκράμ 2 (Ινδία), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Gurugram 2 (Індія), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Gurugram 2 (Индия), хард"
       ]
@@ -311565,6 +311870,7 @@
         "ITF ŽENY - DVOJHRY: W15 Lima (Peru), antuka",
         "ITF ŽENY - DVOUHRY: W15 Lima (Peru), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Lima (Περού), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Λίμα (Περού), χώμα",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Lima (Перу), грунт",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Lima (Перу), грунт"
       ]
@@ -311651,6 +311957,7 @@
         "ITF ŽENY - DVOJHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch",
         "ITF ŽENY - DVOUHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Lousada 2 (Πορτογαλία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Λουζάντα 2 (Πορτογαλία), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Lousada 2 (Португалія), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Lousada 2 (Португалия), хард"
       ]
@@ -311806,6 +312113,7 @@
         "ITF ŽENY - DVOJHRY: W15 Melilla (Španielsko), antuka",
         "ITF ŽENY - DVOUHRY: W15 Melilla (Španělsko), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Melilla (Ισπανία), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Μελίγια (Ισπανία), χώμα",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Melilla (Іспанія), грунт",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Melilla (Испания), грунт"
       ]
@@ -311927,6 +312235,7 @@
         "ITF ŽENY - DVOJHRY: W15 Monastir 34 (Tunisko), tvrdý povrch",
         "ITF ŽENY - DVOUHRY: W15 Monastir 34 (Tunisko), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Monastir 34 (Τυνησία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Μοναστίρ 34 (Τυνησία), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Monastir 34 (Туніс), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Monastir 34 (Тунис), хард"
       ]
@@ -312248,6 +312557,7 @@
         "ITF ŽENY - DVOJHRY: W15 Sharm ElSheikh 22 (Egypt), tvrdý povrch",
         "ITF ŽENY - DVOUHRY: W15 Sharm ElSheikh 22 (Egypt), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Sharm ElSheikh 22 (Αίγυπτος), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Σαρμ Ελ Σεΐκ 22 (Αίγυπτος), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Sharm ElSheikh 22 (Єгипет), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Sharm ElSheikh 22 (Египет), хард"
       ]
@@ -312595,6 +312905,7 @@
         "ITF ŽENY - DVOJHRY: W35 Boca Raton, FL 4 (USA), antuka",
         "ITF ŽENY - DVOUHRY: W35 Boca Raton, FL 4 (USA), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W35 Boca Raton, FL 4 (ΗΠΑ), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W35 Μπόκα Ρατόν, ΦΛ 4 (ΗΠΑ), χώμα",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W35 Boca Raton, FL 4 (США), грунт",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W35 Boca Raton, FL 4 (США), грунт"
       ]
@@ -313343,6 +313654,7 @@
         "ITF ŽENY - DVOJHRY: W50 Heraklion 5 (Grécko), antuka",
         "ITF ŽENY - DVOUHRY: W50 Heraklion 5 (Řecko), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Heraklion 5 (Ελλάδα), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Ηράκλειο 5 (Ελλάδα), χώμα",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W50 Heraklion 5 (Греція), грунт",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W50 Heraklion 5 (Греция), грунт"
       ]
@@ -313484,6 +313796,7 @@
         "ITF ŽENY - DVOJHRY: W50 Punta Cana (Dominikánska republika), antuka",
         "ITF ŽENY - DVOUHRY: W50 Punta Cana (Dominikánská republika), antuka",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Punta Cana (Δομινικανή Δημοκρατία), χώμα",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Πούντα Κάνα (Δομινικανή Δημοκρατία), χώμα",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W50 Punta Cana (Домініканська Республіка), грунт",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W50 Punta Cana (Доминиканская Республика), грунт"
       ]
@@ -313535,6 +313848,7 @@
         "ITF ŽENY - DVOJHRY: W50 Selva Gardena (Taliansko), tvrdý povrch",
         "ITF ŽENY - DVOUHRY: W50 Selva Gardena (Itálie), tvrdý povrch",
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Selva Gardena (Ιταλία), σκληρή",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Σέλβα Γκαρντένα (Ιταλία), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W50 Selva Gardena (Італія), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W50 Selva Gardena (Италия), хард"
       ]
@@ -325610,7 +325924,8 @@
       "country": null,
       "aliases": [
         "TURSKA: Super Cup - žene",
-        "ΤΟΥΡΚΙΑ: Σούπερ Καπ Γυναικών"
+        "ΤΟΥΡΚΙΑ: Σούπερ Καπ Γυναικών",
+        "ТУРЦИЯ: Суперкубок - Женщины"
       ]
     },
     {
@@ -326924,6 +327239,33 @@
         "УЗБЕКИСТАН: Супер лига",
         "УЗБЕКИСТАН: Суперлига",
         "УЗБЕКИСТАН: Суперліга"
+      ]
+    },
+    {
+      "name": "UZBEKISTAN: Super League - Relegation - Play Offs",
+      "slug": "uzbekistan-super-league-relegation-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "OEZBEKISTAN: Super League - Degradatie - Play-offs",
+        "OUZBÉKISTAN: Super League - Relegation - Phase Finale",
+        "USBEKISTAN: Super League - Abstieg - Playoffs",
+        "USBEKISTAN: Super League - Nedrykning - Slutspil",
+        "UZBEKISTAN: Super League - Baráž o udržanie - Play off",
+        "UZBEKISTAN: Super League - Nedflyttning - Play Offs",
+        "UZBEKISTAN: Super League - Play Off Retrocessione",
+        "UZBEKISTAN: Super League - Relegacija - Playoff",
+        "UZBEKISTAN: Super League - Retrogradare - Play-off",
+        "UZBEKISTAN: Super League - Spadek - Play Offy",
+        "UZBEKISTÁN: Super League - Baráž - Play off",
+        "UZBEKISTÁN: Super League - Descenso - Playoffs",
+        "UZBEQUISTÃO: Superliga - Playoffs - Despromoção",
+        "ÖZBEKİSTAN: Super League - Düşme - Playofflar",
+        "ÜZBEGISZTÁN: Szuperliga - Osztályozó - Play Offs",
+        "ΟΥΖΜΠΕΚΙΣΤΑΝ: Σούπερ Λιγκ - Υποβιβασμός - Πλέι Οφς",
+        "УЗБЕКИСТАН: Супер лига - Изпадане - Плейофи",
+        "УЗБЕКИСТАН: Суперлига - Борьба за выживание - плей-офф",
+        "УЗБЕКИСТАН: Суперліга - Пониження у класі - плей-оф"
       ]
     },
     {
@@ -338186,7 +338528,6 @@
     "Burnley": "F",
     "Burrage J.": "T",
     "Burrage J./Montgomery R.": "T",
-    "Bursaspor": "B",
     "Burton": "F",
     "Burundi": "F",
     "Buse I.": "T",
@@ -340897,6 +341238,18 @@
       "seen_with": []
     },
     {
+      "alias": "AC Sparta Praga",
+      "lang": "pl",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "teleman.pl",
+      "led_to": "Sparta Praha | Sparta Prague",
+      "truth": "Sparta Prague",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "AEK",
       "lang": "bg bs el hr sq sr",
       "class": "двусмысленно",
@@ -341762,6 +342115,18 @@
     },
     {
       "alias": "Coruna",
+      "lang": "bg bs hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "diemaxtra.nova.bg, tvarenasport.com",
+      "led_to": "Dep. A Coruna | Leyma Coruna",
+      "truth": "Leyma Coruna",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Coruna",
       "lang": "bs hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -342362,6 +342727,18 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "bs cs el es he hr hu lt nl ro sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, movistarplus.es",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "bs cs el es hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -342758,6 +343135,18 @@
     },
     {
       "alias": "Joventut",
+      "lang": "bs el es hr pl sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, movistarplus.es, teleman.pl",
+      "led_to": "Joventut Badalona | Juventus",
+      "truth": "Joventut Badalona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Joventut",
       "lang": "bs el es hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -342882,6 +343271,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "epg.cyta.com.cy, oneplay.cz, sportklub.hr",
+      "led_to": "Bayer Leverkusen | Bayern Munich",
+      "truth": "Bayer Leverkusen",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Leverkusen",
+      "lang": "bs el hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, sportklub.hr, tvarenasport.com",
       "led_to": "Bayer Leverkusen | Bayern Munich",
       "truth": "Bayer Leverkusen",
       "note": "вид спорта F",
@@ -343790,6 +344191,18 @@
     },
     {
       "alias": "Sabah",
+      "lang": "bg bs el hr ro sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
+      "led_to": "Sabah Baku | Sabah BC | Sabah FC",
+      "truth": "Sabah FC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Sabah",
       "lang": "bs el hr ro sq sr",
       "class": "двусмысленно",
       "team": null,
@@ -344414,6 +344827,18 @@
     },
     {
       "alias": "Villarreal CF",
+      "lang": "bg bs cs el es hr hu nl pl ro ru sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
       "lang": "bg bs cs es hr hu nl pl ro ru sq sr tr",
       "class": "двусмысленно",
       "team": null,
@@ -344430,6 +344855,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "digisport.ro, maxsport.live, movistarplus.es",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
+      "lang": "bg bs el hr pl ro sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
       "led_to": "Real Sociedad | Villarreal",
       "truth": "Villarreal",
       "note": "вид спорта F",
@@ -346092,8 +346529,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "Serie A Monza - Como",
-      "truth": "Monza - Como",
+      "led_to": "Serie A Bologna - Roma",
+      "truth": "Bologna - Roma",
       "note": "срезано у пары, раз за сбор: 4",
       "answered_by": "программа",
       "seen_with": [
@@ -346220,6 +346657,20 @@
       "source_domain": "livesoccertv.com",
       "led_to": "Nottingham Forest - Brighton & Hove Albion",
       "truth": "Nottingham Forest - Brighton",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "brighton"
+      ]
+    },
+    {
+      "alias": "& Hove Albion FC",
+      "lang": "pl",
+      "class": "лишнее после гостей",
+      "team": null,
+      "source_domain": "teleman.pl",
+      "led_to": "Nottingham Forest FC - Brighton & Hove Albion FC",
+      "truth": "Nottingham Forest FC - Brighton",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -346596,6 +347047,20 @@
       "answered_by": "программа",
       "seen_with": [
         "uganda"
+      ]
+    },
+    {
+      "alias": "NBA T26/27",
+      "lang": "es",
+      "class": "лишнее после гостей",
+      "team": null,
+      "source_domain": "movistarplus.es",
+      "led_to": "Oklahoma City Thunder - Los Angeles Lakers - NBA T26/27",
+      "truth": "Oklahoma City Thunder - Los Angeles Lakers",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "los angeles lakers"
       ]
     },
     {
