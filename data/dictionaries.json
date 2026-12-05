@@ -246,6 +246,7 @@
       "name": "3K FC",
       "country": null,
       "aliases": [
+        "3k FC",
         "3К ФК",
         "3К ФК"
       ]
@@ -1855,6 +1856,7 @@
       "country": null,
       "aliases": [
         "AS Psi (Чад)",
+        "Πσι",
         "Πσι (Τσα)",
         "АС Пси",
         "АС Псі"
@@ -5329,6 +5331,7 @@
       "country": null,
       "aliases": [
         "Aiglons (Чад)",
+        "Εγκλόν",
         "Εγκλόν (Τσα)",
         "Еглон",
         "Еглон"
@@ -9796,6 +9799,15 @@
         "Alberca F./Кандом Ю.",
         "Αλμπέρκα ντε λας Κάζας Φ./Καντόμ Τ.",
         "Альберка Ф./Кундом Х."
+      ]
+    },
+    {
+      "name": "Alberca F./Cundom J. WO",
+      "country": null,
+      "aliases": [
+        "Alberca F./Кандом Ю. WO",
+        "Αλμπέρκα ντε λας Κάζας Φ./Καντόμ Τ. WO",
+        "Альберка Ф./Кундом Х. WO"
       ]
     },
     {
@@ -14800,6 +14812,14 @@
         "Ангола",
         "Ангола",
         "אנגולה"
+      ]
+    },
+    {
+      "name": "Angola 3x3 W",
+      "country": null,
+      "aliases": [
+        "Ανγκόλα 3x3 W",
+        "Ангола 3x3 W"
       ]
     },
     {
@@ -21542,6 +21562,7 @@
       "name": "Augsburg",
       "country": null,
       "aliases": [
+        "AUGSBURG",
         "Augsbourg",
         "Augsburg",
         "Augsburgo",
@@ -29646,6 +29667,7 @@
         "Bayer L.",
         "Bayer Leverkusen",
         "Europa League Bayer Leverkusen",
+        "LEVERKUSEN",
         "Leverkusen",
         "Leverkusen",
         "Leverkusen",
@@ -32053,6 +32075,7 @@
         "Benevento Calcio",
         "Μπενεβέντο",
         "Μπενεβέντο (Ιτα)",
+        "Беневенто",
         "Беневенто",
         "Беневенто",
         "Беневенто",
@@ -43661,6 +43684,20 @@
       ]
     },
     {
+      "name": "Bruna N. (Chi) RETIRED",
+      "country": null,
+      "aliases": [
+        "Bruna N. (Chi) FELADTA",
+        "Bruna N. (Chi) GERI ÇEKILDI",
+        "Bruna N. (Chi) KRECZ",
+        "Bruna N. (Chi) RETRAS",
+        "Bruna N. (Chi) SKREČ",
+        "Bruna N. (Chi) SKREČ",
+        "Μπρούνα Ν. (Χιλ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Бруна Н. (Chi) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Bruna N./Conte V.",
       "country": null,
       "aliases": [
@@ -46082,6 +46119,7 @@
       "name": "Butler",
       "country": null,
       "aliases": [
+        "Butler",
         "Μπάτλερ Μπουλντόγκς",
         "Батлер"
       ]
@@ -47875,6 +47913,7 @@
         "ΤΣΣΚΑ Σόφιας (Bου)",
         "ΤΣΣΚΑ Σόφιας (Ζ)",
         "ЦСКА",
+        "ЦСКА София",
         "ЦСКА София",
         "ЦСКА София",
         "ЦСКА София (Бол)",
@@ -52070,6 +52109,15 @@
         "Κασκίνο Ε./Φενγκ Σ.",
         "Касіно Е./Фен Ш.",
         "Кашино Э./Фэн Ш."
+      ]
+    },
+    {
+      "name": "Cascino E./Fossa Huergo N.",
+      "country": null,
+      "aliases": [
+        "Κασκίνο Ε./Φόζα Χουέργκο Ν.",
+        "Касіно Е./Фосса Уерго Н.",
+        "Кашино Э./Fossa Huergo N."
       ]
     },
     {
@@ -60478,6 +60526,21 @@
       ]
     },
     {
+      "name": "Cizek J. (Cze) RETIRED",
+      "country": null,
+      "aliases": [
+        "Cizek J. (Cze) FELADTA",
+        "Cizek J. (Cze) GERI ÇEKILDI",
+        "Cizek J. (Cze) KRECZ",
+        "Cizek J. (Cze) RETRAS",
+        "Cizek J. (Cze) SKREČ",
+        "Cizek J. (Чех) ОТКАЗ",
+        "Čížek J. (Cze) SKREČ",
+        "Τσιζέκ Γ. (Τσε) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Чіжек Я. (Cze) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Cizek J./Filip J.",
       "country": null,
       "aliases": [
@@ -64745,6 +64808,7 @@
         "Superliga e Turqise Corum",
         "Çorum",
         "Çorum",
+        "Çorum Belediyespor",
         "Κορούμ",
         "Корум",
         "Чемпионат Турции. Прямая трансляция. \"Чорум",
@@ -68994,7 +69058,8 @@
       "country": null,
       "aliases": [
         "Dakota St. Ž",
-        "Ντακότα Στέιτ Γ"
+        "Ντακότα Στέιτ Γ",
+        "Дакота Стэйт (Ж)"
       ]
     },
     {
@@ -70167,6 +70232,15 @@
         "Ντέι Κ. (Ηπα) ΠΑΡΑΙΤΉΘΗΚΕ",
         "Дей К. (Usa) ВІДМОВА",
         "Дэй К. (Сша) ОТКАЗ"
+      ]
+    },
+    {
+      "name": "Dayal N.",
+      "country": null,
+      "aliases": [
+        "Dayal N. (Сша)",
+        "Νταγιάλ Ν. (Ηπα)",
+        "Даял Н."
       ]
     },
     {
@@ -82903,6 +82977,16 @@
       ]
     },
     {
+      "name": "Elect Sport",
+      "country": null,
+      "aliases": [
+        "Ελέκτ Σπορ",
+        "Елект Спорт",
+        "Елект Спорт",
+        "Элект Спорт"
+      ]
+    },
+    {
       "name": "Eleftheroupolis",
       "country": null,
       "aliases": [
@@ -85195,6 +85279,7 @@
       "country": null,
       "aliases": [
         "Espoir FC",
+        "Εσποΐρ",
         "Εσπουάρ",
         "Еспоар",
         "Еспуар",
@@ -85445,6 +85530,7 @@
         "Естеглал ТЕХ",
         "Естеглаль Тегеран",
         "Футбол. AFC Champions League Elite. Эстегляль (IRN)",
+        "Эстеглал",
         "Эстеглал Тегеран",
         "Эстеглал Тегеран (Ирн)",
         "Эстегляль"
@@ -94635,6 +94721,7 @@
         "Λείδα",
         "Λείδα (Ισπ)",
         "Леида",
+        "Ллейда",
         "Ллейда",
         "Ллейда (Исп)",
         "ליידה"
@@ -104498,7 +104585,8 @@
         "Сирьян",
         "Сирьян (Ирн)",
         "Сирян",
-        "Сірджан"
+        "Сірджан",
+        "Футбол. AFC Champions League Two. Гол Гохар (IRN)"
       ]
     },
     {
@@ -106315,6 +106403,7 @@
       "name": "Grand Valley State W",
       "country": null,
       "aliases": [
+        "Grand Valley State (Ж)",
         "Grand Valley State F",
         "Grand Valley State Ž",
         "Γκραντ Βάλεϊ Στέιτ Γ"
@@ -109624,6 +109713,7 @@
         "Hapoel Be'er Sheva",
         "Hapoel Be'er Sheva",
         "Hapoel Beer Sheva",
+        "Hapoel Beer Sheva FC",
         "Hapoel Beer-Sheva",
         "Hapoel Beër Sjeva",
         "Hapoel Beër Sjeva",
@@ -112514,7 +112604,8 @@
       "name": "Hardin Simmons",
       "country": null,
       "aliases": [
-        "Χάρντιν Σίμονς"
+        "Χάρντιν Σίμονς",
+        "Хардин Симмонс"
       ]
     },
     {
@@ -113516,7 +113607,8 @@
       "name": "Hawaii at Hilo",
       "country": null,
       "aliases": [
-        "Χαβάη ατ Χίλο"
+        "Χαβάη ατ Χίλο",
+        "Гавайи ат Хило"
       ]
     },
     {
@@ -120823,6 +120915,21 @@
       ]
     },
     {
+      "name": "Ianin N./Palan D. RETIRED",
+      "country": null,
+      "aliases": [
+        "Ianin N./Palan D. FELADTA",
+        "Ianin N./Palan D. GERI ÇEKILDI",
+        "Ianin N./Palan D. KRECZ",
+        "Ianin N./Palan D. RETRAS",
+        "Ianin N./Palan D. SKREČ",
+        "Ianin N./Palán D. SKREČ",
+        "Ianin N./Παλάν Ν. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Ianin N./Палан Д. ОТКАЗ",
+        "Янін Н./Палан Д. ВІДМОВА"
+      ]
+    },
+    {
       "name": "Ianin N./Seleznev B.",
       "country": null,
       "aliases": [
@@ -121556,6 +121663,7 @@
         "Alagöz Holding Iğdır Futbol Kulübü",
         "Igdır FK",
         "IĞDIR",
+        "IĞDIR FK",
         "Iğdır FK",
         "Iğdır FK",
         "Ιγκντίρ",
@@ -141627,6 +141735,21 @@
       ]
     },
     {
+      "name": "Kountourakis I. (Gre) RETIRED",
+      "country": null,
+      "aliases": [
+        "Kountourakis I. (Gre) FELADTA",
+        "Kountourakis I. (Gre) GERI ÇEKILDI",
+        "Kountourakis I. (Gre) KRECZ",
+        "Kountourakis I. (Gre) RETRAS",
+        "Kountourakis I. (Gre) SKREČ",
+        "Kountourakis I. (Gre) SKREČ",
+        "Κουντουράκης Ι. (Ελλ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Конторакис И. (Грц) ОТКАЗ",
+        "Кунтуракіс Й. (Gre) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Kountourakis I./Papoe R. M.",
       "country": null,
       "aliases": [
@@ -142957,6 +143080,15 @@
         "Κρούτικ Ο. (Ουκ)",
         "Крутих О.",
         "Крутых А. (Укр)"
+      ]
+    },
+    {
+      "name": "Krutykh O. (Ukr) WO",
+      "country": null,
+      "aliases": [
+        "Κρούτικ Ο. (Ουκ) WO",
+        "Крутих О. (Ukr) WO",
+        "Крутых А. (Укр) WO"
       ]
     },
     {
@@ -145035,6 +145167,7 @@
       "name": "L.R. Vicenza",
       "country": null,
       "aliases": [
+        "L.R. Vicenza",
         "LR Vicenza",
         "Vicenza",
         "Βιτσέντζα Βίρτους",
@@ -145044,7 +145177,8 @@
         "Виченца Виртус",
         "Виченца Виртус (Ита)",
         "Віченца Віртус",
-        "ויצ'נזה"
+        "ויצ'נזה",
+        "ויצ׳נזה"
       ]
     },
     {
@@ -146428,6 +146562,13 @@
       "country": null,
       "aliases": [
         "Лакшманан А./Мехра Р."
+      ]
+    },
+    {
+      "name": "Lakshmanan A./Mehra R. WO",
+      "country": null,
+      "aliases": [
+        "Лакшманан А./Мехра Р. WO"
       ]
     },
     {
@@ -148246,6 +148387,7 @@
         "Le Mans",
         "Le Mans FC",
         "Le Mans FC",
+        "Le Mans Sarthe Basket",
         "Le Mans Uc 72",
         "Le Mans. Betclic Elite. 7e journée",
         "Ligue 1 Le Mans",
@@ -155135,6 +155277,7 @@
         "Lokomotiv Kuban",
         "Λοκομοτίφ Κουμπάν",
         "Λοκομοτίφ Κουμπάν (Ρωσ)",
+        "Локомотив-Кубань",
         "Локомотив-Кубань",
         "Локомотив-Кубань (Рос)"
       ]
@@ -163427,6 +163570,21 @@
       ]
     },
     {
+      "name": "Marcondes I. (Bra) RETIRED",
+      "country": null,
+      "aliases": [
+        "Marcondes I. (Bra) FELADTA",
+        "Marcondes I. (Bra) GERI ÇEKILDI",
+        "Marcondes I. (Bra) KRECZ",
+        "Marcondes I. (Bra) RETRAS",
+        "Marcondes I. (Bra) SKREČ",
+        "Marcondes I. (Bra) SKREČ",
+        "Μαρκόντες Ι. (Bρα) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Маркондес И. (Бра) ОТКАЗ",
+        "Маркондеш І. (Bra) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Marcondes I./Meligeni Alves F.",
       "country": null,
       "aliases": [
@@ -165391,6 +165549,7 @@
       "name": "Mathare Utd.",
       "country": null,
       "aliases": [
+        "Mathare UTD",
         "Mathare United",
         "Ματάρ Γιουν.",
         "Матаре Юн.",
@@ -178675,6 +178834,7 @@
         "Prancūzijos LNB krepšinio lyga. Nanterre",
         "Ναντέρ",
         "Нантер",
+        "Нантер 92",
         "Нантер 92 (Франция)"
       ]
     },
@@ -180713,6 +180873,7 @@
         "Hollandia W",
         "Hollandia mérkőzés W",
         "Nederland V",
+        "Nederland W",
         "Nederländerna D",
         "Niederlande F",
         "Nizozemska Ž",
@@ -201019,6 +201180,16 @@
       ]
     },
     {
+      "name": "Pisaric A.",
+      "country": null,
+      "aliases": [
+        "Pisaric A. (Сер)",
+        "Pisarič A.",
+        "Πίσαριτς Α. (Σερ)",
+        "Пісарич А."
+      ]
+    },
+    {
       "name": "Pisek",
       "country": null,
       "aliases": [
@@ -212227,6 +212398,16 @@
       ]
     },
     {
+      "name": "Recek D./Siniakov D. WO",
+      "country": null,
+      "aliases": [
+        "Reček D./Siniakov D. WO",
+        "Reček D./Siniakov D. WO",
+        "Ρέτσεκ Ν./Σινιακόφ Ν. WO",
+        "Речек Д./Сіняков Д. WO"
+      ]
+    },
+    {
       "name": "Recica W",
       "country": null,
       "aliases": [
@@ -219798,7 +219979,8 @@
       "aliases": [
         "Sabah",
         "Sabah BC",
-        "Баскетбол. Лига Чемпионов. Прямая трансляция. Сабах (Баку)"
+        "Баскетбол. Лига Чемпионов. Прямая трансляция. Сабах (Баку)",
+        "Сабах"
       ]
     },
     {
@@ -223899,6 +224081,15 @@
         "Σανταριτένσε",
         "Сантаритензе",
         "Сантаррітенсе"
+      ]
+    },
+    {
+      "name": "Sante Abeche",
+      "country": null,
+      "aliases": [
+        "Σάντε Αμπέτσε",
+        "Санте Абеш",
+        "Санте Абеше"
       ]
     },
     {
@@ -234560,6 +234751,7 @@
         "Slovenija W",
         "Slovenija Ž",
         "Slovenië V",
+        "Slovenië W",
         "Slovenya K",
         "Slovinsko Ž",
         "Slovinsko Ž",
@@ -241719,8 +241911,10 @@
       "aliases": [
         "UMF Stjarnan",
         "Στιαρνάν",
+        "Στιαρνάν (Ισλ)",
         "Стьярнан",
         "Стьярнан",
+        "Стьярнан (Исл)",
         "Стярнан"
       ]
     },
@@ -252865,6 +253059,7 @@
       "name": "Tortona",
       "country": null,
       "aliases": [
+        "Bertram Derthona Tortona",
         "Derthona",
         "Derthona Tortona",
         "Europos taurė. \"Derthona Tortona",
@@ -260593,6 +260788,7 @@
         "CRAIOVA",
         "CS U Craiova",
         "CS Universitatea Craiova",
+        "CS Universitatea Craiova",
         "CSU Craiova",
         "Craiova",
         "U CRAIOVA",
@@ -266375,7 +266571,9 @@
       "aliases": [
         "Vikingur Reykjavík",
         "Βίκινγκουρ Ρέικιαβικ",
+        "Βίκινγκουρ Ρέικιαβικ (Ισλ)",
         "Викингур Рейкьявик",
+        "Викингур Рейкьявик (Исл)",
         "Викингур Рейкявик",
         "Вікінгур Рейк'явік"
       ]
@@ -272098,7 +272296,8 @@
       "name": "Western Oregon",
       "country": null,
       "aliases": [
-        "Ουέστερν Όρεγκον"
+        "Ουέστερν Όρεγκον",
+        "Вестерн Орегон"
       ]
     },
     {
@@ -272871,7 +273070,8 @@
       "aliases": [
         "Wilmington (DE) Wildcats F",
         "Wilmington (DE) Wildcats Ž",
-        "Ουίλμινγκτον (ΝΕ) Ουάιλντκατς Γ"
+        "Ουίλμινγκτον (ΝΕ) Ουάιλντκατς Γ",
+        "Уилмингтон Уайлдкатс (ДЕ) (Ж)"
       ]
     },
     {
@@ -273139,6 +273339,7 @@
       "name": "Wisconsin Stout W",
       "country": null,
       "aliases": [
+        "Wisconsin Stout (Ж)",
         "Wisconsin Stout Ž",
         "Ουισκόνσιν Στού Γ"
       ]
@@ -276248,6 +276449,15 @@
         "Івердон Ж",
         "Ивердон (Ж)",
         "Ивердон W"
+      ]
+    },
+    {
+      "name": "Yves",
+      "country": null,
+      "aliases": [
+        "Ιβς",
+        "Ів",
+        "Ив"
       ]
     },
     {
@@ -279730,6 +279940,19 @@
       ]
     },
     {
+      "name": "AFRICA: Africa Cup 3x3 - Play Offs",
+      "slug": "africa-africa-cup-3x3-play-offs",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "AFRIKA: Africa Cup 3x3 - Playoff",
+        "AFRIKA: Afrika-Cup 3x3 - Playoffs",
+        "AFRİKA: Africa Cup 3x3 - Playofflar",
+        "ΑΦΡΙΚΗ: Άφρικα Καπ 3x3 - Πλέι Οφς",
+        "АФРИКА: Africa Cup 3x3 - Плей-офф"
+      ]
+    },
+    {
       "name": "AFRICA: Africa Cup 3x3 Women",
       "slug": "africa-africa-cup-3x3-women",
       "sport": "B",
@@ -279740,6 +279963,19 @@
         "AFRİKA: Africa Cup 3x3 Women",
         "ΑΦΡΙΚΗ: Άφρικα Καπ 3x3 Γυναικών",
         "АФРИКА: Africa Cup 3x3 Women"
+      ]
+    },
+    {
+      "name": "AFRICA: Africa Cup 3x3 Women - Play Offs",
+      "slug": "africa-africa-cup-3x3-women-play-offs",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "AFRIKA: Africa Cup 3x3 Women - Playoff",
+        "AFRIKA: Afrika-Cup 3x3 - Frauen - Playoffs",
+        "AFRİKA: Africa Cup 3x3 Women - Playofflar",
+        "ΑΦΡΙΚΗ: Άφρικα Καπ 3x3 Γυναικών - Πλέι Οφς",
+        "АФРИКА: Africa Cup 3x3 Women - Плей-офф"
       ]
     },
     {
@@ -287974,6 +288210,33 @@
       ]
     },
     {
+      "name": "BRAZIL: Sergipano 3 - Play Offs",
+      "slug": "brazil-sergipano-3-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "BRASIL: Sergipano 3 - Playoffs",
+        "BRASIL: Sergipano 3 - Playoffs",
+        "BRASILE: Sergipano 3 - Play Off",
+        "BRASILIEN: Sergipano 3 - Play Offs",
+        "BRASILIEN: Sergipano 3 - Playoffs",
+        "BRASILIEN: Sergipano 3 - Slutspel",
+        "BRAZIL: Sergipano 3 - Playoff",
+        "BRAZILIA: Sergipano 3 - Play-off",
+        "BRAZILIË: Sergipano 3 - Play-offs",
+        "BRAZYLIA: Sergipano 3 - Play Offy",
+        "BRAZÍLIA: Sergipano 3 - Play Off",
+        "BRAZÍLIA: Sergipano 3 - Play off",
+        "BRAZÍLIE: Sergipano 3 - Play Off",
+        "BREZİLYA: Sergipano 3 - Playofflar",
+        "BRÉSIL: Sergipano 3 - Phase Finale",
+        "ΒΡΑΖΙΛΙΑ: Σερτζιπάνο 3 - Πλέι Οφς",
+        "БРАЗИЛІЯ: Сержіпану 3 - Плей-оф",
+        "БРАЗИЛИЯ: Sergipano 3 - Плей-офф",
+        "БРАЗИЛИЯ: Сержипано 3 - Плейофи"
+      ]
+    },
+    {
       "name": "BRAZIL: Sergipano U20",
       "slug": "brazil-sergipano-u20",
       "sport": "F",
@@ -288873,6 +289136,29 @@
         "КАНАДА: NSL Women - Плей-офф",
         "КАНАДА: НСЛ (Жінки) - Плей-оф",
         "КАНАДА: НСЛ - жени - Плейофи"
+      ]
+    },
+    {
+      "name": "CHAD: Ligue 1",
+      "slug": "chad-ligue-1",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "CHADE: Ligue 1",
+        "CIAD: Ligue 1",
+        "CSÁD: Ligue 1",
+        "CZAD: Ligue 1",
+        "TCHAD: Ligue 1",
+        "TSCHAD: Ligue 1",
+        "TSJAAD: Ligue 1",
+        "ÇAD: Ligue 1",
+        "ČAD: Ligue 1",
+        "ČAD: Ligue 1",
+        "ČAD: Ligue 1",
+        "ΤΣΑΝΤ: Ligue 1",
+        "ЧАД: Ligue 1",
+        "ЧАД: Ligue 1",
+        "ЧАД: Ligue 1"
       ]
     },
     {
@@ -293647,7 +293933,8 @@
         "COSTA RICA: Primera División - Apertura - Play Off",
         "KOSTARIKA: Primera División - Apertura - Playoff",
         "ΚΟΣΤΑ ΡΙΚΑ: Πριμέρα Ντιβιζιόν - Απερτούρα - Πλέι Οφς",
-        "КОСТА РИКА: Примера Дивисион - Апертура - Плейофи"
+        "КОСТА РИКА: Примера Дивисион - Апертура - Плейофи",
+        "КОСТА-РИКА: Высший дивизион - Апертура - плей-офф"
       ]
     },
     {
@@ -298174,6 +298461,7 @@
         "Kvalifikace MS žen",
         "Landskamp",
         "Női labdarúgó világbajnoki-selejtező: Magyarország-Hollandia mérkőzés",
+        "Qualificazioni Mondiali femminili 2027 - Spareggi",
         "Qualificazioni Mondiali femminili 2027 - Spareggi (ritorno)",
         "VM-kvalifisering, kvinner",
         "Women's European Qualifier",
@@ -299304,6 +299592,33 @@
       ]
     },
     {
+      "name": "GEORGIA: Crystalbet Erovnuli Liga - Relegation",
+      "slug": "georgia-crystalbet-erovnuli-liga-relegation",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "GEORGIA: Crystalbet Erovnuli Liga - Descenso",
+        "GEORGIA: Crystalbet Erovnuli Liga - Direktkval",
+        "GEORGIA: Crystalbet Erovnuli Liga - Osztályozó",
+        "GEORGIA: Crystalbet Erovnuli Liga - Retrogradare",
+        "GEORGIA: Crystalbet Erovnuli Liga - Spareggio",
+        "GEORGIEN: Crystalbet Erovnuli Liga - Nedrykning",
+        "GEORGIEN: Crystalbet Erovnuli Liga - Relegation",
+        "GEORGIË: Crystalbet Erovnuli Liga - Nacompetitie",
+        "GEÓRGIA: Primeira Liga - Despromoção",
+        "GRUZIE: Erovnuli Liga - Baráž o udržení",
+        "GRUZIJA: Crystalbet Erovnuli Liga - Relegacija",
+        "GRUZJA: Crystalbet Erovnuli Liga - Baraż o utrzymanie",
+        "GRUZÍNSKO: Crystalbet Erovnuli Liga - Baráž o udržanie",
+        "GÉORGIE: Crystalbet Erovnuli Liga - Relégation",
+        "GÜRCİSTAN: Crystalbet Erovnuli Liga - Düşme Grubu",
+        "ΓΕΩΡΓΙΑ: Crystalbet Ερονβούλι Λίγκα - Γκρουπ υποβιβασμού",
+        "ГРУЗІЯ: Ліга Еровнулі - Вибування",
+        "ГРУЗИЯ: Еровнули лига - Изпадане",
+        "ГРУЗИЯ: Лига Эровнули - Понижение (плей-офф)"
+      ]
+    },
+    {
       "name": "GEORGIA: Crystalbet Erovnuli Liga 2",
       "slug": "georgia-crystalbet-erovnuli-liga-2",
       "sport": "F",
@@ -299324,6 +299639,33 @@
         "ГРУЗІЯ: Ліга Еровнулі 2",
         "ГРУЗИЯ: Еровнули лига 2",
         "ГРУЗИЯ: Лига Эровнули 2"
+      ]
+    },
+    {
+      "name": "GEORGIA: Crystalbet Erovnuli Liga 2 - Relegation",
+      "slug": "georgia-crystalbet-erovnuli-liga-2-relegation",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "GEORGIA: Crystalbet Erovnuli Liga 2 - Descenso",
+        "GEORGIA: Crystalbet Erovnuli Liga 2 - Direktkval",
+        "GEORGIA: Crystalbet Erovnuli Liga 2 - Retrogradare",
+        "GEORGIA: Crystalbet Erovnuli Liga 2 - Spareggio",
+        "GEORGIA: Erovnuli Liga 2 - Osztályozó",
+        "GEORGIEN: Crystalbet Erovnuli Liga 2 - Relegation",
+        "GEORGIEN: Erovnuli Liga 2 - Nedrykning",
+        "GEORGIË: Crystalbet Erovnuli Liga 2 - Nacompetitie",
+        "GEÓRGIA: Segunda Liga - Despromoção",
+        "GRUZIE: Erovnuli Liga 2 - Baráž o udržení",
+        "GRUZIJA: Crystalbet Erovnuli Liga 2 - Relegacija",
+        "GRUZJA: Crystalbet Erovnuli Liga 2 - Baraż o utrzymanie",
+        "GRUZÍNSKO: Crystalbet Erovnuli Liga 2 - Baráž o udržanie",
+        "GÉORGIE: Crystalbet Erovnuli Liga 2 - Relégation",
+        "GÜRCİSTAN: Crystalbet Erovnuli Liga 2 - Düşme Grubu",
+        "ΓΕΩΡΓΙΑ: Ερονβούλι Λίγκα 2 - Γκρουπ υποβιβασμού",
+        "ГРУЗІЯ: Ліга Еровнулі 2 - Вибування",
+        "ГРУЗИЯ: Еровнули лига 2 - Изпадане",
+        "ГРУЗИЯ: Лига Эровнули 2 - Понижение (плей-офф)"
       ]
     },
     {
@@ -303081,7 +303423,8 @@
         "ИТАЛИЯ: Серия Б",
         "ИТАЛИЯ: Серия В",
         "Серия Б",
-        "כדורגל איטלקי"
+        "כדורגל איטלקי",
+        "ליגה איטלקית שנייה"
       ]
     },
     {
@@ -305073,6 +305416,23 @@
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Ταλαχάσι, Φλόριντα (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Tallahassee, FL (США), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Tallahassee, FL (США), хард"
+      ]
+    },
+    {
+      "name": "ITF MEN - DOUBLES: M15 Tallahassee, FL (USA), hard (indoor)",
+      "slug": "itf-men-doubles-m15-tallahassee-fl-usa-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M15 Tallahassee, FL (ABD), sert (kapalı)",
+        "ITF FÉRFI - PÁROS: M15 Tallahassee, FL (USA), kemény (fedettpályás)",
+        "ITF MASCULIN - DUBLU: M15 Tallahassee, FL (SUA), suprafață dură (sală)",
+        "ITF MUŽI - ČTYŘHRY: M15 Tallahassee, FL (USA), tvrdý povrch (hala)",
+        "ITF MUŽI - ŠTVORHRY: M15 Tallahassee, FL (USA), tvrdý povrch (hala)",
+        "ITF MĘŻCZYŹNI - DEBEL: M15 Tallahassee, FL (USA), twarda (w hali)",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Ταλαχάσι, Φλόριντα (ΗΠΑ), σκληρή (κλειστό)",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Tallahassee, FL (США), хард (в помещении)",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Tallahassee, FL (США), хард (indoor)"
       ]
     },
     {
@@ -307743,6 +308103,23 @@
       ]
     },
     {
+      "name": "ITF MEN - SINGLES: M15 Tallahassee, FL (USA), hard (indoor)",
+      "slug": "itf-men-singles-m15-tallahassee-fl-usa-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M15 Tallahassee, FL (ABD), sert (kapalı)",
+        "ITF FÉRFI - EGYÉNI: M15 Tallahassee, FL (USA), kemény (fedettpályás)",
+        "ITF MASCULIN - SIMPLU: M15 Tallahassee, FL (SUA), suprafață dură (sală)",
+        "ITF MUŽI - DVOJHRY: M15 Tallahassee, FL (USA), tvrdý povrch (hala)",
+        "ITF MUŽI - DVOUHRY: M15 Tallahassee, FL (USA), tvrdý povrch (hala)",
+        "ITF MĘŻCZYŹNI - SINGIEL: M15 Tallahassee, FL (USA), twarda (w hali)",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Ταλαχάσι, Φλόριντα (ΗΠΑ), σκληρή (κλειστό)",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Tallahassee, FL (США), хард (в помещении)",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Tallahassee, FL (США), хард (indoor)"
+      ]
+    },
+    {
       "name": "ITF MEN - SINGLES: M15 Tanagura (Japan), hard",
       "slug": "itf-men-singles-m15-tanagura-japan-hard",
       "sport": "T",
@@ -309406,6 +309783,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Λουζάντα 2 (Πορτογαλία), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Lousada 2 (Португалія), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Lousada 2 (Португалия), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - DOUBLES: W15 Lousada 2 (Portugal), hard (indoor)",
+      "slug": "itf-women-doubles-w15-lousada-2-portugal-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W15 Lousada 2 (Portekiz), sert (kapalı)",
+        "ITF FEMININ - DUBLU: W15 Lousada 2 (Portugalia), suprafață dură (sală)",
+        "ITF KOBIETY - DEBEL: W15 Lousada 2 (Portugalia), twarda (w hali)",
+        "ITF NŐI - PÁROS: W15 Lousada 2 (Portugália), kemény (fedettpályás)",
+        "ITF ŽENY - ČTYŘHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch (hala)",
+        "ITF ŽENY - ŠTVORHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch (hala)",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Λουζάντα 2 (Πορτογαλία), σκληρή (κλειστό)",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Lousada 2 (Португалія), хард (indoor)",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Lousada 2 (Португалия), хард (в помещении)"
       ]
     },
     {
@@ -311220,6 +311614,22 @@
       ]
     },
     {
+      "name": "ITF WOMEN - DOUBLES: W50 Selva Gardena (Italy), hard (indoor)",
+      "slug": "itf-women-doubles-w50-selva-gardena-italy-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W50 Selva Gardena (İtalya), sert (kapalı)",
+        "ITF FEMININ - DUBLU: W50 Selva Gardena (Italia), suprafață dură (sală)",
+        "ITF KOBIETY - DEBEL: W50 Selva Gardena (Włochy), twarda (w hali)",
+        "ITF NŐI - PÁROS: W50 Selva Gardena (Olaszország), kemény (fedettpályás)",
+        "ITF ŽENY - ČTYŘHRY: W50 Selva Gardena (Itálie), tvrdý povrch (hala)",
+        "ITF ŽENY - ŠTVORHRY: W50 Selva Gardena (Taliansko), tvrdý povrch (hala)",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W50 Σέλβα Γκαρντένα (Ιταλία), σκληρή (κλειστό)",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W50 Selva Gardena (Італія), хард (indoor)"
+      ]
+    },
+    {
       "name": "ITF WOMEN - DOUBLES: W50 Stara Zagora (Bulgaria), clay",
       "slug": "itf-women-doubles-w50-stara-zagora-bulgaria-clay",
       "sport": "T",
@@ -312151,6 +312561,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Λουζάντα 2 (Πορτογαλία), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Lousada 2 (Португалія), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Lousada 2 (Португалия), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - SINGLES: W15 Lousada 2 (Portugal), hard (indoor)",
+      "slug": "itf-women-singles-w15-lousada-2-portugal-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W15 Lousada 2 (Portekiz), sert (kapalı)",
+        "ITF FEMININ - SIMPLU: W15 Lousada 2 (Portugalia), suprafață dură (sală)",
+        "ITF KOBIETY - SINGIEL: W15 Lousada 2 (Portugalia), twarda (w hali)",
+        "ITF NŐI - EGYÉNI: W15 Lousada 2 (Portugália), kemény (fedettpályás)",
+        "ITF ŽENY - DVOJHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch (hala)",
+        "ITF ŽENY - DVOUHRY: W15 Lousada 2 (Portugalsko), tvrdý povrch (hala)",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Λουζάντα 2 (Πορτογαλία), σκληρή (κλειστό)",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Lousada 2 (Португалія), хард (indoor)",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Lousada 2 (Португалия), хард (в помещении)"
       ]
     },
     {
@@ -314042,6 +314469,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Σέλβα Γκαρντένα (Ιταλία), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W50 Selva Gardena (Італія), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W50 Selva Gardena (Италия), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - SINGLES: W50 Selva Gardena (Italy), hard (indoor)",
+      "slug": "itf-women-singles-w50-selva-gardena-italy-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W50 Selva Gardena (İtalya), sert (kapalı)",
+        "ITF FEMININ - SIMPLU: W50 Selva Gardena (Italia), suprafață dură (sală)",
+        "ITF KOBIETY - SINGIEL: W50 Selva Gardena (Włochy), twarda (w hali)",
+        "ITF NŐI - EGYÉNI: W50 Selva Gardena (Olaszország), kemény (fedettpályás)",
+        "ITF ŽENY - DVOJHRY: W50 Selva Gardena (Taliansko), tvrdý povrch (hala)",
+        "ITF ŽENY - DVOUHRY: W50 Selva Gardena (Itálie), tvrdý povrch (hala)",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W50 Σέλβα Γκαρντένα (Ιταλία), σκληρή (κλειστό)",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W50 Selva Gardena (Італія), хард (indoor)",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W50 Selva Gardena (Италия), хард (в помещении)"
       ]
     },
     {
@@ -327957,7 +328401,8 @@
       "country": null,
       "aliases": [
         "SVIJET: Champions League Americas",
-        "ΚΟΣΜΟΣ: Τσάμπιονς Λιγκ Αμέρικας"
+        "ΚΟΣΜΟΣ: Τσάμπιονς Λιγκ Αμέρικας",
+        "МИР: Южноамериканская Лига чемпионов"
       ]
     },
     {
@@ -338204,6 +338649,7 @@
   },
   "team_sports": {
     "12 Bingol": "F",
+    "3K FC": "F",
     "52 Orduspor": "F",
     "A. Lustenau": "F",
     "A. Salzburg": "F",
@@ -338751,6 +339197,7 @@
     "Buse I./Cobolli F.": "T",
     "Buse I./Darderi L.": "T",
     "Buse I./Vallejo D.": "T",
+    "Butler": "B",
     "Butvilas E.": "T",
     "Bydgoszcz": "B",
     "CAB Madeira": "B",
@@ -340898,7 +341345,7 @@
     "Slovenia": "B",
     "Slovenia 3x3 W": "B",
     "Slovenia U21": "F",
-    "Slovenia W": "T",
+    "Slovenia W": "F",
     "Smederevo": "F",
     "Smouha": "F",
     "Snigur D.": "T",
@@ -341543,6 +341990,18 @@
     },
     {
       "alias": "AEK",
+      "lang": "bs el hr hu ro sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "cosmotetv.gr, epg.cyta.com.cy, port.hu",
+      "led_to": "AEK Athens | AEK Larnaca",
+      "truth": "AEK Athens",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "AEK",
       "lang": "bs el hr hu sr",
       "class": "двусмысленно",
       "team": null,
@@ -341559,6 +342018,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "epg.cyta.com.cy, primaplay.ro, tring.al",
+      "led_to": "AEK Athens | AEK Larnaca",
+      "truth": "AEK Athens",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "AEK",
+      "lang": "bs el hr ro sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, primaplay.ro, tvarenasport.com",
       "led_to": "AEK Athens | AEK Larnaca",
       "truth": "AEK Athens",
       "note": "вид спорта F",
@@ -341782,6 +342253,18 @@
       "seen_with": []
     },
     {
+      "alias": "Al-Nassr",
+      "lang": "de ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "livesoccertv.com, poverkhnost.tv, start.sportdigital.de",
+      "led_to": "Al Nassr | Al Nasr",
+      "truth": "Al Nassr",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Athletic W",
       "lang": "es",
       "class": "двусмысленно",
@@ -341979,6 +342462,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "diemaxtra.nova.bg, digisport.ro, epg.cyta.com.cy",
+      "led_to": "Bayer Leverkusen | Bayern Munich",
+      "truth": "Bayer Leverkusen",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Bayer 04 Leverkusen",
+      "lang": "bg kk pl ro ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "maxsport.live, primaplay.ro, sports.kz",
       "led_to": "Bayer Leverkusen | Bayern Munich",
       "truth": "Bayer Leverkusen",
       "note": "вид спорта F",
@@ -343571,6 +344066,18 @@
     },
     {
       "alias": "Leverkusen",
+      "lang": "ro",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "primaplay.ro",
+      "led_to": "Bayer Leverkusen | Bayern Munich",
+      "truth": "Bayer Leverkusen",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Leverkusen",
       "lang": "ro sq",
       "class": "двусмысленно",
       "team": null,
@@ -343612,7 +344119,7 @@
       "team": null,
       "source_domain": "ntvplus.tv, tvarenasport.com",
       "led_to": "Lokomotiv Moscow | Lokomotiv Kuban",
-      "truth": "Lokomotiv Kuban",
+      "truth": "Lokomotiv Moscow",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -344303,6 +344810,18 @@
     },
     {
       "alias": "Roma",
+      "lang": "bs el hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, tvarenasport.com",
+      "led_to": "BC Roma | AS Roma",
+      "truth": "BC Roma",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Roma",
       "lang": "bs hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -344801,6 +345320,18 @@
       "source_domain": "allente.no, epg.cyta.com.cy, ipko.tv",
       "led_to": "Hoffenheim | Freiburg",
       "truth": null,
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "TSG 1899 Hoffenheim",
+      "lang": "pl",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "teleman.pl",
+      "led_to": "Hoffenheim | Freiburg",
+      "truth": "Hoffenheim",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -345742,6 +346273,18 @@
       "seen_with": []
     },
     {
+      "alias": "Бордо",
+      "lang": "ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ntvplus.tv",
+      "led_to": "Bordeaux | Bordo Bandirma",
+      "truth": "Bordo Bandirma",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Бургос",
       "lang": "bg",
       "class": "двусмысленно",
@@ -345856,7 +346399,7 @@
       "team": null,
       "source_domain": "ntvplus.tv",
       "led_to": "Yenisey | Enisey",
-      "truth": "Yenisey",
+      "truth": "Enisey",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -346239,12 +346782,13 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "trt.net.tr",
-      "led_to": "ALAGÖZ HOLDİNG IĞDIR - EMİNEVİM ÜMRANİYESPOR",
-      "truth": "IĞDIR - EMİNEVİM ÜMRANİYESPOR",
+      "led_to": "ALAGÖZ HOLDİNG IĞDIR FK - EKENLER BETON SİVASSPOR",
+      "truth": "IĞDIR FK - EKENLER BETON SİVASSPOR",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
-        "iğdir"
+        "iğdir",
+        "iğdir fk"
       ]
     },
     {
@@ -346688,6 +347232,20 @@
       "seen_with": []
     },
     {
+      "alias": "NOS WK-kwalificatie Voetbal",
+      "lang": "nl",
+      "class": "лишнее перед хозяевами",
+      "team": null,
+      "source_domain": "npo.nl",
+      "led_to": "NOS WK-kwalificatie Voetbal Nederland - Slovenië",
+      "truth": "Nederland W - Slovenië W",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "nederland"
+      ]
+    },
+    {
       "alias": "PGE Start",
       "lang": "pl",
       "class": "лишнее перед хозяевами",
@@ -346884,8 +347442,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "trtspor.com.tr",
-      "led_to": "TURKA ESENLER EROKSPOR - ANTALYASPOR A.Ş",
-      "truth": "EROKSPOR - ANTALYASPOR A.Ş",
+      "led_to": "TURKA ESENLER EROKSPOR - ORFA YAPI PENDİKSPOR FUTBOL A.Ş",
+      "truth": "EROKSPOR - ORFA YAPI PENDİKSPOR FUTBOL A.Ş",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
