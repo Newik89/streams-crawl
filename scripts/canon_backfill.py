@@ -251,7 +251,8 @@ def main() -> int:
                  for r in rows]
         print(f"игр без канона: {len(games)}")
         aligned = canon.align(games, reference,
-                              dictionary.league_overrides(conn))
+                              dictionary.league_overrides(conn),
+                              dictionary.league_label_countries(conn))
         print(f"сопоставлено уверенно {len(aligned['sure'])}, "
               f"на подтверждение {len(aligned['ask'])}, "
               f"не нашлось в эталоне {len(aligned['missed'])}")

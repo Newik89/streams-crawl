@@ -315,6 +315,9 @@ HOW_FIRM = "программа: вторая сторона твёрдо, лиг
 HOW_LETTERS = "программа: буквы против подписи лиги"
 #: книга 141: теннис — одна сторона узнана твёрдо, матч в окне эфира у неё один
 HOW_TENNIS = "программа: теннис — игрок узнан, матч в это время у него один"
+#: книга 192: одна сторона узнана твёрдо, матч в окне эфира у неё один, вид
+#: спорта и страна лиги те же — подпись лиги при этом может не сойтись
+HOW_MINUTE = "программа: одна сторона твёрдо, та же минута и страна лиги"
 #: с такого сходства сторона теннисной пары узнана твёрдо. Ниже `FIRM_SIDE`
 #: (95): греческая запись фамилии расходится с эталоном на букву («Τιαφό» и
 #: «Τιαφόε» — 90), а от чужого игрока защищают правила Т5 и Т6, не буквы
@@ -448,6 +451,126 @@ def _firm_side_bridge(game: dict, near: list,
     if _players(game, pick) or not _same_category(game, pick):
         return None
     return pick
+
+
+#: книга 192, правило М7: второй и третий состав в конце имени команды
+#: эталона («Betis C», «Ajax II», «Real Madrid 3»). `names._RESERVE_RE` знает
+#: только «B», «II», «2» — здесь список шире: правило закрепляет слабую
+#: сторону, не читая её, и чужой состав того же клуба обязан молчать
+_SECOND_TEAM_RE = re.compile(r"(?<=\w)\s+(?:B|C|D|II|III|2|3)\s*$")
+
+
+def _side_scores(game: dict, ref: dict) -> tuple[int, int]:
+    """Сходство сторон ПО МЕСТАМ — (хозяева, гости): лучшее из английского
+    имени эталона и всех его местных написаний (`local_pairs`)."""
+    locals_ = local_pairs(ref)
+    homes = [ref.get("home") or ""] + [h for _lang, h, _a in locals_]
+    aways = [ref.get("away") or ""] + [a for _lang, _h, a in locals_]
+    return (max((names.similarity(game["home"], x) for x in homes if x), default=0),
+            max((names.similarity(game["away"], x) for x in aways if x), default=0))
+
+
+def _firm_side_minute(game: dict, near: list, start: datetime,
+                      league_names: dict[str, str] | None,
+                      label_countries: dict[str, str] | None = None) -> dict | None:
+    """Книга 192 (жалоба #12928, слово владельца 04.12: «если будет баскетбол
+    и будут такие команды, то это другие варианты названий команд, синонимы
+    нужно запомнить»): сайт назвал клуб именем спонсора («Monbus» вместо
+    Obradoiro CAB), а подпись лиги словарь перевёл в лигу другого вида
+    спорта («Španjolska liga» → футбольная LaLiga) — правило (д)
+    (`_firm_side_bridge`) молчит, потому что требует ту же лигу.
+
+    Здесь вместо лиги — МИНУТА и СТРАНА. Кандидат берётся, только если ВСЁ
+    сразу:
+
+      М1. у игры названы обе стороны, ни одна не заглушка («TBA»);
+      М2. страна лиги игры известна словарю: по переводу подписи
+          (`_game_league` → `_league_country`), а когда подпись общая для
+          нескольких лиг и перевода у неё нет («Španjolska liga» — и футбол,
+          и баскетбол) — по стране подписи (`label_countries`, её отдаёт
+          `dictionary.league_label_countries`: все лиги подписи одной
+          страны); страна не известна — правило молчит;
+      М3. у матча эталона (того же вида спорта — `near` уже по виду) одна
+          сторона ПО МЕСТАМ узнана твёрдо (`FIRM_SIDE`, английское и местные
+          написания), и матч начинается в окне эфира показа: от
+          `TENNIS_AFTER` (15 мин) до показа до `TENNIS_BEFORE` (60 мин)
+          после него;
+      М4. таких матчей в окне эфира ровно ОДИН: два — значит не знаем;
+      М5. это не теннис и не пара игроков (`_players`);
+      М6. пол и возраст те же (`_same_category`);
+      М7. страна лиги матча эталона та же, что у игры;
+      М8. твёрдая сторона эталона — не второй состав («B», «C», «II»), когда
+          у сайта такой пометки нет: в один час играют и клуб, и его дубль;
+      М9. словарь не спорит (`dictionary_disputes`): слабую сторону он
+          твёрдо знает ДРУГОЙ командой — пара не наша;
+      М10. слабая сторона игры не узнана твёрдо в ДРУГОМ матче эталона того
+          же окна (±`WINDOW`): сайт показывает тот матч, а не этот.
+
+    Возвращает матч эталона или None. Решение — программы: пометка
+    `HOW_MINUTE`, слабую сторону `apply` учит через очередь «Названия» с
+    ответом «ответила программа»; подпись лиги сайта при этом НЕ учится."""
+    home, away = game.get("home") or "", game.get("away") or ""
+    if not home or not away or names.is_placeholder(home) \
+            or names.is_placeholder(away):
+        return None                                           # М1
+    country = _league_country(_game_league(game, league_names)) \
+        or (label_countries or {}).get((game.get("league") or "").strip(), "")
+    if not country:
+        return None                                           # М2
+    firm = []
+    for r, s in near:
+        # окно эфира — те же числа, что у теннисного правила (книга 141) и
+        # `reference.LIVE_SHOW_BEFORE/AFTER` (модуль reference сам зовёт canon)
+        if not (start - TENNIS_AFTER <= s <= start + TENNIS_BEFORE):
+            continue
+        h, a = _side_scores(game, r)
+        if max(h, a) >= FIRM_SIDE:
+            firm.append((r, h, a))                            # М3
+    if len(firm) != 1:
+        return None                                           # М4
+    pick, h, a = firm[0]
+    if _players(game, pick) or not _same_category(game, pick):
+        return None                                           # М5, М6
+    if _league_country(pick.get("league") or "") != country:
+        return None                                           # М7
+    firm_key, weak_key = ("home", "away") if h >= a else ("away", "home")
+    if _SECOND_TEAM_RE.search(pick.get(firm_key) or "") \
+            and not _SECOND_TEAM_RE.search(game[firm_key]):
+        return None                                           # М8
+    if dictionary_disputes(game, pick):
+        return None                                           # М9
+    for r, _ in near:
+        if r is pick:
+            continue
+        if any(x and names.similarity(game[weak_key], x) >= FIRM_SIDE
+               for x in (r.get("home") or "", r.get("away") or "")):
+            return None                                       # М10
+    return pick
+
+
+def _minute_pass(out: dict, by_sport: dict[str, list],
+                 league_names: dict[str, str] | None,
+                 label_countries: dict[str, str] | None = None) -> None:
+    """Книга 192: последний ход сверки. Игры, которые все прежние правила
+    оставили «мимо» или «с сомнением», спрашивают `_firm_side_minute`;
+    нашлась пара — игра переходит в «уверенные» с пометкой `HOW_MINUTE`.
+    Прежние решения («уверенные») не трогаются: правило только добирает."""
+    for key in ("missed", "ask"):
+        left = []
+        for item in out[key]:
+            game = item if key == "missed" else item[0]
+            start = _parse(game.get("start_kyiv") or "")
+            near = [(r, s) for r, s in by_sport.get(game.get("sport") or "", [])
+                    if start is not None and abs(start - s) <= WINDOW]
+            pick = _firm_side_minute(game, near, start, league_names,
+                                     label_countries) if near else None
+            if pick is None or foreign_league(game, pick):
+                left.append(item)
+                continue
+            game.pop(RIVAL_DOUBT, None)
+            game["канон_как"] = HOW_MINUTE
+            out["sure"].append((game, pick, SURE))
+        out[key] = left
 
 
 #: пометка правила (е) у игры: с кем на самом деле играет сборная в эту
@@ -909,7 +1032,8 @@ def learn_by_id(conn: sqlite3.Connection, reference: list[dict]) -> tuple[int, i
 
 
 def align(games: list[dict], reference: list[dict],
-          league_names: dict[str, str] | None = None) -> dict:
+          league_names: dict[str, str] | None = None,
+          label_countries: dict[str, str] | None = None) -> dict:
     """Сопоставляет игры с эталоном. Возвращает
     {"sure": [(game, ref, score)], "ask": [...], "missed": [game, ...]}.
 
@@ -931,9 +1055,16 @@ def align(games: list[dict], reference: list[dict],
       5. теннис: один игрок узнан твёрдо, матч в окне эфира у него один,
          второй игрок не спорит (`tennis_one_side`, книга 141) —
          `HOW_TENNIS`. Стороны, записанные наоборот, переставляются по
-         эталону, как в правиле Н1.
+         эталону, как в правиле Н1;
+      6. последним ходом, только для игр «мимо» и «с сомнением»: одна
+         сторона твёрдо, матч в окне эфира у неё один, вид спорта и страна
+         лиги те же (`_firm_side_minute`, книга 192) — `HOW_MINUTE`.
 
-    Пары ≥ `SURE` — решение букв, пометки нет."""
+    Пары ≥ `SURE` — решение букв, пометки нет.
+
+    `label_countries` — страна подписи лиги (`dictionary.
+    league_label_countries`), нужна только правилу 6; её передают заливка
+    (`games_import.py`) и сведение (`canon_backfill.py`)."""
     by_sport: dict[str, list] = {}
     for r in reference:
         start = _parse(r.get("start_kyiv") or "")
@@ -1126,6 +1257,8 @@ def align(games: list[dict], reference: list[dict],
             _ask(out, game, best, best_score)
         else:
             out["missed"].append(game)
+    # книга 192: последний ход — «одна сторона твёрдо, та же минута и страна»
+    _minute_pass(out, by_sport, league_names, label_countries)
     return out
 
 
@@ -1547,7 +1680,10 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
             (ref.get("league") or "").strip()
         # подпись сайта признана ошибкой (`HOW_LETTERS`, книга 095) — она уже
         # алиас ДРУГОЙ лиги, к лиге эталона её не вяжем
-        if how == HOW_LETTERS:
+        # книга 192: `HOW_MINUTE` сводит пару как раз там, где подпись лиги с
+        # лигой эталона не сошлась («Španjolska liga» — и футбол, и
+        # баскетбол) — такую подпись к лиге эталона тоже не вяжем
+        if how in (HOW_LETTERS, HOW_MINUTE):
             league = ""
         if league and canon_league and league != canon_league \
                 and league_worthy(league) \
