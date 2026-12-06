@@ -321,6 +321,19 @@ HOW_MINUTE = "программа: одна сторона твёрдо, та ж�
 #: книга 193: сайт назвал соперником клуб с ПОХОЖИМ именем («Celta Vigo»
 #: вместо Celtic) — игра та же, что у эталона; словарь такое имя НЕ учит
 HOW_MIXUP = "программа: сайт спутал соперника с похожим по имени клубом"
+#: книга 199: пара на письме без гласных, в окне эфира у эталона один матч её
+#: лиги, и буквы обеих сторон на него похожи (`_lone_in_air`)
+HOW_AIR = "программа: один матч лиги в окне эфира, обе стороны похожи"
+#: книга 199, пороги похожести сторон ПО МЕСТАМ (`_side_scores`): слабая
+#: сторона и сильная. Замер 06.12 на 40 сборах, словарь выключен: у своего
+#: матча арабской пары слабая сторона 60+ у 12 из 17 (и сильная у этих 12 —
+#: 75+); у ЧУЖОГО матча той же лиги в окне эфира слабая сторона не выше 50
+#: (иврит: 60–69 у 4 из 349); когда матча сайта у эталона нет вовсе, а в окне
+#: эфира стоит один чужой матч лиги — слабая сторона 19–50 (пять случаев из
+#: пяти). Одного «матч в лиге один» мало: без букв он ошибается чаще, чем
+#: угадывает
+AIR_WEAK = 60
+AIR_STRONG = 70
 #: книга 193: с такого сходства слабая сторона считается «спутанной» с
 #: соперником из эталона («Celta Vigo» и «Celtic» — 72). Ниже — имена разные
 #: («Real Sociedad» и «Real Madrid» — 36, «Manchester City» и «Manchester
@@ -623,6 +636,98 @@ def _rival_mixup(game: dict, near: list, start: datetime,
     return pick
 
 
+def unvowelled_pair(game: dict) -> bool:
+    """Обе стороны игры записаны письмом без гласных (арабское, иврит —
+    `_NO_VOWELS_RE`): буквы такой пары с латиницей эталона сходятся плохо."""
+    return bool(_NO_VOWELS_RE.search(game.get("home") or "")
+                and _NO_VOWELS_RE.search(game.get("away") or ""))
+
+
+def air_league_matches(game: dict, near: list, start: datetime,
+                       league_names: dict[str, str] | None) -> list[dict]:
+    """Матчи эталона ЛИГИ ИГРЫ в окне эфира показа: лига — по словарю
+    (`_game_league`), сравнение — по основе названия (`_league_core`), окно
+    эфира — от `TENNIS_AFTER` (15 мин) до показа до `TENNIS_BEFORE` (60 мин)
+    после него. Лиги нет или словарь её не перевёл — список пуст. Зовут
+    правило книги 199 (`_lone_in_air`) и самопроверка сбора (проверка 16)."""
+    league = _game_league(game, league_names)
+    if not league:
+        return []
+    core = _league_core(league)
+    return [r for r, s in near
+            if start - TENNIS_AFTER <= s <= start + TENNIS_BEFORE
+            and _league_core(r.get("league")) == core]
+
+
+def _lone_in_air(game: dict, near: list, start: datetime,
+                 league_names: dict[str, str] | None) -> dict | None:
+    """Книга 199 (жалоба #12845, слово владельца 03.12: «проверит, что это за
+    игра, почему она без перевода и не снята с эталона»): yallakora.com
+    показал «طلائع الجيش — الاتحاد السكندري» (Кубок лиги Египта, 03.12 20:00).
+    Эталон матч знает минута в минуту — «El Gaish — Al Ittihad», но обоих
+    арабских написаний в словаре нет, а буквами арабское письмо (без
+    гласных) твёрдо не читается. Мост «лига + время» смотрит окно ±3 часа:
+    там у Кубка лиги два матча, отрыва между ними не хватило — игра осталась
+    как на сайте, без перевода и без метки эталона.
+
+    Здесь окно уже — окно ЭФИРА показа. Матч эталона берётся, только если
+    ВСЁ сразу:
+
+      О1. у игры названы обе стороны, ни одна не заглушка («TBA»);
+      О2. обе стороны записаны письмом без гласных (`unvowelled_pair`:
+          арабское, иврит). Латиница, греческое и кириллица читаются по
+          буквам — там слабое сходство значит «другая команда»;
+      О3. у игры есть лига, словарь её перевёл, и это не две сборные (их
+          ведёт книга 103, `_rival_slip`);
+      О4. в окне эфира показа (−15…+60 мин) у эталона ровно ОДИН матч этой
+          лиги (`air_league_matches`); два — не знаем;
+      О5. это не теннис и не пара игроков (`_players`), пол и возраст те же
+          (`_same_category`);
+      О6. буквы ПО МЕСТАМ похожи у ОБЕИХ сторон: слабая сторона не ниже
+          `AIR_WEAK`, сильная — не ниже `AIR_STRONG` (английское имя и все
+          местные написания эталона, `_side_scores`). Без этого условия
+          «один матч лиги в окне эфира» чаще чужой, чем свой (замер у
+          `AIR_WEAK`): сайт показывает матч, которого у эталона нет;
+      О7. если стороны переставить, обе так не сходятся: порядок сторон
+          ясен. Иначе словарь выучил бы имена наоборот;
+      О8. словарь не спорит (`dictionary_disputes`);
+      О9. ни одна сторона игры не узнана твёрдо (`FIRM_SIDE`) в ДРУГОМ матче
+          эталона того же окна (±`WINDOW`): сайт показывает тот матч.
+
+    Возвращает матч эталона или None. Решение — программы: пометка
+    `HOW_AIR`, обе стороны `apply` учит через очередь «Названия» с ответом
+    «ответила программа» — владелец видит их и может поправить."""
+    home, away = game.get("home") or "", game.get("away") or ""
+    if not home or not away or names.is_placeholder(home) \
+            or names.is_placeholder(away):
+        return None                                           # О1
+    if not unvowelled_pair(game):
+        return None                                           # О2
+    if _country_pair(game) is not None:
+        return None                                           # О3
+    found = air_league_matches(game, near, start, league_names)
+    if len(found) != 1:
+        return None                                           # О3, О4
+    pick = found[0]
+    if _players(game, pick) or not _same_category(game, pick):
+        return None                                           # О5
+    h, a = _side_scores(game, pick)
+    if min(h, a) < AIR_WEAK or max(h, a) < AIR_STRONG:
+        return None                                           # О6
+    if min(_side_scores(dict(game, home=away, away=home), pick)) >= AIR_WEAK:
+        return None                                           # О7
+    if dictionary_disputes(game, pick):
+        return None                                           # О8
+    for r, _ in near:
+        if r is pick:
+            continue
+        if any(x and names.similarity(mine, x) >= FIRM_SIDE
+               for mine in (home, away)
+               for x in (r.get("home") or "", r.get("away") or "")):
+            return None                                       # О9
+    return pick
+
+
 def _minute_pass(out: dict, by_sport: dict[str, list],
                  league_names: dict[str, str] | None,
                  label_countries: dict[str, str] | None = None) -> None:
@@ -632,7 +737,10 @@ def _minute_pass(out: dict, by_sport: dict[str, list],
     Прежние решения («уверенные») не трогаются: правило только добирает.
 
     Книга 193: `_firm_side_minute` промолчало — спрашиваем `_rival_mixup`
-    («сайт спутал соперника с похожим по имени клубом», `HOW_MIXUP`)."""
+    («сайт спутал соперника с похожим по имени клубом», `HOW_MIXUP`).
+
+    Книга 199: промолчали оба — спрашиваем `_lone_in_air` («один матч лиги в
+    окне эфира, обе стороны похожи», `HOW_AIR`)."""
     for key in ("missed", "ask"):
         left = []
         for item in out[key]:
@@ -645,6 +753,8 @@ def _minute_pass(out: dict, by_sport: dict[str, list],
             how = HOW_MINUTE
             if pick is None and near:
                 pick, how = _rival_mixup(game, near, start, league_names), HOW_MIXUP
+            if pick is None and near:
+                pick, how = _lone_in_air(game, near, start, league_names), HOW_AIR
             if pick is None or foreign_league(game, pick):
                 left.append(item)
                 continue
@@ -1210,7 +1320,11 @@ def align(games: list[dict], reference: list[dict],
          лиги те же (`_firm_side_minute`, книга 192) — `HOW_MINUTE`;
       7. там же, если правило 6 промолчало: сайт спутал соперника с похожим
          по имени клубом (`_rival_mixup`, книга 193) — `HOW_MIXUP`; слабую
-         сторону словарь при этом не учит.
+         сторону словарь при этом не учит;
+      8. там же, если промолчали правила 6 и 7: пара на письме без гласных
+         (арабское, иврит), в окне эфира у эталона один матч её лиги, буквы
+         обеих сторон на него похожи (`_lone_in_air`, книга 199) —
+         `HOW_AIR`.
 
     Пары ≥ `SURE` — решение букв, пометки нет.
 
