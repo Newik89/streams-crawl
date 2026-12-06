@@ -155,13 +155,46 @@ _WOMEN_RE = re.compile(r"(?<![\w&])(?<!&\s)W" + _MARK_TAIL
 #   В9. клуб, у которого римская цифра — часть ИМЕНИ, вторым составом не
 #       считается: «Willem II» (Tilburg) на любом языке (`_NUMERAL_IS_NAME`);
 #       новый такой клуб — строкой в этот список.
-# Чего правило не знает (запись в ОТЛОЖЕНО кухни): третий состав буквой «C»
-# и греческой «Γ» (она же женская пометка), венгерское «(Am.)».
+# Чего правило не знает (запись в ОТЛОЖЕНО кухни): венгерское «(Am.)».
+#
+# Книга 198 (очередь 06.12): третий состав — СВОЯ метка «C», отдельная и от
+# основы, и от второго состава. Замер 06.12: в эталоне каждого из 12 сборов
+# стоят десять испанских третьих составов («Real Madrid C», «Sevilla FC C»)
+# и два с «III» (Ludogorets, Werder Bremen). «Real Madrid C» читался как
+# основа (категория пустая, похожесть с «Real Madrid» 100), «Werder Bremen
+# III» — как второй состав; вторые составы тех же клубов сайты показывают.
+# Правила (`_split_reserve`):
+#   Т1. метка третьего состава — отдельное слово в КОНЦЕ имени: латинская
+#       «C» («Реал Мадрид C», «FC Séville C»), «III» (и «ІІІ», «ΙΙΙ»), то же
+#       в скобках; «III» в середине имени у поляков («Legia III Warszawa»).
+#       Правила В1 (пол и возраст снимаются раньше), В5 (точка после буквы —
+#       инициал: «Burel C.», «Alcaraz C.»), В6 и В9 — те же, что у второго;
+#   Т2. кириллическая «С» и цифра «3» меткой НЕ считаются: «Суиндън С» —
+#       сокращение, «dan 3», «Day 3» — день турнира (замер по сайтам);
+#   Т3. греческая «Γ» в конце остаётся ЖЕНСКОЙ пометкой: третьих составов
+#       сайты не показывают, а женских команд с «Γ» в эталоне 2690 против
+#       11. Греческое зеркало эталона пишет третий состав той же буквой
+#       («Ρεάλ Μαδρίτης Γ» = Real Madrid C) — такую запись за командой
+#       третьего состава словарь не читает (`dictionary.women_for_third`);
+#   Т4. в категории третий состав — «C»; у пары бывают обе метки («Getafe B
+#       — Betis C» → «B C»). Из названия турнира состав не берётся («Serie
+#       C», «Group C» — `canon._league_marks`, `canon._bridge_category`);
+#   Т5. голая буква «C» у сайта бывает сокращением слова («Derby C» — Derby
+#       County, «Manchester C W» — Manchester City W): решает доводка Д2
+#       (`reserve_initial`, `canon._reserve_same`), как у буквы «B».
+# Чего правило не знает: цифра «3» у настоящего третьего состава («Rodina
+# Moscow 3» — один такой в эталоне, в сборах не встречался).
 _APOSTROPHES = "'’´ʹ΄`"
 _RESERVE_RE = re.compile(
-    r"(?<=[\w.)])\s+(?:B|III?|2|ІІ|ΙΙ|Β[" + _APOSTROPHES + r"]?"       # В2, В3, В6
-    r"|\((?:B|III?|2|Б|ІІ|ΙΙ|Β)\))\s*$", re.I)                       # В4
-_RESERVE_MID_RE = re.compile(r"(?<=\w)\s+(II|III)\s+(?=\w)")           # В8
+    r"(?<=[\w.)])\s+(?:B|II|2|ІІ|ΙΙ|Β[" + _APOSTROPHES + r"]?"         # В2, В3, В6
+    r"|\((?:B|II|2|Б|ІІ|ΙΙ|Β)\))\s*$", re.I)                         # В4
+_RESERVE_MID_RE = re.compile(r"(?<=\w)\s+II\s+(?=\w)")                 # В8
+_THIRD_RE = re.compile(                                                  # Т1
+    r"(?<=[\w.)])\s+(?:C|III|ІІІ|ΙΙΙ|\((?:C|III|ІІІ|ΙΙΙ)\))\s*$", re.I)
+_THIRD_MID_RE = re.compile(r"(?<=\w)\s+III\s+(?=\w)")                  # Т1
+#: порядок снятия меток состава: (правило, чем заменить, метка)
+_SQUAD_STEPS = ((_THIRD_RE, "", "C"), (_RESERVE_RE, "", "B"),
+                (_THIRD_MID_RE, " ", "C"), (_RESERVE_MID_RE, " ", "B"))
 _RESERVE_HEAD_RE = re.compile(r"^(?:Jong|Йонг|Γι[όο]νγκ)\s+(?=\S)", re.I)  # В7
 _NUMERAL_IS_NAME = re.compile(                                            # В9
     r"(?<!\w)(?:Willem|Вилем|Виллем|Віллем|Βίλεμ|Βιλεμ|ווילם)\s+(?:II|ІІ|ΙΙ)(?!\w)", re.I)
@@ -844,22 +877,34 @@ def _is_placeholder(name: str) -> bool:
 
 
 @lru_cache(maxsize=65536)
-def _split_reserve(name: str) -> tuple[str, bool]:
-    """Имя без метки второго состава и ответ «метка была» — правила В1–В9
-    (книга 195, список у `_RESERVE_RE`). Имя возвращается уже без пометок
-    пола и возраста (В1): звать там, где они дальше всё равно снимаются."""
+def _split_reserve(name: str) -> tuple[str, str]:
+    """Имя без метки состава и сама метка: «B» — второй состав (правила
+    В1–В9 книги 195, список у `_RESERVE_RE`), «C» — третий (Т1–Т5 книги 198,
+    там же), пусто — метки нет. Имя возвращается уже без пометок пола и
+    возраста (В1): звать там, где они дальше всё равно снимаются."""
     text = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", name or "")).split())  # В1
     text = _NUMERAL_IS_NAME.sub(                                             # В9
         lambda m: re.sub(r"\s+", _SHIELD, m.group(0)), text)
-    bare = _RESERVE_RE.sub("", text)                                         # В2–В6
-    bare = _RESERVE_MID_RE.sub(" ", bare)                                    # В8
-    bare = _RESERVE_HEAD_RE.sub("", bare)                                    # В7
-    return bare.replace(_SHIELD, " ").strip(), bare != text
+    bare, mark = text, ""
+    for rule, gap, letter in _SQUAD_STEPS:                           # В2–В6, В8, Т1
+        cut = rule.sub(gap, bare)
+        if cut != bare:
+            bare, mark = cut, mark or letter
+    cut = _RESERVE_HEAD_RE.sub("", bare)                                     # В7
+    if cut != bare:
+        bare, mark = cut, mark or "B"
+    return bare.replace(_SHIELD, " ").strip(), mark
+
+
+def without_squad(name: str) -> str:
+    """Имя без метки состава, пола и возраста: «Sevilla FC C» → «Sevilla
+    FC» (для `dict_clean.py`, раздел «третий»)."""
+    return _split_reserve(name or "")[0]
 
 
 def category(name: str) -> str:
-    """Пол, возраст и состав: `W`, `U19`, `B`. Правило проекта — терять их
-    нельзя, а склеивать через них тем более."""
+    """Пол, возраст и состав: `W`, `U19`, `B` (второй), `C` (третий).
+    Правило проекта — терять их нельзя, а склеивать через них тем более."""
     return _category(name, bool(_WOMEN_RE.search(name)),
                      _split_reserve(name)[1])
 
@@ -870,14 +915,16 @@ def pair_category(*texts: str) -> str:
     строку для `category` нельзя: в «Arsenal W Chelsea W» буква хозяев уже
     не последняя. Второй состав — так же, по каждому имени отдельно (книга
     195): в «Real Sociedad B Leganés» метка хозяев уже не в конце строки.
-    Возраст — как у склеенной строки."""
+    Возраст — как у склеенной строки. Метки состава — все, что нашлись, по
+    алфавиту (Т4 книги 198): «Getafe B — Betis C» → «B C»."""
     texts = [t or "" for t in texts]
+    squads = {_split_reserve(t)[1] for t in texts} - {""}
     return _category(" ".join(texts), any(_WOMEN_RE.search(t) for t in texts),
-                     any(_split_reserve(t)[1] for t in texts))
+                     " ".join(sorted(squads)))
 
 
 #: голая буква в конце имени: её сайт мог поставить вместо целого слова
-_RESERVE_LETTER_RE = re.compile(r"(?<=\w)\s+([BΒ])\s*$", re.I)
+_RESERVE_LETTER_RE = re.compile(r"(?<=\w)\s+([BΒC])\s*$", re.I)
 
 
 def reserve_initial(site: str, full: str) -> bool:
@@ -886,7 +933,10 @@ def reserve_initial(site: str, full: str) -> bool:
     «Werder B» у tvarenasport.ba — это «Werder Bremen» (как русское
     «Айнтрахт Б» — Брауншвейг). `full` — имя эталона БЕЗ метки состава.
     Сравнение — без регистра и надстрочных знаков; пол и возраст снимаются.
-    Метки «II», «2» и буква в скобках сокращением не бывают — им «нет»."""
+    Метки «II», «2» и буква в скобках сокращением не бывают — им «нет».
+    Буква «C» — так же (Т5 книги 198): «Derby C» — Derby County, «Manchester
+    C W» — Manchester City W; теннисное «Gauff C» — инициал эталонного
+    «Gauff C.» (точка после буквы в счёт «слова» идёт)."""
     text = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", site or "")).split())
     m = _RESERVE_LETTER_RE.search(text)
     if not m:
@@ -899,15 +949,16 @@ def reserve_initial(site: str, full: str) -> bool:
             and whole[len(base) + 2] != " ")
 
 
-def _category(name: str, women: bool, reserve: bool) -> str:
+def _category(name: str, women: bool, squad: str) -> str:
+    """`squad` — метка состава: «B», «C», у пары — «B C», или пусто."""
     parts = []
     m = _AGE_RE.search(name)
     if m:
         parts.append(f"U{m.group(1) or m.group(2)}")
     if women:
         parts.append("W")
-    if reserve:
-        parts.append("B")
+    if squad:
+        parts.append(squad)
     return " ".join(parts)
 
 

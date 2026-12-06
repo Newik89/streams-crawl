@@ -731,9 +731,26 @@ def _league_marks(game: dict) -> list[str]:
     `EUROPE: Euro U21 - Qualification`. Без этого «נורווגיה — ישראל» жила
     двойней рядом с «Norway U21 — Israel U21», а «България — Шотландия» шла
     взрослыми сборными без метки эталона (#4313, #4216, 03.10). «Вторая
-    команда» (B) из турнира не берётся — см. `_pair_score`."""
+    команда» (B) из турнира не берётся — см. `_pair_score`; третья (C) —
+    тоже: «Serie C», «Group C» (Т4 книги 198)."""
     marks = names.pair_category(game.get("league"), game.get("league_canon"))
-    return [m for m in marks.split() if m != "B"]
+    return [m for m in marks.split() if m not in SQUAD_MARKS]
+
+
+#: метки состава в категории: второй и третий (книги 195 и 198)
+SQUAD_MARKS = ("B", "C")
+
+
+def _bridge_category(game: dict, in_league: str) -> str:
+    """Категория пары для моста «та же лига + то же время»: пол и возраст —
+    из имён и из названия турнира, состав — только из имён (Т4 книги 198).
+    Раньше буква в конце турнира читалась как состав («ITALY: Serie B»,
+    «… - Group B»), и мост для таких турниров не срабатывал вовсе: у пары
+    эталона метки состава нет."""
+    pair = names.pair_category(game.get('home'), game.get('away'))
+    whole = names.pair_category(game.get('home'), game.get('away'), in_league)
+    return " ".join(m for m in whole.split()
+                    if m not in SQUAD_MARKS or m in pair.split())
 
 
 def _same_category(game: dict, ref: dict) -> bool:
@@ -745,19 +762,22 @@ def _same_category(game: dict, ref: dict) -> bool:
 
 def _categories(game: dict, ref: dict) -> tuple[list[str], list[str]]:
     """Категории пары сайта и записи эталона — (моя, его), обе по алфавиту.
-    Пол и возраст сайта берутся и из турнира (`_league_marks`), второй
-    состав («B») — только из имён. Если «B» есть лишь у одной из двух пар,
-    но это одна и та же игра (`_reserve_same`), метка снимается с обеих."""
+    Пол и возраст сайта берутся и из турнира (`_league_marks`), состав
+    («B» — второй, «C» — третий) — только из имён. Если метка состава есть
+    лишь у одной из двух пар, но это одна и та же игра (`_reserve_same`),
+    она снимается с обеих. Второй и третий составы — разные команды: «Real
+    Madrid B» с «Real Madrid C» не сводится (книга 198)."""
     моя = set(names.pair_category(game.get('home'), game.get('away')).split())
     моя.update(_league_marks(game))
     его = set(names.pair_category(ref.get('home'), ref.get('away')).split())
-    if ("B" in моя) != ("B" in его) and _reserve_same(game, ref):
-        моя.discard("B")
-        его.discard("B")
+    for mark in SQUAD_MARKS:
+        if (mark in моя) != (mark in его) and _reserve_same(game, ref, mark):
+            моя.discard(mark)
+            его.discard(mark)
     return sorted(моя), sorted(его)
 
 
-def _reserve_same(game: dict, ref: dict) -> bool:
+def _reserve_same(game: dict, ref: dict, mark: str = "B") -> bool:
     """Книга 195, доводка 06.12 (сравнение старого и нового кода на четырёх
     сборах: 4 потери). Метку второго состава сайт и эталон пишут по-разному;
     «B» только у одной из пар ещё не значит «разные команды»:
@@ -777,10 +797,14 @@ def _reserve_same(game: dict, ref: dict) -> bool:
           меткой — против той же стороны эталона, а не сошлось — против
           другой (стороны бывают перевёрнуты). «II», «2», буква в скобках
           сокращением не бывают;
-      Д3. всё остальное — разные команды (ответ «нет»)."""
+      Д3. всё остальное — разные команды (ответ «нет»).
+
+    `mark` — о какой метке речь: «B» или «C» (книга 198: третий состав
+    сверяется теми же тремя правилами; Д2 для «C» — «Derby C» = Derby
+    County, «Manchester C W» = Manchester City W)."""
     sides = (game.get("home") or "", game.get("away") or "")
-    mine = ["B" in names.category(s).split() for s in sides]
-    his = ["B" in names.category(ref.get(k) or "").split() for k in ("home", "away")]
+    mine = [mark in names.category(s).split() for s in sides]
+    his = [mark in names.category(ref.get(k) or "").split() for k in ("home", "away")]
     if any(his) and not any(mine):                                        # Д1
         league = _league_core(game.get("league_canon") or game.get("league") or "")
         return bool(league) and league == _league_core(ref.get("league") or "")
@@ -1296,8 +1320,7 @@ def align(games: list[dict], reference: list[dict],
             in_league = (game.get("league") or "").strip()
             in_league = (league_names or {}).get(in_league, in_league)
             if in_league:
-                cat = names.pair_category(game.get('home'), game.get('away'),
-                                          in_league)
+                cat = _bridge_category(game, in_league)
                 core = _league_core(in_league)
                 same = [r for r, _ in near
                         if _league_core(r.get("league")) == core

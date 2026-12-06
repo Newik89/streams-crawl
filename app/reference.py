@@ -133,10 +133,11 @@ def _marks_of(name: str) -> list[str]:
 def _entry_marks(entry: dict) -> str:
     """Метка записи эталона, если она ОДНА И ТА ЖЕ у обеих команд («U19»,
     «W», «U17 W») и это не второй состав. Пусто — у записи меток нет, они
-    разные («Chelsea U21 — Wycombe» в EFL Trophy) или среди них «B»."""
+    разные («Chelsea U21 — Wycombe» в EFL Trophy) или среди них метка
+    состава: «B» — второй, «C» — третий (книга 198)."""
     дома = _marks_of(entry.get("home"))
     в_гостях = _marks_of(entry.get("away"))
-    if not дома or дома != в_гостях or "B" in дома:
+    if not дома or дома != в_гостях or "B" in дома or "C" in дома:
         return ""
     return " ".join(дома)
 
