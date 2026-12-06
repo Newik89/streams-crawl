@@ -19,8 +19,6 @@ import re
 import sqlite3
 from datetime import datetime, timedelta
 
-from rapidfuzz import fuzz
-
 from . import dictionary, etalon_live, names, site_lang
 
 #: с этого сходства пишем в библиотеку молча (порог склейки проекта)
@@ -1488,6 +1486,157 @@ def _entry_sides(game: dict):
                 break
 
 
+# ── Книга 197: кусок заголовка в написании стороны ──────────────────────────
+#
+# `_entry_sides` режет сырой заголовок по тире пары, и вместе с именем в
+# сторону попадает то, что стояло в заголовке до хозяев и после гостей:
+# «Ποδόσφαιρο | Superbet League 2 | Νίκη Βόλου – Μαρκό | 14η Αγωνιστική»
+# (ert.gr) давало «написания» «Ποδόσφαιρο | Superbet League 2 | Νίκη Βόλου» и
+# «Μαρκό | 14η Αγωνιστική». Похожесть считает по словам, лишние слова ей не
+# мешают — куски ложились в словарь команд навсегда и с каждым туром новые
+# (замер 06.12: около 1300 записей, 20 сайтов). Правила:
+#   К1. сторона режется на куски делителями заголовка: черта « | », а также
+#       точка, запятая, точка с запятой перед пробелом. Кавычки на краю слова
+#       — не часть имени и не делитель («14 тур. «Лацио»). Перед скобкой
+#       делителя нет: страна и пометка в скобках остаются при имени («Eto N.
+#       (Япо)»);
+#   К2. точка — часть имени, а не делитель, в трёх случаях:
+#       (а) перед ней сокращение с точкой внутри: «F.C. Südtirol», «א.ס.
+#           אשקלון», «U.N.A.M. U21»;
+#       (б) само имя команды (у эталона или у игры) пишется с точкой: «St.
+#           Pauli», «Sepsi Sf. Gheorghe», «Oktay R. K.» — тогда точки в этой
+#           стороне не режут вовсе;
+#       (в) она отрезала бы одно короткое слово (до `ABBR_MAX` букв): «B.
+#           Dortmund», «Din. Moskova», «1. FC Köln», «Olymp. Marseille»;
+#   К3. имя хозяев стоит в КОНЦЕ своей стороны, имя гостей — в НАЧАЛЕ своей:
+#       берётся самый короткий набор кусков с этого края, который читается
+#       как команда эталона (`_reads_as` — та же проверка, что была);
+#   К4. ни один набор не читается — из этой стороны ничего не учим;
+#   К5. найденное написание намного длиннее имени команды (на `LONG_WORDS`
+#       слов и `LONG_CHARS` знаков против самого длинного из имён эталона и
+#       игры) — заголовок слитно («TRENDYOL 1.LİG FUTBOL KARŞILAŞMASI 17.HAFTA
+#       BURSASPOR»), в словарь не идёт.
+# Пределы: короткое слово вида спорта или лиги с точкой прямо перед именем
+# («НБА. Бостон», «Tenis. Sparta») и заголовок слитно короче порога К5 («Tur
+# Futbol Karşılaşması Salisbury») остаются, как были.
+_CHUNK_SEP = re.compile(r"(\s+\|\s*|\s*\|\s+|(?<=\S)[.,;]\s+(?!\())")
+_EDGE_QUOTES = re.compile("(?<!\\S)[«»“”„\"]+|[«»“”„\"]+(?!\\S)|[«»“”„\"]+(?=[.,;]\\s)")
+#: имя пишется с точкой: «St. Pauli», «Eto N.», «B. Monchengladbach»
+_DOTTED = re.compile(r"\w\.(?:\s|$)|\.\w")
+#: сокращение — слово перед точкой не длиннее этого («Olymp. Marseille»)
+ABBR_MAX = 5
+LONG_WORDS, LONG_CHARS = 3, 18
+
+
+def _chunks(side: str, dots: bool = True) -> list[tuple[str, str]]:
+    """Сторона заголовка по кускам (К1): пары «кусок, делитель после него».
+    `dots=False` — точки в этой стороне не режут (К2б). Точка после
+    сокращения с точкой внутри не режет никогда (К2а)."""
+    text = " ".join(_EDGE_QUOTES.sub("", side or "").split())
+    parts = _CHUNK_SEP.split(text) + [""]
+    out: list[tuple[str, str]] = []
+    glued = ""
+    for chunk, sep in zip(parts[0::2], parts[1::2]):
+        word = chunk.split()[-1] if chunk.split() else ""
+        chunk = glued + chunk
+        if sep.strip() == "." and (not dots or "." in word):
+            glued = chunk + sep
+            continue
+        glued = ""
+        if chunk.strip():
+            out.append((chunk.strip(), sep))
+    if glued.strip(" ."):                # точка-не-делитель осталась последней
+        out.append((glued.strip(), ""))
+    return out
+
+
+def _reads_as(side: str, ref_name: str, game_name: str) -> bool:
+    """Написание читается как команда эталона. Ивритскую строку с английским
+    эталоном буквами не сверить — сверяем с ивритским же именем игры."""
+    return (names.similarity(side, ref_name) >= SURE
+            or (_script(side) == "he" and names.similarity(side, game_name) >= SURE))
+
+
+def _abbr_cut(rest: list[tuple[str, str]]) -> bool:
+    """К2в, хозяева: отрезалось бы одно короткое слово с точкой — сокращение
+    в имени («B. Dortmund», «1. FC Köln»)."""
+    if len(rest) != 1:
+        return False
+    text, sep = rest[0]
+    return sep.strip() == "." and " " not in text and len(text) <= ABBR_MAX
+
+
+def _abbr_head(part: list[tuple[str, str]], ref_name: str, game_name: str) -> bool:
+    """К2в, гости: набор кончается точкой после слова в одну-две буквы —
+    сокращение внутри имени; либо весь набор — одно короткое слово с точкой, и
+    это не само имя команды, а его начало («Din. Moskova», «Olymp.
+    Marseille»). Само имя —
+    когда слов в имени команды не больше одного и слово читается как она
+    («Марко. Прямая трансляция» = Marko)."""
+    if part[-1][1].strip() != ".":
+        return False
+    if len(part[-1][0].split()[-1]) <= 2:
+        return True                       # «Krásno n. Kysucou», «Asteras T. F»
+    if len(part) != 1:
+        return False
+    text = part[0][0]
+    if " " in text or len(text) > ABBR_MAX:
+        return False
+    words = min((len(n.split()) for n in (ref_name, game_name) if n), default=0)
+    return not (words <= 1 and _reads_as(text, ref_name, game_name))
+
+
+def _name_runs(chunks: list[tuple[str, str]], last: bool, ref_name: str, game_name: str):
+    """К3: наборы кусков с нужного края, которые читаются как команда, — от
+    самого короткого. Ни одного (К4) — пусто."""
+    for size in range(1, len(chunks) + 1):
+        part = chunks[len(chunks) - size:] if last else chunks[:size]
+        rest = chunks[:len(chunks) - size] if last else chunks[size:]
+        if (last and _abbr_cut(rest)) or (not last and rest and _abbr_head(part, ref_name, game_name)):
+            continue                                                        # К2в
+        run = ("".join(text + sep for text, sep in part[:-1]) + part[-1][0]).strip(" «»\"'.")
+        if run and _reads_as(run, ref_name, game_name):
+            yield run
+
+
+def _headline(side: str, ref_name: str, game_name: str) -> bool:
+    """К5: написание намного длиннее имени команды — заголовок слитно."""
+    words = max(len(ref_name.split()), len(game_name.split()))
+    chars = max(len(ref_name), len(game_name))
+    return len(side.split()) >= words + LONG_WORDS and len(side) >= chars + LONG_CHARS
+
+
+def title_name(side: str, last: bool, ref_name: str, game_name: str) -> str:
+    """Имя команды из стороны сырого заголовка, правила К1–К5 книги 197.
+    `last` — имя стоит в конце стороны (хозяева) или в начале (гости).
+    Пусто — учить из этой стороны нечего."""
+    dots = not (_DOTTED.search(ref_name or "") or _DOTTED.search(game_name or ""))   # К2б
+    run = next(_name_runs(_chunks(side, dots), last, ref_name, game_name), "")
+    return "" if run and _headline(run, ref_name, game_name) else run                 # К5
+
+
+def title_piece(alias: str, canon_name: str) -> bool:
+    """Запись словаря — кусок заголовка (для чистки `dict_clean.py`, раздел
+    «куски»): в написании есть делитель заголовка, и более короткий его край
+    уже читается как эта команда — той же категории (женская, возраст), что
+    и всё написание. Осторожнее учёбы: точка считается делителем, только
+    когда отрезает два слова и больше; длинное без делителей (К5) чистка не
+    трогает — там бывают полные официальные имена."""
+    dots = not _DOTTED.search(canon_name or "")
+    chunks = _chunks(alias, dots)
+    if len(chunks) < 2:
+        return False
+    whole = "".join(text + sep for text, sep in chunks).strip(" «»\"'.")
+    firm = "|" in alias or "," in alias or ";" in alias
+    for last in (True, False):
+        for run in _name_runs(chunks, last, canon_name, canon_name):
+            if len(run) >= len(whole) or names.category(run) != names.category(alias):
+                continue
+            if firm or len(re.findall(r"\w+", whole.replace(run, "", 1))) >= 2:
+                return True
+    return False
+
+
 # ── Очередь «Названия»: спрашивать ли владельца ─────────────────────────────
 
 #: в очередь идёт пара «с сомнением», только если ВТОРАЯ команда совпала с
@@ -1795,18 +1944,14 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
             if _learn_side(conn, mine, canon, how):
                 fixed += 1
         for h, a in _entry_sides(game):
-            # ивритскую строку с английским эталоном буквами не сверить —
-            # сверяем с ивритским же именем игры, раз пара уже уверенная
-            if h != game["home"] and _learnable(h, ref["home"]) and (
-                    names.similarity(h, ref["home"]) >= SURE
-                    or (_script(h) == "he"
-                        and names.similarity(h, game["home"]) >= SURE)):
+            # книга 197: из стороны заголовка берётся только имя, без кусков
+            # заголовка вокруг него (`title_name`, правила К1–К5)
+            h = title_name(h, True, ref["home"] or "", game["home"] or "")
+            a = title_name(a, False, ref["away"] or "", game["away"] or "")
+            if h and h != game["home"] and _learnable(h, ref["home"]):
                 if _learn_side(conn, h, ref["home"], how):
                     fixed += 1
-            if a != game["away"] and _learnable(a, ref["away"]) and (
-                    names.similarity(a, ref["away"]) >= SURE
-                    or (_script(a) == "he"
-                        and names.similarity(a, game["away"]) >= SURE)):
+            if a and a != game["away"] and _learnable(a, ref["away"]):
                 if _learn_side(conn, a, ref["away"], how):
                     fixed += 1
         league, canon_league = (game.get("league") or "").strip(), \

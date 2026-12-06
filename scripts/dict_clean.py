@@ -13,6 +13,10 @@ r"""Чистка словаря имён — пакет C аудита (14.09.20
            лишний W лучше потерянного;
   матчи    в написании весь матч или заголовок сетки: «EVERTON X WOLVERHAMPTON»
            → Everton, «ארצו, מחזור 3», «3a giornata: Catania - Cosenza»;
+  куски    написание — кусок заголовка программы, а не имя: «Μαρκό | 14η
+           Αγωνιστική», «Футбол. Чемпионат Испании. 16-й тур. Бетис» (книга
+           197, `canon.title_piece`: в написании есть делитель заголовка, и
+           более короткий его край уже читается как эта команда);
   чужие    написание буквами явно за один клуб, а висит ещё и на непохожем:
            «מכבי חיפה» → и Maccabi Rishon, «Besiktas» → и Bnei Yehuda. С
            непохожего снимается — кроме эталонной команды, которую обошёл
@@ -47,7 +51,7 @@ sys.path.insert(0, str(ROOT))
 
 from app import canon, db, dictionary, names  # noqa: E402
 
-SECTIONS = ("копии", "пол", "матчи", "чужие", "лиги", "команды")
+SECTIONS = ("копии", "пол", "матчи", "куски", "чужие", "лиги", "команды")
 
 #: написание лиги → канон, с которого его снять
 LEAGUE_FIXES = (
@@ -150,6 +154,18 @@ def matches(conn, apply: bool, log) -> str:
         if titled or not canon._one_team(alias, r["canon"]):
             keys.add((r["team_id"], alias, r["lang"]))
             log(f"матчи  {alias!r} — снято с «{r['canon']}»")
+    return f"снято {_drop(conn, keys, apply)}"
+
+
+def pieces(conn, apply: bool, log) -> str:
+    keys = set()
+    for r in conn.execute(
+            "SELECT DISTINCT a.alias, a.lang, a.team_id, "
+            "       t.canonical_name AS canon "
+            "FROM team_aliases a JOIN teams t ON t.id = a.team_id"):
+        if canon.title_piece(r["alias"], r["canon"]):
+            keys.add((r["team_id"], r["alias"], r["lang"]))
+            log(f"куски  {r['alias']!r} — снято с «{r['canon']}»")
     return f"снято {_drop(conn, keys, apply)}"
 
 
@@ -296,7 +312,7 @@ def main() -> int:
     if unknown:
         print(f"нет таких разделов: {', '.join(unknown)}")
         return 1
-    steps = {"копии": copies, "пол": gender, "матчи": matches,
+    steps = {"копии": copies, "пол": gender, "матчи": matches, "куски": pieces,
              "чужие": foreign, "лиги": leagues, "команды": teams}
     lines: list[str] = []
     conn = db.connect()
