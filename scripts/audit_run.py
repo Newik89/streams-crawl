@@ -621,6 +621,97 @@ def check_women_leagues(sites: dict[str, Site], games: dict | None) -> list[str]
     return out
 
 
+_LEAGUE_NAMES: dict[str, str] = {}
+
+
+def league_names() -> dict[str, str]:
+    # Подпись лиги → лига словаря (`data/dictionaries.json`, выгрузка базы).
+    # Подпись, записанная за несколькими лигами («Španjolska liga» — и
+    # футбол, и баскетбол), перевода не получает — как у сервера
+    if not _LEAGUE_NAMES:
+        try:
+            d = json.loads((ROOT / "data" / "dictionaries.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            d = {}
+        owners: dict[str, set] = collections.defaultdict(set)
+        for item in d.get("leagues") or []:
+            canon_name = item.get("name") or ""
+            for alias in [canon_name] + list(item.get("aliases") or []):
+                if isinstance(alias, str) and alias.strip():
+                    owners[alias.strip()].add(canon_name)
+        for alias, canons in owners.items():
+            if len(canons) == 1:
+                _LEAGUE_NAMES[alias] = next(iter(canons))
+        _LEAGUE_NAMES.setdefault("", "")
+    return _LEAGUE_NAMES
+
+
+def check_lone_in_air(sites: dict[str, Site], games: dict | None,
+                      leagues_map: dict[str, str] | None = None
+                      ) -> tuple[list[str], list[str]]:
+    # 16 (книга 199, #12845): пара на письме без гласных (арабское, иврит),
+    # которую не прочитали ни словарь, ни буквы, — а у эталона в окне эфира
+    # стоит ровно один матч её лиги. Правила:
+    #   1. строка прошла отсев, с парой, не теннис, стороны не заглушки, обе
+    #      на письме без гласных (`canon.unvowelled_pair`);
+    #   2. ни одной стороны словарь не знает (`team_canon`): знает хотя бы
+    #      одну — пару ведут другие правила сверки;
+    #   3. с эталоном в ±3 ч пара не сходится (`_score` ниже порога);
+    #   4. в окне эфира у эталона ровно один матч её лиги
+    #      (`canon.air_league_matches`, лига — по словарю лиг);
+    #   5. сервер сведёт её сам по правилу книги 199 (`canon._lone_in_air`:
+    #      буквы обеих сторон похожи) — только счёт в справке; иначе —
+    #      подозрение: если матч тот, написания завести в «Названиях».
+    # Возвращает (подозрения, справка).
+    if games is None or not games.get("эталон"):
+        return [], []
+    from app import canon
+    leagues_map = league_names() if leagues_map is None else leagues_map
+    index = _ref_index(games)
+    days = run_window(games)
+    out: list[str] = []
+    by_itself: collections.Counter = collections.Counter()
+    for domain, s in sorted(sites.items()):
+        done = set()
+        for r, _ in s.rows:
+            if r.start_kyiv.date() not in days or r.sport == "T" or not r.home or not r.away:
+                continue
+            if names.is_placeholder(r.home) or names.is_placeholder(r.away):
+                continue
+            game = {"home": r.home, "away": r.away, "sport": r.sport,
+                    "league": (r.league or getattr(r.program, "league_raw", "") or "").strip()}
+            if not canon.unvowelled_pair(game):                               # 1
+                continue
+            key = (r.home, r.away, r.start_kyiv)
+            if key in done:
+                continue
+            done.add(key)
+            if team_canon(r.home) != r.home or team_canon(r.away) != r.away:  # 2
+                continue
+            when = r.start_kyiv
+            near = [(ref, t) for ref, t in _near(index, when, timedelta(hours=3))
+                    if (ref.get("sport") or "F") == r.sport]
+            if any(_score(r.home, r.away, r.sport, ref) >= names.SIMILAR_ENOUGH
+                   for ref, _t in near):                                       # 3
+                continue
+            found = canon.air_league_matches(game, near, when, leagues_map)
+            if len(found) != 1:                                                # 4
+                continue
+            if canon._lone_in_air(game, near, when, leagues_map) is not None:  # 5
+                by_itself[domain] += 1
+                continue
+            ref = found[0]
+            h, a = canon._side_scores(game, ref)
+            out.append(f"{domain}: {when:%d.%m %H:%M} «{r.home} — {r.away}» — имён нет в словаре, "
+                       f"с эталоном пара не сошлась, а матч лиги «{ref.get('league')}» в окне эфира "
+                       f"у эталона один: «{ref.get('home')} — {ref.get('away')}» (похожесть сторон "
+                       f"{h} и {a}) — если это он, написания команд завести в «Названиях»")
+    info = [f"{domain}: {n} пар(ы) на письме без гласных сервер сведёт сам — один матч лиги "
+            f"в окне эфира, обе стороны похожи (книга 199; не подозрение)"
+            for domain, n in sorted(by_itself.items())]
+    return out, info
+
+
 def check_team_sides(sites: dict[str, Site], games: dict | None) -> list[str]:
     # 14 (книга 187): в командном теннисном турнире играют страны. Правила:
     #   1. строка — теннис, с парой (вторая сторона не служебная);
@@ -1507,6 +1598,7 @@ def main() -> int:
     # склейки он сверит список с витриной и памятью прошлых сборов)
     seen_lost: list[dict] = []
     seen_lines = check_seen_not_shown(sites, games, markers, sports, seen_lost)
+    lone, lone_info = check_lone_in_air(sites, games)
     sections = [
         ("1/9. Признак эфира или повтора есть, а разбор его не читает", flags),
         ("2. Слово эфира не в словаре markers.json", check_words(sites, markers)),
@@ -1526,6 +1618,8 @@ def main() -> int:
          check_team_sides(sites, games)),
         ("15. Битые знаки в подписях передач (сломанная кодировка сайта)",
          check_broken_signs(sites)),
+        ("16. Имена без гласных (арабское, иврит): пара не прочитана, а матч её лиги "
+         "в окне эфира у эталона один", lone),
     ]
     errors = [f"{d}: {e}" for d, s in sorted(sites.items()) for e in s.errors[:2]]
     if errors:
@@ -1543,9 +1637,9 @@ def main() -> int:
         lines.append(f"## {title} — {len(items) or 'нет'}")
         lines += [f"- {x}" for x in items]
         lines.append("")
-    if known or lost_info or canon_info:
+    if known or lost_info or canon_info or lone_info:
         lines.append("## Справка (не подозрения)")
-        lines += [f"- {x}" for x in known + lost_info + canon_info]
+        lines += [f"- {x}" for x in known + lost_info + canon_info + lone_info]
     text = "\n".join(lines) + "\n"
     print(text)
     if args.md:
@@ -1560,7 +1654,7 @@ def main() -> int:
             "подозрений": total,
             "разделы": [{"название": title, "строки": items}
                         for title, items in sections if items],
-            "справка": known + lost_info + canon_info,
+            "справка": known + lost_info + canon_info + lone_info,
             # проверка 13 поимённо: сайт, канал, показ, эталон, шаг потери
             "показано_нет": seen_lost,
         }, ensure_ascii=False, indent=1), encoding="utf-8")
