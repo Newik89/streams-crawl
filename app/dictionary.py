@@ -492,6 +492,20 @@ def foreign_country(alias: str, country: str) -> bool:
     return bool(mine) and mine != country
 
 
+def women_for_third(alias: str, canon: str) -> bool:
+    """С14 (книга 198): написание с ЖЕНСКОЙ пометкой за командой ТРЕТЬЕГО
+    состава. Греческое зеркало эталона пишет одной буквой и женскую команду,
+    и третий состав: «Ρεάλ Μαδρίτης Γ» — это и Real Madrid W, и Real Madrid
+    C, а запись в словаре на язык одна. Сайты так пишут женскую команду
+    (`names`, правило Т3), поэтому за третьим составом словарь такую запись
+    не читает. Переезд записи к женской команде — `dict_clean.py`, раздел
+    «третий»."""
+    from . import names
+    mine = names.category(alias or "").split()
+    his = names.category(canon or "").split()
+    return "W" in mine and "C" in his and "W" not in his
+
+
 def wrong_mark(alias: str, canon: str) -> bool:
     """С13 (книга 110): написание буква в букву — страна из справочника, а
     пометка пола/возраста у него не та, что у сборной: «Аргентина U20» за
@@ -531,6 +545,10 @@ class TeamNames:
             self.canon_of[tid] = canon
         #: сборная → её страна по справочнику (`national_teams`, С12)
         nation = national_teams(self.canon_of)
+        #: команды третьего состава (С14) — их десятки на весь словарь
+        from . import names as _names
+        third = {tid for tid, canon in self.canon_of.items()
+                 if "C" in _names.category(canon or "").split()}
         #: написание → [(команда, её языки записей)], последняя запись — в конце
         self.rows: dict[str, list[tuple[int, frozenset]]] = {}
         # одинаковые наборы языков — один объект: написаний сто с лишним
@@ -546,6 +564,8 @@ class TeamNames:
                 continue                                      # С12
             if tid in nation and wrong_mark(r["alias"], self.canon_of[tid]):
                 continue                                      # С13
+            if tid in third and women_for_third(r["alias"], self.canon_of[tid]):
+                continue                                      # С14
             per = self.rows.setdefault(r["alias"], [])
             had = frozenset()
             for i, (t, ls) in enumerate(per):

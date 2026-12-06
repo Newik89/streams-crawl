@@ -71,7 +71,8 @@ def категории(имена: dict[str, str]) -> list[tuple[str, str, str]]
         "RC Celta B": "B", "TSG Hoffenheim II": "B", "VfB Stuttgart II": "B",
         "Hannover 96 II": "B", "Schalke 04 II": "B", "1. FSV Mainz 05 II": "B",
         "Young Lions II": "B", "Ajax II": "B", "PSV II": "B",
-        "Werder Bremen III": "B", "Sroda III W": "W B"},
+        # книга 198: «III» — третий состав, своя метка «C»
+        "Werder Bremen III": "C", "Sroda III W": "W C"},
     "В2: греческая «Β», «ІІ» кириллицей": {
         "Μπενφίκα Β": "B", "Ρεάλ Σοσιεδάδ Β": "B", "Θέλτα Βίγκο Β": "B",
         "Σπόρτινγκ Β": "B", "Лор'ян ІІ": "B",

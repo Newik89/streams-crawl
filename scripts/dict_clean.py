@@ -51,7 +51,8 @@ sys.path.insert(0, str(ROOT))
 
 from app import canon, db, dictionary, names  # noqa: E402
 
-SECTIONS = ("копии", "пол", "матчи", "куски", "чужие", "лиги", "команды")
+SECTIONS = ("копии", "пол", "матчи", "куски", "третий", "чужие", "лиги",
+            "команды")
 
 #: написание лиги → канон, с которого его снять
 LEAGUE_FIXES = (
@@ -167,6 +168,38 @@ def pieces(conn, apply: bool, log) -> str:
             keys.add((r["team_id"], r["alias"], r["lang"]))
             log(f"куски  {r['alias']!r} — снято с «{r['canon']}»")
     return f"снято {_drop(conn, keys, apply)}"
+
+
+def third(conn, apply: bool, log) -> str:
+    """Книга 198, С14: написание с женской пометкой за командой третьего
+    состава («Ρεάλ Μαδρίτης Γ» за Real Madrid C) ПЕРЕЕЗЖАЕТ к женской команде
+    того же клуба («Real Madrid W»), когда она в словаре есть. Ничего не
+    удаляется. Женской команды нет — запись остаётся на месте: словарь её
+    не читает (`dictionary.women_for_third`)."""
+    moved = left = 0
+    rows = conn.execute(
+        "SELECT a.id, a.alias, a.lang, t.canonical_name AS canon "
+        "FROM team_aliases a JOIN teams t ON t.id = a.team_id "
+        "WHERE t.merged_into IS NULL").fetchall()
+    for r in rows:
+        if " " not in r["canon"] or not dictionary.women_for_third(r["alias"], r["canon"]):
+            continue
+        base = names.without_squad(r["canon"])
+        women = conn.execute(
+            "SELECT id, canonical_name FROM teams WHERE canonical_name = ? "
+            "AND merged_into IS NULL", (base + " W",)).fetchone()
+        if women is None:
+            left += 1
+            log(f"третий {r['alias']!r} [{r['lang']}] — за «{r['canon']}», женской "
+                f"команды «{base} W» в словаре нет: запись не читается")
+            continue
+        moved += 1
+        log(f"третий {r['alias']!r} [{r['lang']}] — с «{r['canon']}» на "
+            f"«{women['canonical_name']}»")
+        if apply:
+            conn.execute("UPDATE team_aliases SET team_id = ? WHERE id = ?",
+                         (women["id"], r["id"]))
+    return f"переехало {moved}, без женской команды {left}"
 
 
 def _official(conn) -> set[int]:
@@ -313,6 +346,7 @@ def main() -> int:
         print(f"нет таких разделов: {', '.join(unknown)}")
         return 1
     steps = {"копии": copies, "пол": gender, "матчи": matches, "куски": pieces,
+             "третий": third,
              "чужие": foreign, "лиги": leagues, "команды": teams}
     lines: list[str] = []
     conn = db.connect()
