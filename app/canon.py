@@ -19,6 +19,8 @@ import re
 import sqlite3
 from datetime import datetime, timedelta
 
+from rapidfuzz import fuzz
+
 from . import dictionary, etalon_live, names, site_lang
 
 #: с этого сходства пишем в библиотеку молча (порог склейки проекта)
