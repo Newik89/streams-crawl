@@ -318,6 +318,14 @@ HOW_TENNIS = "программа: теннис — игрок узнан, мат
 #: книга 192: одна сторона узнана твёрдо, матч в окне эфира у неё один, вид
 #: спорта и страна лиги те же — подпись лиги при этом может не сойтись
 HOW_MINUTE = "программа: одна сторона твёрдо, та же минута и страна лиги"
+#: книга 193: сайт назвал соперником клуб с ПОХОЖИМ именем («Celta Vigo»
+#: вместо Celtic) — игра та же, что у эталона; словарь такое имя НЕ учит
+HOW_MIXUP = "программа: сайт спутал соперника с похожим по имени клубом"
+#: книга 193: с такого сходства слабая сторона считается «спутанной» с
+#: соперником из эталона («Celta Vigo» и «Celtic» — 72). Ниже — имена разные
+#: («Real Sociedad» и «Real Madrid» — 36, «Manchester City» и «Manchester
+#: Utd» — 40): правило молчит, игра остаётся как на сайте
+MIXUP_LIKE = 60
 #: с такого сходства сторона теннисной пары узнана твёрдо. Ниже `FIRM_SIDE`
 #: (95): греческая запись фамилии расходится с эталоном на букву («Τιαφό» и
 #: «Τιαφόε» — 90), а от чужого игрока защищают правила Т5 и Т6, не буквы
@@ -548,13 +556,83 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
     return pick
 
 
+def _rival_mixup(game: dict, near: list, start: datetime,
+                 league_names: dict[str, str] | None) -> dict | None:
+    """Книга 193 (жалоба владельца 06.12, #13010 и #13065: «одна и та же
+    игра»): tv24.co.uk подписал матч Лиги Европы «Omonia Nicosia v Celta
+    Vigo», а у эталона в этот час Omonia — Celtic (Celta Vigo в ту же минуту
+    играет с Marseille). Сайт спутал соперника с клубом, чьё имя похоже.
+    Мост по лиге пару находил, но её снимала стена словаря (книга 120, Н2:
+    «Celta Vigo» словарь твёрдо знает другой командой), и игра стояла на
+    витрине второй строкой.
+
+    Клуб не играет два матча сразу — значит, пары, как её написал сайт, нет.
+    Матч эталона берётся, только если ВСЁ сразу:
+
+      С1. у игры названы обе стороны, ни одна не заглушка («TBA»);
+      С2. это не две сборные: их ведёт книга 103 (`_rival_slip`) — по слову
+          владельца 12.11 строка остаётся как на сайте, с пометкой;
+      С3. у игры есть лига, и лига матча эталона той же основы
+          (`_game_league`, `_league_core`) — как у правила (д);
+      С4. матч эталона начинается в окне эфира показа: от `TENNIS_AFTER`
+          (15 мин) до показа до `TENNIS_BEFORE` (60 мин) после него;
+      С5. одна сторона ПО МЕСТАМ узнана твёрдо (`FIRM_SIDE`, английское и
+          местные написания эталона);
+      С6. вторая сторона по местам ПОХОЖА на соперника из эталона — не
+          меньше `MIXUP_LIKE`: имя спутано, а не чужое;
+      С7. такой матч в окне эфира ровно ОДИН. Второе прочтение — «сайт
+          ошибся в другой стороне» (Marseille — Celta Vigo: «Omonia
+          Nicosia» на «Marseille» не похожа) — условие С6 не проходит;
+          проходят оба — не знаем, игра остаётся как на сайте;
+      С8. это не теннис и не пара игроков (`_players`), пол и возраст те же
+          (`_same_category`);
+      С9. твёрдая сторона эталона — не второй состав («B», «C», «II»),
+          когда у сайта такой пометки нет (как М8 книги 192).
+
+    Возвращает матч эталона или None. Решение — программы: пометка
+    `HOW_MIXUP`. Слабую сторону словарь НЕ учит (`_learn_side`): это имя
+    другой команды, а не новое написание этой."""
+    home, away = game.get("home") or "", game.get("away") or ""
+    if not home or not away or names.is_placeholder(home) \
+            or names.is_placeholder(away):
+        return None                                           # С1
+    if _country_pair(game) is not None:
+        return None                                           # С2
+    league = _game_league(game, league_names)
+    if not league:
+        return None                                           # С3
+    core = _league_core(league)
+    found = []
+    for r, s in near:
+        if not (start - TENNIS_AFTER <= s <= start + TENNIS_BEFORE):
+            continue                                          # С4
+        if _league_core(r.get("league")) != core:
+            continue                                          # С3
+        h, a = _side_scores(game, r)
+        if max(h, a) >= FIRM_SIDE and min(h, a) >= MIXUP_LIKE:
+            found.append((r, h, a))                           # С5, С6
+    if len(found) != 1:
+        return None                                           # С7
+    pick, h, a = found[0]
+    if _players(game, pick) or not _same_category(game, pick):
+        return None                                           # С8
+    firm_key = "home" if h >= a else "away"
+    if _SECOND_TEAM_RE.search(pick.get(firm_key) or "") \
+            and not _SECOND_TEAM_RE.search(game[firm_key]):
+        return None                                           # С9
+    return pick
+
+
 def _minute_pass(out: dict, by_sport: dict[str, list],
                  league_names: dict[str, str] | None,
                  label_countries: dict[str, str] | None = None) -> None:
     """Книга 192: последний ход сверки. Игры, которые все прежние правила
     оставили «мимо» или «с сомнением», спрашивают `_firm_side_minute`;
     нашлась пара — игра переходит в «уверенные» с пометкой `HOW_MINUTE`.
-    Прежние решения («уверенные») не трогаются: правило только добирает."""
+    Прежние решения («уверенные») не трогаются: правило только добирает.
+
+    Книга 193: `_firm_side_minute` промолчало — спрашиваем `_rival_mixup`
+    («сайт спутал соперника с похожим по имени клубом», `HOW_MIXUP`)."""
     for key in ("missed", "ask"):
         left = []
         for item in out[key]:
@@ -564,11 +642,14 @@ def _minute_pass(out: dict, by_sport: dict[str, list],
                     if start is not None and abs(start - s) <= WINDOW]
             pick = _firm_side_minute(game, near, start, league_names,
                                      label_countries) if near else None
+            how = HOW_MINUTE
+            if pick is None and near:
+                pick, how = _rival_mixup(game, near, start, league_names), HOW_MIXUP
             if pick is None or foreign_league(game, pick):
                 left.append(item)
                 continue
             game.pop(RIVAL_DOUBT, None)
-            game["канон_как"] = HOW_MINUTE
+            game["канон_как"] = how
             out["sure"].append((game, pick, SURE))
         out[key] = left
 
@@ -1058,7 +1139,10 @@ def align(games: list[dict], reference: list[dict],
          эталону, как в правиле Н1;
       6. последним ходом, только для игр «мимо» и «с сомнением»: одна
          сторона твёрдо, матч в окне эфира у неё один, вид спорта и страна
-         лиги те же (`_firm_side_minute`, книга 192) — `HOW_MINUTE`.
+         лиги те же (`_firm_side_minute`, книга 192) — `HOW_MINUTE`;
+      7. там же, если правило 6 промолчало: сайт спутал соперника с похожим
+         по имени клубом (`_rival_mixup`, книга 193) — `HOW_MIXUP`; слабую
+         сторону словарь при этом не учит.
 
     Пары ≥ `SURE` — решение букв, пометки нет.
 
@@ -1637,8 +1721,13 @@ def _learn_side(conn: sqlite3.Connection, mine: str, canon: str,
     (≥ `SURE`), или пара, решённая буквами (`how` пусто), — молча, как
     раньше. Слабая сторона пары, которую решила программа (`how` —
     `game["канон_как"]`), — через очередь (`_program_learns`).
-    `_learnable` обязателен в обоих случаях."""
+    `_learnable` обязателен в обоих случаях.
+
+    Книга 193: у пары `HOW_MIXUP` слабая сторона — имя ДРУГОЙ команды
+    («Celta Vigo» при эталонном Celtic), её не учим ни молча, ни очередью."""
     if not (mine and canon and _learnable(mine, canon)):
+        return False
+    if how == HOW_MIXUP and names.similarity(mine, canon) < SURE:
         return False
     if how and names.similarity(mine, canon) < SURE:
         return _program_learns(conn, mine, canon, how)
