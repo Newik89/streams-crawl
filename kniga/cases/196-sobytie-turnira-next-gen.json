@@ -1,0 +1,76 @@
+{
+ "номер": 196,
+ "дата": "2026-12-06",
+ "вид": "жалоба",
+ "суть": "Next Gen ATP Finals 10.12 15:00 стоял на витрине пятью строками пяти сайтов: #13000 «NEXT GEN ATP FINALS 2026» (sporttv.pt), #13059 «ATP - Next Gen Popodnevna sesija, dan 2» (tvarenasport.com), #13045 «ATP Next Gen Finals: Реджо Калабрия» (maxsport.live), #13001 «Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii» (teleman.pl), #13062 «2026 Next Gen ATP Finals: Round Robin, Day 2» (tvpassport.com). Строки турнира без игроков сводятся по туру и городу, а тут города нет в эталоне (flashscore ставит теннис за 1–2 дня до игры), и само событие сайты пишут иначе, чем эталон: слово тура внутри имени («Next Gen ATP Finals» при «Next Gen Finals»), имя без слова «Finals» («ATP - Next Gen»), «Next Generation». Замер по всем заголовкам 80 дневных сборов (17.09–05.12): новое правило меняет ключ только у строк Next Gen (десять сайтов) и у «Nitto ATP Finals» 10–11.11 — за неделю до сетки строки итогового турнира тоже теперь сводятся; потерь нет.",
+ "владелец": "06.12: жалобы и мелкое дня — «пять строк Next Gen ATP Finals 10.12 15:00 свести в одну»; «как закончишь — автоматом продолжай дальше выполнять задания»",
+ "правило": "app/broadcast.py: `_by_event` — турнир двойного имени эталона («событие - город») узнаётся по событию, когда города в заголовке нет, а тур назван. С1: событие ищется и в заголовке без слов тура. С2: событие узнаётся по отличительной части имени («next gen» — имя без слов, которые сами событие другого турнира; `_event_marks`, М1–М3, не короче 6 букв). С3: тур турнира говорят эталон сбора, словарь владельца (новый раздел `tournament_tours` в data/markers.json) и выученные города — турнир узнаётся до публикации в эталоне. С4: турнир с более общим событием уходит («Next Gen ATP Finals» — не «Finals - Turin»). С5: эталон главнее словаря, словарь главнее памяти. С6: слово, приклеенное дефисом («Semi-Finals»), — не событие. `_same_event`, Д1–Д3: турнир словаря, который эталон ведёт под другим написанием города или события, — тот же турнир, его слова отходят турниру эталона. `show_stage`: слово события вынимается и из заголовка без слов тура («NEXT GEN ATP FINALS 2026 - FINAL» → Final). data/markers.json: `tournament_cities` — «Next Gen Finals - Reggio Calabria» с написаниями города, `tournament_tours` — его тур ATP, `tournament_events` — «next generation finals». Предел: правило 6 `key` (тур не назван) память не спрашивает; итоговый турнир, переехавший в другой город, до публикации в эталоне встанет под прошлогодним городом — тогда новый город пишется в словарь.",
+ "коммит": "",
+ "проверка": "разбор",
+ "срез": "sbor-613-next-gen",
+ "ждём": [
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "SPORT.TV6",
+   "сайт": "sporttv.pt"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "Arena Tenis",
+   "сайт": "tvarenasport.com"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "MAX Sport 1",
+   "сайт": "maxsport.live"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "Polsat Sport 2",
+   "сайт": "teleman.pl"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "TSN2",
+   "сайт": "tvpassport.com"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "Cytavision Sports5 HD",
+   "сайт": "epg.cyta.com.cy"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "Magenta Sport 6",
+   "сайт": "cosmotetv.gr"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "Ziggo Sport 1",
+   "сайт": "ziggosport.nl"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "Premier Sport 1",
+   "сайт": "oneplay.cz"
+  },
+  {
+   "игра": "ATP Next Gen Finals Reggio Calabria - tournament",
+   "время": "2026-12-10 15:00",
+   "канал": "TV4 Tennis",
+   "сайт": "tvmatchen.nu"
+  }
+ ],
+ "тесты": [
+  "test_sobytie_turnira.py"
+ ]
+}

@@ -118,6 +118,18 @@ def _dict_events(path: Path | None = None) -> dict[str, tuple[str, ...]]:
             if event != "_" and isinstance(words, list)}
 
 
+@lru_cache(maxsize=4)
+def _dict_tours(path: Path | None = None) -> dict[str, tuple[str, ...]]:
+    """Книга 196: туры турниров словаря владельца — раздел `tournament_tours`
+    того же `data/markers.json`. Нужен турниру с двойным именем, которого
+    ещё нет ни в эталоне сбора, ни в выученных городах: без тура событие
+    турнир не узнаёт (`_by_event`, правило С3)."""
+    data = json.loads((path or MARKERS_FILE).read_text(encoding="utf-8"))
+    return {city: tuple(tours) for city, tours
+            in (data.get("tournament_tours") or {}).items()
+            if city != "_" and isinstance(tours, list)}
+
+
 #: книга 142: раздел файла словаря (`data/dictionaries.json`) с городами
 #: турниров, которые сервер выучил из эталона прошлых сборов
 LEARNED_KEY = "tournament_cities"
@@ -209,6 +221,92 @@ def _spellings(word: str) -> set[str]:
     return {word, word.replace("-", " "), word.replace(" ", "-")} - {""}
 
 
+#: книга 196, С2: отличительная часть события — не короче стольких букв и
+#: цифр («next gen» — 7): короткий остаток («cup», «open») узнал бы чужое
+MARK_MIN = 6
+#: книга 196, С1: слово тура, которое сайт ставит внутрь имени события
+_TOUR_WORD = re.compile(r"(?<![a-z])(?:atp|wta)(?![a-z])", re.I)
+
+
+def _without_tour(text: str) -> str:
+    """Книга 196, С1: текст без слов тура, пробелы — по одному: «Next Gen
+    ATP Finals» → «Next Gen Finals»."""
+    return " ".join(_TOUR_WORD.sub(" ", text or "").split())
+
+
+def _event_marks(events: dict[str, set[str]]) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
+    """Книга 196: по словам события всех турниров двойного имени —
+    (отличительные части, более общие турниры).
+
+    Событие одного турнира бывает частью события другого: «Finals» («Finals
+    - Turin») стоит внутри «Next Gen Finals» («Next Gen Finals - Reggio
+    Calabria»). Правила:
+      М1. написание события турнира Б целым словом стоит внутри написания
+          события турнира А, и у самого А такого написания нет — событие А
+          точнее: Б попадает в «более общие» для А;
+      М2. стоит оно в начале или в конце — остаток написания А без него
+          («next gen») есть отличительная часть события А, если в остатке не
+          меньше `MARK_MIN` букв и цифр;
+      М3. у турниров с одним и тем же событием («Finals - Turin» и «Finals -
+          Indian Wells») ни отличительной части, ни старшинства нет."""
+    marks: dict[str, set[str]] = {}
+    wider: dict[str, set[str]] = {}
+    for city, phrases in events.items():
+        for other, parts in events.items():
+            if other == city:
+                continue
+            for part in parts - phrases:                                    # М1, М3
+                inside = re.compile(rf"(?<!\w){re.escape(part)}(?!\w)")
+                for phrase in phrases:
+                    m = inside.search(phrase)
+                    if not m:
+                        continue
+                    wider.setdefault(city, set()).add(other)                # М1
+                    if m.start() and m.end() != len(phrase):
+                        continue                                            # М2: в середине
+                    rest = (phrase[:m.start()] + phrase[m.end():]).strip(" -–—:,.")
+                    if sum(ch.isalnum() for ch in rest) >= MARK_MIN:
+                        marks.setdefault(city, set()).update(_spellings(rest))
+    return marks, wider
+
+
+def _event_name(name: str) -> str:
+    """Книга 196: событие двойного имени одной строкой, без слов тура и
+    регистра: «Next Gen Finals - Reggio Calabria» и «Next Gen ATP Finals -
+    Reggio di Calabria» → «next gen finals». Обычное имя («Beijing») — пусто."""
+    return _without_tour(" ".join(_name_parts(name)[0])).lower()
+
+
+def _same_event(dict_tours: dict[str, set[str]], tours: dict[str, set[str]]) -> dict[str, str]:
+    """Книга 196: турниры словаря владельца, которые эталон этого сбора уже
+    ведёт под другим именем, → {имя в словаре: имя в эталоне}.
+
+    Строка словаря с туром (`tournament_tours`) — запись «до эталона»: город
+    в ней написан так, как его, по догадке, напишет flashscore. Не угадали
+    («Reggio Calabria» при «Reggio di Calabria» у эталона) — у одного турнира
+    стало бы два имени, и строки сайтов снова разошлись бы. Правила:
+      Д1. у турнира словаря и турнира эталона одно событие (`_event_name`)
+          и общий тур; либо эталон зовёт турнир одним событием, без города
+          («Next Gen Finals»);
+      Д2. такой турнир в эталоне ровно один — турнир словаря и есть он:
+          его слова города и события отходят турниру эталона, сам он из
+          известных уходит;
+      Д3. турнир словаря сам стоит в эталоне (имя угадано) — ничего не
+          делаем; выученных городов правило не касается: там город прошлого
+          года — настоящий другой город."""
+    out = {}
+    for city, named in dict_tours.items():
+        event = _event_name(city)
+        if not event or city in tours:                                      # Д3
+            continue
+        twins = [other for other, here in tours.items()                     # Д1
+                 if here & named
+                 and event in (_event_name(other), _without_tour(other).lower())]
+        if len(twins) == 1:                                                 # Д2
+            out[city] = twins[0]
+    return out
+
+
 def tournaments(reference: list | None = None, learned: dict | None = None) -> dict:
     """Что известно о турнирах: словарь `tournament_cities`, города,
     выученные из эталона прошлых сборов (`learned`; None — из файла словаря,
@@ -221,7 +319,15 @@ def tournaments(reference: list | None = None, learned: dict | None = None) -> d
                 («Finals - Turin»: событие «Finals», «Итоговый турнир»,
                 «Turnaj mistrů»); город такого имени («Turin», «Torino»,
                 «Турин») идёт в "cities" (книга 138);
+      "marks"   {город: шаблон отличительных частей события} — книга 196:
+                «next gen» у «Next Gen Finals - Reggio Calabria»
+                (`_event_marks`);
+      "wider"   {город: {города с более общим событием}} — книга 196: у
+                «Next Gen Finals - …» это «Finals - Turin»;
       "tours"   {город: {туры}} — только турниры эталона;
+      "dict_tours", "learned_tours" {город: {туры}} — книга 196: туры по
+                словарю владельца (`tournament_tours`) и по выученным
+                городам; нужны, пока турнира нет в эталоне сбора;
       "starts"  {(тур, город): [начала матчей по Киеву]} — книга 138;
       "leagues" {(тур, город): название турнира у эталона целиком} — книга
                 148: подпись лиги сведённой строки; одиночный разряд
@@ -280,10 +386,82 @@ def tournaments(reference: list | None = None, learned: dict | None = None) -> d
         except ValueError:
             pass
         add(city, [city] + [_city_of(x or "")[1] for x in (ref.get("leagues") or {}).values()])
+    dict_tours = {c: set(t) for c, t in _dict_tours().items()}
+    for city, twin in _same_event(dict_tours, tours).items():   # книга 196, Д1–Д3
+        words.setdefault(twin, set()).update(words.pop(city, set()))
+        events.setdefault(twin, set()).update(events.pop(city, set()))
+        del dict_tours[city]
+    events = {c: w for c, w in events.items() if w}
+    marks, wider = _event_marks(events)                    # книга 196
     return {"cities": {c: _pattern(w) for c, w in words.items() if w},
-            "events": {c: _pattern(w) for c, w in events.items() if w},
+            "events": {c: _pattern(w) for c, w in events.items()},
+            "marks": {c: _pattern(w) for c, w in marks.items()},
+            "wider": wider,
             "tours": tours, "starts": starts, "leagues": ref_leagues,
+            "dict_tours": dict_tours,
+            "learned_tours": {c: set(rec.get("tours") or ())
+                              for c, rec in (learned or {}).items()
+                              if isinstance(rec, dict) and rec.get("tours")},
             "matches": matches}
+
+
+def _stands_alone(pattern: re.Pattern, text: str) -> bool:
+    """Книга 196, С6: слово шаблона стоит в тексте само по себе — хоть одно
+    его вхождение не приклеено дефисом к слову перед ним («Semi-Finals» —
+    приклеено, « - Finals» и «-Finals» в начале — нет)."""
+    for m in pattern.finditer(text):
+        at = m.start()
+        if at >= 2 and text[at - 1] == "-" and text[at - 2].isalnum():
+            continue
+        return True
+    return False
+
+
+def _by_event(text: str, known: dict, named: str) -> list[str]:
+    """Книга 196: турниры двойного имени («Finals - Turin», «Next Gen Finals
+    - Reggio Calabria»), чьё СОБЫТИЕ названо в тексте. Зовут, когда города в
+    тексте нет, а тур `named` назван. Правила:
+      С1. событие ищется в тексте и в тексте без слов тура: сайт ставит тур
+          внутрь имени события — «Next Gen ATP Finals», у эталона «Next Gen
+          Finals»;
+      С2. событие узнаётся и по своей отличительной части (`known["marks"]`):
+          «ATP - Next Gen Popodnevna sesija» без слова «Finals» — тот же
+          турнир;
+      С3. турнир — названного тура. Тур турнира говорят эталон этого сбора
+          (`tours`), словарь владельца (`dict_tours`) и выученные города
+          (`learned_tours`): эталон ставит теннис за 1–2 дня до игры, а сайты
+          пишут турнир в сетку за неделю;
+      С4. из найденных уходит турнир с более общим событием
+          (`known["wider"]`): «Next Gen ATP Finals» — не итоговый турнир
+          «Finals - Turin», хотя слово «Finals» в заголовке есть;
+      С5. осталось несколько — берутся те, что идут сейчас (есть в эталоне
+          сбора); таких нет — те, что в словаре владельца; затем выученные.
+          Словарь свежее памяти: турнир переехал в другой город — новый
+          город пишут в словарь, и прошлогодний из памяти ему не мешает;
+      С6. слово, приклеенное дефисом к слову перед ним («Semi-Finals»,
+          «Quarter-Finals» при событии «Finals»), — часть другого слова, а
+          не событие (`_stands_alone`). «ATP-Finals» событием остаётся: в
+          тексте без слов тура дефис ни к чему не приклеен."""
+    plain = _without_tour(text)                                               # С1
+    events, marks = known.get("events") or {}, known.get("marks") or {}
+    sources = [known.get(name) or {} for name in ("tours", "dict_tours", "learned_tours")]
+
+    def said(city: str) -> bool:
+        return any(pattern is not None
+                   and (_stands_alone(pattern, text) or _stands_alone(pattern, plain))
+                   for pattern in (events.get(city), marks.get(city)))       # С1, С2, С6
+
+    found = [city for city in events
+             if any(named in (source.get(city) or ()) for source in sources)  # С3
+             and said(city)]
+    wider = known.get("wider") or {}
+    found = [city for city in found                                           # С4
+             if not any(city in (wider.get(other) or ()) for other in found)]
+    for source in sources:                                                    # С5
+        here = [city for city in found if named in (source.get(city) or ())]
+        if here:
+            return here
+    return []
 
 
 def city(text: str, known: dict) -> str:
@@ -293,7 +471,8 @@ def city(text: str, known: dict) -> str:
     Colina» у эталона — CHALLENGER WOMEN, а турниры Большого шлема идут
     сразу в двух турах и по `key` не узнаются вовсе. Правила:
       1. город ищется по словарю и эталону; города нет, а тур назван —
-         слово события двойного имени у турниров этого тура (как в `key`);
+         слово события двойного имени у турниров этого тура (как в `key`:
+         `_by_event`, книга 196);
       2. нашлось несколько — остаются турниры, которые идут сейчас (есть в
          эталоне): «Roland Garros … Paris» — это French Open из эталона, а
          не парижский турнир осени из словаря;
@@ -303,8 +482,7 @@ def city(text: str, known: dict) -> str:
     tours = known.get("tours") or {}
     found = [c for c, pattern in known["cities"].items() if pattern and pattern.search(text)]
     if not found and named:                                                   # 1
-        found = [c for c, pattern in (known.get("events") or {}).items()
-                 if pattern and pattern.search(text) and named in (tours.get(c) or ())]
+        found = _by_event(text, known, named)
     if len(found) > 1:                                                        # 2
         found = [c for c in found if tours.get(c)]
     return found[0] if len(found) == 1 else ""                                # 3
@@ -367,7 +545,10 @@ def key(text: str, known: dict) -> tuple[str, str]:
       3. Города нет, а тур назван — ищется слово события из двойного имени
          эталона («Finals» у «Finals - Turin»), и только у турниров
          названного тура: «ATP Finals» → Турин, «WTA Finals» → свой город,
-         а «Davis Cup Finals» без тура — ничей (книга 138).
+         а «Davis Cup Finals» без тура — ничей (книга 138). Как именно
+         ищется событие — правила С1–С5 в `_by_event` (книга 196: «Next Gen
+         ATP Finals», «ATP - Next Gen …» → «Next Gen Finals - Reggio
+         Calabria», и до того, как турнир появился в эталоне).
       4. Нашлось несколько, тур назван — остаются турниры этого тура из
          эталона: город словаря и турнир эталона с тем же городом — одно.
       5. Остался ровно один — он; иначе не сводим: города нет, в блоке два
@@ -382,9 +563,7 @@ def key(text: str, known: dict) -> tuple[str, str]:
     found = [city for city, pattern in known["cities"].items()          # 2
              if pattern and pattern.search(text)]
     if not found and named:                                              # 3
-        found = [city for city, pattern in (known.get("events") or {}).items()
-                 if pattern and pattern.search(text)
-                 and named in (tours.get(city) or ())]
+        found = _by_event(text, known, named)
     if len(found) > 1 and named:                                         # 4
         found = [city for city in found if named in (tours.get(city) or ())]
     if len(found) != 1:                                                  # 5
@@ -512,7 +691,10 @@ def show_stage(name: str, title: str, known: dict | None) -> str:
          «Nitto ATP Finals» → пусто. Каждое НАПИСАНИЕ вынимается один раз:
          сайт зовёт турнир и на двух языках сразу («Turneul Campionilor
          Tenis: ATP Finals Torino» — оба слова имя турнира, не финал), а
-         повтор того же написания («ATP Finals: Finals») — уже стадия;
+         повтор того же написания («ATP Finals: Finals») — уже стадия.
+         Книга 196: слова события в заголовке не нашлось — оно ищется в
+         заголовке без слов тура («NEXT GEN ATP FINALS 2026 - FINAL» при
+         событии «Next Gen Finals» → «Final»);
       2. слова события в заголовке не нашлось, а стадия заголовка та же,
          что даёт само имя турнира, — это имя турнира в незнакомом
          написании, стадии нет;
@@ -536,6 +718,8 @@ def show_stage(name: str, title: str, known: dict | None) -> str:
             return " "
 
         rest = events.sub(once, plain)                                    # 1
+        if not seen:                              # книга 196: тур внутри имени
+            rest = events.sub(once, _without_tour(plain))
         if seen:
             return stage(rest)
     found = stage(plain)
