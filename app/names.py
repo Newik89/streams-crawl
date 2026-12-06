@@ -128,10 +128,45 @@ _WOMEN_RE = re.compile(r"(?<![\w&])(?<!&\s)W" + _MARK_TAIL
                        + r"|\([žжγw]\)|\((?:f|fem)\)|\b[הל]?נשים\b", re.I)
 # Второй состав: `SL Benfica B`, `Werder Bremen II`. От основы отличается одной
 # буквой — фаззи не различит, поэтому выносим в категорию.
-_RESERVE_RE = re.compile(r"(?<=\w)\s+(B|II|2)\s*$", re.I)
-# Поляки ставят номер состава в СЕРЕДИНУ имени: `Korona II Kielce`,
-# `Legia II Warszawa`. Без этого дубль склеивался с основой (01.09).
-_RESERVE_MID_RE = re.compile(r"(?<=\w)\s+(II|III)\s+(?=\w)")
+#
+# Книга 195 (слово владельца 06.12, #12482 и #12579): второй состав читается
+# на языке сайта, а не только латиницей. Замер 06.12 по эталону на 19 языках
+# и по всем сайтам двух сборов: греческую «Β» (86 команд эталона, ert.gr пишет
+# «Β’»), русское «(Б)» (80 команд) и голландское «Jong» прежнее правило не
+# знало, а «Willem II» (основной клуб) считало дублем. Правила (`_split_reserve`):
+#   В1. пометки пола и возраста в конце снимаются раньше: метка состава
+#       стоит перед ними — «Tenerife B W», «Айнтрахт Б U19», «Lulea 2 W»;
+#   В2. метка — отдельное слово в КОНЦЕ имени: латинские «B», «II», «III»,
+#       «2», греческая «Β», «ІІ» кириллицей, «ΙΙ» по-гречески («III» — той
+#       же меткой, что второй состав, как в правиле В8: главное — не склеить
+#       с основой; до правки «Sroda III W» так и читалась). Русская «Б» без
+#       скобок меткой НЕ считается: в словаре сервера «Айнтрахт Б» — это
+#       Айнтрахт Брауншвейг (сокращение города), а второй состав русский
+#       эталон пишет только в скобках (63 из 63);
+#   В3. после греческой «Β» может стоять апостроф: «Αστέρας Τρίπολης Β’»;
+#   В4. метка в скобках — тоже: «Бенфика (Б)» (здесь и русская «Б»);
+#   В5. точка ПОСЛЕ буквы — инициал или сокращение, не состав: «Malla B.»,
+#       «Steaua Roșie B.», «Dinamo B.» (Bucureşti);
+#   В6. точка ПЕРЕД меткой не мешает: «Asteras T. B», «Tanjong P. II»;
+#   В7. слово второго состава в НАЧАЛЕ имени: «Jong Ajax», «Йонг Аякс»,
+#       «Γιόνγκ Άγιαξ» (livesoccertv.com тот же клуб пишет «Ajax II»);
+#   В8. поляки ставят номер состава в СЕРЕДИНУ имени: «Korona II Kielce»,
+#       «Legia II Warszawa» (01.09);
+#   В9. клуб, у которого римская цифра — часть ИМЕНИ, вторым составом не
+#       считается: «Willem II» (Tilburg) на любом языке (`_NUMERAL_IS_NAME`);
+#       новый такой клуб — строкой в этот список.
+# Чего правило не знает (запись в ОТЛОЖЕНО кухни): третий состав буквой «C»
+# и греческой «Γ» (она же женская пометка), венгерское «(Am.)».
+_APOSTROPHES = "'’´ʹ΄`"
+_RESERVE_RE = re.compile(
+    r"(?<=[\w.)])\s+(?:B|III?|2|ІІ|ΙΙ|Β[" + _APOSTROPHES + r"]?"       # В2, В3, В6
+    r"|\((?:B|III?|2|Б|ІІ|ΙΙ|Β)\))\s*$", re.I)                       # В4
+_RESERVE_MID_RE = re.compile(r"(?<=\w)\s+(II|III)\s+(?=\w)")           # В8
+_RESERVE_HEAD_RE = re.compile(r"^(?:Jong|Йонг|Γι[όο]νγκ)\s+(?=\S)", re.I)  # В7
+_NUMERAL_IS_NAME = re.compile(                                            # В9
+    r"(?<!\w)(?:Willem|Вилем|Виллем|Віллем|Βίλεμ|Βιλεμ|ווילם)\s+(?:II|ІІ|ΙΙ)(?!\w)", re.I)
+#: знак, которым на время проверки прячется пробел внутри «Willem II»
+_SHIELD = "\x00"
 _CYRILLIC_RE = re.compile(r"[а-яёА-ЯЁ]")
 #: письменность иврита — по ней включаем многовариантное чтение
 _HEBREW_RE = re.compile(r"[֐-׿]")
@@ -808,29 +843,47 @@ def _is_placeholder(name: str) -> bool:
     return bool(words and words.match(_fold(bare)))                       # 2
 
 
+@lru_cache(maxsize=65536)
+def _split_reserve(name: str) -> tuple[str, bool]:
+    """Имя без метки второго состава и ответ «метка была» — правила В1–В9
+    (книга 195, список у `_RESERVE_RE`). Имя возвращается уже без пометок
+    пола и возраста (В1): звать там, где они дальше всё равно снимаются."""
+    text = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", name or "")).split())  # В1
+    text = _NUMERAL_IS_NAME.sub(                                             # В9
+        lambda m: re.sub(r"\s+", _SHIELD, m.group(0)), text)
+    bare = _RESERVE_RE.sub("", text)                                         # В2–В6
+    bare = _RESERVE_MID_RE.sub(" ", bare)                                    # В8
+    bare = _RESERVE_HEAD_RE.sub("", bare)                                    # В7
+    return bare.replace(_SHIELD, " ").strip(), bare != text
+
+
 def category(name: str) -> str:
     """Пол, возраст и состав: `W`, `U19`, `B`. Правило проекта — терять их
     нельзя, а склеивать через них тем более."""
-    return _category(name, bool(_WOMEN_RE.search(name)))
+    return _category(name, bool(_WOMEN_RE.search(name)),
+                     _split_reserve(name)[1])
 
 
 def pair_category(*texts: str) -> str:
     """То же для нескольких имён разом (хозяева, гости, турнир). Буква пола
     ищется в конце КАЖДОГО имени (книга 086), поэтому склеивать имена в одну
     строку для `category` нельзя: в «Arsenal W Chelsea W» буква хозяев уже
-    не последняя. Возраст и второй состав — как у склеенной строки."""
+    не последняя. Второй состав — так же, по каждому имени отдельно (книга
+    195): в «Real Sociedad B Leganés» метка хозяев уже не в конце строки.
+    Возраст — как у склеенной строки."""
     texts = [t or "" for t in texts]
-    return _category(" ".join(texts), any(_WOMEN_RE.search(t) for t in texts))
+    return _category(" ".join(texts), any(_WOMEN_RE.search(t) for t in texts),
+                     any(_split_reserve(t)[1] for t in texts))
 
 
-def _category(name: str, women: bool) -> str:
+def _category(name: str, women: bool, reserve: bool) -> str:
     parts = []
     m = _AGE_RE.search(name)
     if m:
         parts.append(f"U{m.group(1) or m.group(2)}")
     if women:
         parts.append("W")
-    if _RESERVE_RE.search(name.strip()) or _RESERVE_MID_RE.search(name.strip()):
+    if reserve:
         parts.append("B")
     return " ".join(parts)
 
@@ -851,8 +904,9 @@ def _by_table(name: str, table: dict) -> str:
 
 def _tidy(text: str, exonyms: bool = True) -> str:
     text = _NUM_PREFIX_RE.sub("", text)
-    text = _RESERVE_RE.sub("", text.strip())
-    text = _RESERVE_MID_RE.sub(" ", text)
+    # метка второго состава — на любом языке (книга 195); имя при этом уже
+    # без пометок пола и возраста, их же снимают две строки ниже
+    text = _split_reserve(text.strip())[0]
     text = _WOMEN_RE.sub(" ", text)
     text = _AGE_RE.sub(" ", text)
     text = _NON_WORD_RE.sub(" ", text.upper())
