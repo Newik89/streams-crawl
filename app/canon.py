@@ -739,12 +739,60 @@ def _league_marks(game: dict) -> list[str]:
 def _same_category(game: dict, ref: dict) -> bool:
     """Пол и возраст пары совпадают с кандидатом (та же стена, что в
     `_pair_score`, но без счёта по буквам)."""
-    из_лиги = _league_marks(game)
-    моя = names.pair_category(game.get('home'), game.get('away'))
-    моя = sorted(set((моя + " " + " ".join(из_лиги)).split()))
-    его = sorted(set(names.pair_category(
-        ref.get('home'), ref.get('away')).split()))
+    моя, его = _categories(game, ref)
     return моя == его
+
+
+def _categories(game: dict, ref: dict) -> tuple[list[str], list[str]]:
+    """Категории пары сайта и записи эталона — (моя, его), обе по алфавиту.
+    Пол и возраст сайта берутся и из турнира (`_league_marks`), второй
+    состав («B») — только из имён. Если «B» есть лишь у одной из двух пар,
+    но это одна и та же игра (`_reserve_same`), метка снимается с обеих."""
+    моя = set(names.pair_category(game.get('home'), game.get('away')).split())
+    моя.update(_league_marks(game))
+    его = set(names.pair_category(ref.get('home'), ref.get('away')).split())
+    if ("B" in моя) != ("B" in его) and _reserve_same(game, ref):
+        моя.discard("B")
+        его.discard("B")
+    return sorted(моя), sorted(его)
+
+
+def _reserve_same(game: dict, ref: dict) -> bool:
+    """Книга 195, доводка 06.12 (сравнение старого и нового кода на четырёх
+    сборах: 4 потери). Метку второго состава сайт и эталон пишут по-разному;
+    «B» только у одной из пар ещё не значит «разные команды»:
+
+      Д1. метка только у ЭТАЛОНА, а турнир сайта в переводе словаря лиг —
+          тот же турнир, что у записи эталона (`_league_core`): основа и
+          дубль в одном турнире не играют, значит сайт метку просто не
+          написал. alkass.net «/Al rayan — Al bidaa», Jetour League = QATAR:
+          QSL 2, эталон «Al Rayyan 2 — Al Bidda»; movistarplus.es «Barcelona
+          Atlètic — Terrassa», Segunda Federación, эталон «Barcelona B —
+          Terrassa» (сайт зовёт дубль собственным именем). Турнир сайта
+          словарю не известен или другой — стена стоит;
+      Д2. метка только у САЙТА, и она — голая буква, с которой у эталона
+          начинается следующее слово имени (`names.reserve_initial`):
+          tvarenasport.ba «Werder B — B. Monchengladbach», эталон «Werder
+          Bremen — B. Monchengladbach». Проверяется каждая сторона сайта с
+          меткой — против той же стороны эталона, а не сошлось — против
+          другой (стороны бывают перевёрнуты). «II», «2», буква в скобках
+          сокращением не бывают;
+      Д3. всё остальное — разные команды (ответ «нет»)."""
+    sides = (game.get("home") or "", game.get("away") or "")
+    mine = ["B" in names.category(s).split() for s in sides]
+    his = ["B" in names.category(ref.get(k) or "").split() for k in ("home", "away")]
+    if any(his) and not any(mine):                                        # Д1
+        league = _league_core(game.get("league_canon") or game.get("league") or "")
+        return bool(league) and league == _league_core(ref.get("league") or "")
+    if any(mine) and not any(his):                                        # Д2
+        locals_ = local_pairs(ref)
+        homes = [ref.get("home") or ""] + [h for _lang, h, _a in locals_]
+        aways = [ref.get("away") or ""] + [a for _lang, _h, a in locals_]
+        for order in ((homes, aways), (aways, homes)):
+            if all(not marked or any(names.reserve_initial(side, full) for full in spellings)
+                   for side, marked, spellings in zip(sides, mine, order)):
+                return True
+    return False                                                          # Д3
 
 
 #: как flashscore на своём языке помечает женскую команду, которую по-
@@ -1010,11 +1058,7 @@ def _pair_score(game: dict, ref: dict) -> int:
     # болгарское «Шампионска лига на Азия 2» — второй по силе турнир, а не
     # дубль клуба, и матч Arkadag — Al-Muharraq не лёг на эталон, хотя обе
     # команды совпали на 100 (#2061, разбор владельца 10.09)
-    из_лиги = _league_marks(game)
-    моя = names.pair_category(game.get('home'), game.get('away'))
-    моя = sorted(set((моя + " " + " ".join(из_лиги)).split()))
-    его = sorted(set(names.pair_category(
-        ref.get('home'), ref.get('away')).split()))
+    моя, его = _categories(game, ref)
     # В теннисе буква пола в имени ничего не значит: эталон пишет игроков с
     # инициалом («Zheng W.», «Osuigwe W.» — это не «женская», а имя), пол
     # задаёт турнир. Стена по категории тут только мешала: «Kraus W» с

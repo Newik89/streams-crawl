@@ -16,7 +16,10 @@ vtoroy-sostav.md` кухни). Проверяется:
   * пара целиком: метка хозяев не теряется, пол и возраст не страдают;
   * буквы: «Ajax II» и «Jong Ajax» — одна команда, «Willem II» — не «Willem»
     второго состава;
-  * сверка: игры жалоб сводятся с матчами эталона.
+  * сверка: игры жалоб сводятся с матчами эталона;
+  * доводка Д1–Д3 (`canon._reserve_same`): четыре пары, которые сравнение
+    старого и нового кода на четырёх сборах показало потерянными, и их
+    ловушки.
 
 В сеть не ходит. База — пустая, во временной папке. Запуск:
 
@@ -194,6 +197,62 @@ def main() -> int:
     a = canon.align([g], [willem])
     проверка("Willem II — Den Bosch сводится как раньше",
              [r.get("fs_id") for x, r, _ in a["sure"] if x is g], ["willem"])
+
+    print("Доводка Д1–Д3: метку второго состава сайт и эталон пишут по-разному")
+    def сведено(game, ref, лиги=None):
+        a = canon.align([game], [ref], лиги or {})
+        return [r.get("fs_id") for x, r, _ in a["sure"] if x is game]
+
+    qsl2 = {"Jetour League": "QATAR: QSL 2"}
+    rayyan = эталон("Al Rayyan 2", "Al Bidda", "QATAR: QSL 2", "2026-11-30T16:15", "rayyan2")
+    def alkass():
+        return {"home": "/Al rayan", "away": "Al bidaa", "sport": "F",
+                "league": "Jetour League", "start_kyiv": "2026-11-30T15:45"}
+    проверка("Д1: alkass.net «/Al rayan — Al bidaa», турнир тот же — сайт метку не написал",
+             сведено(alkass(), rayyan, qsl2), ["rayyan2"])
+    проверка("Д1: тот же заголовок, турнир словарю не известен — стена стоит",
+             сведено(alkass(), rayyan), [])
+    barca = эталон("Barcelona B", "Terrassa", "SPAIN: Segunda RFEF - Group 2",
+                   "2026-11-28T18:30", "barcaB")
+    def movistar(лига):
+        return {"home": "Barcelona Atlètic", "away": "Terrassa", "sport": "F",
+                "league": лига, "start_kyiv": "2026-11-28T18:25"}
+    проверка("Д1: movistarplus.es «Barcelona Atlètic — Terrassa» — дубль под своим именем",
+             сведено(movistar("Segunda Federación"), barca,
+                     {"Segunda Federación": "SPAIN: Segunda RFEF - Group 2"}), ["barcaB"])
+    проверка("Д1: словарь привязал ярлык к другой группе той же лиги — турнир тот же",
+             сведено(movistar("Segunda Federación"), barca,
+                     {"Segunda Federación": "SPAIN: Segunda RFEF - Group 1"}), ["barcaB"])
+    проверка("Д1: турнир сайта другой (кубок) — основа с дублем не сводится",
+             сведено({"home": "Barcelona", "away": "Terrassa", "sport": "F",
+                      "league": "Copa del Rey", "start_kyiv": "2026-11-28T18:25"}, barca,
+                     {"Copa del Rey": "SPAIN: Copa del Rey"}), [])
+    werder = эталон("Werder Bremen", "B. Monchengladbach", "GERMANY: Bundesliga",
+                    "2026-11-27T21:30", "werder")
+    def arena(home):
+        return {"home": home, "away": "B. Monchengladbach", "sport": "F",
+                "league": "Njemačka liga", "start_kyiv": "2026-11-27T21:30"}
+    проверка("Д2: tvarenasport.ba «Werder B» — буква «B» это Bremen",
+             сведено(arena("Werder B"), werder), ["werder"])
+    проверка("Д2: «Werder II» и «Werder (B)» — сокращением не бывают",
+             (сведено(arena("Werder II"), werder), сведено(arena("Werder (B)"), werder)),
+             ([], []))
+    проверка("Д2: буква и слово — по правилу `names.reserve_initial`",
+             [names.reserve_initial(a, b) for a, b in (
+                 ("Werder B", "Werder Bremen"), ("Βέρντερ Β", "Βέρντερ Βρέμης"),
+                 ("WERDER B U19", "Werder Bremen U19"),
+                 ("Benfica B", "Benfica"), ("Benfica B", "Benfica Lisbon"),
+                 ("Werder B", "Werder B"), ("Werder II", "Werder Bremen"),
+                 ("Werder (B)", "Werder Bremen"), ("Werder", "Werder Bremen"))],
+             [True, True, True, False, False, False, False, False, False])
+    проверка("Д2: стороны перевёрнуты — метка сверяется с другой стороной эталона",
+             canon._reserve_same({"home": "B. Monchengladbach", "away": "Werder B"}, werder),
+             True)
+    проверка("Д3: «Benfica B — Porto» и матч основы «Benfica — Porto» — разные игры",
+             сведено({"home": "Benfica B", "away": "Porto", "sport": "F", "league": "",
+                      "start_kyiv": "2026-12-06T17:45"},
+                     эталон("Benfica", "Porto", "PORTUGAL: Liga Portugal",
+                            "2026-12-06T17:45", "benfica")), [])
 
     print(f"\nИтог: зелёных {зелёных}, красных {красных}")
     return 1 if красных else 0

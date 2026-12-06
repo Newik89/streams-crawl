@@ -876,6 +876,29 @@ def pair_category(*texts: str) -> str:
                      any(_split_reserve(t)[1] for t in texts))
 
 
+#: голая буква в конце имени: её сайт мог поставить вместо целого слова
+_RESERVE_LETTER_RE = re.compile(r"(?<=\w)\s+([BΒ])\s*$", re.I)
+
+
+def reserve_initial(site: str, full: str) -> bool:
+    """Правило Д2 книги 195 (`canon._reserve_same`): буква в конце имени у
+    сайта — не второй состав, а первая буква следующего слова полного имени.
+    «Werder B» у tvarenasport.ba — это «Werder Bremen» (как русское
+    «Айнтрахт Б» — Брауншвейг). `full` — имя эталона БЕЗ метки состава.
+    Сравнение — без регистра и надстрочных знаков; пол и возраст снимаются.
+    Метки «II», «2» и буква в скобках сокращением не бывают — им «нет»."""
+    text = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", site or "")).split())
+    m = _RESERVE_LETTER_RE.search(text)
+    if not m:
+        return False
+    base, letter = _fold(text[:m.start()]), _fold(m.group(1))
+    whole = _fold(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", full or "")))
+    # после основы — слово на эту букву, и длиннее одной буквы
+    return (whole.startswith(base + " " + letter)
+            and len(whole) > len(base) + 2
+            and whole[len(base) + 2] != " ")
+
+
 def _category(name: str, women: bool, reserve: bool) -> str:
     parts = []
     m = _AGE_RE.search(name)
