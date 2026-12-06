@@ -1,0 +1,22 @@
+{
+ "срез": "sbor-613-next-gen",
+ "откуда": "сбор #613, 05.12: Next Gen ATP Finals 10.12 — пять строк пяти сайтов",
+ "часы_utc": "2026-12-05 20:03",
+ "окно": 6,
+ "сайты": [
+  "cosmotetv.gr",
+  "epg.cyta.com.cy",
+  "maxsport.live",
+  "oneplay.cz",
+  "sporttv.pt",
+  "teleman.pl",
+  "tvarenasport.com",
+  "tvmatchen.nu",
+  "tvpassport.com",
+  "ziggosport.nl"
+ ],
+ "дни": [
+  "2026-12-10"
+ ],
+ "строк": 94
+}
