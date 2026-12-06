@@ -52,7 +52,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from app import alive, crawl_hook, db, redo, trigger, watch  # noqa: E402
+from app import alive, copy_guard, crawl_hook, db, redo, trigger, watch  # noqa: E402
 
 #: С7: где на сервере лежит результат последнего влитого полного сбора
 #: (`git pull` в streams-update.sh): отчёт и игры едут одним коммитом
@@ -1008,9 +1008,25 @@ def server_move() -> None:
               f"{type(beda).__name__}: {beda}")
 
 
+def copy_silence(conn) -> None:
+    """Книга 194: ночной полной копии нет 3 суток — ТРЕВОГА в «Прогоны»
+    (правила К1–К4 — в шапке `app/copy_guard.py`). До проверки GitHub: его
+    молчание (С1) эту проверку срывать не должно. Сбой самой проверки
+    сторожа не роняет — строка в журнал."""
+    try:
+        words = copy_guard.check(conn, _now())
+        if words:
+            watch.note(conn, words, who=copy_guard.WHO)
+            print(f"{_now():%d.%m %H:%M} {words}")
+    except Exception as error:      # noqa: BLE001 — сторож заказов важнее
+        print(f"{_now():%d.%m %H:%M} проверка ночной копии не прошла: {error!r}")
+
+
 def _run(check: bool) -> int:
     conn = db.connect(db.BUSY_TIMEOUT_SCRIPT)
     try:
+        if not check:
+            copy_silence(conn)
         tick(conn, _now(), check)     # часы — после ожидания замка
         if not check and not os.environ.get(alive.KICKED_ENV):
             # отметка «жив» — только после удачной проверки и только из cron:
