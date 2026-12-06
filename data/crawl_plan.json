@@ -1,6 +1,6 @@
 {
  "days": 2,
- "built": "2026-11-19",
+ "built": "2026-12-07",
  "note": "дата в адресах — метка, подставляется в день обхода",
  "sources": [
   {
@@ -706,6 +706,7 @@
     "Azam Sports 2 HD",
     "Azam Sports 3 HD",
     "Azam Sports HD",
+    "Benfica TV - BTV 1",
     "ESPN 2 Netherlands",
     "ESPN 3 Netherlands",
     "ESPN 4 Netherlands",
@@ -785,6 +786,10 @@
     {
      "name": "Azam Sports HD",
      "pattern": "https://www.livesoccertv.com/channels/azam-sports-hd-tanzania/"
+    },
+    {
+     "name": "Benfica TV - BTV 1",
+     "pattern": "https://www.livesoccertv.com/channels/benfica-tv/"
     },
     {
      "name": "ESPN 2 Netherlands",
