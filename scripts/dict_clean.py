@@ -16,7 +16,10 @@ r"""Чистка словаря имён — пакет C аудита (14.09.20
   куски    написание — кусок заголовка программы, а не имя: «Μαρκό | 14η
            Αγωνιστική», «Футбол. Чемпионат Испании. 16-й тур. Бетис» (книга
            197, `canon.title_piece`: в написании есть делитель заголовка, и
-           более короткий его край уже читается как эта команда);
+           более короткий его край уже читается как эта команда). Книга 202:
+           кусок не удаляется вслепую — чистое написание у команды есть →
+           снимается; нет, но ему можно верить → запись ЗАМЕНЯЕТСЯ чистым;
+           иначе остаётся как есть;
   чужие    написание буквами явно за один клуб, а висит ещё и на непохожем:
            «מכבי חיפה» → и Maccabi Rishon, «Besiktas» → и Bnei Yehuda. С
            непохожего снимается — кроме эталонной команды, которую обошёл
@@ -43,6 +46,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -158,16 +162,84 @@ def matches(conn, apply: bool, log) -> str:
     return f"снято {_drop(conn, keys, apply)}"
 
 
+def league_names(conn) -> frozenset:
+    """Подписи лиг из словаря лиг, в нижнем регистре; у «СТРАНА: Лига» ещё и
+    часть после двоеточия — по ним чистка узнаёт заголовок («Serie A. Lecce»)."""
+    out = set()
+    for r in conn.execute("SELECT alias AS name FROM league_aliases "
+                          "UNION SELECT canonical_name FROM leagues"):
+        name = (r["name"] or "").strip().casefold()
+        if name:
+            out.add(name)
+            if ":" in name:
+                out.add(name.split(":", 1)[1].strip())
+    return frozenset(out)
+
+
 def pieces(conn, apply: bool, log) -> str:
-    keys = set()
-    for r in conn.execute(
-            "SELECT DISTINCT a.alias, a.lang, a.team_id, "
-            "       t.canonical_name AS canon "
-            "FROM team_aliases a JOIN teams t ON t.id = a.team_id"):
-        if canon.title_piece(r["alias"], r["canon"]):
-            keys.add((r["team_id"], r["alias"], r["lang"]))
-            log(f"куски  {r['alias']!r} — снято с «{r['canon']}»")
-    return f"снято {_drop(conn, keys, apply)}"
+    """Книга 202: кусок заголовка не удаляется вслепую.
+      • чистое написание у команды уже есть — кусок снимается;
+      • чистого нет, но ему можно верить (`canon.title_clean`) — запись
+        ЗАМЕНЯЕТСЯ чистым написанием («Рубин (Казань). Прямая трансляция» →
+        «Рубин (Казань)»);
+      • чистому верить нельзя, но в куске стоит имя, которое у команды уже
+        есть («Nogomet, Liga prvaka: Liverpool» при «Liverpool»), — снимается;
+      • иначе запись остаётся как есть — ничего не теряем."""
+    leagues = league_names(conn)
+    rows = conn.execute(
+        "SELECT a.id, a.alias, a.lang, a.team_id, t.canonical_name AS canon "
+        "FROM team_aliases a JOIN teams t ON t.id = a.team_id ORDER BY a.id").fetchall()
+    found = [r for r in rows if canon.title_piece(r["alias"], r["canon"], leagues)]
+    bad = {(r["team_id"], r["alias"]) for r in found}
+    own: dict[int, set[str]] = {}                 # чистые написания команды
+    for r in rows:
+        own.setdefault(r["team_id"], {r["canon"]})
+        if (r["team_id"], r["alias"]) not in bad:
+            own[r["team_id"]].add(r["alias"])
+    taken = {(r["alias"], r["lang"]): r["team_id"] for r in rows}
+    drop_ids: list[int] = []
+    swap: list[tuple[str, int]] = []
+    count = {"снято": 0, "заменено": 0, "оставлено": 0}
+    for r in found:
+        alias, team = r["alias"], r["team_id"]
+        run, sure = canon.title_clean(alias, r["canon"], leagues)
+        mine = own[team]
+        if run in mine:
+            drop_ids.append(r["id"])
+            count["снято"] += 1
+            log(f"куски  {alias!r} — снято с «{r['canon']}»: чистое «{run}» у команды есть")
+            continue
+        if sure:
+            holder = taken.get((run, r["lang"]))
+            if holder is None:
+                swap.append((run, r["id"]))
+                mine.add(run)
+                taken[(run, r["lang"])] = team
+                count["заменено"] += 1
+                log(f"куски  {alias!r} — заменено на «{run}» у «{r['canon']}»")
+                continue
+            if holder == team:                    # тот же чистый вариант уже записан
+                drop_ids.append(r["id"])
+                count["снято"] += 1
+                log(f"куски  {alias!r} — снято с «{r['canon']}»: чистое «{run}» у команды есть")
+                continue
+        low = alias.casefold()
+        inner = next((n for n in sorted(mine, key=len, reverse=True) if len(n) >= 3
+                      and not canon._CLEAN_BAD.search(n)
+                      and re.search(r"(?<!\w)" + re.escape(n.casefold()) + r"(?!\w)", low)), "")
+        if inner:
+            drop_ids.append(r["id"])
+            count["снято"] += 1
+            log(f"куски  {alias!r} — снято с «{r['canon']}»: имя «{inner}» у команды есть")
+        else:
+            count["оставлено"] += 1
+            log(f"куски  {alias!r} — ОСТАВЛЕНО за «{r['canon']}»: чистого написания нет"
+                + (f" («{run}» не годится)" if run else ""))
+    if apply:
+        conn.executemany("UPDATE team_aliases SET alias = ? WHERE id = ?", swap)
+        conn.executemany("DELETE FROM team_aliases WHERE id = ?", [(i,) for i in drop_ids])
+    return (f"снято {count['снято']}, заменено чистым написанием {count['заменено']}, "
+            f"оставлено {count['оставлено']}")
 
 
 def third(conn, apply: bool, log) -> str:
