@@ -907,6 +907,14 @@ def _reserve_same(game: dict, ref: dict, mark: str = "B") -> bool:
           меткой — против той же стороны эталона, а не сошлось — против
           другой (стороны бывают перевёрнуты). «II», «2», буква в скобках
           сокращением не бывают;
+      Д4. метка только у САЙТА, и ту же метку у этой стороны пишет зеркало
+          эталона на каком-нибудь языке — английское имя её потеряло
+          (книга 204): запись «Austria Vienna — Wacker Innsbruck», AUSTRIA:
+          2. Liga, по-русски «Аустрия II», по-венгерски «Austria Wien
+          (Am.)», по-гречески «Αούστρια Βιέννης (Ερασ.)» — это любители, и
+          сайт с «Аустрия II» показывает тот же матч. У основы («Austria
+          Vienna» в Bundesliga) зеркала метки не пишут — стена стоит.
+          Стороны сверяются так же, как в Д2;
       Д3. всё остальное — разные команды (ответ «нет»).
 
     `mark` — о какой метке речь: «B» или «C» (книга 198: третий состав
@@ -918,12 +926,14 @@ def _reserve_same(game: dict, ref: dict, mark: str = "B") -> bool:
     if any(his) and not any(mine):                                        # Д1
         league = _league_core(game.get("league_canon") or game.get("league") or "")
         return bool(league) and league == _league_core(ref.get("league") or "")
-    if any(mine) and not any(his):                                        # Д2
+    if any(mine) and not any(his):                                    # Д2, Д4
         locals_ = local_pairs(ref)
         homes = [ref.get("home") or ""] + [h for _lang, h, _a in locals_]
         aways = [ref.get("away") or ""] + [a for _lang, _h, a in locals_]
         for order in ((homes, aways), (aways, homes)):
-            if all(not marked or any(names.reserve_initial(side, full) for full in spellings)
+            if all(not marked or any(names.reserve_initial(side, full)          # Д2
+                                     or mark in names.category(full).split()  # Д4
+                                     for full in spellings)
                    for side, marked, spellings in zip(sides, mine, order)):
                 return True
     return False                                                          # Д3
