@@ -7,6 +7,9 @@ r"""Заведение каналов «GR| Novasports 1 League» и «GR| Novas
 → до заведения строка канала отбрасывается, после — матч взят → заливка
 кладёт отметку в канал Греции с именем владельца (а не заводит новый со
 страной источника) → написание стоит в плане обхода, адресов не прибавилось.
+Вместе с каналами пришла передача перед матчем «Λίγο Πριν τη Σέντρα» с парой в
+подписи (novasports.gr): она отсеивается словом рубрики, матчем остаётся
+строка самого матча.
 
 Запуск: python scripts/test_add_nova_league.py — в сеть не ходит, база временная.
 """
@@ -29,7 +32,7 @@ TMP = Path(tempfile.mkdtemp(prefix="add-nova-league-test-"))
 os.environ["STREAMS_DB"] = str(TMP / "test.db")
 os.environ.pop("STREAMS_LOCAL", None)
 
-from app import channel_page, channel_spelling, crawl, db, store  # noqa: E402
+from app import channel_page, channel_spelling, crawl, db, live, store  # noqa: E402
 from app.parsers import cosmotetv_gr, cyta_com_cy, novasports_gr  # noqa: E402
 
 spec = importlib.util.spec_from_file_location("add_nova_league", ROOT / "scripts" / "add_nova_league.py")
@@ -99,6 +102,12 @@ NOVA = """<div class="channel"><div class="channel-title dark-gray-text bold">No
         <div class="subtitle">Ξανά κοντά σας στις 18:00</div>
 </div></div>
 <div class="tv-broadcast  mb-1 mx-0 fw row start-start"><div class="time">
+    18:00    </div><div class="column start-start ">
+        <div class="title">Λίγο Πριν τη Σέντρα (Ζ)</div>
+        <div class="subtitle">Λεβαδειακός - Asteras AKTOR</div>
+        <strong class="accent-text round-box live-now row center-center"><small>LIVE</small></strong>
+</div></div>
+<div class="tv-broadcast  mb-1 mx-0 fw row start-start"><div class="time">
     18:30    </div><div class="column start-start ">
         <div class="title">Λεβαδειακός - Asteras AKTOR (Ζ)</div>
         <div class="subtitle">Super League 2026/27</div>
@@ -124,20 +133,22 @@ COSMOTE = json.dumps({"startTime": "2026-12-12T00:00:00+00:00", "endTime": "2026
      "items": [_item("2026-12-12T19:00:00Z", "Ποδόσφαιρο: Παναθηναϊκός - Άρης (Ζ)")]},
     {"title": "Novasports1 League HD", "type": "channel", "callSign": "novaleague1",
      "items": [_item("2026-12-12T10:00:00Z", "Novasports 1 League"),
+               _item("2026-12-12T16:00:00Z", "Λίγο Πριν από τη Σέντρα (Ζ)"),
                _item("2026-12-12T16:30:00Z", "Ποδόσφαιρο: Λεβαδειακός - Αστέρας Aktor (Ζ)")]},
     {"title": "Novasports2 League HD", "type": "channel", "callSign": "novaleague2",
      "items": [_item("2026-12-12T15:00:00Z", "Ποδόσφαιρο: Καλαμάτα - Παναιτωλικός (Ζ)")]},
 ]}, ensure_ascii=False)
 
-#: сайт → (страница, разбор, пара на канале 1, пара на канале 2)
+#: сайт → (страница, разбор, пара на канале 1, пара на канале 2, начало матчей по часам страницы:
+#: у ручки cosmotetv.gr время в UTC)
 PAGES = {
     "epg.cyta.com.cy": (CYTA, lambda html, ch: cyta_com_cy.parse(html, url=SITES["epg.cyta.com.cy"][3], channels=ch),
-                        "Levadiakos - Asteras AKTOR", "Kalamata - Panetolikos"),
+                        "Levadiakos - Asteras AKTOR", "Kalamata - Panetolikos", ("18:30", "17:00")),
     "novasports.gr": (NOVA, lambda html, ch: novasports_gr.parse(html, day=date(2026, 12, 12), tz="Europe/Athens",
                                                                 url=SITES["novasports.gr"][3], channels=ch),
-                      "Λεβαδειακός - Asteras AKTOR", "Καλαμάτα - Παναιτωλικός"),
+                      "Λεβαδειακός - Asteras AKTOR", "Καλαμάτα - Παναιτωλικός", ("18:30", "17:00")),
     "cosmotetv.gr": (COSMOTE, lambda html, ch: cosmotetv_gr.parse(html, url=SITES["cosmotetv.gr"][3], channels=ch),
-                     "Λεβαδειακός - Αστέρας Aktor", "Καλαμάτα - Παναιτωλικός"),
+                     "Λεβαδειακός - Αστέρας Aktor", "Καλαμάτα - Παναιτωλικός", ("16:30", "15:00")),
 }
 
 
@@ -181,13 +192,22 @@ def listed(conn, domain: str):
     return channel_spelling.Listed(plan[domain]["include"]), plan[domain]
 
 
+MARKERS = live.load()
+
+
+def rows(conn, domain: str) -> list:
+    """Страница сайта через разборщик со списком владельца → строки с парой."""
+    html, parse = PAGES[domain][:2]
+    return [p for p in parse(html, listed(conn, domain)[0])
+            if p.match_raw.strip()]      # пробел — знак «пары нет»
+
+
 def pairs(conn, domain: str) -> dict[str, list[str]]:
-    """Страница сайта через разборщик со списком владельца → {канал: [пары]}."""
-    html, parse, _, _ = PAGES[domain]
+    """Строки с парой, которые отсев (`live.check`) берёт игрой → {канал: [«ЧЧ:ММ пара»]}."""
     out: dict[str, list[str]] = {}
-    for p in parse(html, listed(conn, domain)[0]):
-        if p.match_raw.strip():          # пробел — знак «пары нет»
-            out.setdefault(p.channel_raw, []).append(p.match_raw)
+    for p in rows(conn, domain):
+        if live.check(p, MARKERS).ok:
+            out.setdefault(p.channel_raw, []).append(f"{p.raw_time} {p.match_raw}")
     return out
 
 
@@ -199,7 +219,7 @@ def main() -> int:
     sosedi = {r["id"]: tuple(r) for r in conn.execute("SELECT * FROM channels")}
 
     print("1. до заведения: строки новых каналов отбрасываются, соседи читаются")
-    for domain, (_, _, pair1, pair2) in PAGES.items():
+    for domain in PAGES:
         got = pairs(conn, domain)
         raw1 = skript.САЙТЫ[domain].format(1)
         check(f"{domain}: канала «{raw1}» в разборе нет, сосед есть",
@@ -249,17 +269,37 @@ def main() -> int:
     check("строк столько же", counts(conn) == after, (after, counts(conn)))
 
     print("5. путь: страница → разборщик со списком → канал Греции")
-    for domain, (_, _, pair1, pair2) in PAGES.items():
+    for domain, (_, _, pair1, pair2, (hm1, hm2)) in PAGES.items():
         got = pairs(conn, domain)
         raw1, raw2 = (skript.САЙТЫ[domain].format(n) for n in skript.НОМЕРА)
-        check(f"{domain}: матч на «{raw1}» взят", got.get(raw1) == [pair1], got)
-        check(f"{domain}: матч на «{raw2}» взят", got.get(raw2) == [pair2], got)
+        check(f"{domain}: матч на «{raw1}» взят один раз, начало {hm1}", got.get(raw1) == [f"{hm1} {pair1}"], got)
+        check(f"{domain}: матч на «{raw2}» взят один раз, начало {hm2}", got.get(raw2) == [f"{hm2} {pair2}"], got)
         check(f"{domain}: сосед читается, как раньше", len(got) == 3, got)
         n = counts(conn)[0]
         check(f"{domain}: заливка кладёт отметки в «GR| Novasports 1–2 League»",
               (store._channel_id(conn, raw1, src[domain]), store._channel_id(conn, raw2, src[domain]))
               == (ids.get(1), ids.get(2)))
         check(f"{domain}: нового канала заливка не завела", counts(conn)[0] == n)
+
+    print("5а. передача перед матчем «Λίγο Πριν τη Σέντρα» — не матч")
+    show = [p for p in rows(conn, "novasports.gr") if p.raw_time == "18:00"]
+    check("novasports.gr: передача прочитана строкой с парой в 18:00, название ушло в рубрику",
+          len(show) == 1 and show[0].match_raw == "Λεβαδειακός - Asteras AKTOR"
+          and show[0].league_raw == "Λίγο Πριν τη Σέντρα",
+          [(p.raw_time, p.match_raw, p.league_raw) for p in show])
+    verdict = live.check(show[0], MARKERS) if show else None
+    check("отсев снимает её словом рубрики", verdict is not None and not verdict.ok
+          and "стоп-жанр" in verdict.reason and "σεντρα" in verdict.reason.casefold(), verdict)
+    for section in ("stop_genre", "stop_title"):
+        book = json.loads((ROOT / "data" / "markers.json").read_text(encoding="utf-8"))[section]
+        words = [w for group in book.values() if isinstance(group, list) for w in group]
+        check(f"слова передачи стоят в разделе {section} словаря",
+              "λίγο πριν τη σέντρα" in words and "λίγο πριν από τη σέντρα" in words)
+    check("cosmotetv.gr: «Λίγο Πριν από τη Σέντρα (Ζ)» — стоп-слово заголовка",
+          "σεντρα" in MARKERS.found(MARKERS.stop_title, "Λίγο Πριν από τη Σέντρα (Ζ)").casefold())
+    check("название лиги и пара со словом «Πριν» рядом не задеты",
+          not MARKERS.found(MARKERS.stop_genre, "Super League 2026/27")
+          and not MARKERS.found(MARKERS.stop_title, "Λεβαδειακός - Asteras AKTOR (Ζ)"))
 
     print("6. план обхода и ссылка ↗")
     for domain in SITES:

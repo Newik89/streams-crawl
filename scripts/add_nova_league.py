@@ -33,6 +33,11 @@ Asteras 12.12, Atromitos — Olympiacos и PAOK — Panathinaikos 13.12.
    «Magenta Sport 1 League» и кипрские «Novasports 2HD» — другие каналы.
 6. Идемпотентно; без `--apply` — только показ, база не меняется.
 
+Вместе с каналами пришла передача перед матчем: novasports.gr за полчаса до
+игры ставит «Λίγο Πριν τη Σέντρα» с парой в подписи. Её снимает отсев по слову
+рубрики (`data/markers.json`, разделы `stop_genre` и `stop_title`), скрипт
+тут ни при чём — проверка в том же тесте.
+
 Гонять в ОБЕИХ базах (сначала без `--apply`):
     venv\Scripts\python.exe scripts/add_nova_league.py --apply
     ssh root@157.245.77.140 "cd streams-schedule && venv/bin/python scripts/add_nova_league.py --apply"
