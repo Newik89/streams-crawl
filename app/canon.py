@@ -1612,6 +1612,46 @@ def _one_team(mine: str, canon: str) -> bool:
     return not (_VERSUS.search(mine) and not _VERSUS.search(canon))
 
 
+# ── Книга 203: пара в кавычках — кавычка стоит на границе имени (К6) ─────────
+#
+# trt.net.tr берёт в кавычки всю пару: «FA Cup 2. Tur Futbol Karşılaşması
+# "Salisbury - Blackpool"», «TFF 1.LİG " Fatih Karagümrük A.Ş - Van Spor
+# Futbol Kulubü "». Тире пары режет заголовок внутри кавычек: у хозяев
+# остаётся открывающая кавычка без пары, у гостей — закрывающая. Делителей
+# заголовка перед именем нет, и в словарь ложилось «Tur Futbol Karşılaşması
+# Salisbury» (предел книги 197). Правило:
+#   К6. у хозяев непарная кавычка (всего кавычек в стороне нечётное число)
+#       стоит ПЕРЕД словом, у гостей — ПОСЛЕ слова: имя хозяев — всё после
+#       неё, имя гостей — всё до неё. Нужны обе сразу.
+# Не трогаем: кавычки парами в каждой стороне («"Спартак" - "Динамо"
+# (Москва)», «Nantero "92" - …»); кавычку внутри слова — ивритское сокращение
+# («מכבי פ"ת», «הפועל ת"א»); закрывающую у хозяев и открывающую у гостей
+# («Trabzonspor" - Vilniaus "Rytas» — опечатка сайта, границ имён не даёт).
+_QUOTES = "«»“”„\""
+
+
+def _quote_cut(side: str, home: bool) -> int:
+    """К6: место непарной кавычки-границы в стороне заголовка, иначе −1.
+    `home` — ищем открывающую (последнюю, перед словом), иначе закрывающую
+    (первую, после слова)."""
+    marks = [i for i, ch in enumerate(side) if ch in _QUOTES]
+    if len(marks) % 2 == 0:
+        return -1
+    i = marks[-1] if home else marks[0]
+    near = side[i - 1:i] if home else side[i + 1:i + 2]     # сосед со стороны заголовка
+    name = side[i + 1:] if home else side[:i]
+    if (near and (near.isalnum() or near == "_")) or not name.strip():
+        return -1
+    return i
+
+
+def quoted_sides(h: str, a: str) -> tuple[str, str]:
+    """Стороны пары, взятой в кавычки целиком (К6), — без заголовка вокруг;
+    кавычки не те — стороны как были."""
+    i, j = _quote_cut(h, True), _quote_cut(a, False)
+    return (h[i + 1:], a[:j]) if i >= 0 and j >= 0 else (h, a)
+
+
 def _entry_sides(game: dict):
     """Написания пары в сырых строках сайтов: именно они придут и завтра,
     поэтому алиасы вяжем и к ним, а не только к склеенному имени игры."""
@@ -1620,6 +1660,7 @@ def _entry_sides(game: dict):
         for sep in _SEPS:
             if sep in title:
                 h, _, a = title.partition(sep)
+                h, a = quoted_sides(h, a)                                   # К6
                 if 0 < len(h.strip()) <= 60 and 0 < len(a.strip()) <= 60:
                     yield h.strip(" «»\"'."), a.strip(" «»\"'.")
                 break
@@ -1657,7 +1698,8 @@ def _entry_sides(game: dict):
 #       BURSASPOR»), в словарь не идёт.
 # Пределы: короткое слово вида спорта или лиги с точкой прямо перед именем
 # («НБА. Бостон», «Tenis. Sparta») и заголовок слитно короче порога К5 («Tur
-# Futbol Karşılaşması Salisbury») остаются, как были.
+# Futbol Karşılaşması Salisbury») остаются, как были. Пару, взятую в кавычки
+# целиком, заголовок не портит — её стороны чистит К6 книги 203 (выше).
 _CHUNK_SEP = re.compile(r"(\s+\|\s*|\s*\|\s+|(?<=\S)[.,;]\s+(?!\())")
 _EDGE_QUOTES = re.compile("(?<!\\S)[«»“”„\"]+|[«»“”„\"]+(?!\\S)|[«»“”„\"]+(?=[.,;]\\s)")
 #: имя пишется с точкой: «St. Pauli», «Eto N.», «B. Monchengladbach»
