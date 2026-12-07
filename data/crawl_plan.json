@@ -1,6 +1,6 @@
 {
  "days": 2,
- "built": "2026-12-07",
+ "built": "2026-12-08",
  "note": "дата в адресах — метка, подставляется в день обхода",
  "sources": [
   {
@@ -343,7 +343,9 @@
     "Magenta Sport 8",
     "Magenta Sport 9",
     "Magenta Sport Highlights",
-    "Magenta Sport Start"
+    "Magenta Sport Start",
+    "Novasports1 League HD",
+    "Novasports2 League HD"
    ],
    "parser": "",
    "browser": false,
@@ -545,6 +547,8 @@
     "Novasports 6 HD",
     "Novasports PrimeHD",
     "Novasports Start HD",
+    "Novasports1 League HD",
+    "Novasports2 League HD",
     "Novasportsextra1HD",
     "Novasportsextra2HD",
     "Novasportsextra3HD",
@@ -3492,7 +3496,9 @@
     "Novasports Premier League",
     "Novasports Prime",
     "Novasports Εxtra1",
+    "Novasports1 League",
     "Novasports1HD",
+    "Novasports2 League",
     "Novasports2HD",
     "Novasports3HD",
     "Novasports4HD",
