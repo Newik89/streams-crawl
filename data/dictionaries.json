@@ -26137,6 +26137,17 @@
       "country": null,
       "aliases": [
         "Balzan F.C.",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
+        "Birkirkara",
         "Μπάλτζαν",
         "Балзан",
         "Бальцан",
@@ -33731,6 +33742,7 @@
       "name": "Besiktas U19",
       "country": null,
       "aliases": [
+        "BESIKTAS U19",
         "Besiktas -19",
         "Besiktas -19",
         "Beşiktaş Istanbul U19",
@@ -35401,6 +35413,17 @@
       "name": "Birkirkara",
       "country": null,
       "aliases": [
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
+        "Balzan",
         "FC Birkirkara",
         "Μπιρκίρκαρα",
         "Биркиркара",
@@ -39218,6 +39241,7 @@
         "Бостон Селтикс",
         "Бостън Селтикс",
         "בוסטון",
+        "בוסטון סלטיקס",
         "בוסטון, עונה סדירה"
       ]
     },
@@ -54544,6 +54568,21 @@
         "Τσέρνι Μ. (Τσε)",
         "Черни М.",
         "Черны М. (Чех)"
+      ]
+    },
+    {
+      "name": "Cerny M. (Cze) RETIRED",
+      "country": null,
+      "aliases": [
+        "Cerny M. (Cze) FELADTA",
+        "Cerny M. (Cze) GERI ÇEKILDI",
+        "Cerny M. (Cze) KRECZ",
+        "Cerny M. (Cze) RETRAS",
+        "Černý M. (Cze) SKREČ",
+        "Černý M. (Cze) SKREČ",
+        "Τσέρνι Μ. (Τσε) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Черни М. (Cze) ВІДМОВА",
+        "Черны М. (Чех) ОТКАЗ"
       ]
     },
     {
@@ -96079,6 +96118,7 @@
       "name": "Framingham State W",
       "country": null,
       "aliases": [
+        "Framingham State (Ж)",
         "Framingham State F",
         "Framingham State Ž",
         "Φράμινγκχαμ Στέιτ Γ"
@@ -109956,6 +109996,21 @@
       ]
     },
     {
+      "name": "Guttau N. (Ger) RETIRED",
+      "country": null,
+      "aliases": [
+        "Guttau N. (Ger) FELADTA",
+        "Guttau N. (Ger) GERI ÇEKILDI",
+        "Guttau N. (Ger) KRECZ",
+        "Guttau N. (Ger) RETRAS",
+        "Guttau N. (Ger) SKREČ",
+        "Guttau N. (Ger) SKREČ",
+        "Γκουτό Ν. (Γερ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Гуттау Н. (Ger) ВІДМОВА",
+        "Гуттау Н. (Гер) ОТКАЗ"
+      ]
+    },
+    {
       "name": "Guyana",
       "country": null,
       "aliases": [
@@ -110199,6 +110254,7 @@
       "country": null,
       "aliases": [
         "Gżira United",
+        "Mosta",
         "Γκζίρα",
         "Гзира",
         "Гзира",
@@ -110734,6 +110790,21 @@
         "Habib A. (Вел)",
         "Χαμπίμπ Α. (Μβρ)",
         "Хабіб А."
+      ]
+    },
+    {
+      "name": "Habib A. (Gbr) RETIRED",
+      "country": null,
+      "aliases": [
+        "Habib A. (Gbr) FELADTA",
+        "Habib A. (Gbr) GERI ÇEKILDI",
+        "Habib A. (Gbr) KRECZ",
+        "Habib A. (Gbr) RETRAS",
+        "Habib A. (Gbr) SKREČ",
+        "Habib A. (Gbr) SKREČ",
+        "Habib A. (Вел) ОТКАЗ",
+        "Χαμπίμπ Α. (Μβρ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Хабіб А. (Gbr) ВІДМОВА"
       ]
     },
     {
@@ -130189,7 +130260,8 @@
         "Γίπο (Φιν)",
         "ДЖИППО",
         "Джиппо",
-        "ЙИППО"
+        "ЙИППО",
+        "ЙИППО (Фин)"
       ]
     },
     {
@@ -137453,6 +137525,13 @@
       ]
     },
     {
+      "name": "Khairu",
+      "country": null,
+      "aliases": [
+        "Хайру"
+      ]
+    },
+    {
       "name": "Khaitan",
       "country": null,
       "aliases": [
@@ -144024,6 +144103,7 @@
         "ΚουΠΣ Ακατέμια (Φιν)",
         "Академия КуПС",
         "КуПС Акатемия",
+        "КуПС Акатемия (Фин)",
         "КуПС Акатемія"
       ]
     },
@@ -147023,6 +147103,7 @@
         "Λάχτι (Φιν)",
         "Лахти",
         "Лахти",
+        "Лахти (Фин)",
         "Лахті"
       ]
     },
@@ -160903,6 +160984,7 @@
         "1. FC Magdeburg",
         "1. FC Magdeburg",
         "2. Bundesliga: Magdeburg",
+        "MAGDEBURG",
         "Magdebourg",
         "Magdeburg",
         "Magdeburgo",
@@ -175939,6 +176021,17 @@
       "name": "Mosta",
       "country": null,
       "aliases": [
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
+        "Gzira",
         "Mosta FC",
         "Mosta FC",
         "Mosta FC",
@@ -178000,6 +178093,7 @@
         "NAC Breda N",
         "NAC Breda Ž",
         "Μπρέντα Γ",
+        "Бреда (Ж)",
         "Бреда W"
       ]
     },
@@ -181154,6 +181248,21 @@
         "Nepliy E. (Мир)",
         "Νέπλιγι Ε. (Κοσ)",
         "Неплій Е."
+      ]
+    },
+    {
+      "name": "Nepliy E. (Wrl) RETIRED",
+      "country": null,
+      "aliases": [
+        "Nepliy E. (Wrl) FELADTA",
+        "Nepliy E. (Wrl) GERI ÇEKILDI",
+        "Nepliy E. (Wrl) KRECZ",
+        "Nepliy E. (Wrl) RETRAS",
+        "Nepliy E. (Wrl) SKREČ",
+        "Nepliy E. (Wrl) SKREČ",
+        "Nepliy E. (Мир) ОТКАЗ",
+        "Νέπλιγι Ε. (Κοσ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Неплій Е. (Wrl) ВІДМОВА"
       ]
     },
     {
@@ -199111,6 +199220,7 @@
       "name": "Penza W",
       "country": null,
       "aliases": [
+        "Penza F",
         "Penza K",
         "Penza W",
         "Penza Ž",
@@ -210965,6 +211075,20 @@
       ]
     },
     {
+      "name": "Rahmani K. (Irn) RETIRED",
+      "country": null,
+      "aliases": [
+        "Rahmani K. (Irn) FELADTA",
+        "Rahmani K. (Irn) GERI ÇEKILDI",
+        "Rahmani K. (Irn) KRECZ",
+        "Rahmani K. (Irn) RETRAS",
+        "Rahmani K. (Irn) SKREČ",
+        "Rahmani K. (Irn) SKREČ",
+        "Rahmani K. (Ιρν) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Рахмані К. (Irn) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Rahmatgonj MFS",
       "country": null,
       "aliases": [
@@ -215206,6 +215330,7 @@
       "name": "Rijnvogels W",
       "country": null,
       "aliases": [
+        "Rijnvogels (Ж)",
         "Rijnvogels N",
         "Rijnvogels Ž",
         "Ριινβόγκελς Γ",
@@ -222178,7 +222303,8 @@
       "country": null,
       "aliases": [
         "ΣαλΡέιπας (Φιν)",
-        "СалРейпас"
+        "СалРейпас",
+        "СалРейпас (Фин)"
       ]
     },
     {
@@ -223118,6 +223244,7 @@
       "name": "Samsunspor U19",
       "country": null,
       "aliases": [
+        "SAMSUNSPOR U19",
         "Samsunspor -19",
         "Samsunspor -19",
         "Samsunspor Sub-19",
@@ -223206,6 +223333,7 @@
         "Сан Антонио Спърс",
         "Сан-Антонио Спёрс",
         "סן אנטוניו",
+        "סן אנטוניו ספרס",
         "סן אנטוניו ספרס, עונה סדירה",
         "סן אנטוניו, עונה סדירה",
         "סן אנטוניו, קדם עונה"
@@ -232100,6 +232228,7 @@
       "name": "Shippensburg Raiders W",
       "country": null,
       "aliases": [
+        "Shippensburg Raiders (Ж)",
         "Shippensburg Raiders Ž",
         "Σίπενσμπεργκ Ράιντερς Γ"
       ]
@@ -250493,6 +250622,7 @@
         "Ter Leede N",
         "Ter Leede Ž",
         "Τερ Λίντε Γ",
+        "Тер Леде (Ж)",
         "Тер Лееде W"
       ]
     },
@@ -271514,6 +271644,7 @@
       "name": "Wartburgia W",
       "country": null,
       "aliases": [
+        "Wartburgia (Ж)",
         "Wartburgia N",
         "Wartburgia Ž",
         "Ουαρτμπούργκια Γ",
@@ -289286,6 +289417,33 @@
       ]
     },
     {
+      "name": "BRAZIL: Sergipano Women - Play Offs",
+      "slug": "brazil-sergipano-women-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "BRASIL: Sergipano Femenino - Playoffs",
+        "BRASIL: Sergipano Feminino - Playoffs",
+        "BRASILE: Sergipano Donne - Play Off",
+        "BRASILIEN: Sergipano - Frauen - Playoffs",
+        "BRASILIEN: Sergipano D - Slutspel",
+        "BRASILIEN: Sergipano Kvinder - Play Offs",
+        "BRAZIL: Sergipano - Žene - Playoff",
+        "BRAZILIA: Sergipano Feminin - Play-off",
+        "BRAZILIË: Sergipano Vrouwen - Play-offs",
+        "BRAZYLIA: Sergipano Kobiety - Play Offy",
+        "BRAZÍLIA: Sergipano - női - Play Off",
+        "BRAZÍLIA: Sergipano - ženy - Play off",
+        "BRAZÍLIE: Sergipano ženy - Play Off",
+        "BREZİLYA: Sergipano Kadınlar - Playofflar",
+        "BRÉSIL: Sergipano - Femmes - Phase Finale",
+        "ΒΡΑΖΙΛΙΑ: Σερτζιπάνο Γυναίκες - Πλέι Οφς",
+        "БРАЗИЛІЯ: Сержіпану (Жінки) - Плей-оф",
+        "БРАЗИЛИЯ: Sergipano Women - Плей-офф",
+        "БРАЗИЛИЯ: Сержипано - жени - Плейофи"
+      ]
+    },
+    {
       "name": "BRAZIL: Serie A",
       "slug": "brazil-serie-a",
       "sport": "F",
@@ -299797,6 +299955,7 @@
       "country": null,
       "aliases": [
         "BEMUTATÓ - FÉRFI: UTS Championship (Világ), salak",
+        "EXHIBITION - МУЖЧИНЫ: UTS Championship (Мир), грунт",
         "EΠΙΔΕΙΞΗ - ΑΝΔΡΕΣ: UTS Τσάμπιονσιπ (Κόσμος), χώμα"
       ]
     },
@@ -301179,6 +301338,7 @@
         "TYSKLAND: Bundesliga",
         "TYSKLAND: Bundesliga",
         "bundesliga Bundesliga",
+        "digisport Bundesliga 2",
         "futbolli",
         "ΓΕΡΜΑΝΙΑ: Bundesliga",
         "Бундеслига",
@@ -318897,7 +319057,8 @@
         "NOVI ZELAND: National League - Veliko finale",
         "ÚJ-ZÉLAND: National League - Grand Final",
         "ΝΕΑ ΖΗΛΑΝΔΙΑ: Νάσιοναλ Λιγκ - Μεγάλος Τελικός",
-        "НОВА ЗЕЛАНДИЯ: Национална лига - Гранд Финал"
+        "НОВА ЗЕЛАНДИЯ: Национална лига - Гранд Финал",
+        "НОВАЯ ЗЕЛАНДИЯ: National League - Гранд-финал"
       ]
     },
     {
@@ -328080,6 +328241,7 @@
       "sport": "F",
       "country": null,
       "aliases": [
+        "SUPERLIGA TURCA",
         "TURCHIA: U19 League",
         "TURCIA: U19 League",
         "TURCJA: U19 League",
@@ -328859,7 +329021,8 @@
         "SAD: NBA Cup - Playoff",
         "USA: NBA Cup - Playoffs",
         "ΗΠΑ: ΝΒΑ Καπ - Πλέι Οφς",
-        "США: NBA Cup - Плей-офф"
+        "США: NBA Cup - Плей-офф",
+        "גביע NBA"
       ]
     },
     {
@@ -330616,7 +330779,8 @@
       "country": null,
       "aliases": [
         "SVIJET: World Tour Final 3x3",
-        "ΚΟΣΜΟΣ: World Tour Final 3x3"
+        "ΚΟΣΜΟΣ: World Tour Final 3x3",
+        "МИР: World Tour Final 3x3"
       ]
     },
     {
@@ -332065,6 +332229,13 @@
       "source": "diemaxtra.nova.bg"
     },
     {
+      "name": "BG MAX Sport 2",
+      "country": "BG",
+      "language": null,
+      "alias": "MAX Sport 2",
+      "source": "maxsport.live"
+    },
+    {
       "name": "BG MAX Sport 3",
       "country": "BG",
       "language": null,
@@ -332146,13 +332317,6 @@
       "country": "BG",
       "language": null,
       "alias": "MAX Sport 1",
-      "source": "maxsport.live"
-    },
-    {
-      "name": "MAX Sport 2",
-      "country": "BG",
-      "language": null,
-      "alias": "MAX Sport 2",
       "source": "maxsport.live"
     },
     {
@@ -336489,6 +336653,13 @@
       "source": "sporttv.pt"
     },
     {
+      "name": "PT| Benfica TV",
+      "country": "PT",
+      "language": null,
+      "alias": "Benfica TV - BTV 1",
+      "source": "livesoccertv.com"
+    },
+    {
       "name": "PT| RTP 1",
       "country": "PT",
       "language": null,
@@ -340233,6 +340404,7 @@
     "Aoyama S./Liang E. S.": "T",
     "Apea Akrotiriou": "F",
     "Apoel BC": "F",
+    "Apollon": "B",
     "April W": "F",
     "Arab Contractors": "F",
     "Ararat-Armenia": "F",
@@ -341354,6 +341526,7 @@
     "Honved": "F",
     "Honved W": "F",
     "Horoya": "F",
+    "Horsens": "B",
     "Hortaleza": "F",
     "Houston": "B",
     "Houston Dash W": "F",
@@ -342238,6 +342411,7 @@
     "Oxford City": "F",
     "Oxford Utd": "F",
     "PAEEK": "F",
+    "PAOK": "B",
     "PAOK B": "F",
     "PAOK U19": "F",
     "PAOK W": "F",
@@ -343073,6 +343247,7 @@
     "Vaerlose": "B",
     "Valadares Gaia W": "F",
     "Valcea": "B",
+    "Valencia": "B",
     "Valencia W": "F",
     "Valentova T.": "T",
     "Valerenga": "F",
@@ -343643,6 +343818,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "diemaxtra.nova.bg, livesoccertv.com, poverkhnost.tv",
+      "led_to": "Al Nassr | Al Nasr",
+      "truth": "Al Nassr",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Al-Nassr",
+      "lang": "bs de hr ru sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "livesoccertv.com, poverkhnost.tv, sportklub.hr",
       "led_to": "Al Nassr | Al Nasr",
       "truth": "Al Nassr",
       "note": "вид спорта F",
@@ -344611,6 +344798,18 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "be bg pl ro ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, maxsport.live, news.by",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "be pl ro ru",
       "class": "двусмысленно",
       "team": null,
@@ -344863,6 +345062,18 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "bg bs de el hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, maxsport.live",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "bg bs el hr ro sr tr",
       "class": "двусмысленно",
       "team": null,
@@ -344912,6 +345123,18 @@
     {
       "alias": "FC Barcelona",
       "lang": "bs cs da el es fi he hr lt nl pl ro sq sr sv",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, movistarplus.es",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bs cs da el es fi he hr nl pl ro sq sr sv",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "digisport.ro, epg.cyta.com.cy, movistarplus.es",
@@ -345955,6 +346178,18 @@
     },
     {
       "alias": "Pogon",
+      "lang": "bs de hr ru sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "poverkhnost.tv, start.sportdigital.de, tvarenasport.com",
+      "led_to": "Pogon Szczecin | Korona Kielce",
+      "truth": "Pogon Szczecin",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Pogon",
       "lang": "bs hr pl ru sr",
       "class": "двусмысленно",
       "team": null,
@@ -346021,6 +346256,18 @@
       "source_domain": "digisport.ro, epg.cyta.com.cy, livesoccertv.com",
       "led_to": "Racing Santander | Racing Club",
       "truth": "Racing Santander",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "RADNIČKI 1923",
+      "lang": "bs hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "tvarenasport.hr",
+      "led_to": "Radnicki 1923 | Radnicki Nis",
+      "truth": null,
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -346459,6 +346706,18 @@
     },
     {
       "alias": "SK Slavia Praga",
+      "lang": "bs cs el fi fr he hr nl pl ro sq sr sv",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "cosmotetv.gr, digisport.ro, epg.cyta.com.cy",
+      "led_to": "Slavia Praha | Slavia Prague",
+      "truth": "Slavia Prague",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "SK Slavia Praga",
       "lang": "bs cs el fi he hr nl pl ro sq sr sv",
       "class": "двусмысленно",
       "team": null,
@@ -346639,6 +346898,18 @@
     },
     {
       "alias": "Sabah FK",
+      "lang": "bg bs cs el es fi fr he hr hu nl pl ro sq sr sv",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
+      "led_to": "Sabah Baku | Sabah FC",
+      "truth": "Sabah FC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Sabah FK",
       "lang": "bg bs cs el es fi he hr hu nl pl ro sq sr sv",
       "class": "двусмысленно",
       "team": null,
@@ -346652,6 +346923,18 @@
     {
       "alias": "Sabah FK",
       "lang": "bg bs cs el es he hr hu nl pl ro sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
+      "led_to": "Sabah Baku | Sabah FC",
+      "truth": "Sabah FC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Sabah FK",
+      "lang": "bg bs el hr pl ro sq sr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
@@ -346915,6 +347198,18 @@
     },
     {
       "alias": "TSG 1899 Hoffenheim",
+      "lang": "bs hr pl sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "teleman.pl, tvarenasport.com",
+      "led_to": "Hoffenheim | Freiburg",
+      "truth": "Hoffenheim",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "TSG 1899 Hoffenheim",
       "lang": "pl",
       "class": "двусмысленно",
       "team": null,
@@ -347143,6 +347438,18 @@
     },
     {
       "alias": "Villarreal CF",
+      "lang": "be bg pl ro ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, maxsport.live, news.by",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
       "lang": "be pl ro ru",
       "class": "двусмысленно",
       "team": null,
@@ -347239,6 +347546,18 @@
     },
     {
       "alias": "Villarreal CF",
+      "lang": "bg bs cs el es fi fr he hr hu nl pl ro sq sr sv",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
       "lang": "bg bs cs el es fi he hr hu nl pl ro sq sr sv",
       "class": "двусмысленно",
       "team": null,
@@ -347303,6 +347622,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "digisport.ro, maxsport.live, movistarplus.es",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
+      "lang": "bg bs el hr pl ro sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
       "led_to": "Real Sociedad | Villarreal",
       "truth": "Villarreal",
       "note": "вид спорта F",
@@ -348145,6 +348476,18 @@
       "source_domain": "diemaxtra.nova.bg",
       "led_to": "Slavija | Slavia Sofia | Slavia Mozyr | Slavia Prague",
       "truth": "Slavia Sofia",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Спартак",
+      "lang": null,
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": null,
+      "led_to": "Spartak Moscow | Spartak Varna | S. Kostroma",
+      "truth": null,
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
