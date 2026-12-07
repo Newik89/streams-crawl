@@ -1725,9 +1725,8 @@ def _abbr_head(part: list[tuple[str, str]], ref_name: str, game_name: str) -> bo
     return not (words <= 1 and _reads_as(text, ref_name, game_name))
 
 
-def _name_runs(chunks: list[tuple[str, str]], last: bool, ref_name: str, game_name: str):
-    """К3: наборы кусков с нужного края, которые читаются как команда, — от
-    самого короткого. Ни одного (К4) — пусто."""
+def _sized_runs(chunks: list[tuple[str, str]], last: bool, ref_name: str, game_name: str):
+    """К3 с размером: «сколько кусков в наборе, сам набор»."""
     for size in range(1, len(chunks) + 1):
         part = chunks[len(chunks) - size:] if last else chunks[:size]
         rest = chunks[:len(chunks) - size] if last else chunks[size:]
@@ -1735,7 +1734,14 @@ def _name_runs(chunks: list[tuple[str, str]], last: bool, ref_name: str, game_na
             continue                                                        # К2в
         run = ("".join(text + sep for text, sep in part[:-1]) + part[-1][0]).strip(" «»\"'.")
         if run and _reads_as(run, ref_name, game_name):
-            yield run
+            yield size, run
+
+
+def _name_runs(chunks: list[tuple[str, str]], last: bool, ref_name: str, game_name: str):
+    """К3: наборы кусков с нужного края, которые читаются как команда, — от
+    самого короткого. Ни одного (К4) — пусто."""
+    for _, run in _sized_runs(chunks, last, ref_name, game_name):
+        yield run
 
 
 def _headline(side: str, ref_name: str, game_name: str) -> bool:
@@ -1754,26 +1760,112 @@ def title_name(side: str, last: bool, ref_name: str, game_name: str) -> str:
     return "" if run and _headline(run, ref_name, game_name) else run                 # К5
 
 
-def title_piece(alias: str, canon_name: str) -> bool:
+# ── Книга 202: чистка кусков — заменять, а не удалять; сокращение — не делитель ──
+#
+# Первая чистка по `title_piece` (книга 197) сняла бы 1064 записи. Проверка
+# на базе сервера 06.12 показала два промаха: у 240 записей чистого написания
+# той же команды в словаре нет («Рубин (Казань). Прямая трансляция» — чистого
+# «Рубин (Казань)» нет: удаление потеряло бы знание), а часть записей — не
+# куски вовсе, а настоящие имена с сокращением внутри («Hrádek n. Nisou»,
+# «Spišská N. Ves», «Cal St. Bakersfield», «Λίνκολν, Μο.»). Правила чистки:
+#   П1. значок разметки («&amp;») — не делитель: «Brighton &amp;amp; Hove
+#       Albion» не кусок;
+#   П2. отрезанное само читается как эта команда — значит, делитель стоит
+#       внутри имени: «Hrádek n. | Nisou», «FC St. | Johnstone», «Λίνκολν, | Μο.»;
+#   П3. точка после короткого слова (до `ABBR_MAX` букв, без цифр) — может
+#       быть сокращением в имени. Перед именем («Cal St. Bakersfield», «CS Rm.
+#       Vâlcea») она делитель, только когда отрезанное наверняка заголовок: в
+#       нём есть ещё один твёрдый делитель («Футбол. Чемпионат Испании. 16-й
+#       тур. Бетис») или это подпись лиги из словаря лиг («Serie A. Lecce»).
+#       После имени («ФК Минск. Прямая трансляция») — когда в отрезанном есть
+#       слово длиннее сокращения («Polonia Środa Wlkp. II K» — нет);
+#   П4. чистое написание (`title_clean`) — самый короткий край, который
+#       читается как команда; верить ему можно, когда край такой один (у
+#       «Баскетбол. Чемпионат Германии. Брауншвейг» за Basketball Braunschweig
+#       их два), в нём самом не осталось делителей, пары и разметки, слов вне
+#       скобок не больше, чем в имени команды («9. Hafta Boluspor» → «Hafta
+#       Boluspor» — лишнее слово), и его можно учить (`_learnable`).
+# Сомнение — запись не кусок: лишняя строка в словаре лучше потерянного имени.
+_ENTITY = re.compile(r"&#?\w+;")
+_CLEAN_BAD = re.compile(r"[|,;:]|\.\s|&#?\w+;")
+
+
+def _sure_sep(text: str, sep: str) -> bool:
+    """Делитель наверняка заголовочный: черта, запятая, точка с запятой — или
+    точка НЕ после сокращения (слово перед ней длиннее `ABBR_MAX`, с цифрой
+    или кончается скобкой; цифра в куске из двух слов и больше — «16-й тур»)."""
+    if sep.strip() != ".":
+        return bool(sep.strip())
+    words = text.split()
+    tail = (words[-1] if words else "").strip("«»\"'“”„")
+    # «SPG Wallern/St. Marienkirchen»: сокращение — последний кусок слова
+    word = (re.findall(r"[^\W\d_]+|\d+", tail) or [""])[-1]
+    return (len(word) > ABBR_MAX or tail.endswith(")") or word.isdigit()
+            or (len(words) >= 2 and any(c.isdigit() for c in text)))
+
+
+def _piece_run(alias: str, canon_name: str, leagues=frozenset()) -> tuple[str, bool]:
+    """Самый короткий край записи-куска, который читается как команда, и
+    «край один» (с двух сторон вышли разные — какому верить, неясно); запись
+    не кусок — («», нет). Правила К1–К5 книги 197 и П1–П3 книги 202."""
+    if _ENTITY.search(alias or ""):                                         # П1
+        return "", False
+    dots = not _DOTTED.search(canon_name or "")
+    chunks = _chunks(alias, dots)
+    if len(chunks) < 2:
+        return "", False
+    whole = "".join(text + sep for text, sep in chunks).strip(" «»\"'.")
+    firm = "|" in alias or "," in alias or ";" in alias
+    found: list[str] = []
+    for last in (True, False):
+        for size, run in _sized_runs(chunks, last, canon_name, canon_name):
+            if len(run) >= len(whole) or names.category(run) != names.category(alias):
+                continue
+            if not (firm or len(re.findall(r"\w+", whole.replace(run, "", 1))) >= 2):
+                continue
+            rest = chunks[:len(chunks) - size] if last else chunks[size:]
+            if not rest:
+                continue
+            cut = "".join(text + sep for text, sep in rest).strip(" «»\"'.|,;")
+            if cut and _reads_as(cut, canon_name, canon_name):               # П2
+                continue
+            if last:                                                        # П3
+                text, sep = rest[-1]
+                if not _sure_sep(text, sep) and not any(_sure_sep(t, s) for t, s in rest[:-1]) \
+                        and text.strip(" «»\"'“”„").casefold() not in leagues:
+                    continue
+            else:
+                text, sep = chunks[size - 1]
+                if not _sure_sep(text, sep) and not any(len(w) > ABBR_MAX for w in re.findall(r"[^\W\d]+", cut)):
+                    continue
+            found.append(run)
+            break
+    return (min(found, key=len), len(set(found)) == 1) if found else ("", False)
+
+
+def title_piece(alias: str, canon_name: str, leagues=frozenset()) -> bool:
     """Запись словаря — кусок заголовка (для чистки `dict_clean.py`, раздел
     «куски»): в написании есть делитель заголовка, и более короткий его край
     уже читается как эта команда — той же категории (женская, возраст), что
     и всё написание. Осторожнее учёбы: точка считается делителем, только
-    когда отрезает два слова и больше; длинное без делителей (К5) чистка не
-    трогает — там бывают полные официальные имена."""
-    dots = not _DOTTED.search(canon_name or "")
-    chunks = _chunks(alias, dots)
-    if len(chunks) < 2:
-        return False
-    whole = "".join(text + sep for text, sep in chunks).strip(" «»\"'.")
-    firm = "|" in alias or "," in alias or ";" in alias
-    for last in (True, False):
-        for run in _name_runs(chunks, last, canon_name, canon_name):
-            if len(run) >= len(whole) or names.category(run) != names.category(alias):
-                continue
-            if firm or len(re.findall(r"\w+", whole.replace(run, "", 1))) >= 2:
-                return True
-    return False
+    когда отрезает два слова и больше, а после сокращения — только когда
+    отрезанное наверняка заголовок (П3; `leagues` — подписи лиг из словаря,
+    в нижнем регистре); длинное без делителей (К5) чистка не трогает — там
+    бывают полные официальные имена."""
+    return bool(_piece_run(alias, canon_name, leagues)[0])
+
+
+def title_clean(alias: str, canon_name: str, leagues=frozenset()) -> tuple[str, bool]:
+    """Чистое написание из записи-куска и можно ли ему верить (П4): «Рубин
+    (Казань). Прямая трансляция» → («Рубин (Казань)», да); «Nogomet, Liga
+    prvaka: Liverpool» → («Liga prvaka: Liverpool», нет). Не кусок — («», нет)."""
+    run, single = _piece_run(alias, canon_name, leagues)
+    bare = re.sub(r"\([^()]*\)", " ", run)                 # страна и город в скобках — не в счёт
+    sure = bool(run) and single and not _CLEAN_BAD.search(run) and not names.looks_like_pair(run) \
+        and "(" not in bare and ")" not in bare \
+        and len(bare.split()) <= len((canon_name or "").split()) \
+        and _learnable(run, canon_name) and not _headline(run, canon_name, canon_name)
+    return run, sure
 
 
 # ── Очередь «Названия»: спрашивать ли владельца ─────────────────────────────
