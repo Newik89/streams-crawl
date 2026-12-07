@@ -1,18 +1,17 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-06 04:06",
- "подозрений": 2,
+ "собрано": "2026-12-07 04:06",
+ "подозрений": 1,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Air Force» ≠ «Al Quwa Al Jawiya»? — 07.12 20:15 «Sadd — Air Force» ↔ эталон «Al Sadd — Al Quwa Al Jawiya» (ASIA: AFC Champions League - League phase; у сайта лига «LP Azije ELITE»)",
-    "sportklub.hr: «Samsun» ≠ «Samsunspor»? — 06.12 15:00 «Besiktas — Samsun» ↔ эталон «Besiktas — Samsunspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
+    "sportklub.hr: «Air Force» ≠ «Al Quwa Al Jawiya»? — 07.12 20:15 «Sadd — Air Force» ↔ эталон «Al Sadd — Al Quwa Al Jawiya» (ASIA: AFC Champions League - League phase; у сайта лига «LP Azije ELITE»)"
    ]
   }
  ],
  "справка": [
-  "sportklub.hr: «Trabzon» ≠ «Trabzonspor» — проверено, в словарь не кладём: есть и «1461 Trabzon» — одно слово сводило бы оба клуба (06.10)"
+  "sportklub.hr: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 5"
  ],
  "показано_нет": []
 }
