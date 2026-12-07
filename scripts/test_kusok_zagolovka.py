@@ -159,10 +159,16 @@ def main() -> int:
             ("B. Dortmund", "Dortmund", False),
             ("Krásno n. Kysucou", "Krasno", False),
             ("Asteras T. F", "Asteras Tripolis W", False),
-            ("Graikijos krepšinio lyga. Aris", "Aris", True),
             ("Рубин (Казань). Прямая трансляция", "Rubin Kazan", True),
             ("Бетис", "Betis", False)):
         проверка(f"«{alias}» → {team}", canon.title_piece(alias, team), ждём)
+    # книга 202 (П3): точка после короткого слова («lyga») — делитель, только
+    # когда отрезанное — подпись лиги из словаря лиг; без подписи запись не кусок
+    проверка("«Graikijos krepšinio lyga. Aris» → Aris: с подписью лиги из словаря",
+             canon.title_piece("Graikijos krepšinio lyga. Aris", "Aris",
+                               frozenset({"graikijos krepšinio lyga"})), True)
+    проверка("«Graikijos krepšinio lyga. Aris» → Aris: без подписи — не кусок",
+             canon.title_piece("Graikijos krepšinio lyga. Aris", "Aris"), False)
 
     print("Сквозная: `apply` пишет в словарь имя, а не кусок")
     conn = db.connect()
