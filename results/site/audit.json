@@ -1,17 +1,15 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-07 04:06",
+ "собрано": "2026-12-08 04:07",
  "подозрений": 1,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Air Force» ≠ «Al Quwa Al Jawiya»? — 07.12 20:15 «Sadd — Air Force» ↔ эталон «Al Sadd — Al Quwa Al Jawiya» (ASIA: AFC Champions League - League phase; у сайта лига «LP Azije ELITE»)"
+    "sportklub.hr: «Golgohar Sirjan» ≠ «Gol Gohar»? — 09.12 15:45 «Golgohar Sirjan — Muharraq» ↔ эталон «Gol Gohar — Al Muharraq» (ASIA: AFC Champions League 2; у сайта лига «Liga prvaka Azije - TWO»)"
    ]
   }
  ],
- "справка": [
-  "sportklub.hr: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 5"
- ],
+ "справка": [],
  "показано_нет": []
 }
