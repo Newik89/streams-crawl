@@ -1662,9 +1662,10 @@ def quoted_sides(h: str, a: str) -> tuple[str, str]:
     return (h[i + 1:], a[:j]) if i >= 0 and j >= 0 else (h, a)
 
 
-def _entry_sides(game: dict):
-    """Написания пары в сырых строках сайтов: именно они придут и завтра,
-    поэтому алиасы вяжем и к ним, а не только к склеенному имени игры."""
+def _entry_pairs(game: dict):
+    """Написания пары в сырых строках сайтов — (сайт, хозяева, гости): именно
+    они придут и завтра, поэтому алиасы вяжем и к ним, а не только к
+    склеенному имени игры."""
     for e in game.get("entries", []):
         title = bare_title(e.get("raw_title") or "")
         for sep in _SEPS:
@@ -1672,8 +1673,14 @@ def _entry_sides(game: dict):
                 h, _, a = title.partition(sep)
                 h, a = quoted_sides(h, a)                                   # К6
                 if 0 < len(h.strip()) <= 60 and 0 < len(a.strip()) <= 60:
-                    yield h.strip(" «»\"'."), a.strip(" «»\"'.")
+                    yield e.get("source") or "", h.strip(" «»\"'."), a.strip(" «»\"'.")
                 break
+
+
+def _entry_sides(game: dict):
+    """То же без сайта — (хозяева, гости)."""
+    for _source, h, a in _entry_pairs(game):
+        yield h, a
 
 
 # ── Книга 197: кусок заголовка в написании стороны ──────────────────────────
@@ -1803,13 +1810,272 @@ def _headline(side: str, ref_name: str, game_name: str) -> bool:
     return len(side.split()) >= words + LONG_WORDS and len(side) >= chars + LONG_CHARS
 
 
+def _title_run(side: str, last: bool, ref_name: str, game_name: str) -> str:
+    """К1–К4: самый короткий набор кусков стороны с нужного края, который
+    читается как команда; ничего не читается — пусто."""
+    dots = not (_DOTTED.search(ref_name or "") or _DOTTED.search(game_name or ""))   # К2б
+    return next(_name_runs(_chunks(side, dots), last, ref_name, game_name), "")
+
+
 def title_name(side: str, last: bool, ref_name: str, game_name: str) -> str:
     """Имя команды из стороны сырого заголовка, правила К1–К5 книги 197.
     `last` — имя стоит в конце стороны (хозяева) или в начале (гости).
     Пусто — учить из этой стороны нечего."""
-    dots = not (_DOTTED.search(ref_name or "") or _DOTTED.search(game_name or ""))   # К2б
-    run = next(_name_runs(_chunks(side, dots), last, ref_name, game_name), "")
+    run = _title_run(side, last, ref_name, game_name)
     return "" if run and _headline(run, ref_name, game_name) else run                 # К5
+
+
+# ── Книга 207: кусок заголовка без делителя ──────────────────────────────────
+#
+# Находка 07.12: ipko.tv пишет «Futboll: Liga e Kampioneve Liverpoool - Porto»,
+# trtspor.com.tr — «KADINLAR CUMHURBAŞKANLIĞI KUPASI BASKETBOL KARŞILAŞMASI
+# FENERBAHÇE TARFİN-GALATASARAY…»: лига и слова заголовка стоят перед
+# хозяевами БЕЗ делителя, и в словарь команд ложилось «Liga e Kampioneve
+# Liverpoool», «Europa League Anderlecht», «…Basketbol Karşılaşması Fenerbahçe
+# Tarfin» (предел книги 197). Пару ИГРЫ разбор от таких слов уже чистит
+# общими правилами (книги 136, 157, 164) — учёба словаря из сырого заголовка
+# ими не пользовалась. Правила (`learn_sides`, после К1–К4):
+#   К7. сторона чистится теми же общими правилами разбора и в том же порядке:
+#       (а) книга 157, `pipeline.tidy_sides`: пометка эфира в стороне
+#           («Παναθηναϊκός (Ζ)») и слова стадии и тура на внешнем краю
+#           («Ferencvárosi TC mérkőzés»);
+#       (б) книга 164, `pipeline.league_off_sides`: подпись лиги от двух слов
+#           на внешнем краю — из словаря лиг либо лига матча эталона («Europa
+#           League Anderlecht», «La Liga Elche»). Полю лиги самой игры не
+#           верим: сайт пишет в него и не лигу («Telekom Baskets»);
+#       (в) книга 136, `pipeline.trim_by_book`: слова книги знаний (лишнее
+#           перед хозяевами и после гостей), ставшие правилом;
+#   К8. слово «матч» (раздел `match_word` файла `data/markers.json`) —
+#       граница имени: у хозяев имя — всё ПОСЛЕ последнего такого слова, у
+#       гостей — всё ДО первого («…Basketbol Karşılaşması Fenerbahçe Tarfin»
+#       → «Fenerbahçe Tarfin»). Ищется на всех языках раздела, не только на
+#       языке сайта: сайт показывает и чужие каналы (у албанского ipko.tv —
+#       турецкий TRT Spor с турецкими заголовками, запись #317028);
+#   К9. срез принят, только когда остаток читается как команда (`_reads_as`)
+#       и среди срезанных слов нет слова из имени этой команды — ни у эталона
+#       на всех его языках, ни у игры (`pipeline._in_name`, правило О10 книги
+#       133). Иначе сторона остаётся, как была: «Liga de Quito» лигой не
+#       режется, «Real Madrid» остаётся целым;
+#   К10. К5 считается после среза: имя, с которого срезан заголовок, учится.
+#       Но сторона, которая ДО среза была «заголовком слитно» (К5), учится,
+#       только когда остаток — РОВНО имя команды (`pipeline._exactly`, правило
+#       О9 книги 133: слов столько же, сколько в одном из её написаний, и
+#       каждое сходится со своим). Срез бывает неполным: книга знаний знает
+#       одно слово «Superliga», и от «Superliga e Turqise Corum» оставалось
+#       «e Turqise Corum» — короче порога К5, но не имя.
+# Сведение игр правила не трогают — `learn_sides` читает только учёба словаря
+# (`apply`). Пределы: одиночное слово лиги перед именем («NBA Boston»; в
+# словаре лиг есть лиги-города) и подпись лиги, которой нет ни в словаре, ни
+# у игры, ни в книге знаний («Kupa e Skocise Hibernian»), остаются.
+_MATCH_WORDS: dict = {}
+
+
+def _fold(word: str) -> str:
+    """Слово для сравнения без регистра; турецкие «I/ı/İ» — одна буква."""
+    return (word or "").casefold().replace("ı", "i").replace("̇", "")
+
+
+def match_words() -> dict[str, frozenset]:
+    """К8: слова «матч» → языки (раздел `match_word` словаря меток; ключ
+    кучки — языки через пробел). Файла или раздела нет — пусто."""
+    if not _MATCH_WORDS:
+        import json
+        from pathlib import Path
+        file = Path(__file__).resolve().parent.parent / "data" / "markers.json"
+        try:
+            section = json.loads(file.read_text(encoding="utf-8")).get("match_word") or {}
+        except (OSError, ValueError):
+            section = {}
+        for key, words in section.items():
+            if key.startswith("_") or not isinstance(words, list):
+                continue
+            for word in words:
+                w = _fold(word)
+                _MATCH_WORDS[w] = _MATCH_WORDS.get(w, frozenset()) | frozenset(key.split())
+        _MATCH_WORDS.setdefault("", frozenset())            # прочитано, даже если пусто
+    return _MATCH_WORDS
+
+
+def match_cut(side: str, last: bool, langs=None) -> str:
+    """К8: сторона без слов заголовка по слову «матч». `last` — хозяева (имя
+    после последнего слова), иначе гости (имя до первого). `langs` — языки
+    сайта; None — сайт неизвестен, годятся слова всех языков. Слова нет или
+    от стороны ничего не осталось бы — сторона как была."""
+    table = match_words()
+    words = side.split()
+    hits = []
+    for i, word in enumerate(words):
+        own = table.get(_fold(word.strip(" \t,.:;-–—|/«»\"'„“”()")))
+        if own and (langs is None or own & langs):
+            hits.append(i)
+    if not hits:
+        return side
+    rest = words[hits[-1] + 1:] if last else words[:hits[0]]
+    return " ".join(rest) if rest else side
+
+
+class TitleKnow:
+    """Знания для К7 — собираются один раз на сбор (`title_know`):
+    `leagues` — подписи лиг {подпись в нижнем регистре: что угодно}, `book` —
+    книга знаний {класс: {слова: языки}} (вид `pipeline.known_trims`),
+    `markers` — слова меток (`live.load`)."""
+
+    def __init__(self, leagues=None, book=None, markers=None):
+        self.leagues = leagues or {}
+        self.book = book or {}
+        self.markers = markers
+
+
+def title_know(conn: sqlite3.Connection) -> TitleKnow:
+    """Знания К7 из базы: словарь лиг (каноны, их часть после двоеточия и все
+    написания) и строки книги знаний, ставшие правилом (`pipeline.book_rule`)."""
+    from . import live, pipeline
+    leagues: dict[str, bool] = {}
+    for r in conn.execute("SELECT alias AS name FROM league_aliases "
+                          "UNION SELECT canonical_name FROM leagues"):
+        name = pipeline._league_key(r["name"])
+        if name:
+            leagues[name] = True
+            if ":" in name:
+                leagues[name.split(":", 1)[1].strip()] = True
+    book: dict = {pipeline.KNOWN_HOME: {}, pipeline.KNOWN_AWAY: {}}
+    for r in conn.execute("SELECT alias, lang, class, answered_by, seen_with "
+                          "FROM dictionary_errors WHERE class IN (?, ?)",
+                          (pipeline.KNOWN_HOME, pipeline.KNOWN_AWAY)):
+        row = dict(r)
+        words = " ".join(str(row.get("alias") or "").casefold().split())
+        if words and pipeline.book_rule(row):
+            langs = frozenset(str(row.get("lang") or "").split())
+            book[row["class"]][words] = book[row["class"]].get(words, frozenset()) | langs
+    return TitleKnow(leagues, book, live.load())
+
+
+def _team_spellings(ref: dict, game: dict, key: str, with_game: bool = True) -> list[str]:
+    """К9: все написания команды стороны `key` — английское и местные имена
+    эталона и (`with_game`) имя игры, без пометок пола и возраста."""
+    from .reference import _strip_marks
+    i = 1 if key == "home" else 2
+    found = [ref.get(key) or ""] + [pair[i] for pair in local_pairs(ref)]
+    if with_game:
+        found.append(game.get(key) or "")
+    return [name for name in (_strip_marks(x) for x in found) if name]
+
+
+def reader_clean(home: str, away: str, know: TitleKnow, langs=None,
+                 own_leagues=()) -> tuple[str, str]:
+    """К7–К8: стороны, очищенные общими правилами разбора, — без проверки
+    К9 (её делает `_edge_clean`). `own_leagues` — лига матча эталона."""
+    from . import pipeline
+    markers = know.markers.for_langs(langs) if know.markers is not None else None
+    # правила идут по кругу, пока что-то срезается (не больше `CLEAN_ROUNDS`
+    # кругов): за словом «матч» стоит тур («…KARŞILAŞMASI 9.HAFTA BOLUSPOR»),
+    # за туром — лига
+    start = home
+    for _ in range(CLEAN_ROUNDS):
+        before = (home, away)
+        pair = pipeline.tidy_sides(home, away, markers)                      # К7а
+        if pair is not None:
+            home, away = pair
+        for own in own_leagues:                                              # К7б
+            home, away = pipeline.league_off_sides(home, away, know.leagues, own or "")
+        if not own_leagues:
+            home, away = pipeline.league_off_sides(home, away, know.leagues)
+        by_book = pipeline.trim_by_book(home, away, know.book, langs)        # К7в
+        if by_book is not None:
+            home, away = by_book[0], by_book[1]
+        home, away = match_cut(home, True), match_cut(away, False)           # К8
+        if (home, away) == before:
+            break
+    # у хозяев срезан заголовок, а перед именем осталось его окончание до
+    # двоеточия («Premier League (T26/27): Fulham» → «(T26/27): Fulham»):
+    # двоеточие после срезанного заголовка — делитель, имя стоит за ним
+    if home != start and ": " in home and home.rsplit(": ", 1)[1].strip():
+        home = home.rsplit(": ", 1)[1].strip()
+    return _close_bracket(home), _close_bracket(away)
+
+
+#: К7: сколько раз подряд правила разбора проходят по стороне
+CLEAN_ROUNDS = 3
+
+
+def _close_bracket(side: str) -> str:
+    """Срез пометки эфира снимает с края и скобку («Атлетико (Мадрид). Прямая
+    трансляция» → «Атлетико (Мадрид»): скобка, открытая в имени, закрывается."""
+    return side + ")" if side.count("(") == side.count(")") + 1 else side
+
+
+def _cut_words(was: str, now: str, last: bool):
+    """Что срезано со стороны: у хозяев — начало, у гостей — конец. None —
+    новое написание не край прежнего (такой срез не берём)."""
+    if not now or now == was:
+        return None
+    if last:
+        return was[:len(was) - len(now)] if was.endswith(now) else None
+    return was[len(now):] if was.startswith(now) else None
+
+
+def _edge_clean(home: str, away: str, ref: dict, game: dict, know: TitleKnow,
+                langs=None, with_game: bool = True) -> tuple[str, str]:
+    """К7–К9 для пары написаний (пустая сторона остаётся пустой): чистка
+    правилами разбора (`reader_clean`) и проверка каждого среза (К9).
+    `with_game` — имя игры тоже написание команды (для сторон заголовка);
+    когда чистится само имя игры, оно в счёт не идёт."""
+    from . import pipeline
+    if not home and not away:
+        return home, away
+    # своя лига — только у матча эталона: в поле лиги игры сайт пишет и не
+    # лигу («Telekom Baskets» у magentatv.de — имя команды «Telekom Baskets
+    # Bonn» срезалось бы до «Bonn»)
+    own = [x for x in ((ref.get("league") or "").split(":", 1)[-1].strip(),) if x]
+    # сторона, из которой учить нечего, в чистке стоит именем эталона
+    pair = (home or ref.get("home") or "?", away or ref.get("away") or "?")
+    clean = reader_clean(pair[0], pair[1], know, langs, own)
+    out = []
+    for run, was, now, last, key in ((home, pair[0], clean[0], True, "home"),
+                                     (away, pair[1], clean[1], False, "away")):
+        cut = _cut_words(was, now, last) if run else None
+        game_name = (game.get(key) or "") if with_game else ""
+        # срез спереди оставил имя со строчной буквы («Superliga e Turqise
+        # Basaksehir» → «e Turqise Basaksehir») — лига срезана не целиком,
+        # такому срезу не верим
+        torn = last and now.strip()[:1].islower() and not was.strip()[:1].islower()
+        if cut and cut.strip() and not torn and _reads_as(now, ref.get(key) or "", game_name) \
+                and not pipeline._in_name(cut, _team_spellings(ref, game, key, with_game)):   # К9
+            run = now.strip(" «»\"'.")
+        out.append(run)
+    return out[0], out[1]
+
+
+def learn_sides(h: str, a: str, ref: dict, game: dict, source: str = "",
+                know: TitleKnow | None = None) -> tuple[str, str]:
+    """Имена хозяев и гостей из сторон сырого заголовка: К1–К4 книги 197,
+    затем К7–К9 книги 207, затем К5. `source` — сайт строки (язык слов),
+    `know` — знания К7 (`title_know`); без них — только К1–К5, как было.
+    Пусто на месте стороны — учить из неё нечего."""
+    from . import pipeline
+    runs = [_title_run(side, last, ref.get(key) or "", game.get(key) or "")
+            for side, last, key in ((h, True, "home"), (a, False, "away"))]
+    if know is not None:
+        clean = _edge_clean(runs[0], runs[1], ref, game, know,
+                            site_lang.of(source) if source else None)
+        for i, key in enumerate(("home", "away")):
+            if clean[i] != runs[i] and (
+                    not _headline(runs[i], ref.get(key) or "", game.get(key) or "")
+                    or pipeline._exactly(clean[i], _team_spellings(ref, game, key))):   # К10
+                runs[i] = clean[i]
+    return tuple("" if run and _headline(run, ref.get(key) or "", game.get(key) or "") else run   # К5
+                 for run, key in zip(runs, ("home", "away")))
+
+
+def game_sides(game: dict, ref: dict, know: TitleKnow | None = None) -> tuple[str, str]:
+    """Имена самой игры для учёбы словаря — без слов заголовка на внешних
+    краях (К7–К9): пара игры, которую разбор не дочистил («Kadınlar
+    Cumhurbaşkanlığı Kupası Basketbol Karşılaşması Fenerbahçe Tarfin W»),
+    учится чистым именем. Срез не принят — имя как было."""
+    home, away = (game.get("home") or "").strip(), (game.get("away") or "").strip()
+    if know is None or not home or not away:
+        return home, away
+    return _edge_clean(home, away, ref, game, know, site_lang.of_game(game), with_game=False)
 
 
 # ── Книга 202: чистка кусков — заменять, а не удалять; сокращение — не делитель ──
@@ -1895,7 +2161,34 @@ def _piece_run(alias: str, canon_name: str, leagues=frozenset()) -> tuple[str, b
     return (min(found, key=len), len(set(found)) == 1) if found else ("", False)
 
 
-def title_piece(alias: str, canon_name: str, leagues=frozenset()) -> bool:
+def edge_piece(alias: str, canon_name: str, know: TitleKnow | None) -> str:
+    """Книга 207 для чистки словаря: запись — кусок заголовка БЕЗ делителя
+    («Europa League Anderlecht», «…Basketbol Karşılaşması Fenerbahçe Tarfin
+    W», «Újpest FC mérkőzés»). Те же правила К7–К9, что у учёбы; эталона у
+    записи нет — команду знаем только по её канону. Запись примеряется и
+    стороной хозяев (слова заголовка перед именем), и стороной гостей (после
+    имени); срез берётся, когда остаток читается как эта команда, той же
+    категории (женская, возраст), и среди срезанных слов нет слова из её
+    канона. Возвращает чистое написание или «» — не кусок."""
+    if know is None or not alias or not canon_name or _ENTITY.search(alias):
+        return ""
+    from . import pipeline
+    from .reference import _strip_marks
+    spellings = [name for name in (_strip_marks(canon_name),) if name]
+    side = " ".join(alias.split())
+    for last in (True, False):
+        pair = (side, canon_name) if last else (canon_name, side)
+        now = reader_clean(pair[0], pair[1], know)[0 if last else 1]
+        cut = _cut_words(side, now, last)
+        if cut and cut.strip() and names.category(now) == names.category(alias) \
+                and _reads_as(now, canon_name, canon_name) \
+                and not pipeline._in_name(cut, spellings):
+            return now.strip(" «»\"'.")
+    return ""
+
+
+def title_piece(alias: str, canon_name: str, leagues=frozenset(),
+                know: TitleKnow | None = None) -> bool:
     """Запись словаря — кусок заголовка (для чистки `dict_clean.py`, раздел
     «куски»): в написании есть делитель заголовка, и более короткий его край
     уже читается как эта команда — той же категории (женская, возраст), что
@@ -1903,15 +2196,20 @@ def title_piece(alias: str, canon_name: str, leagues=frozenset()) -> bool:
     когда отрезает два слова и больше, а после сокращения — только когда
     отрезанное наверняка заголовок (П3; `leagues` — подписи лиг из словаря,
     в нижнем регистре); длинное без делителей (К5) чистка не трогает — там
-    бывают полные официальные имена."""
-    return bool(_piece_run(alias, canon_name, leagues)[0])
+    бывают полные официальные имена. Книга 207: со знаниями разбора (`know`,
+    `title_know`) куском считается и запись без делителя (`edge_piece`)."""
+    return bool(_piece_run(alias, canon_name, leagues)[0]) or bool(edge_piece(alias, canon_name, know))
 
 
-def title_clean(alias: str, canon_name: str, leagues=frozenset()) -> tuple[str, bool]:
+def title_clean(alias: str, canon_name: str, leagues=frozenset(),
+                know: TitleKnow | None = None) -> tuple[str, bool]:
     """Чистое написание из записи-куска и можно ли ему верить (П4): «Рубин
     (Казань). Прямая трансляция» → («Рубин (Казань)», да); «Nogomet, Liga
-    prvaka: Liverpool» → («Liga prvaka: Liverpool», нет). Не кусок — («», нет)."""
+    prvaka: Liverpool» → («Liga prvaka: Liverpool», нет). Не кусок — («», нет).
+    Книга 207: у куска без делителя чистое написание даёт `edge_piece`."""
     run, single = _piece_run(alias, canon_name, leagues)
+    if not run:
+        run, single = edge_piece(alias, canon_name, know), True
     bare = re.sub(r"\([^()]*\)", " ", run)                 # страна и город в скобках — не в счёт
     sure = bool(run) and single and not _CLEAN_BAD.search(run) and not names.looks_like_pair(run) \
         and "(" not in bare and ")" not in bare \
@@ -2218,19 +2516,22 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
     У пары, которую решила программа (`game["канон_как"]`, см. `align`),
     слабая сторона учится ответом «ответила программа» (`_learn_side`)."""
     fixed = queued = 0
+    know = title_know(conn)                 # книга 207: знания разбора для учёбы
     for game, ref, _ in aligned["sure"]:
         fill_placeholder(game, ref)
         how = game.get("канон_как") or ""
-        for mine, canon in ((game["home"], ref["home"]),
-                            (game["away"], ref["away"])):
+        # книга 207: имя игры учится без слов заголовка на краях (`game_sides`)
+        mine_home, mine_away = game_sides(game, ref, know)
+        for mine, canon in ((mine_home, ref["home"]),
+                            (mine_away, ref["away"])):
             mine, canon = (mine or "").strip(), (canon or "").strip()
             if _learn_side(conn, mine, canon, how):
                 fixed += 1
-        for h, a in _entry_sides(game):
+        for source, h, a in _entry_pairs(game):
             # книга 197: из стороны заголовка берётся только имя, без кусков
-            # заголовка вокруг него (`title_name`, правила К1–К5)
-            h = title_name(h, True, ref["home"] or "", game["home"] or "")
-            a = title_name(a, False, ref["away"] or "", game["away"] or "")
+            # заголовка вокруг него (правила К1–К5); книга 207: и без слов
+            # заголовка, прилипших к имени без делителя (К7–К9, `learn_sides`)
+            h, a = learn_sides(h, a, ref, game, source, know)
             if h and h != game["home"] and _learnable(h, ref["home"]):
                 if _learn_side(conn, h, ref["home"], how):
                     fixed += 1
