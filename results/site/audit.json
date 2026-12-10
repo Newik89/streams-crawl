@@ -1,17 +1,18 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-09 04:06",
- "подозрений": 1,
+ "собрано": "2026-12-10 04:06",
+ "подозрений": 2,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Golgohar Sirjan» ≠ «Gol Gohar»? — 09.12 15:45 «Golgohar Sirjan — Muharraq» ↔ эталон «Gol Gohar — Al Muharraq» (ASIA: AFC Champions League 2; у сайта лига «Liga prvaka Azije - TWO»)"
+    "sportklub.hr: «Eyup» ≠ «Eyupspor»? — 12.12 18:00 «Eyup — Galatasaray» ↔ эталон «Eyupspor — Galatasaray» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Rot-Weiss» ≠ «RW Essen»? — 12.12 15:00 «Rot-Weiss — Duisburg» ↔ эталон «RW Essen — Duisburg» (GERMANY: 3. Liga; у сайта лига «3. Bundesliga»)"
    ]
   }
  ],
  "справка": [
-  "sportklub.hr: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)"
+  "sportklub.hr: 2 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)"
  ],
  "показано_нет": []
 }
