@@ -2011,9 +2011,11 @@
       "country": null,
       "aliases": [
         "ΑΣΑ",
+        "ΑΣΑ (Bρα)",
         "АСА",
         "АСА",
-        "АСА"
+        "АСА",
+        "АСА (Бра)"
       ]
     },
     {
@@ -7162,6 +7164,7 @@
         "Al Khalidiyah",
         "Al-Khaldiya",
         "Khaldiya",
+        "Two Al Khaldiya",
         "Two Al-Khaldiya",
         "Αλ Καλιντιγιά",
         "Αλ Καλιντιγιά (Μπχ)",
@@ -7456,6 +7459,7 @@
       "name": "Al Muharraq",
       "country": null,
       "aliases": [
+        "Al Muharraq",
         "Al-Muharraq",
         "Muharraq",
         "Two Al-Muharraq",
@@ -7795,7 +7799,8 @@
         "Αλ Κανάχ",
         "Ал Канах",
         "Аль-Канах",
-        "Аль-Канах"
+        "Аль-Канах",
+        "القناة"
       ]
     },
     {
@@ -8299,6 +8304,7 @@
         "Al-Taawon",
         "Al-Taawon",
         "Al-Taawon",
+        "Al-Taawoun",
         "Liga Saudí (T26/27): Al Taawoun",
         "Taawoun",
         "Αλ-Τααβόν",
@@ -23386,6 +23392,7 @@
       "name": "Azam",
       "country": null,
       "aliases": [
+        "AZAM FC",
         "Azam",
         "Αζάμ",
         "Αζάμ (Τνζ)",
@@ -29196,12 +29203,22 @@
       ]
     },
     {
+      "name": "Basile A./Verbeek D. WO",
+      "country": null,
+      "aliases": [
+        "Basile A./Вербек Д. WO",
+        "Μπαζίλε Α./Βέρμπικ Ν. WO",
+        "Базіле А./Вербек Д. WO"
+      ]
+    },
+    {
       "name": "Basile P.",
       "country": null,
       "aliases": [
         "Basile",
         "Basile P. (Ита)",
         "Μπαζίλε Π. (Ιτα)",
+        "Πιερλουίτζι Μπαζίλε",
         "Базіле П."
       ]
     },
@@ -36440,7 +36457,8 @@
       "country": null,
       "aliases": [
         "Blanch",
-        "Blanch Dar. (Сша)"
+        "Blanch Dar. (Сша)",
+        "Ντάργουιν Μπλαντς"
       ]
     },
     {
@@ -37657,6 +37675,15 @@
         "Μπόγκο Ε./Καρβάλιο Γ. Α.",
         "Бого Е./Карвалью Г. А.",
         "Бого Э./Carvalho G. A."
+      ]
+    },
+    {
+      "name": "Bogo E./Wong T. F.",
+      "country": null,
+      "aliases": [
+        "Μπόγκο Ε./Wong T. F.",
+        "Бого Е./Вон Т. Ф.",
+        "Бого Э./Wong T. F."
       ]
     },
     {
@@ -38881,6 +38908,7 @@
       "name": "Borac Zemun",
       "country": null,
       "aliases": [
+        "Borac",
         "Borac Zemun",
         "Borac Zemun (Сер)"
       ]
@@ -43234,7 +43262,8 @@
         "Brit Virgin-szigetek N",
         "Djevičanski otoci (VB) Ž",
         "Βρετανικές Παρθένοι Νήσοι Γ",
-        "Британски Вирджински острови W"
+        "Британски Вирджински острови W",
+        "Британские Виргинские острова (Ж)"
       ]
     },
     {
@@ -55384,6 +55413,7 @@
         "Чезена",
         "Чезена",
         "Чезена",
+        "Чезена",
         "צ'זנה",
         "צזנה",
         "צ׳זנה"
@@ -55966,6 +55996,8 @@
       "country": null,
       "aliases": [
         "Chaminade (Ж)",
+        "Chaminade F",
+        "Chaminade K",
         "Chaminade Ž",
         "Τσάμινεϊντ Γ"
       ]
@@ -60932,6 +60964,7 @@
         "Cina",
         "Cina F. (Ита)",
         "Τσίνα Φ. (Ιτα)",
+        "Φεντερίκο Τσίνα",
         "Чіна Ф."
       ]
     },
@@ -91098,6 +91131,16 @@
       ]
     },
     {
+      "name": "Falcon",
+      "country": null,
+      "aliases": [
+        "Φάλκον (Bρα)",
+        "Фалкон",
+        "Фалкон (Бра)",
+        "Фалькон"
+      ]
+    },
+    {
       "name": "Falcon U20",
       "country": null,
       "aliases": [
@@ -91987,6 +92030,15 @@
         "Φοκόν Ρ./Σάρμα Α.",
         "Факон Р./Шарма А.",
         "Фокон Р./Шарма А."
+      ]
+    },
+    {
+      "name": "Faucon R./Sharma A. WO",
+      "country": null,
+      "aliases": [
+        "Φοκόν Ρ./Σάρμα Α. WO",
+        "Факон Р./Шарма А. WO",
+        "Фокон Р./Шарма А. WO"
       ]
     },
     {
@@ -100557,6 +100609,16 @@
       ]
     },
     {
+      "name": "Gama",
+      "country": null,
+      "aliases": [
+        "Γκάμα (Bρα)",
+        "Гама",
+        "Гама",
+        "Гама (Бра)"
+      ]
+    },
+    {
       "name": "Gamba Osaka",
       "country": null,
       "aliases": [
@@ -109044,6 +109106,7 @@
         "Tallon GRIEKSPOOR",
         "Tallon GRIEKSPOOR (FINAL)",
         "Tallon GRIEKSPOOR (SF 1)",
+        "Tallon Griekspoor",
         "Γκριεκσπούρ Τ. (Ολλ)",
         "Грикспур Т. (Нид)",
         "Грікспор Т."
@@ -114033,6 +114096,7 @@
         "הפועל ת\"א",
         "הפועל ת\"א",
         "הפועל תל אביב",
+        "הפועל ת״א",
         "מכבי ת\"א"
       ]
     },
@@ -114115,7 +114179,8 @@
         "Χάρας Ελ Χοντούντ",
         "Харас Ел Ходод",
         "Харас Ель-Ходуд",
-        "Харас Эль-Ходуд"
+        "Харас Эль-Ходуд",
+        "حرس الحدود"
       ]
     },
     {
@@ -121328,6 +121393,7 @@
       "aliases": [
         "Humbert",
         "Humbert U.",
+        "Ugo Humbert",
         "Χούμπερτ Ου. (Γαλ)",
         "Умбер У. (Фра)",
         "Юмбер Ю."
@@ -136565,6 +136631,21 @@
       ]
     },
     {
+      "name": "Kartseva A. (Wrl) RETIRED",
+      "country": null,
+      "aliases": [
+        "Kartseva A. (Wrl) FELADTA",
+        "Kartseva A. (Wrl) GERI ÇEKILDI",
+        "Kartseva A. (Wrl) KRECZ",
+        "Kartseva A. (Wrl) RETRAS",
+        "Kartseva A. (Wrl) SKREČ",
+        "Kartseva A. (Wrl) SKREČ",
+        "Kartseva A. (Κοσ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Kartseva A. (Мир) ОТКАЗ",
+        "Карцева А. (Wrl) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Kartseva A./Vaja K.",
       "country": null,
       "aliases": [
@@ -143725,6 +143806,7 @@
         "Kouame M.",
         "Kouame M. (Γαλ)",
         "Kouame M. (Фра)",
+        "Μοϊζε Κουαµέ",
         "Куаме М."
       ]
     },
@@ -144897,6 +144979,7 @@
       "aliases": [
         "Kronos",
         "Κρόνος",
+        "Κρόνος Αγίου Δημητρίου",
         "Κρόνος Αγίου Δημητρίου",
         "Кронос"
       ]
@@ -148345,9 +148428,11 @@
       "country": null,
       "aliases": [
         "Λάντεν Ρέιπας",
+        "Λάντεν Ρέιπας (Φιν)",
         "Лахден Рейпас",
         "Лахден Рейпас",
-        "Лахден Рейпас"
+        "Лахден Рейпас",
+        "Лахден Рейпас (Фин)"
       ]
     },
     {
@@ -148854,6 +148939,7 @@
       "aliases": [
         "Landaluce",
         "Λανταλούτσε Μ. (Ισπ)",
+        "Μαρτίν Λανταλούθε",
         "Ландалусе М.",
         "Ландалусе М. (Исп)"
       ]
@@ -152108,6 +152194,13 @@
         "Лейкнир",
         "Лейкнир",
         "Лейкнір"
+      ]
+    },
+    {
+      "name": "Leiknir Reykjavik",
+      "country": null,
+      "aliases": [
+        "Leiknir Reykjavík"
       ]
     },
     {
@@ -159535,6 +159628,16 @@
         "Λουκοσιούτ Α./Μα Κ.",
         "Лукосюте А./Ма К.",
         "Лукошуте А./Ма К."
+      ]
+    },
+    {
+      "name": "Lukosiute A./Popovic K.",
+      "country": null,
+      "aliases": [
+        "Lukosiute A./Popovič K.",
+        "Λουκοσιούτ Α./Πόποβιτς Κ.",
+        "Лукосюте А./Попович К.",
+        "Лукошуте А./Попович К."
       ]
     },
     {
@@ -167597,6 +167700,7 @@
       "name": "Mashujaa",
       "country": null,
       "aliases": [
+        "MASHUJAA FC",
         "Mashujaa",
         "Μασούγαα",
         "Машуджаа",
@@ -171829,6 +171933,21 @@
       ]
     },
     {
+      "name": "Michalik R. (Svk) RETIRED",
+      "country": null,
+      "aliases": [
+        "Michalik R. (Svk) FELADTA",
+        "Michalik R. (Svk) GERI ÇEKILDI",
+        "Michalik R. (Svk) KRECZ",
+        "Michalik R. (Svk) RETRAS",
+        "Michalik R. (Svk) SKREČ",
+        "Michalik R. (Слк) ОТКАЗ",
+        "Michalík R. (Svk) SKREČ",
+        "Μίχαλικ Ρ. (Σλκ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Міхалік Р. (Svk) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Michalik R./Shylov H.",
       "country": null,
       "aliases": [
@@ -173875,7 +173994,8 @@
       "country": null,
       "aliases": [
         "Missouri Baptist Ž",
-        "Μιζούρι Μπάπτιστ Γ"
+        "Μιζούρι Μπάπτιστ Γ",
+        "Миссури Баптист (Ж)"
       ]
     },
     {
@@ -174510,7 +174630,8 @@
       "aliases": [
         "Mobile F",
         "Mobile Ž",
-        "Μόμπαϊλ Γ"
+        "Μόμπαϊλ Γ",
+        "Мобайл (Ж)"
       ]
     },
     {
@@ -175606,6 +175727,20 @@
         "Monferrer E. (Арг)",
         "Μονφερέρ Ε. (Αργ)",
         "Монферрер Е."
+      ]
+    },
+    {
+      "name": "Monferrer E. (Arg) RETIRED",
+      "country": null,
+      "aliases": [
+        "Monferrer E. (Arg) FELADTA",
+        "Monferrer E. (Arg) GERI ÇEKILDI",
+        "Monferrer E. (Arg) KRECZ",
+        "Monferrer E. (Arg) RETRAS",
+        "Monferrer E. (Arg) SKREČ",
+        "Monferrer E. (Arg) SKREČ",
+        "Μονφερέρ Ε. (Αργ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Монферрер Е. (Arg) ВІДМОВА"
       ]
     },
     {
@@ -181122,6 +181257,7 @@
       "name": "Nakashima B.",
       "country": null,
       "aliases": [
+        "Brandon Nakashima",
         "Nakashima",
         "Νακασίμα Μ. (Ηπα)",
         "Νακασίμα Μ. Ν. (Ηπα)",
@@ -182046,7 +182182,8 @@
       "aliases": [
         "Naswardhani L./Ουάνγκ Γ.",
         "Naswardhani L./Ван Ю.",
-        "Naswardhani L./Ван Я."
+        "Naswardhani L./Ван Я.",
+        "Насвардані Л./Ван Ю."
       ]
     },
     {
@@ -186324,6 +186461,21 @@
         "Noguchi S. (Ιαπ)",
         "Noguchi S. (Япо)",
         "Ногучі С."
+      ]
+    },
+    {
+      "name": "Noguchi S. (Jpn) RETIRED",
+      "country": null,
+      "aliases": [
+        "Noguchi S. (Jpn) FELADTA",
+        "Noguchi S. (Jpn) GERI ÇEKILDI",
+        "Noguchi S. (Jpn) KRECZ",
+        "Noguchi S. (Jpn) RETRAS",
+        "Noguchi S. (Jpn) SKREČ",
+        "Noguchi S. (Jpn) SKREČ",
+        "Noguchi S. (Ιαπ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Noguchi S. (Япо) ОТКАЗ",
+        "Ногучі С. (Jpn) ВІДМОВА"
       ]
     },
     {
@@ -217556,8 +217708,10 @@
       "country": null,
       "aliases": [
         "Ρίο Βέρντε",
+        "Ρίο Βέρντε (Bρα)",
         "Рио Верде",
         "Рио Верде",
+        "Рио Верде (Бра)",
         "Ріу-Верде"
       ]
     },
@@ -220342,6 +220496,7 @@
       "name": "Rublev A.",
       "country": null,
       "aliases": [
+        "Andrey Rublev",
         "Rublev",
         "Rublev A.",
         "Rublow A.",
@@ -224109,6 +224264,7 @@
       "country": null,
       "aliases": [
         "Sakamoto",
+        "Ρέι Σακαµότο",
         "Σακαμότο Ρ. (Ιαπ)",
         "Сакамото Р.",
         "Сакамото Р. (Япо)"
@@ -229677,6 +229833,7 @@
         "Schwaerzler J. J. (Αυτ)",
         "Schwaerzler J. J. (Авт)",
         "Σβέρτσλερ Τ. Τ. (Αυτ)",
+        "Τζόελ Σβέρτσλερ",
         "Шварцлер Й. Й."
       ]
     },
@@ -259543,7 +259700,8 @@
         "Otoci Turks i Caicos Ž",
         "Turks- és Caicos-szigetek N",
         "Νήσοι Τερκς και Κάικος Γ",
-        "Острови Търкс и Кайкос W"
+        "Острови Търкс и Кайкос W",
+        "Теркс и Кайкос (Ж)"
       ]
     },
     {
@@ -265599,6 +265757,21 @@
       "aliases": [
         "VODOLAZHENKO K. (Ρωσ)",
         "VODOLAZHENKO K. (Рос)"
+      ]
+    },
+    {
+      "name": "VODOLAZHENKO K. (Rus) RETIRED",
+      "country": null,
+      "aliases": [
+        "VODOLAZHENKO K. (Rus) FELADTA",
+        "VODOLAZHENKO K. (Rus) GERI ÇEKILDI",
+        "VODOLAZHENKO K. (Rus) KRECZ",
+        "VODOLAZHENKO K. (Rus) RETRAS",
+        "VODOLAZHENKO K. (Rus) SKREČ",
+        "VODOLAZHENKO K. (Rus) SKREČ",
+        "VODOLAZHENKO K. (Rus) ВІДМОВА",
+        "VODOLAZHENKO K. (Ρωσ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "VODOLAZHENKO K. (Рос) ОТКАЗ"
       ]
     },
     {
@@ -276984,7 +277157,8 @@
         "Вольфсбергер",
         "Вольфсбергер",
         "Вольфсбергер (Авт)",
-        "Вольфсбергер II"
+        "Вольфсбергер II",
+        "וולפסברגר"
       ]
     },
     {
@@ -287024,7 +287198,8 @@
         "АВСТРИЯ: Бундеслига",
         "АВСТРИЯ: Бундеслига",
         "Чемпионат Австрии",
-        "Чемпионат Австрии Прямая трансляция"
+        "Чемпионат Австрии Прямая трансляция",
+        "ליגה אוסטרית"
       ]
     },
     {
@@ -302294,6 +302469,7 @@
         "EXHIBÍCIA - MUŽI: UTS Championship (Svet), antuka",
         "EXHİBİTİON - ERKEKLER: UTS Championship (Dünya), toprak",
         "EΠΙΔΕΙΞΗ - ΑΝΔΡΕΣ: UTS Τσάμπιονσιπ (Κόσμος), χώμα",
+        "Ultimate Tennis Showdown",
         "ВИСТАВКОВІ МАТЧІ - ЧОЛОВІКИ: UTS Championship (Світ), грунт"
       ]
     },
@@ -305782,6 +305958,7 @@
         "ISLAND: Reykjavik Cup",
         "IZLAND: Reykjavik Cup",
         "ΙΣΛΑΝΔΙΑ: Ρέικιαβικ Καπ",
+        "ИСЛАНДИЯ: Кубок Рейкьявика",
         "ИСЛАНДИЯ: Купа на Рейкявик"
       ]
     },
@@ -325028,6 +325205,8 @@
         "baschet Baschet Baschet masculin Liga Nationala (etapa 4)",
         "baschet Baschet Liga Nationala",
         "baschet Baschet Liga Nationala Masculin",
+        "baschet Baschet Liga Nationala Masculin, Etapa 10",
+        "baschet Baschet Liga Nationala, Etapa 10",
         "baschet Baschet Liga Nationala, Etapa 2",
         "ΡΟΥΜΑΝΙΑ: 1η Κατηγορία",
         "РУМЫНИЯ: Дивизион А"
@@ -332537,6 +332716,33 @@
       ]
     },
     {
+      "name": "UZBEKISTAN: Super League - Relegation",
+      "slug": "uzbekistan-super-league-relegation",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "OEZBEKISTAN: Super League - Nacompetitie",
+        "OUZBÉKISTAN: Super League - Relégation",
+        "USBEKISTAN: Super League - Nedrykning",
+        "USBEKISTAN: Super League - Relegation",
+        "UZBEKISTAN: Super League - Baraż o utrzymanie",
+        "UZBEKISTAN: Super League - Baráž o udržanie",
+        "UZBEKISTAN: Super League - Direktkval",
+        "UZBEKISTAN: Super League - Relegacija",
+        "UZBEKISTAN: Super League - Retrogradare",
+        "UZBEKISTAN: Super League - Spareggio",
+        "UZBEKISTÁN: Super League - Baráž o udržení",
+        "UZBEKISTÁN: Super League - Descenso",
+        "UZBEQUISTÃO: Superliga - Despromoção",
+        "ÖZBEKİSTAN: Super League - Düşme Grubu",
+        "ÜZBEGISZTÁN: Szuperliga - Osztályozó",
+        "ΟΥΖΜΠΕΚΙΣΤΑΝ: Σούπερ Λιγκ - Γκρουπ υποβιβασμού",
+        "УЗБЕКИСТАН: Супер лига - Изпадане",
+        "УЗБЕКИСТАН: Суперлига - Понижение (плей-офф)",
+        "УЗБЕКИСТАН: Суперліга - Вибування"
+      ]
+    },
+    {
       "name": "UZBEKISTAN: Super League - Relegation - Play Offs",
       "slug": "uzbekistan-super-league-relegation-play-offs",
       "sport": "F",
@@ -333621,6 +333827,7 @@
         "MUNDIAL: Mundial Sub-17 - Playoffs",
         "MUNDO: Campeonato do Mundo sub-17 - Playoffs",
         "Mondiali U17 2026 - Sedicesimi di finale",
+        "Mondiali U17 2026 - Semifinale",
         "Mundial Sub-17 M",
         "Nogomet - FIFA SP do 17 godina",
         "SVET: Majstrovstvá sveta U17 - Play off",
@@ -342720,6 +342927,10 @@
       "sport": "B",
       "day": "2026-10-22"
     },
+    "Maccabi Tel Aviv - Zalgiris Kaunas": {
+      "sport": "B",
+      "day": "2026-12-15"
+    },
     "Magyarország - Ukrajna": {
       "sport": "F",
       "day": null
@@ -343758,6 +343969,7 @@
     "Bayer Leverkusen": "F",
     "Bayer Leverkusen W": "F",
     "Bayern": "B",
+    "Bayern Munich": "F",
     "Bayern Munich W": "F",
     "Bayern U19": "F",
     "Baylor": "B",
@@ -343917,6 +344129,7 @@
     "Bucsa C.": "T",
     "Bucsa C./Melichar-Martinez N.": "T",
     "Bucsa C./Melichar-Martinez N. WO": "T",
+    "Buducnost": "B",
     "Buducnost Dobanovci": "F",
     "Buducnost Krusik": "F",
     "Bulgaria": "F",
@@ -344664,7 +344877,7 @@
     "Hapoel Kfar Shalem": "F",
     "Hapoel Petah Tikva": "F",
     "Hapoel Rishon LeZion W": "B",
-    "Hapoel Tel Aviv": "B",
+    "Haras El Hodood": "F",
     "Harju JK Laagri": "F",
     "Harris L.": "T",
     "Harrison C./Hewitt D.": "T",
@@ -345648,6 +345861,7 @@
     "Parry D.": "T",
     "Partick Thistle": "F",
     "Partick Thistle W": "F",
+    "Partizan": "F",
     "Partizan Mozzart Bet": "B",
     "Partizan W": "B",
     "Partizani": "F",
@@ -346098,6 +346312,7 @@
     "Slovacko W": "F",
     "Slovakia": "B",
     "Slovakia W": "B",
+    "Slovan Bratislava": "B",
     "Slovan Bratislava W": "B",
     "Sloven Ruma": "F",
     "Slovenia": "B",
@@ -347482,7 +347697,7 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "tvarenasport.ba",
-      "led_to": "Borac Banja Luka | Borac Mozzart",
+      "led_to": "Borac Banja Luka | Borac Mozzart | Borac Zemun",
       "truth": "Borac Mozzart",
       "note": "вид спорта F",
       "answered_by": "программа",
@@ -348155,7 +348370,7 @@
       "team": null,
       "source_domain": null,
       "led_to": "Barcelona | Baskonia",
-      "truth": null,
+      "truth": "Barcelona",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -348175,6 +348390,18 @@
     {
       "alias": "FC Barcelona",
       "lang": "be bg bs cs da el es fi fr he hr hu lt nl no ro ru sq sr sv tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, cosmotetv.gr, digisport.ro",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "be bg bs cs da el es fi fr he hr nl no pl ro ru sq sr sv tr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "allente.no, cosmotetv.gr, digisport.ro",
@@ -350171,7 +350398,7 @@
       "team": null,
       "source_domain": "sportklub.hr",
       "led_to": "Rigas Zelli | Riga FC",
-      "truth": "Riga FC",
+      "truth": "Rigas Zelli",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -353255,6 +353482,20 @@
       ]
     },
     {
+      "alias": "Recoletas Salud",
+      "lang": "el",
+      "class": "лишнее перед хозяевами",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy",
+      "led_to": "Recoletas Salud San Pablo Burgos - Barcelona",
+      "truth": "San Pablo Burgos - Barcelona",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "san pablo burgos"
+      ]
+    },
+    {
       "alias": "SK Puntigamer",
       "lang": "cs sk",
       "class": "лишнее перед хозяевами",
@@ -353302,12 +353543,13 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "skai.gr",
-      "led_to": "STOIXIMAN GBL 2026-27 | ΑΡΗΣ - VIKOS ΦΑLCONS",
-      "truth": "ΑΡΗΣ - VIKOS ΦΑLCONS",
+      "led_to": "STOIXIMAN GBL 2026-27 | ΟΛΥΜΠΙΑΚΟΣ - ΠΑΟΚ",
+      "truth": "ΟΛΥΜΠΙΑΚΟΣ - ΠΑΟΚ",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
         "αρησ",
+        "ολυμπιακοσ",
         "παοκ"
       ]
     },
