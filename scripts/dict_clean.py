@@ -186,10 +186,11 @@ def pieces(conn, apply: bool, log) -> str:
         есть («Nogomet, Liga prvaka: Liverpool» при «Liverpool»), — снимается;
       • иначе запись остаётся как есть — ничего не теряем."""
     leagues = league_names(conn)
+    know = canon.title_know(conn)       # книга 207: куски без делителя
     rows = conn.execute(
         "SELECT a.id, a.alias, a.lang, a.team_id, t.canonical_name AS canon "
         "FROM team_aliases a JOIN teams t ON t.id = a.team_id ORDER BY a.id").fetchall()
-    found = [r for r in rows if canon.title_piece(r["alias"], r["canon"], leagues)]
+    found = [r for r in rows if canon.title_piece(r["alias"], r["canon"], leagues, know)]
     bad = {(r["team_id"], r["alias"]) for r in found}
     own: dict[int, set[str]] = {}                 # чистые написания команды
     for r in rows:
@@ -202,7 +203,7 @@ def pieces(conn, apply: bool, log) -> str:
     count = {"снято": 0, "заменено": 0, "оставлено": 0}
     for r in found:
         alias, team = r["alias"], r["team_id"]
-        run, sure = canon.title_clean(alias, r["canon"], leagues)
+        run, sure = canon.title_clean(alias, r["canon"], leagues, know)
         mine = own[team]
         if run in mine:
             drop_ids.append(r["id"])
