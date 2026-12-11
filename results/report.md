@@ -1,6 +1,6 @@
 # Итог обхода
 
-Режим: полный обход, окно 6 суток. Запросов: 1629. Заняло 5089 с.
+Режим: полный обход, окно 6 суток. Запросов: 1629. Заняло 4862 с.
 
 | Сайт | Результат |
 |---|---|
@@ -8,7 +8,7 @@
 | allente.no | расписание есть — 6 |
 | aspor.com.tr | расписание есть — 1 |
 | atv.com.tr | расписание есть — 6 |
-| azamtvmax.com | расписание есть — 2 |
+| azamtvmax.com | расписание есть — 1, пусто — 1 |
 | bbc.co.uk | расписание есть — 66 |
 | bnt.bg | расписание есть — 1 |
 | canal11.pt | расписание есть — 1 |
@@ -24,7 +24,7 @@
 | flashscore.mobi | расписание есть — 18, пусто — 3 |
 | football-tv.ru | расписание есть — 1 |
 | ipko.tv | расписание есть — 174 |
-| jupiter.err.ee | расписание есть — 1, не открылась — 17 |
+| jupiter.err.ee | расписание есть — 18 |
 | kanal1sport.sk | расписание есть — 1 |
 | livesoccertv.com | расписание есть — 30 |
 | m.eredmenyek.com | расписание есть — 11, пусто — 3 |
@@ -66,7 +66,7 @@
 | raspored.hrt.hr | расписание есть — 18 |
 | rtcg.me | расписание есть — 24 |
 | rte.ie | расписание есть — 17 |
-| rtl.de | расписание есть — 48 |
+| rtl.de | расписание есть — 47, пусто — 1 |
 | rtp.pt | пусто — 33 |
 | rtrs.tv | расписание есть — 1 |
 | rts.rs | расписание есть — 3 |
@@ -95,7 +95,7 @@
 | tv2.no | расписание есть — 6 |
 | tv24.co.uk | расписание есть — 24 |
 | tv3.lt | расписание есть — 90, пусто — 6 |
-| tv8.com.tr | расписание есть — 4, пусто — 2 |
+| tv8.com.tr | расписание есть — 3, пусто — 3 |
 | tvarenasport.ba | расписание есть — 1 |
 | tvarenasport.com | расписание есть — 1 |
 | tvarenasport.hr | расписание есть — 1 |
@@ -113,32 +113,6 @@
 | yallakora.com | расписание есть — 2 |
 | ziggosport.nl | расписание есть — 6 |
 
-## Не открылись — 17
-
-| Сайт | Канал | Что ответил | Ссылка |
-|---|---|---|---|
-| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=11&month=12&year=2026&channel=etv |
-| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=12&month=12&year=2026&channel=etv |
-| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=13&month=12&year=2026&channel=etv |
-| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=14&month=12&year=2026&channel=etv |
-| jupiter.err.ee | ETV | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=15&month=12&year=2026&channel=etv |
-| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=10&month=12&year=2026&channel=etvpluss |
-| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=11&month=12&year=2026&channel=etvpluss |
-| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=12&month=12&year=2026&channel=etvpluss |
-| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=13&month=12&year=2026&channel=etvpluss |
-| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=14&month=12&year=2026&channel=etvpluss |
-| jupiter.err.ee | ETV+ | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=15&month=12&year=2026&channel=etvpluss |
-| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=10&month=12&year=2026&channel=etv2 |
-| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=11&month=12&year=2026&channel=etv2 |
-| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=12&month=12&year=2026&channel=etv2 |
-| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=13&month=12&year=2026&channel=etv2 |
-| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=14&month=12&year=2026&channel=etv2 |
-| jupiter.err.ee | ETV2 | HTTP 520; браузер: HTTP 520 (браузер), защита: не опознана | https://services.err.ee/api/tvSchedule/getTimelineSchedule?day=15&month=12&year=2026&channel=etv2 |
-
-## Третий заход — читалки
-
-- jupiter.err.ee: GitHub не пустили, взято через читалку r.jina.ai — 1 из 1 страниц
-
 ## Оценка
 
-- ✅ обход в норме: не открылись 17 из 1629 страниц (1%), сайтов без удачи 0 из 108 (0%)
+- ✅ обход в норме: не открылись 0 из 1629 страниц (0%), сайтов без удачи 0 из 108 (0%)
