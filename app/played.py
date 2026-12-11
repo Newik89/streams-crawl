@@ -48,6 +48,18 @@
       повтор. Живой случай 27.11: «Вашингтон Уизърдс - Орландо Меджик»
       29.11 00:00 у nova.bg — память помнила игру 23.11 с русскими именами,
       запись эталона на 29.11 несла только греческие и хорватские.
+  П6. (книга 208) Повтор ВЧЕРАШНЕГО матча: у игры, все строки которой — с
+      угаданным эфиром (сайт пометки эфира не ставит, `parse_live.guessed`),
+      память судит разрыв уже от `NEAR` (3 часа: матч с добавленным временем
+      и показ с задержкой — ещё сам матч), а не от 60 часов. Остальные
+      условия те же (П2–П5а): эталон пару целиком на это время не подтвердил.
+      Живые случаи: «Roma — Sporting» 09.12 17:00 (tvarenasport.ba; матч
+      08.12 22:00, в тот же час играли юношеские команды клубов — мост
+      «одна сторона» принял показ за эфир), «DINAMO — RENNES» 11.12 20:00
+      (tvarenasport.hr), «Racing — Deportivo» 06.12 13:00 (allente.no).
+      Условие владельца 30.11: снимать, только если эталон о паре на это
+      время молчит и сайт эфир не пометил; строку с пометкой эфира от сайта
+      это правило НЕ трогает (спорный пункт — `ОТЛОЖЕНО.md`).
 Предел: пара, которую сайт зовёт иначе, чем эталон, и которой нет и в словаре
 команд, не узнаётся — пока словарь её не выучит.
 """
@@ -71,6 +83,8 @@ DICT_FILE = Path(__file__).resolve().parent.parent / "data" / "dictionaries.json
 DEPTH = timedelta(days=8)
 #: П2: раньше этого судит `parse_live.played_before`
 AFTER = REPEAT_DEPTH
+#: П6: с какого разрыва память судит игру с угаданным эфиром
+NEAR = timedelta(hours=3)
 #: П2: мост `Reference.confirm` — не подтверждение пары
 ONE_SIDE = "одна сторона"
 #: П3: источники вида спорта, когда его назвал сам сайт (`pipeline.Row.sport_source`)
@@ -183,9 +197,10 @@ def dump(memory: dict, now: datetime | None = None) -> list:
 
 def replay_of(home: str, away: str, start: datetime | None,
               played: Reference | None, judge: Reference | None,
-              sport: str = "") -> dict | None:
-    """П2–П5: запись памяти, повтором которой является показ; None — не
-    повтор. `sport` — вид спорта, если его назвал сам сайт (П3)."""
+              sport: str = "", near: bool = False) -> dict | None:
+    """П2–П6: запись памяти, повтором которой является показ; None — не
+    повтор. `sport` — вид спорта, если его назвал сам сайт (П3). `near` —
+    эфир у всех строк игры угадан: разрыв судится от `NEAR` (П6)."""
     if played is None or not len(played) or start is None or not home or not away:
         return None
     if away == broadcast.SESSION or names.is_placeholder(home) or names.is_placeholder(away):
@@ -197,10 +212,11 @@ def replay_of(home: str, away: str, start: datetime | None,
             return None                                                    # П2, П5
     when = start.replace(tzinfo=None)
     best, best_gap = None, None
+    after = NEAR if near else AFTER                                        # П6
     for h, a in pairs:
         for entry, kickoff in played.replays(h, a, sport):                 # П3
             gap = when - kickoff
-            if AFTER < gap <= DEPTH and (best_gap is None or gap < best_gap):
+            if after < gap <= DEPTH and (best_gap is None or gap < best_gap):
                 best, best_gap = entry, gap
     if best is not None and judge is not None:                             # П5а
         for h, a in ((best.get("home") or "", best.get("away") or ""),
@@ -220,15 +236,19 @@ def stated_sport(game) -> str:
     return ""
 
 
-def drop_replays(games: list, memory: dict, judge: Reference | None) -> tuple[list, list]:
-    """Снять показы матчей, сыгранных больше 60 часов назад (правила — в
-    шапке). Возвращает (оставленные игры, [(снятая игра, запись памяти)])."""
+def drop_replays(games: list, memory: dict, judge: Reference | None,
+                 guessed_only=None) -> tuple[list, list]:
+    """Снять показы матчей, сыгранных больше 60 часов назад, а у игр с
+    угаданным эфиром (`guessed_only(игра)` — правда) — больше 3 часов назад
+    (П6). Правила — в шапке. Возвращает (оставленные игры, [(снятая игра,
+    запись памяти)])."""
     if not memory:
         return games, []
     played = Reference(list(memory.values()))
     kept, dropped = [], []
     for g in games:
-        entry = replay_of(g.home, g.away, g.start, played, judge, stated_sport(g))
+        entry = replay_of(g.home, g.away, g.start, played, judge, stated_sport(g),
+                          near=bool(guessed_only and guessed_only(g)))
         if entry is None:
             kept.append(g)
         else:
