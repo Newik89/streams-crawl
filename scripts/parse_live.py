@@ -2423,7 +2423,9 @@ def main() -> int:
     # книга 184, З4: игру позже края занятого эталона память не судит — её
     # правило П2 ждёт подтверждения эталоном, а эталона на этот день нет
     _судимые, старые = played.drop_replays(
-        [g for g in games if not _за_краем(g.start.date())], память_сыгранных, judge)
+        [g for g in games if not _за_краем(g.start.date())], память_сыгранных, judge,
+        # книга 208, П6: у игры с угаданным эфиром память судит и вчерашний матч
+        guessed_only=lambda g: all(guessed(e.source, e.payload) for e in g.entries))
     сняты_памятью = {id(g) for g, _матч in старые}
     games = [g for g in games if id(g) not in сняты_памятью]
     for g, матч in старые:
@@ -2431,7 +2433,7 @@ def main() -> int:
             снято.append(removed_row(СНЯТО_СТАРЫЙ_ПОВТОР, e.source, e.payload,
                                      f"память сборов: {_ref_text(матч)}"))
     if старые:
-        print(f"повторы старше 60 часов сняты по памяти сборов: {len(старые)}"
+        print(f"повторы сыгранных матчей сняты по памяти сборов: {len(старые)}"
               + "".join(f"\n   • {g.start.strftime('%d.%m %H:%M')} {g.home} — "
                         f"{g.away} [{', '.join(g.channels)}] ← {_ref_text(матч)}"
                         for g, матч in старые))
