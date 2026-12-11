@@ -67,8 +67,9 @@ def проверка(имя: str, вышло, ждём=True) -> None:
 пустой = Reference([])
 
 
-def повтор(home, away, когда, эталон, near):
-    return (played.replay_of(home, away, datetime.fromisoformat(когда), память, эталон, near=near) or {}).get("fs_id")
+def повтор(home, away, когда, эталон, near=True):
+    # `near` остался от книги 209 (эфир угадан); с книги 210 порог один для всех игр
+    return (played.replay_of(home, away, datetime.fromisoformat(когда), память, эталон) or {}).get("fs_id")
 
 
 print("1. Игра с угаданным эфиром: память судит вчерашний матч (П6)")
@@ -80,9 +81,9 @@ print("1. Игра с угаданным эфиром: память судит �
          повтор("Racing", "Deportivo", "2026-12-06T13:00", ЭТАЛОН_06, True), "ppVW86sp")
 
 print("2. Чего правило не трогает")
-проверка("у игры есть строка с пометкой эфира от сайта — вчерашний матч память не судит (порог прежний, 60 часов)",
+проверка("книга 210: у игры есть строка с пометкой эфира от сайта — память судит так же",
          [повтор("Roma", "Sporting", "2026-12-09T17:00", ЭТАЛОН_09, False),
-          повтор("DINAMO", "RENNES", "2026-12-11T20:00", ЭТАЛОН_11, False)], [None, None])
+          повтор("DINAMO", "RENNES", "2026-12-11T20:00", ЭТАЛОН_11, False)], ["0Irves6b", "Im6yd5OP"])
 проверка("сам матч и показ с задержкой до 3 часов — не повтор",
          [повтор("Roma", "Sporting", "2026-12-08T22:00", пустой, True),
           повтор("Roma", "Sporting", "2026-12-09T00:30", пустой, True),
@@ -94,8 +95,7 @@ print("2. Чего правило не трогает")
 проверка("эталон подтвердил пару целиком на это время (новая встреча) — не повтор (П2, П5)",
          повтор("Sporting", "Roma", "2026-12-09T22:00", НОВАЯ, True), None)
 проверка("другая пара с той же командой — не повтор", повтор("Roma", "Lazio", "2026-12-09T17:00", пустой, True), None)
-проверка("старые пороги не тронуты", (played.NEAR, played.AFTER, played.DEPTH),
-         (timedelta(hours=3), timedelta(hours=60), timedelta(days=8)))
+проверка("пороги: 3 часа и 8 суток", (played.NEAR, played.DEPTH), (timedelta(hours=3), timedelta(days=8)))
 
 print("3. Список игр сбора (`drop_replays`) и место в разборе")
 
@@ -108,15 +108,13 @@ def игра(home, away, когда, угадан):
 игры = [игра("Roma", "Sporting", "2026-12-09T17:00", True), игра("Roma", "Sporting", "2026-12-09T17:00", False),
         игра("Lietkabelis", "BC Roma", "2026-12-09T19:00", True)]
 запись = {e["fs_id"]: e for e in (РОМА, РЕНН, РАСИНГ)}
-оставлены, сняты = played.drop_replays(игры, запись, ЭТАЛОН_09, guessed_only=lambda g: all(e.угадан for e in g.entries))
-проверка("снята только игра с угаданным эфиром; та же пара с пометкой сайта и настоящий матч остались",
-         ([(g.home, g.entries[0].угадан) for g in оставлены], [(g.home, e["fs_id"]) for g, e in сняты]),
-         ([("Roma", False), ("Lietkabelis", True)], [("Roma", "0Irves6b")]))
-проверка("без признака угаданного эфира правило молчит (прежнее поведение)",
-         played.drop_replays(игры, запись, ЭТАЛОН_09)[1], [])
+оставлены, сняты = played.drop_replays(игры, запись, ЭТАЛОН_09)
+проверка("книга 210: сняты обе игры-повтора — с угаданным эфиром и с пометкой сайта; настоящий матч остался",
+         ([(g.home, g.entries[0].угадан) for g in оставлены], [(g.home, g.entries[0].угадан, e["fs_id"]) for g, e in сняты]),
+         ([("Lietkabelis", True)], [("Roma", True, "0Irves6b"), ("Roma", False, "0Irves6b")]))
 код = inspect.getsource(parse_live)
-проверка("детектор: разбор передаёт памяти признак «все строки игры — угаданный эфир»",
-         "guessed_only=lambda g: all(guessed(e.source, e.payload) for e in g.entries)" in код)
+проверка("детектор: разбор зовёт память без признака эфира — порог один для всех игр",
+         ["], память_сыгранных, judge)" in код, "guessed_only" in inspect.getsource(played)], [True, False])
 
 print(f"\nпроверок: {зелёных + красных}, зелёных: {зелёных}, красных: {красных}")
 sys.exit(1 if красных else 0)
