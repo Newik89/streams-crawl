@@ -8154,6 +8154,7 @@
         "Al Shabab",
         "Al-Shabab",
         "Al-Shabab",
+        "Al-Shabab FC",
         "Labdarúgás: Roshn Saudi League: Al Shabab",
         "Shabab",
         "Αλ Σαμπάμπ",
@@ -18105,6 +18106,7 @@
       "name": "Arosa SC",
       "country": null,
       "aliases": [
+        "Arosa",
         "Arosa SC",
         "Αρόζα",
         "Ароса",
@@ -25199,6 +25201,7 @@
         "Bahama-szigetek N",
         "Bahami Ž",
         "Μπαχάμες Γ",
+        "Багамские острова (Ж)",
         "Бахамски острови W"
       ]
     },
@@ -55963,6 +55966,7 @@
         "Chalon/Saône",
         "Σαλόν Σαονέ",
         "Шалон Саоне",
+        "שאלון",
         "שאלון-סור-סון"
       ]
     },
@@ -72878,6 +72882,14 @@
       ]
     },
     {
+      "name": "Delaloye I./Glushkova A. WO",
+      "country": null,
+      "aliases": [
+        "Ντελαλογιέ Ι./Γκλούσκοβα Α. WO",
+        "Делалоє І./Глушкова А. WO"
+      ]
+    },
+    {
       "name": "Delaney Ja.",
       "country": null,
       "aliases": [
@@ -77301,6 +77313,7 @@
       "name": "Dobrudzha",
       "country": null,
       "aliases": [
+        "Dobrudzha",
         "Dobrudzha Dobric",
         "Dobrudzsa",
         "Ντομπρούζντα",
@@ -80313,6 +80326,7 @@
       "name": "Duran T.",
       "country": null,
       "aliases": [
+        "Duran T. (Tου)",
         "Duran T. (Тур)",
         "Ντουράν Τ. (Tου)",
         "Дуран Т."
@@ -99016,6 +99030,14 @@
       ]
     },
     {
+      "name": "Fullana L. (Bra) WO",
+      "country": null,
+      "aliases": [
+        "Φουλάνα Λ. (Bρα) WO",
+        "Фуллана Л. (Bra) WO"
+      ]
+    },
+    {
       "name": "Fullana L./Pedretti T.",
       "country": null,
       "aliases": [
@@ -101932,7 +101954,8 @@
       "name": "Gauff C./Paul T.",
       "country": null,
       "aliases": [
-        "Γκοφ K./Πολ Τ."
+        "Γκοφ K./Πολ Τ.",
+        "Гауфф К./Пол Т."
       ]
     },
     {
@@ -111369,7 +111392,8 @@
         "Χαποέλ Χεβέλ Μοντιίν",
         "Χαποέλ Χεβέλ Μοντιίν (Iσρ)",
         "Хапоэль Хевель-Модиин",
-        "Хапоэль Хевель-Модиин (Изр)"
+        "Хапоэль Хевель-Модиин (Изр)",
+        "הפועל חבל מודיעין"
       ]
     },
     {
@@ -116183,6 +116207,21 @@
       ]
     },
     {
+      "name": "Hejtmanek A. (Cze) RETIRED",
+      "country": null,
+      "aliases": [
+        "Hejtmanek A. (Cze) FELADTA",
+        "Hejtmanek A. (Cze) GERI ÇEKILDI",
+        "Hejtmanek A. (Cze) KRECZ",
+        "Hejtmanek A. (Cze) RETRAS",
+        "Hejtmanek A. (Cze) SKREČ",
+        "Hejtmanek A. (Чех) ОТКАЗ",
+        "Hejtmánek A. (Cze) SKREČ",
+        "Χάιτμανεκ Α. (Τσε) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Гейтманек А. Ю. (Cze) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Hejtmanek A./Paszun A.",
       "country": null,
       "aliases": [
@@ -119258,6 +119297,21 @@
         "Χονγκ Σ. Τ./Ουτσιγιάμα Γ.",
         "Хон С.-Ч./Утияма Я.",
         "Хонг С. Ч./Учіяма Я."
+      ]
+    },
+    {
+      "name": "Hong S. C./Uchiyama Y. RETIRED",
+      "country": null,
+      "aliases": [
+        "Hong S. C./Uchiyama Y. FELADTA",
+        "Hong S. C./Uchiyama Y. GERI ÇEKILDI",
+        "Hong S. C./Uchiyama Y. KRECZ",
+        "Hong S. C./Uchiyama Y. RETRAS",
+        "Hong S. C./Uchiyama Y. SKREČ",
+        "Hong S. C./Uchiyama Y. SKREČ",
+        "Χονγκ Σ. Τ./Ουτσιγιάμα Γ. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Хон С.-Ч./Утияма Я. ОТКАЗ",
+        "Хонг С. Ч./Учіяма Я. ВІДМОВА"
       ]
     },
     {
@@ -139208,6 +139262,21 @@
       ]
     },
     {
+      "name": "Khodorchenko M./Kolninov O. RETIRED",
+      "country": null,
+      "aliases": [
+        "Khodorchenko M./Kolninov O. FELADTA",
+        "Khodorchenko M./Kolninov O. GERI ÇEKILDI",
+        "Khodorchenko M./Kolninov O. KRECZ",
+        "Khodorchenko M./Kolninov O. RETRAS",
+        "Khodorchenko M./Kolninov O. SKREČ",
+        "Khodorchenko M./Kolninov O. SKREČ",
+        "Khodorchenko M./Kolninov O. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Khodorchenko M./Kolninov O. ОТКАЗ",
+        "Ходорченко М./Кольніков О. ВІДМОВА"
+      ]
+    },
+    {
       "name": "Khodzhaeva E.",
       "country": null,
       "aliases": [
@@ -148818,6 +148887,15 @@
         "Λάλαμι Λααρουσί Γ./Οβτσαρένκο Ο.",
         "Лалами Лаарусси Ю./Овчаренко А.",
         "Лаламі Лааруссі Ю./Овчаренко О."
+      ]
+    },
+    {
+      "name": "Lalami Laaroussi Y./Ovcharenko O. WO",
+      "country": null,
+      "aliases": [
+        "Λάλαμι Λααρουσί Γ./Οβτσαρένκο Ο. WO",
+        "Лалами Лаарусси Ю./Овчаренко А. WO",
+        "Лаламі Лааруссі Ю./Овчаренко О. WO"
       ]
     },
     {
@@ -161846,7 +161924,8 @@
         "Μακάμπι Κιριάτ Μότζκιν",
         "Μακάμπι Κιριάτ Μότζκιν (Iσρ)",
         "Маккаби Кирьят-Моцкин",
-        "Маккаби Кирьят-Моцкин (Изр)"
+        "Маккаби Кирьят-Моцкин (Изр)",
+        "מכבי קרית מוצקין"
       ]
     },
     {
@@ -168804,7 +168883,8 @@
       "country": null,
       "aliases": [
         "Mayville St Ž",
-        "Μέιβιλ Στ Γ"
+        "Μέιβιλ Στ Γ",
+        "Мэйвилл Ст. (Ж)"
       ]
     },
     {
@@ -195153,7 +195233,8 @@
       "name": "Our Lady Of The Lake",
       "country": null,
       "aliases": [
-        "Άουρ Λέιντι οφ δε Λέικ"
+        "Άουρ Λέιντι οφ δε Λέικ",
+        "Оур Леди оф зе Лейк"
       ]
     },
     {
@@ -198682,6 +198763,7 @@
         "Paraskevi Ž",
         "Paraskevi Ž",
         "Paraszkevi N",
+        "ΑΟ Αγίας Παρασκευής W",
         "Αγία Παρασκευή Γ",
         "Параскеви (Ж)",
         "Параскеви W",
@@ -216667,6 +216749,21 @@
       ]
     },
     {
+      "name": "Retelj M. (Slo) RETIRED",
+      "country": null,
+      "aliases": [
+        "Retelj M. (Slo) FELADTA",
+        "Retelj M. (Slo) GERI ÇEKILDI",
+        "Retelj M. (Slo) KRECZ",
+        "Retelj M. (Slo) RETRAS",
+        "Retelj M. (Slo) SKREČ",
+        "Retelj M. (Slo) SKREČ",
+        "Retelj M. (Слн) ОТКАЗ",
+        "Ρετέλι Μ. (Σλο) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Ретель М. (Slo) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Rethymniakos",
       "country": null,
       "aliases": [
@@ -225799,7 +225896,8 @@
       "country": null,
       "aliases": [
         "San Francisco State Ž",
-        "Σαν Φραντσίσκο Στέιτ Γ"
+        "Σαν Φραντσίσκο Στέιτ Γ",
+        "Сан-Франциско Стейт (Ж)"
       ]
     },
     {
@@ -231432,7 +231530,8 @@
         "Σεούλ Η-Λαντ",
         "Сеул Е-Ленд",
         "Сеул Е-Лэнд",
-        "Сеул Е."
+        "Сеул Е.",
+        "Сеул И-Ланд"
       ]
     },
     {
@@ -236222,7 +236321,8 @@
       "country": null,
       "aliases": [
         "Sisak Ž",
-        "Σισάκ Γ"
+        "Σισάκ Γ",
+        "Сисак (Ж)"
       ]
     },
     {
@@ -241009,6 +241109,14 @@
       "aliases": [
         "Σπάντολα Α./Βαβασόρι Μ.",
         "Спадола А./Вавассорі М."
+      ]
+    },
+    {
+      "name": "Spadola A./Vavassori M. WO",
+      "country": null,
+      "aliases": [
+        "Σπάντολα Α./Βαβασόρι Μ. WO",
+        "Спадола А./Вавассорі М. WO"
       ]
     },
     {
@@ -253440,7 +253548,8 @@
       "name": "Texas College",
       "country": null,
       "aliases": [
-        "Τέξας Κόλετζ"
+        "Τέξας Κόλετζ",
+        "Техас Колледж"
       ]
     },
     {
@@ -273115,6 +273224,21 @@
       ]
     },
     {
+      "name": "Wagner A. (Aut) RETIRED",
+      "country": null,
+      "aliases": [
+        "Wagner A. (Aut) FELADTA",
+        "Wagner A. (Aut) GERI ÇEKILDI",
+        "Wagner A. (Aut) KRECZ",
+        "Wagner A. (Aut) RETRAS",
+        "Wagner A. (Aut) SKREČ",
+        "Wagner A. (Aut) SKREČ",
+        "Βάγκνερ Α. (Αυτ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Хусарич А. (Авт) ОТКАЗ",
+        "Хусаріч А. (Aut) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Wagner A./Yunis F.",
       "country": null,
       "aliases": [
@@ -284782,6 +284906,31 @@
         "АРГЕНТИНА: Ліга дублерів - Клаусура - плей-оф",
         "АРГЕНТИНА: Турнир резервистов - Клаусура - плей-офф",
         "АРЖЕНТИНА: Лига на резервите - Клаусура - Плейофи"
+      ]
+    },
+    {
+      "name": "ARGENTINA: Reserve League - Play Offs",
+      "slug": "argentina-reserve-league-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "ARGENTINA: División Reserva - Playoffs",
+        "ARGENTINA: Liga Reservas - Playoffs",
+        "ARGENTINA: Reserve League - Play Off",
+        "ARGENTINA: Reserve League - Play Off",
+        "ARGENTINA: Reserve League - Play-off",
+        "ARGENTINA: Reserve League - Playoff",
+        "ARGENTINA: Reserve League - Slutspel",
+        "ARGENTINE: Reserve League - Phase Finale",
+        "ARGENTINIEN: Reserve League - Playoffs",
+        "ARGENTINIË: Reserve League - Play-offs",
+        "ARGENTYNA: Reserve League - Play Offy",
+        "ARGENTÍNA: Reserve League - Play off",
+        "ARGENTÍNA: Tartalékbajnokság - Play Off",
+        "ΑΡΓΕΝΤΙΝΗ: Πρωτάθλημα Αναπληρωματικών - Πλέι Οφς",
+        "АРГЕНТИНА: Ліга дублерів - Плей-оф",
+        "АРГЕНТИНА: Турнир резервистов - Плей-офф",
+        "АРЖЕНТИНА: Лига на резервите - Плейофи"
       ]
     },
     {
@@ -301235,6 +301384,7 @@
         "Liga Mistrzów",
         "Liga prvaka",
         "SK Slavia Praha ERA NBK - Igokea m",
+        "Telekom Baskets",
         "UEFA ŞAMPİYONLAR LİGİ PLAY OFF 1.TUR FUTBOL",
         "UEFA ŞAMPİYONLAR LİGİ PLAY OFF FUTBOL KARŞILAŞMASI",
         "UEFA ŞAMPİYONLAR LİGİ PLAY OFF RÖVANŞ TURU FUTBOL KARŞILAŞMASI",
@@ -301961,7 +302111,8 @@
       "country": null,
       "aliases": [
         "EUROPA: Euroleague - Žene - Druga faza",
-        "ΕΥΡΩΠΗ: Ευρωλίγκα Γυναικών - Δεύτερη φάση"
+        "ΕΥΡΩΠΗ: Ευρωλίγκα Γυναικών - Δεύτερη φάση",
+        "ЕВРОПА: Евролига - Женщины - Второй этап"
       ]
     },
     {
@@ -328460,6 +328611,7 @@
         "ZUID-KOREA: K League 1 - Nacompetitie",
         "ΝΟΤΙΟΣ ΚΟΡΕΑ: Κ Λιγκ 1 - Γκρουπ υποβιβασμού",
         "ПІВДЕННА КОРЕЯ: К-Ліга 1 - Вибування",
+        "Чемпионат Южной Кореи К-Лига 1 Плей-офф",
         "ЮЖНА КОРЕЯ: К Лига 1 - Изпадане",
         "ЮЖНАЯ КОРЕЯ: К-Лига 1 - Понижение (плей-офф)"
       ]
@@ -328841,6 +328993,7 @@
         "Spanyol Kupa",
         "cupa spaniei",
         "digisport Cupa Spaniei",
+        "digisport Cupa Spaniei Saisprezecimi",
         "İSPANYA: Copa del Rey",
         "ŠPANIELSKO: Copa del Rey",
         "ŠPANJOLSKA: Copa del Rey",
@@ -335535,46 +335688,46 @@
       "source": "livesoccertv.com"
     },
     {
-      "name": "SuperSport 4",
-      "country": "AL",
-      "language": null,
-      "alias": null,
-      "source": null
-    },
-    {
-      "name": "SuperSport 7",
+      "name": "Super Sport 7",
       "country": "AL",
       "language": null,
       "alias": "SS7",
       "source": "tring.al"
     },
     {
-      "name": "SuperSport 7",
+      "name": "Super Sport 7",
       "country": "AL",
       "language": null,
       "alias": "SuperSport 7",
       "source": "ipko.tv"
     },
     {
-      "name": "SuperSport 7",
+      "name": "Super Sport 7",
       "country": "AL",
       "language": null,
       "alias": "SuperSport 7 Albania",
       "source": "liveonsat.com"
     },
     {
-      "name": "SuperSport 7",
+      "name": "Super Sport 7",
       "country": "AL",
       "language": null,
       "alias": "SuperSport 7 Albania HD",
       "source": "liveonsat.com"
     },
     {
-      "name": "SuperSport 7",
+      "name": "Super Sport 7",
       "country": "AL",
       "language": null,
       "alias": "Supersport 7 Digitalb",
       "source": "livesoccertv.com"
+    },
+    {
+      "name": "SuperSport 4",
+      "country": "AL",
+      "language": null,
+      "alias": null,
+      "source": null
     },
     {
       "name": "Tring Sport 1",
@@ -338923,6 +339076,48 @@
       "source": "rte.ie"
     },
     {
+      "name": "IL| Sport 5",
+      "country": "IL",
+      "language": null,
+      "alias": "Sport Channel",
+      "source": null
+    },
+    {
+      "name": "IL| Sport 5",
+      "country": "IL",
+      "language": null,
+      "alias": "ערוץ הספורט",
+      "source": null
+    },
+    {
+      "name": "IL| Sport 5",
+      "country": "IL",
+      "language": null,
+      "alias": "ערוץ הספורט",
+      "source": "sport5.co.il"
+    },
+    {
+      "name": "IL| Sport 5 Mobile",
+      "country": "IL",
+      "language": null,
+      "alias": "Sport Mobile",
+      "source": null
+    },
+    {
+      "name": "IL| Sport 5 Mobile",
+      "country": "IL",
+      "language": null,
+      "alias": "ספורט מובייל",
+      "source": null
+    },
+    {
+      "name": "IL| Sport 5 Mobile",
+      "country": "IL",
+      "language": null,
+      "alias": "ספורט מובייל",
+      "source": "sport5.co.il"
+    },
+    {
       "name": "ISR| YES SPORT 4 FHD",
       "country": "IL",
       "language": "he",
@@ -338979,38 +339174,10 @@
       "source": "sport5.co.il"
     },
     {
-      "name": "Sport Channel",
-      "country": "IL",
-      "language": null,
-      "alias": "ערוץ הספורט",
-      "source": null
-    },
-    {
-      "name": "Sport Channel",
-      "country": "IL",
-      "language": null,
-      "alias": "ערוץ הספורט",
-      "source": "sport5.co.il"
-    },
-    {
       "name": "Sport Channel Website",
       "country": "IL",
       "language": null,
       "alias": "אתר ערוץ הספורט",
-      "source": "sport5.co.il"
-    },
-    {
-      "name": "Sport Mobile",
-      "country": "IL",
-      "language": null,
-      "alias": "ספורט מובייל",
-      "source": null
-    },
-    {
-      "name": "Sport Mobile",
-      "country": "IL",
-      "language": null,
-      "alias": "ספורט מובייל",
       "source": "sport5.co.il"
     },
     {
@@ -345105,6 +345272,7 @@
     "Gyor": "F",
     "H. Akko": "F",
     "H. Beer Sheva": "F",
+    "H. Hevel Modiin": "B",
     "H. Ironi Rishon": "F",
     "H. Raanana": "F",
     "HBA-Marsky Helsinki W": "B",
@@ -345683,6 +345851,7 @@
     "Maccabi Jaffa": "F",
     "Maccabi Karmiel W": "B",
     "Maccabi Kiryat Gat": "B",
+    "Maccabi Kiryat Motzkin": "B",
     "Maccabi Petah Tikva": "F",
     "Maccabi Raanana": "B",
     "Maccabi Ramat Gan W": "B",
@@ -346113,6 +346282,7 @@
     "Papagou": "B",
     "Paraguay": "F",
     "Paralimni": "F",
+    "Paraskevi W": "F",
     "Pardubice": "B",
     "Paredes": "F",
     "Pari NN": "F",
@@ -346493,6 +346663,7 @@
     "Senegal": "F",
     "Senegal U17": "F",
     "Seoul": "F",
+    "Seoul E-Land": "F",
     "Sepsi Sf. Gheorghe": "F",
     "Septemvri Sofia": "F",
     "Serbia": "B",
@@ -347329,7 +347500,7 @@
       "team": null,
       "source_domain": "tvarenasport.com",
       "led_to": "AEK Athens | AEK Larnaca",
-      "truth": "AEK Larnaca",
+      "truth": "AEK Athens",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -347448,6 +347619,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "movistarplus.es, port.hu, sporttv.pt",
+      "led_to": "Al Ahli SC | Al Ahli Doha",
+      "truth": "Al Ahli SC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Al Ahli",
+      "lang": "es pt",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "movistarplus.es, sporttv.pt",
       "led_to": "Al Ahli SC | Al Ahli Doha",
       "truth": "Al Ahli SC",
       "note": "вид спорта F",
@@ -348716,6 +348899,18 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "be bg bs cs da el es fi fr he hr lt nl no pl ro ru sq sr sv tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, cosmotetv.gr, digisport.ro",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "be bg bs cs da el es fi fr he hr nl no pl ro ru sq sr sv tr",
       "class": "двусмысленно",
       "team": null,
@@ -349380,6 +349575,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "digisport.ro, port.hu, ziggosport.nl",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "nl ro sq",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, ipko.tv, ziggosport.nl",
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта F",
@@ -350256,6 +350463,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "diemaxtra.nova.bg, tring.al, tvarenasport.ba",
+      "led_to": "Orlando Pirates | Orlando Magic",
+      "truth": "Orlando Magic",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Orlando",
+      "lang": "bs cs es fr he hr hu lt pl sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "movistarplus.es, oneplay.cz, port.hu",
       "led_to": "Orlando Pirates | Orlando Magic",
       "truth": "Orlando Magic",
       "note": "вид спорта B",
@@ -351752,6 +351971,18 @@
     },
     {
       "alias": "Villarreal CF",
+      "lang": "be bg bs cs da el es fi hr nl no pl ro ru sq sr sv tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, digisport.ro, epg.cyta.com.cy",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
       "lang": "be bg bs cs da el fi hr nl no pl ro ru sq sr sv tr",
       "class": "двусмысленно",
       "team": null,
@@ -351780,6 +352011,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "allente.no, digisport.ro, maxsport.live",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
+      "lang": "be bg bs el hr pl ro ru sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, maxsport.live",
       "led_to": "Real Sociedad | Villarreal",
       "truth": "Villarreal",
       "note": "вид спорта F",
@@ -352873,7 +353116,7 @@
       "team": null,
       "source_domain": "maxsport.live",
       "led_to": "AS Roma | BC Roma",
-      "truth": "BC Roma",
+      "truth": "AS Roma",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -354159,6 +354402,20 @@
       "answered_by": "программа",
       "seen_with": [
         "torreense"
+      ]
+    },
+    {
+      "alias": "Telekom Baskets",
+      "lang": "de",
+      "class": "лишнее перед хозяевами",
+      "team": null,
+      "source_domain": "magentatv.de",
+      "led_to": "Telekom Baskets Bonn - Asisa Joventut",
+      "truth": "Bonn - Asisa Joventut",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "bonn"
       ]
     },
     {
