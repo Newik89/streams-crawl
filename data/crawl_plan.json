@@ -5224,6 +5224,37 @@
    "grid": false,
    "marks": {},
    "include": [
+    "Eurosport 1",
+    "Eurosport 2",
+    "Sky Sport 1",
+    "Sky Sport 10",
+    "Sky Sport 2",
+    "Sky Sport 3",
+    "Sky Sport 4",
+    "Sky Sport 5",
+    "Sky Sport 6",
+    "Sky Sport 7",
+    "Sky Sport 8",
+    "Sky Sport 9",
+    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 10",
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 3",
+    "Sky Sport Bundesliga 4",
+    "Sky Sport Bundesliga 5",
+    "Sky Sport Bundesliga 6",
+    "Sky Sport Bundesliga 7",
+    "Sky Sport Bundesliga 8",
+    "Sky Sport Bundesliga 9",
+    "Sky Sport F1",
+    "Sky Sport Golf",
+    "Sky Sport Kompakt 1",
+    "Sky Sport Mix",
+    "Sky Sport News",
+    "Sky Sport Premier League",
+    "Sky Sport Tennis",
+    "Sky Sport Top Event",
     "Sport 1 - myTeamTV",
     "Sport 10 - myTeamTV",
     "Sport 11 - myTeamTV",
@@ -5345,6 +5376,130 @@
     {
      "name": "Sport 9 - myTeamTV",
      "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=626"
+    },
+    {
+     "name": "Eurosport 1",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=389"
+    },
+    {
+     "name": "Eurosport 2",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=18"
+    },
+    {
+     "name": "Sky Sport 1",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=192"
+    },
+    {
+     "name": "Sky Sport 10",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=5554"
+    },
+    {
+     "name": "Sky Sport 2",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=212"
+    },
+    {
+     "name": "Sky Sport 3",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=189"
+    },
+    {
+     "name": "Sky Sport 4",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=111"
+    },
+    {
+     "name": "Sky Sport 5",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=114"
+    },
+    {
+     "name": "Sky Sport 6",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=113"
+    },
+    {
+     "name": "Sky Sport 7",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=127"
+    },
+    {
+     "name": "Sky Sport 8",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=261"
+    },
+    {
+     "name": "Sky Sport 9",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=187"
+    },
+    {
+     "name": "Sky Sport Bundesliga",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=42"
+    },
+    {
+     "name": "Sky Sport Bundesliga 1",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=206"
+    },
+    {
+     "name": "Sky Sport Bundesliga 10",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=5557"
+    },
+    {
+     "name": "Sky Sport Bundesliga 2",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=211"
+    },
+    {
+     "name": "Sky Sport Bundesliga 3",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=199"
+    },
+    {
+     "name": "Sky Sport Bundesliga 4",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=232"
+    },
+    {
+     "name": "Sky Sport Bundesliga 5",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=234"
+    },
+    {
+     "name": "Sky Sport Bundesliga 6",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=231"
+    },
+    {
+     "name": "Sky Sport Bundesliga 7",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=258"
+    },
+    {
+     "name": "Sky Sport Bundesliga 8",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=219"
+    },
+    {
+     "name": "Sky Sport Bundesliga 9",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=237"
+    },
+    {
+     "name": "Sky Sport F1",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=4889"
+    },
+    {
+     "name": "Sky Sport Golf",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=5558"
+    },
+    {
+     "name": "Sky Sport Kompakt 1",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=637"
+    },
+    {
+     "name": "Sky Sport Mix",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=5556"
+    },
+    {
+     "name": "Sky Sport News",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=190"
+    },
+    {
+     "name": "Sky Sport Premier League",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=5555"
+    },
+    {
+     "name": "Sky Sport Tennis",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=198"
+    },
+    {
+     "name": "Sky Sport Top Event",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=31"
     }
    ]
   }
