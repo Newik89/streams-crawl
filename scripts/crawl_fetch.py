@@ -258,7 +258,7 @@ def targets(plan: dict, days: int, probe: bool, start: date | None = None,
                     "headers": source.get("headers"),
                 }
             continue
-        channels = source["channels"][:1] if probe else source["channels"]
+        channels = source["channels"][:1] if probe and source["domain"] != "magentatv.de" else source["channels"]  # ПРОБА 211, не для main
         window = [first] if (source["grid"] or source.get("days_inline")
                              or probe) else \
             [first + timedelta(days=i) for i in range(span)]
