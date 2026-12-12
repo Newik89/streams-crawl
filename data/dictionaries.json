@@ -4449,6 +4449,7 @@
       "country": null,
       "aliases": [
         "Afumati",
+        "Afumați",
         "CS Afumaţi",
         "CS Afumați",
         "CS Afumați",
@@ -11298,6 +11299,7 @@
       "name": "Alice Loyd W",
       "country": null,
       "aliases": [
+        "Alice Loyd F",
         "Alice Loyd K",
         "Alice Loyd Ž",
         "Άλις Λόιντ Γ",
@@ -37156,7 +37158,9 @@
       "name": "Bob Jones W",
       "country": null,
       "aliases": [
-        "Bob Jones Ž"
+        "Bob Jones F",
+        "Bob Jones Ž",
+        "Μπομπ Τζόουνς Γ"
       ]
     },
     {
@@ -41815,6 +41819,8 @@
         "Brann Bergen",
         "SK Brann",
         "Μπραν",
+        "Μπραν",
+        "Μπραν (Ζ)",
         "Μπραν (Νορ)",
         "Бран",
         "Бранн",
@@ -49453,6 +49459,7 @@
         "Cadiz",
         "Cadiz",
         "Cadiz",
+        "Cadiz CF",
         "Cádiz",
         "Cádiz",
         "Cádiz",
@@ -49465,7 +49472,8 @@
         "Кадис",
         "Кадис",
         "Кадис",
-        "Кадіс"
+        "Кадіс",
+        "קאדיס"
       ]
     },
     {
@@ -58914,6 +58922,7 @@
       "name": "Cheyney Wolves W",
       "country": null,
       "aliases": [
+        "Cheyney Wolves F",
         "Cheyney Wolves K",
         "Cheyney Wolves Ž",
         "Τσέινεϊ Γουλβς Γ",
@@ -67101,7 +67110,8 @@
         "Κρου",
         "Крю",
         "Крю",
-        "Крю"
+        "Крю",
+        "Крю Алекзандра"
       ]
     },
     {
@@ -67992,11 +68002,13 @@
         "Steaua Roșie B.",
         "Stella Rossa",
         "Étoile Rouge Belgrade",
+        "Ερυθρός Αστέρας",
         "Црвена Звезда",
         "Црвена Звезда",
         "Црвена Звезда",
         "Црвена звезда",
         "Цървена Звезда",
+        "Цървена звезда",
         "Цървена звезда"
       ]
     },
@@ -70439,6 +70451,14 @@
       "aliases": [
         "Ντάλας Κρίστιαν",
         "Даллас Кристиан"
+      ]
+    },
+    {
+      "name": "Dallas Christian W",
+      "country": null,
+      "aliases": [
+        "Dallas Christian Ž",
+        "Ντάλας Κρίστιαν Γ"
       ]
     },
     {
@@ -73143,6 +73163,7 @@
       "aliases": [
         "Delaware Valley Aggies (Ж)",
         "Delaware Valley Aggies F",
+        "Delaware Valley Aggies K",
         "Delaware Valley Aggies Ž",
         "Ντέλαγουερ Βάλεϊ Γ"
       ]
@@ -85039,6 +85060,7 @@
       "aliases": [
         "Emlak Konut F",
         "Emlak Konut K",
+        "Emlak Konut W",
         "Emlak Konut Ž",
         "Ουλουντάγκ Γ",
         "Ουλουντάγκ Γ (Tου)",
@@ -89349,6 +89371,7 @@
         "Danska liga: Copenhagen",
         "F.C. Kopenhagen",
         "F.C. København",
+        "FC Copenhaga",
         "FC Copenhaga",
         "FC Copenhague",
         "FC Kodaň",
@@ -103055,11 +103078,13 @@
       "name": "Gent",
       "country": null,
       "aliases": [
+        "AA Gent",
         "GENT",
         "Gent",
         "KAA Gent",
         "KAA Gent",
         "La Gantoise",
+        "Γάνδη",
         "Γάνδη",
         "Гент",
         "Гент",
@@ -104032,7 +104057,8 @@
         "Хетафе",
         "Хетафе",
         "Хетафе",
-        "Хетафе"
+        "Хетафе",
+        "חטאפה"
       ]
     },
     {
@@ -104698,6 +104724,7 @@
       "name": "Gijon",
       "country": null,
       "aliases": [
+        "Gijon",
         "Gijón",
         "Real Sporting",
         "Real Sporting",
@@ -104707,10 +104734,13 @@
         "Sporting Gijon",
         "Sporting Gijon",
         "Sporting Gijón",
+        "Sporting Gijón",
         "Σπόρτινγκ Χιχόν",
+        "Спортинг",
         "Спортинг Хихон",
         "Спортінг Х.",
-        "Хихон"
+        "Хихон",
+        "ספורטינג חיחון"
       ]
     },
     {
@@ -112531,6 +112561,7 @@
         "Hajduk",
         "Hajduk",
         "Hajduk Split",
+        "k Split",
         "Χάιντουκ Σπλιτ",
         "Χάιντουκ Σπλιτ (Κρο)",
         "Хайдук",
@@ -115536,6 +115567,7 @@
       "country": null,
       "aliases": [
         "Χοκς (Κοσ)",
+        "Хокс",
         "Хокс (Мир)"
       ]
     },
@@ -122395,6 +122427,7 @@
       "name": "Huston Tillotson W",
       "country": null,
       "aliases": [
+        "Huston Tillotson F",
         "Huston Tillotson K",
         "Huston Tillotson Ž",
         "Χάστον Τίλοτσον Γ",
@@ -123178,6 +123211,7 @@
       "name": "Iberia 1999",
       "country": null,
       "aliases": [
+        "FC Iberia 1999",
         "FC Iberia 1999",
         "IBERIA",
         "Iberia 1999",
@@ -137495,6 +137529,7 @@
       "name": "Kauno Zalgiris",
       "country": null,
       "aliases": [
+        "FK Kauno Zalgiris",
         "FK Kauno Žalgiris",
         "KAUNO ZALGIRIS",
         "KAUNO ŽALGIRIS",
@@ -152567,6 +152602,7 @@
         "UNIÃO DE LEIRIA",
         "União de Leiria",
         "Λεϊρία",
+        "Лейра",
         "Лейрия",
         "Лейрия",
         "Лейрія"
@@ -155816,6 +155852,7 @@
         "Lincoln Red Imps",
         "Lincoln Red Imps FC",
         "Lincoln Reds",
+        "Λίνκολν (Ζ)",
         "Λίνκολν Ρεντ Ιμπς",
         "Линкольн Ред Импс",
         "Линкълн Ред Импс",
@@ -169430,6 +169467,15 @@
       ]
     },
     {
+      "name": "McAdoo R./Thamm M. WO",
+      "country": null,
+      "aliases": [
+        "Μκαντού Ρ./Thamm M. WO",
+        "Макаду Р./Thamm M. WO",
+        "Македу Р./Тамм М. WO"
+      ]
+    },
+    {
       "name": "McAdoo R./Tikhonova A.",
       "country": null,
       "aliases": [
@@ -182069,7 +182115,8 @@
         "Ναντέρ",
         "Нантер",
         "Нантер 92",
-        "Нантер 92 (Франция)"
+        "Нантер 92 (Франция)",
+        "נאנטר"
       ]
     },
     {
@@ -185520,6 +185567,7 @@
         "Nizza",
         "OGC Nice",
         "OGC Nice",
+        "OGC Nizza",
         "OGC Nizza",
         "Νις",
         "Ница",
@@ -190740,6 +190788,7 @@
       "name": "Oberlauterbach",
       "country": null,
       "aliases": [
+        "US Oberlauterbach",
         "Ομπερλότερμπαχ",
         "Оберлаутербах",
         "Оберлаутербах",
@@ -201350,6 +201399,7 @@
         "16.HAFTA ORFA YAPI PENDİKSPOR FUTBOL",
         "ORFA YAPI PENDİKSPOR",
         "ORFA YAPI PENDİKSPOR A.Ş",
+        "ORFA YAPI PENDİKSPOR FUTBOL",
         "ORFA YAPI PENDİKSPOR FUTBOL A.Ş",
         "Orfa Yapı Pendikspor Futbol A.Ş",
         "TFF 1.LİG \" Orfa Yapı Pendikspor Futbol",
@@ -201480,7 +201530,9 @@
       "name": "Penn State Brandywine W",
       "country": null,
       "aliases": [
-        "Penn State Brandywine Ž"
+        "Penn State Brandywine F",
+        "Penn State Brandywine Ž",
+        "Πεν Στέιτ Μπράντιουαϊν Γ"
       ]
     },
     {
@@ -215035,11 +215087,14 @@
       "aliases": [
         "Real Avila",
         "Real Ávila",
+        "Real Ávila",
         "Real Ávila CF",
         "Ρεάλ Αβίλα",
         "Реал Авила",
         "Реал Авила",
-        "Реал Авіла"
+        "Реал Авила",
+        "Реал Авіла",
+        "ריאל אוילה"
       ]
     },
     {
@@ -230876,6 +230931,13 @@
       ]
     },
     {
+      "name": "Seattle Pacific",
+      "country": null,
+      "aliases": [
+        "Σιάτ Πασίφικ"
+      ]
+    },
+    {
       "name": "Seattle Reign W",
       "country": null,
       "aliases": [
@@ -241223,10 +241285,19 @@
       ]
     },
     {
+      "name": "Southwest Mustangs",
+      "country": null,
+      "aliases": [
+        "Σαουθγουέστ Μάστανγκς"
+      ]
+    },
+    {
       "name": "Southwest Mustangs W",
       "country": null,
       "aliases": [
         "Southwest Mustangs (Ж)",
+        "Southwest Mustangs F",
+        "Southwest Mustangs K",
         "Southwest Mustangs Ž",
         "Σαουθγουέστ Μάστανγκς Γ"
       ]
@@ -244563,6 +244634,7 @@
       "name": "Stade Bordelais",
       "country": null,
       "aliases": [
+        "Stade Bordelais",
         "Σταντ Μπορντελέ",
         "Стад Борделе",
         "Стад Борделе",
@@ -246342,6 +246414,7 @@
         "RC Strasbourg",
         "RC Strasbourg",
         "Racing Strasbourg",
+        "Racing Strassburg",
         "Racing Straßburg",
         "SIG Strasbourg",
         "SIG Strasbourg",
@@ -254477,6 +254550,7 @@
       "name": "Thomas W",
       "country": null,
       "aliases": [
+        "Thomas F",
         "Thomas K",
         "Thomas Ž",
         "Τόμας (Γκα.) Γ",
@@ -256362,6 +256436,7 @@
         "Τοντέλα",
         "Тондела",
         "Тондела",
+        "Тондела",
         "Тондела"
       ]
     },
@@ -257241,6 +257316,7 @@
       "country": null,
       "aliases": [
         "FC Toulouse",
+        "FC Toulouse",
         "Ligue 1 Toulouse",
         "TOULOUSE",
         "Tolosa",
@@ -257469,6 +257545,7 @@
         "Τραμπζονσπόρ",
         "Τραμπζονσπόρ",
         "Τραμπζονσπόρ (Tου)",
+        "Τραμπζονσπόρ (Ζ)",
         "Трабзонспор",
         "Трабзонспор",
         "Трабзонспор",
@@ -277420,6 +277497,8 @@
       "country": null,
       "aliases": [
         "Wisc. Lutheran (Ж)",
+        "Wisc. Lutheran F",
+        "Wisc. Lutheran K",
         "Wisc. Lutheran Ž",
         "Ουισ. Λούθεραν Γ"
       ]
@@ -278525,6 +278604,7 @@
       "name": "Wurzburg",
       "country": null,
       "aliases": [
+        "Fitness First Würzburg Baskets",
         "WURZBURG",
         "WURZBURG (GER)",
         "Wurzburg",
@@ -281404,7 +281484,8 @@
         "Жалгирис",
         "Жальгирис (Лит)",
         "ז׳לגיריס",
-        "ז׳לגיריס , מחזור 14, השידור יחל מיד בסיום היורוקאפ בכדורסל"
+        "ז׳לגיריס , מחזור 14, השידור יחל מיד בסיום היורוקאפ בכדורסל",
+        "ז׳לגיריס קובנה"
       ]
     },
     {
@@ -286264,9 +286345,20 @@
       "sport": "F",
       "country": null,
       "aliases": [
+        "ASIE: Super Cup UAE / Qatar",
+        "ASIE: Superpohár UAE / Katar",
+        "ASIEN: Super Cup UAE / Qatar",
+        "ASIEN: Super Cup UAE / Qatar",
+        "ASIEN: Super Cup UAE / Qatar",
+        "ASYA: Super Cup UAE / Qatar",
         "AZIJA: Super Cup UAE / Qatar",
+        "AZIË: Super Cup UAE / Qatar",
+        "AZJA: Super Cup UAE / Qatar",
+        "ÁSIA: Supertaça EAU / Catar",
+        "ÁZIA: Super Cup UAE / Qatar",
         "ÁZSIA: Super Cup UAE / Katar",
         "ΑΣΙΑ: Σούπερ Καπ ΗΑΕ / Κατάρ",
+        "АЗІЯ: Суперкубок ОАЄ/Катар",
         "АЗИЯ: Super Cup UAE / Qatar",
         "АЗИЯ: Суперкупа на ОАЕ/Катар"
       ]
@@ -286938,6 +287030,24 @@
         "FINALE",
         "Tenis ATP 250 Lyon",
         "Torneo de Lyon"
+      ]
+    },
+    {
+      "name": "ATP - SINGLES: Next Gen Finals - Reggio Calabria (World) - Play Offs, hard (indoor)",
+      "slug": "atp-singles-next-gen-finals-reggio-calabria-world-play-offs-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ATP - DVOJHRY: Next Gen Finals - Reggio Calabria (Svet) - Play Off, tvrdý povrch (hala)",
+        "ATP - DVOUHRY: Next Gen Finals - Reggio Calabria (Svět) - Play Off, tvrdý povrch (hala)",
+        "ATP - EGYÉNI: Next Gen Finals - Reggio Calabria (Világ) - Play Offs, kemény (fedettpályás)",
+        "ATP - SIMPLU: Next Gen Finals - Reggio Calabria (Lume) - Play off-uri, suprafață dură (sală)",
+        "ATP - SINGIEL: Next Gen Finals - Reggio Calabria (Świat) - Play Offy, twarda (w hali)",
+        "ATP - TEK: Next Gen Finals - Reggio Calabria (Dünya) - Play off-uri, sert (kapalı)",
+        "ATP - ΜΟΝΑ: Next Gen Finals - Ρέτζιο Καλάμπρια (Κόσμος) - Πλέι Οφς, σκληρή (κλειστό)",
+        "ATP - ОДИНОЧНИЙ РОЗРЯД: Next Gen Finals - Reggio Calabria (Світ) - Play Offs, хард (indoor)",
+        "ATP - ОДИНОЧНЫЙ РАЗРЯД: Next Gen Finals - Reggio Calabria (Мир) - Плей офф, хард (в помещении)",
+        "Next Gen ATP Finals"
       ]
     },
     {
@@ -288460,10 +288570,19 @@
       "sport": "F",
       "country": null,
       "aliases": [
+        "BAHRAIN: Supertaça",
+        "BAHRAJN: Super Cup",
+        "BAHRAJN: Super Cup",
+        "BAHRAJN: Superpohár",
+        "BAHREIN: Super Cup",
         "BAHREIN: Super Cup",
         "BAHREIN: Szuperkupa",
+        "BAHREYN: Super Cup",
+        "BAHREÏN: Super Cup",
+        "BAHRÉIN: Super Cup",
         "ΜΠΑΧΡΕΙΝ: Σούπερ Καπ",
         "БАХРЕЙН: Super Cup",
+        "БАХРЕЙН: Суперкубок",
         "БАХРЕЙН: Суперкупа"
       ]
     },
@@ -302526,6 +302645,7 @@
         "AVRUPA: Euroleague Women - İkinci etap",
         "EUROPA: Euroleague - Frauen - Zweite Stufe",
         "EUROPA: Euroleague - Žene - Druga faza",
+        "Euroliga femenina",
         "ΕΥΡΩΠΗ: Ευρωλίγκα Γυναικών - Δεύτερη φάση",
         "ЕВРОПА: Евролига - Женщины - Второй этап"
       ]
@@ -303931,6 +304051,7 @@
       "sport": "F",
       "country": null,
       "aliases": [
+        "Coupe de France",
         "FRANCIA: Copa de Francia",
         "FRANCIA: Coppa di Francia",
         "FRANCIAORSZÁG: Francia Kupa",
@@ -313085,6 +313206,7 @@
       "country": null,
       "aliases": [
         "ITF ERKEKLER - TEK: M15 Sharm ElSheikh 21 (Mısır), sert",
+        "ITF FÉRFI - EGYÉNI: M15 Sharm El-Sheikh 21 (Egyiptom), kemény",
         "ITF FÉRFI - EGYÉNI: M15 Sharm ElSheikh 21 (Egyiptom), kemény",
         "ITF MASCULIN - SIMPLU: M15 Sharm ElSheikh 21 (Egipt), suprafață dură",
         "ITF MUŽI - DVOJHRY: M15 Sharm ElSheikh 21 (Egypt), tvrdý povrch",
@@ -319499,6 +319621,7 @@
         "ITF BAYANLAR - TEK: W35 Sharm ElSheikh 3 (Mısır), sert",
         "ITF FEMININ - SIMPLU: W35 Sharm ElSheikh 3 (Egipt), suprafață dură",
         "ITF KOBIETY - SINGIEL: W35 Sharm ElSheikh 3 (Egipt), twarda",
+        "ITF NŐI - EGYÉNI: W35 Sharm El-Sheikh 3 (Egyiptom), kemény",
         "ITF NŐI - EGYÉNI: W35 Sharm ElSheikh 3 (Egyiptom), kemény",
         "ITF ŽENY - DVOJHRY: W35 Sharm ElSheikh 3 (Egypt), tvrdý povrch",
         "ITF ŽENY - DVOUHRY: W35 Sharm ElSheikh 3 (Egypt), tvrdý povrch",
@@ -331847,7 +331970,13 @@
       "country": null,
       "aliases": [
         "CSAPAT - VEGYES: World Tennis League (Világ), kemény (fedettpályás)",
+        "DRUŻYNY - MIKST: World Tennis League (Świat), twarda (w hali)",
+        "ECHIPE - MIXT: World Tennis League (Lume), suprafață dură (sală)",
         "OΜΑΔΕΣ - ΜΙΚΤΑ: Ουόρλντ Τένις Λιγκ (Κόσμος), σκληρή (κλειστό)",
+        "TAKIMLAR - KARIŞIK: World Tennis League (Dünya), sert (kapalı)",
+        "TÍMY - MIX: World Tennis League (Svet), tvrdý povrch (hala)",
+        "TÝMY - MIX: World Tennis League (Svět), tvrdý povrch (hala)",
+        "КОМАНДИ - МІКС: World Tennis League (Світ), хард (indoor)",
         "КОМАНДЫ - МИКС: World Tennis League (Мир), хард (в помещении)"
       ]
     },
@@ -345474,6 +345603,7 @@
     "Elitzur Shomron": "B",
     "Ellas Syrou": "F",
     "Elversberg": "F",
+    "Emlak Konut W": "B",
     "Empoli": "F",
     "England": "T",
     "England U19": "F",
@@ -346692,6 +346822,7 @@
     "OKK Beograd": "B",
     "OL Lyonnes W": "F",
     "OSE Lions": "B",
+    "Oberlauterbach": "F",
     "Oberwart Gunners": "B",
     "Obolon": "F",
     "Obolon U21": "F",
@@ -347347,6 +347478,7 @@
     "St. Truiden": "F",
     "Stabaek": "F",
     "Stabaek W": "F",
+    "Stade Bordelais": "F",
     "Stade Brestois 29": "F",
     "Stafford": "F",
     "Stal Mielec": "F",
@@ -347612,7 +347744,6 @@
     "Vaerlose": "B",
     "Valadares Gaia W": "F",
     "Valcea": "B",
-    "Valencia W": "F",
     "Valentova T.": "T",
     "Valerenga": "F",
     "Valerenga W": "F",
@@ -348716,7 +348847,7 @@
       "team": null,
       "source_domain": "tvarenasport.ba",
       "led_to": "Borac Banja Luka | Borac Mozzart | Borac Zemun",
-      "truth": "Borac Mozzart",
+      "truth": "Borac Banja Luka",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -348980,7 +349111,7 @@
       "team": null,
       "source_domain": "tvarenasport.com",
       "led_to": "CSKA Sofia | CSKA Moscow",
-      "truth": "CSKA Moscow",
+      "truth": "CSKA Sofia",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -349882,6 +350013,18 @@
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bg he pl ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "maxsport.live, ntvplus.tv, sport1.maariv.co.il",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -350804,7 +350947,7 @@
       "team": null,
       "source_domain": "ntvplus.tv, tvarenasport.com",
       "led_to": "Lokomotiv Moscow | Lokomotiv Kuban",
-      "truth": "Lokomotiv Moscow",
+      "truth": "Lokomotiv Kuban",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -351644,7 +351787,7 @@
       "team": null,
       "source_domain": "sportklub.hr",
       "led_to": "Rigas Zelli | Riga FC",
-      "truth": "Rigas Zelli",
+      "truth": "Riga FC",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -352232,7 +352375,7 @@
       "team": null,
       "source_domain": null,
       "led_to": "Sporting CP | Gijon",
-      "truth": null,
+      "truth": "Gijon",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -352245,6 +352388,18 @@
       "source_domain": "tvarenasport.com",
       "led_to": "Sporting CP | Gijon",
       "truth": null,
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Sporting",
+      "lang": "es he hu",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "movistarplus.es, port.hu, sport1.maariv.co.il",
+      "led_to": "Sporting CP | Gijon",
+      "truth": "Gijon",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -353239,8 +353394,8 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "novasports.gr",
-      "led_to": "Red Star | Crvena Zvezda Meridianbet",
-      "truth": "Crvena Zvezda Meridianbet",
+      "led_to": "Red Star | Crvena Zvezda Meridianbet | Crvena zvezda",
+      "truth": "Crvena zvezda",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -353846,6 +354001,18 @@
       "seen_with": []
     },
     {
+      "alias": "Спортинг",
+      "lang": "ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ntvplus.tv",
+      "led_to": "Sporting CP | Gijon",
+      "truth": "Gijon",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Тотнъм Хотспър",
       "lang": "bg",
       "class": "двусмысленно",
@@ -354418,8 +354585,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "digisport.ro",
-      "led_to": "CS Ramnicu Valcea - SCM Universitatea Craiova",
-      "truth": "Valcea - SCM Universitatea Craiova",
+      "led_to": "CS Ramnicu Valcea - SCM Universitatea Craiova Liga Nationala Masculin",
+      "truth": "Valcea - SCM Universitatea Craiova Liga Nationala Masculin",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -354592,6 +354759,20 @@
       ]
     },
     {
+      "alias": "Fitness First",
+      "lang": "cs sk",
+      "class": "лишнее перед хозяевами",
+      "team": null,
+      "source_domain": "kanal1sport.sk",
+      "led_to": "Fitness First Würzburg Baskets - FC Bayern München Basketball",
+      "truth": "Würzburg Baskets - FC Bayern München Basketball",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "würzburg baskets"
+      ]
+    },
+    {
       "alias": "KADINLAR EUROCUP",
       "lang": "tr",
       "class": "лишнее перед хозяевами",
@@ -354653,8 +354834,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "movistarplus.es",
-      "led_to": "La Laguna Tenerife - Manresa",
-      "truth": "Tenerife - Manresa",
+      "led_to": "La Laguna Tenerife - Bàsquet Girona",
+      "truth": "Tenerife - Bàsquet Girona",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -354667,8 +354848,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "La Liga Elche - Sevilla",
-      "truth": "Elche - Sevilla",
+      "led_to": "La Liga Levante - Alaves",
+      "truth": "Levante - Alaves",
       "note": "сбор 15.11",
       "answered_by": "владелец 15.11",
       "seen_with": [
@@ -354730,8 +354911,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "Ligue 1 Auxerre - Toulouse",
-      "truth": "Auxerre - Toulouse",
+      "led_to": "Ligue 1 PSG - Paris FC",
+      "truth": "PSG - Paris FC",
       "note": "срезано у пары, раз за сбор: 3",
       "answered_by": "программа",
       "seen_with": [
@@ -354823,8 +355004,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "teleman.pl",
-      "led_to": "PGE Start Lublin - WKS Śląsk Wrocław",
-      "truth": "Lublin - WKS Śląsk Wrocław",
+      "led_to": "PGE Start Lublin - Zastal Zielona Góra",
+      "truth": "Lublin - Zastal Zielona Góra",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -355086,8 +355267,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "teleman.pl",
-      "led_to": "Tasomix Rosiek Stal Ostrów Wielkopolski - AMW Arka Gdynia",
-      "truth": "Ostrów Wielkopolski - AMW Arka Gdynia",
+      "led_to": "Tasomix Rosiek Stal Ostrów Wielkopolski - Enea Łaciate Astoria Bydgoszcz",
+      "truth": "Ostrów Wielkopolski - Enea Łaciate Astoria Bydgoszcz",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -355273,8 +355454,8 @@
       "class": "лишнее после гостей",
       "team": null,
       "source_domain": "magentatv.de",
-      "led_to": "Besiktas Istanbul - Panathinaikos AKTOR Athen",
-      "truth": "Besiktas Istanbul - Panathinaikos",
+      "led_to": "FC Bayern München - Panathinaikos AKTOR Athen",
+      "truth": "FC Bayern München - Panathinaikos",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -355373,8 +355554,8 @@
       "class": "лишнее после гостей",
       "team": null,
       "source_domain": "sporttv.pt",
-      "led_to": "FROSINONE - INTER DE MILÃO",
-      "truth": "FROSINONE - INTER",
+      "led_to": "LECCE - INTER DE MILÃO",
+      "truth": "LECCE - INTER",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
