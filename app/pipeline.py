@@ -739,38 +739,52 @@ def league_off_sides(home: str, away: str, known_leagues, own_league: str = "",
     return cut(home, from_end=False), cut(away, from_end=True)             # Л1
 
 
-#: что ставит отсев строке, у которой сторона пары — название лиги (книга 212)
-LEAGUE_SIDE = "сторона пары — название лиги"
+#: что ставит отсев строке, у которой обе стороны пары — названия лиг (книга 212)
+LEAGUE_SIDE = "стороны пары — названия лиг"
 
 
-def league_side(home: str, away: str, known_leagues, own_league: str = "",
+def league_side(home: str, away: str, known_leagues,
                 reference: Reference | None = None) -> bool:
-    """Книга 212: одна из сторон пары ЦЕЛИКОМ — название лиги. Такая строка —
-    передача о турнире (обзор, жеребьёвка, студия), а не матч: на витрине
-    «УЕФА Лига Европа — УЕФА Лига на конференциите - обзори» (tv.dir.bg,
-    15.12.2026) склеилась с чужой игрой Кубка Испании. Правила:
-      Ц1. Сторона сравнивается целиком, без регистра и без метки пола « W»,
-          с названиями словаря лиг (`known_leagues`, ключи
-          `leagues.sports_map`) и с лигой самой строки (`own_league`).
-      Ц2. Только от двух слов: в словаре лиг есть лиги-города («Salzburg»),
-          а у клубов — такие же имена (то же, что Л2 у `league_off_sides`).
-      Ц3. Сторона, которая сама страна («Costa Rica»), — не лига.
-      Ц4. Сторону, которую эталон знает командой, не трогаем.
-    Достаточно одной такой стороны."""
-    own = _league_key(own_league)
-    for side in (home, away):
+    """Книга 212: ОБЕ стороны пары — названия лиг. Такая строка — передача о
+    турнирах (обзор, студия), а не матч: на витрине «УЕФА Лига Европа — УЕФА
+    Лига на конференциите - обзори» (tv.dir.bg, 15.12.2026) склеилась с чужой
+    игрой Кубка Испании. Правила:
+      Ц1. Сторона — лига, если она целиком (без регистра и без метки пола
+          « W») — название из словаря лиг (`known_leagues`, ключи
+          `leagues.sports_map`) или НАЧИНАЕТСЯ с такого названия («УЕФА Лига
+          на конференциите - обзори»).
+      Ц2. Название лиги — только от двух слов: в словаре лиг есть лиги-города
+          («Salzburg»), а у клубов — такие же имена (как Л2 у
+          `league_off_sides`).
+      Ц3. Название, которое само страна («Costa Rica»), — не лига.
+      Ц4. Сторону, которую эталон знает командой, лигой не считаем.
+      Ц5. Нужны ОБЕ стороны, и хотя бы одна — лига целиком. Одной мало:
+          «Davis Cup — semifinále» — показ встречи командного турнира (книги
+          176, 178, 187), «Formule 1 — Velká cena …» — гонка; их трогать
+          нельзя (проверка книги 181 на первом варианте правила покраснела)."""
+    def league(words: list[str]) -> bool:
+        phrase = _league_key(" ".join(words))
+        if len(words) < 2 or names.country_of(phrase):                     # Ц2, Ц3
+            return False
+        return bool(known_leagues and known_leagues.get(phrase))
+
+    def kind(side: str) -> str:
+        """«вся» — сторона целиком лига, «начало» — начинается с лиги, «» — нет."""
         name = (side or "").strip()
         if name.endswith(" W"):                                            # Ц1
             name = name[:-2].strip()
-        phrase = _league_key(name)
-        if len(phrase.split()) < 2 or names.country_of(phrase):            # Ц2, Ц3
-            continue
-        if not (phrase == own or (known_leagues and known_leagues.get(phrase))):
-            continue
-        if reference is not None and reference.knows_team(name):           # Ц4
-            continue
-        return True
-    return False
+        if not name or (reference is not None and reference.knows_team(name)):  # Ц4
+            return ""
+        words = name.split()
+        if league(words):
+            return "вся"
+        for size in range(min(len(words) - 1, LEAGUE_SIDE_WORDS), 1, -1):
+            if league(words[:size]):
+                return "начало"
+        return ""
+
+    kinds = (kind(home), kind(away))
+    return all(kinds) and "вся" in kinds                                   # Ц5
 
 
 def title_over_pair(program: Program, verdict: live.Verdict,
@@ -1355,12 +1369,11 @@ def classify(program: Program, markers: live.Markers, sports: sport.Sports,
     if channel_side(program.channel_raw, row.home, row.away, reference):
         row.reason = CHANNEL_SIDE
         return row
-    # книга 212: сторона пары ЦЕЛИКОМ — название лиги («УЕФА Лига Европа /
-    # УЕФА Лига на конференциите - обзори» у tv.dir.bg, «Fotbal - Serie A» у
-    # oneplay.cz) — это передача о турнире, а не матч. Трансляция турнира
-    # одним куском (книга 138) сюда не относится: там турнир и есть «пара»
-    if not whole_title and league_side(row.home, row.away, league_sports,
-                                       row.league, reference):
+    # книга 212: обе стороны пары — названия лиг («УЕФА Лига Европа / УЕФА
+    # Лига на конференциите - обзори» у tv.dir.bg) — передача о турнирах, а
+    # не матч. Трансляция турнира одним куском (книга 138) сюда не
+    # относится: там турнир и есть «пара»
+    if not whole_title and league_side(row.home, row.away, league_sports, reference):
         row.reason = LEAGUE_SIDE
         return row
 
