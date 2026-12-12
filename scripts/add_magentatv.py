@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-r"""Завести источник magentatv.de — каналы немецкого MagentaSport 1–18 (книга 183).
+r"""Завести источник magentatv.de — каналы немецкого MagentaSport 1–18 (книга 183),
+Sky Sport и Eurosport (книга 211).
 
 Слово владельца 27–28.11.2026: «почему нет информации с немецких Magenta Sport
 10, 11 – 18» и «они ж должны быть помечены как DE| Magenta Sport 1-18». Правила:
@@ -19,7 +20,14 @@ r"""Завести источник magentatv.de — каналы немецко
      даже если владелец его потом переименовал: повторный запуск ничего не
      дублирует и имя владельца не затирает.
   4. «MS Sport», «MS GOLF 1–2» и «MagentaSport» из того же телегида здесь не
-     заводятся: владелец просил 1–18. Понадобятся — добавить в `WANTED`.
+     заводятся: владелец просил 1–18 (12.12.2026 подтвердил: «MS Sport, MS
+     GOLF — нет»). Понадобятся — добавить в `WANTED`.
+  5. Книга 211, слово владельца 12.12.2026 «да, заводи все»: вся семья «Sky
+     Sport …» (29 каналов) и «Eurosport 1–2» из того же телегида. Имя канала
+     базы — имя телегида с приставкой страны: «DE| Sky Sport Bundesliga 1»,
+     «DE| Eurosport 1»; страна DE, `custom_name = 1`. Британские «Sky Sports
+     …» и Eurosport других стран — другие каналы (канал = имя + страна), их
+     скрипт не касается.
 
 Скрипт на сайт не ходит. Без `--apply` — только показ.
 
@@ -44,12 +52,13 @@ from app.parsers import magentatv_de  # noqa: E402
 COUNTRY = "DE"
 SOURCE = {
     "domain": magentatv_de.DOMAIN,
-    "name": "MagentaTV — телегид, каналы MagentaSport 1–18",
+    "name": "MagentaTV — телегид, каналы MagentaSport 1–18, Sky Sport, Eurosport",
     "base": "https://web.magentatv.de/tv-guide",
     "zone": magentatv_de.TZ,
     "notes": ("ручка телегида PlayBillList в гостевой сессии (app/fetch.py SESSION_HOSTS), запрос на "
               "канал, окно неделя в теле запроса; каналы «Sport N - myTeamTV» = MagentaSport N; "
-              "парсер magentatv_de (слово владельца 27–28.11.2026, книга 183)"),
+              "парсер magentatv_de (слово владельца 27–28.11.2026, книга 183); Sky Sport и "
+              "Eurosport — слово владельца 12.12.2026, книга 211"),
 }
 PAGE = "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id={}"
 #: правило 1: тело запроса; метки подставляет обход (`crawl_fetch.json_body`)
@@ -58,11 +67,24 @@ BODY = {"count": -1, "isFillProgram": 1, "offset": 0, "type": 2,
         "channelid": "{channel_id}",
         "properties": [{"include": "endtime,genres,id,name,starttime,channelid,introduce,subName",
                         "name": "playbill"}]}
-#: правило 2: имя канала в телегиде — только «Sport N - myTeamTV» (правило 4)
+#: правило 2: имя канала в телегиде «Sport N - myTeamTV» → «DE| Magenta Sport N»
 WANTED = re.compile(r"^Sport (\d+) - myTeamTV$")
+#: правило 5: «Sky Sport …» и «Eurosport N» → то же имя с приставкой «DE| »
+WANTED_AS_IS = re.compile(r"^(Sky Sport( .+)?|Eurosport \d+)$")
+
+
+def canonical(name: str) -> str | None:
+    """Правила 2, 4, 5: имя канала базы по имени телегида; не заводим — None."""
+    if WANTED.match(name):
+        return f"DE| Magenta Sport {WANTED.match(name).group(1)}"
+    if WANTED_AS_IS.match(name):
+        return f"DE| {name}"
+    return None
+
+
 #: имя в телегиде → (имя канала базы, адрес ручки); номера — из разборщика
-CHANNELS = {name: (f"DE| Magenta Sport {WANTED.match(name).group(1)}", PAGE.format(code))
-            for code, name in magentatv_de.CHANNELS.items() if WANTED.match(name)}
+CHANNELS = {name: (canonical(name), PAGE.format(code))
+            for code, name in magentatv_de.CHANNELS.items() if canonical(name)}
 
 
 def channel_id(conn, raw: str, canonical: str, source_id: int) -> tuple[int, str]:

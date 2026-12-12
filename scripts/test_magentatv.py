@@ -1,4 +1,6 @@
 """Книга 183 (28.11): источник magentatv.de — телегид MagentaTV, каналы «DE| Magenta Sport 1–18».
+Книга 211 (12.12): каналы Sky Sport и Eurosport того же телегида — правила С1–С5, Р7 разборщика
+и правило 5 заведения; записи — настоящие, из пробы 12.12.2026 (запуск #655).
 
 Записи телегида в тесте — настоящие, из пробы 28.11.2026 (запуск #564). Сеть подменена: к сайту тест не ходит.
 
@@ -150,6 +152,79 @@ print("Разбор ответа телегида: правила Р1–Р6")
 проверка("в разборщике все 18 каналов «Sport N - myTeamTV», номера разные",
          sorted(int(n.split()[1]) for n in magentatv_de.CHANNELS.values() if n.startswith("Sport ")),
          list(range(1, 19)))
+
+print("Каналы Sky Sport и Eurosport: правила С1–С5, Р7 (книга 211)")
+
+
+def запись(cid: str, name: str, start: str, genres=None, introduce=None) -> dict:
+    return {"id": "1", "name": name, "introduce": introduce, "channelid": cid,
+            "starttime": f"{start}:00 UTC+00:00", "endtime": f"{start}:00 UTC+00:00", "genres": genres}
+
+
+def sky_разбор(cid: str, name: str, genres=None, start: str = "2026-12-12 14:15"):
+    вышло = magentatv_de.parse(ответ(запись(cid, name, start, genres)), url=РУЧКА + cid)
+    return [(p.channel_raw, p.league_raw, p.match_raw, p.extra.get(SITE_FLAG) == SITE_LIVE) for p in вышло]
+
+
+# настоящие названия пробы #655: (номер канала, название, жанр)
+проверка("С1–С3: «Live BL: Borussia Dortmund - FC Augsburg, 13. Spieltag» — эфир, турнир Bundesliga, пара",
+         sky_разбор("206", "Live BL: Borussia Dortmund - FC Augsburg, 13. Spieltag", "Fußball"),
+         [("Sky Sport Bundesliga 1", "Bundesliga", "Borussia Dortmund - FC Augsburg", True)])
+проверка("Р2: начало матча Sky — 14:15 UTC = 15:15 по Берлину",
+         magentatv_de.parse(ответ(запись("206", "Live BL: Borussia Dortmund - FC Augsburg, 13. Spieltag",
+                                         "2026-12-12 14:15", "Fußball")), url=РУЧКА + "206")[0].start.isoformat(),
+         "2026-12-12T15:15:00+01:00")
+проверка("С1: без слова «Live» — запись по слову сайта, не молчание (пара есть, эфира нет)",
+         [(x[2], x[3], p.extra.get(SITE_FLAG) is not None) for x, p in zip(
+             sky_разбор("190", "BL: Borussia M'gladbach - Eintracht Frankfurt, tipico Topspiel der Woche, 13. Spieltag",
+                        "Fußball"),
+             magentatv_de.parse(ответ(запись(
+                 "190", "BL: Borussia M'gladbach - Eintracht Frankfurt, tipico Topspiel der Woche, 13. Spieltag",
+                 "2026-12-13 01:00", "Fußball")), url=РУЧКА + "190"))],
+         [("Borussia M'gladbach - Eintracht Frankfurt", False, True)])
+проверка("С2: короткие имена турниров раскрыты — «2. BL», «PL», «UEFA ECL»",
+         [sky_разбор(c, n, "Fußball")[0][1:3] for c, n in (
+             ("113", "Live PL: AFC Sunderland - Nottingham Forest, 15. Spieltag"),
+             ("111", "Live UEFA ECL: AS Monaco - FC Lincoln Red Imps, Ligaphase, 6. Spieltag"),
+             ("211", "Live 2. BL: Dynamo Dresden - Energie Cottbus, 15. Spieltag"))],
+         [("Premier League", "AFC Sunderland - Nottingham Forest"),
+          ("UEFA Conference League", "AS Monaco - FC Lincoln Red Imps"),
+          ("2. Bundesliga", "Dynamo Dresden - Energie Cottbus")])
+проверка("С3: американская лига «Гости @ Хозяева» — стороны переставлены, хвост не нужен",
+         sky_разбор("189", "Live NHL: Boston Bruins @ Carolina Hurricanes", "Sport"),
+         [("Sky Sport 3", "NHL", "Carolina Hurricanes - Boston Bruins", True)])
+проверка("С3: код страны игрока «(FRA)» убран с обеих сторон",
+         sky_разбор("198", "Next Gen ATP Finals: M. Kouame (FRA) - R. Sakamoto (JAP), 3. Tag in Reggio Calabria (ITA)")[0][1:3],
+         ("Next Gen ATP Finals", "M. Kouame - R. Sakamoto"))
+проверка("С4: передача О матче (ещё одно двоеточие) — пары нет: Highlights XXL, Vorbericht",
+         [sky_разбор("190", n, "Fußball")[0][2] for n in (
+             "Live BL: Highlights XXL: M05 - SCF, 13. Spieltag",
+             "Live 2. BL: Vorbericht: Samstags-Konferenz, 15. Spieltag")], [" ", " "])
+проверка("С4: ток-шоу без хвоста «, тур» — пары нет: «Sky90 - Die Fußballdebatte»",
+         sky_разбор("190", "Live BL: Sky90 - Die Fußballdebatte", "Fußball,Sport")[0][2], " ")
+проверка("С4: подзаголовок шоу с артикля — пары нет даже с запятой: «Glanzparade - Die Show mit Buschmann, Fuss und Wagner»",
+         sky_разбор("190", "Live BL: Glanzparade - Die Show mit Buschmann, Fuss und Wagner", "Fußball")[0][2], " ")
+проверка("С4: «турнир» — слово жанра или имя канала — пары и турнира нет",
+         [sky_разбор("190", "Fußball: Sammer & Basile - Der Hagedorn-Talk", "Fußball")[0][1:3],
+          sky_разбор("190", "Sky Sport News: Guten Morgen Fans! - Der Vodcast")[0][1:3]],
+         [("", " "), ("", " ")])
+проверка("С4: заезд гонки и ралли с двумя тире — не пара",
+         [sky_разбор("4889", n, "Sport")[0][2] for n in (
+             "F1: Rennen - GP Las Vegas",
+             "WRC: Rally Italia Sardegna - SS17 Sassari - Argentiera 2 (Wolf Power Stage)")], [" ", " "])
+проверка("С5: заглушки Sky — не передачи: «Sendepause», «Es folgt: …»",
+         [sky_разбор("111", n) for n in ("Sendepause", "Es folgt: LIVE UEFA Europa League")], [[], []])
+проверка("Р7: документальный фильм на Eurosport 2 с « - » в названии — пары нет; сайт об эфире молчит",
+         [(p.channel_raw, p.match_raw, p.extra.get(SITE_FLAG)) for p in magentatv_de.parse(ответ(запись(
+             "18", "Radsport: Tadej Pogacar - Anatomy of a GOAT", "2026-12-17 18:45", "Dokumentation")),
+             url=РУЧКА + "18")], [("Eurosport 2", " ", None)])
+проверка("Р7 не задевает MagentaSport: пара топ-матча на месте",
+         magentatv_de.parse(ответ(ТОПШПИЛЬ), url=РУЧКА + "550")[0].match_raw, "Hansa Rostock - TSV Havelse")
+проверка("в разборщике 29 каналов Sky Sport и 2 Eurosport, номера не повторяются",
+         (sum(n.startswith("Sky Sport") for n in magentatv_de.CHANNELS.values()),
+          sorted(n for n in magentatv_de.CHANNELS.values() if n.startswith("Eurosport")),
+          len(set(magentatv_de.CHANNELS.values())) == len(magentatv_de.CHANNELS)),
+         (29, ["Eurosport 1", "Eurosport 2"], True))
 
 print("Общий отсев: сводная трансляция — не матч; клубы DEL — хоккей")
 ВСЕ = live.load()
@@ -361,20 +436,28 @@ src = conn.execute("SELECT * FROM sources WHERE domain = 'magentatv.de'").fetcho
               "SELECT sc.raw_name, c.canonical_name, c.country, c.custom_name, c.note, sc.page_url "
               "FROM source_channels sc JOIN channels c ON c.id = sc.channel_id "
               "WHERE sc.source_id = ? AND sc.include = 1", (src["id"],))}
+магента = {k: v for k, v in каналы.items() if k.startswith("Sport ")}
 проверка("правило 2: 18 каналов; имя владельца «DE| Magenta Sport N», страна DE, пометка DE; свой адрес",
-         (len(каналы), каналы["Sport 1 - myTeamTV"], каналы["Sport 18 - myTeamTV"]),
+         (len(магента), каналы["Sport 1 - myTeamTV"], каналы["Sport 18 - myTeamTV"]),
          (18, ("DE| Magenta Sport 1", "DE", 1, "DE", РУЧКА + "550"),
           ("DE| Magenta Sport 18", "DE", 1, "DE", РУЧКА + "3686")))
 проверка("правило 2: имена — ровно «DE| Magenta Sport 1» … «DE| Magenta Sport 18»",
-         sorted((v[0] for v in каналы.values()), key=lambda n: int(n.rsplit(" ", 1)[1])),
+         sorted((v[0] for v in магента.values()), key=lambda n: int(n.rsplit(" ", 1)[1])),
          [f"DE| Magenta Sport {n}" for n in range(1, 19)])
+проверка("правило 5: 29 каналов Sky Sport и 2 Eurosport — имя телегида с приставкой «DE| », страна DE, свой адрес",
+         (len(каналы) - len(магента), каналы.get("Sky Sport Bundesliga 1"), каналы.get("Eurosport 1"),
+          каналы.get("Sky Sport Top Event"),
+          all(v[0] == "DE| " + k and v[1:4] == ("DE", 1, "DE") for k, v in каналы.items() if k not in магента)),
+         (31, ("DE| Sky Sport Bundesliga 1", "DE", 1, "DE", РУЧКА + "206"),
+          ("DE| Eurosport 1", "DE", 1, "DE", РУЧКА + "389"),
+          ("DE| Sky Sport Top Event", "DE", 1, "DE", РУЧКА + "31"), True))
 проверка("правило 2: греческий «Magenta Sport 1» — другой канал, не тронут",
          (conn.execute("SELECT canonical_name, country, custom_name FROM channels WHERE id = ?",
                        (греческий,)).fetchone()[:], conn.execute(
              "SELECT COUNT(*) FROM channels WHERE country = 'GR'").fetchone()[0]),
          (("Magenta Sport 1", "GR", 0), 1))
 проверка("правило 4: «MS Sport», «MS GOLF», «MagentaSport» не заведены",
-         [n for n in каналы if not n.startswith("Sport ")], [])
+         [n for n in каналы if n.startswith(("MS ", "MagentaSport"))], [])
 conn.execute("UPDATE channels SET canonical_name = 'DE| MagentaSport 7 HD' WHERE canonical_name = "
              "'DE| Magenta Sport 7'")
 conn.execute("UPDATE sources SET selector_config = ? WHERE id = ?",
@@ -388,7 +471,7 @@ add_magentatv.apply(conn)
           conn.execute("SELECT c.canonical_name FROM source_channels sc JOIN channels c ON c.id = sc.channel_id "
                        "WHERE sc.source_id = ? AND sc.raw_name = 'Sport 7 - myTeamTV'",
                        (src["id"],)).fetchone()[0]),
-         (1, 18, 18, "DE| MagentaSport 7 HD"))
+         (1, 49, 49, "DE| MagentaSport 7 HD"))
 проверка("правило 1: чужое поле карточки источника при повторе цело",
          json.loads(conn.execute("SELECT selector_config FROM sources WHERE id = ?",
                                  (src["id"],)).fetchone()[0]).get("days_ahead"), 3)
@@ -397,16 +480,16 @@ conn.execute("UPDATE sources SET selector_config = ? WHERE id = ?",
 conn.commit()
 план = {"days": 6, "sources": crawl.templates(conn, ["magentatv.de"])}
 запись = план["sources"][0] if план["sources"] else {}
-проверка("запись плана обхода: не браузер, один запрос на канал, 18 адресов, тело запроса на месте",
+проверка("запись плана обхода: не браузер, один запрос на канал, 49 адресов, тело запроса на месте",
          (запись.get("browser"), запись.get("days_inline"), len(запись.get("channels") or []),
           запись.get("post_json") == add_magentatv.BODY, запись.get("timezone")),
-         (False, True, 18, True, "Europe/Berlin"))
+         (False, True, 49, True, "Europe/Berlin"))
 задания = list(crawl_fetch.targets(план, 6, False))
 восемнадцатый = next((j for j in задания if j["channel"] == "Sport 18 - myTeamTV"), {})
-проверка("задания обхода: 18 запросов за сбор при окне 6 суток; у каждого своё тело с номером канала",
+проверка("задания обхода: 49 запросов за сбор при окне 6 суток; у каждого своё тело с номером канала",
          (len(задания), len({json.dumps(j["post_json"], sort_keys=True) for j in задания}),
           восемнадцатый.get("url"), (восемнадцатый.get("post_json") or {}).get("channelid")),
-         (18, 18, РУЧКА + "3686", "3686"))
+         (49, 49, РУЧКА + "3686", "3686"))
 окно = восемнадцатый.get("post_json") or {}
 проверка("окно в теле запроса — 7 суток от «сегодня» сайта",
          (date(int(окно["endtime"][:4]), int(окно["endtime"][4:6]), int(окно["endtime"][6:8]))

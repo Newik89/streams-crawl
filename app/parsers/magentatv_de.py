@@ -53,13 +53,17 @@ Rangers @ Detroit Red Wings», «Live BL: Highlights XXL: M05 - SCF, 13. Spielta
       Hagedorn-Talk», «Sky Sport News: Guten Morgen Fans! - Der Vodcast»);
       у пары через « - » нет хвоста «, <тур или стадия>» — так Sky пишет
       ток-шоу («BL: Sky90 - Die Fußballdebatte», «PL: Box2Box - Dein Spieltag»),
-      у матча хвост есть всегда («…, 13. Spieltag», «…, Viertelfinale»).
+      у матча хвост есть всегда («…, 13. Spieltag», «…, Viertelfinale»);
+      правая сторона начинается с артикля или «Dein» — подзаголовок шоу
+      («BL: Glanzparade - Die Show mit Buschmann, Fuss und Wagner»).
   С5. Заглушки Sky — не передачи: «Sendepause», «Es folgt: …», «<канал>,
       Momentan kein Programm».
-Предел: ток-шоу с тире И с хвостом после запятой под именем турнира читалось
-бы парой; в пробе #655 таких нет.
-Eurosport 1–2 идут общим ходом (Р1–Р6): пар в названиях нет (зимние виды,
+Предел: ток-шоу с тире, с хвостом после запятой и без артикля справа под
+именем турнира читалось бы парой; в пробе #655 таких нет.
+Eurosport 1–2 идут общим ходом (Р1–Р7): пар в названиях нет (зимние виды,
 снукер), приставки эфира нет — сайт молчит.
+  Р7. Жанр записи «Dokumentation» — пары нет, даже если в названии
+      есть « - » («Radsport: Tadej Pogacar - Anatomy of a GOAT», Eurosport 2).
 """
 
 from __future__ import annotations
@@ -131,6 +135,10 @@ SKY_LEAGUES = {"BL": "Bundesliga", "2. BL": "2. Bundesliga", "PL": "Premier Leag
 _SKY_LIVE = re.compile(r"^\s*live\s+", re.I)                    # С1
 _SKY_CODE = re.compile(r"\s*\([A-Z]{3}\)\s*$")                  # С3: «(FRA)»
 #: С5: заглушки Sky
+#: С4: с артикля или «dein» начинается подзаголовок шоу, а не имя команды
+_ARTICLES = {"der", "die", "das", "dein", "deine"}
+#: Р7: жанры записи, при которых « - » в названии — не пара
+NOT_MATCH_GENRES = {"dokumentation"}
 _SKY_EMPTY = re.compile(r"^(sendepause|es folgt\s*:.*|.*,\s*momentan kein programm)$", re.I)
 
 #: Р3: заглушки канала вместо программы (сравнение без регистра)
@@ -181,6 +189,8 @@ def sky(name: str, genres: str = "", channel: str = "") -> tuple[str, str]:
     home, away = _SKY_CODE.sub("", home.strip()), _SKY_CODE.sub("", away.strip())
     if not home or not away or away.startswith("GP "):
         return league, " "                                                  # С4: заезд гонки
+    if away.split(" ", 1)[0].casefold() in _ARTICLES:
+        return league, " "                                                  # С4: подзаголовок шоу
     return league, f"{home} - {away}"
 
 
@@ -262,6 +272,7 @@ def parse(html: str, *, day=None, tz: str | None = None,
         live = bool(_LIVE.match(title))                                                 # Р4
         name = _LIVE.sub("", title)
         sports = _sport(show.get("genres"))
+        documentary = any(s.casefold() in NOT_MATCH_GENRES for s in sports)             # Р7
         league, said = _league(show.get("introduce"), name.rpartition(":")[2].strip(), sports)
         program = Program(
             channel_raw=channel, title=title, start=start,
@@ -269,7 +280,7 @@ def parse(html: str, *, day=None, tz: str | None = None,
             description=" ".join(str(show.get("introduce") or "").split())[:300],
             league_raw=league[:120],
             sport_raw=" ".join(dict.fromkeys(sports + ([said] if said else [])))[:80],
-            match_raw=_pair(name), source_url=url,
+            match_raw=" " if documentary else _pair(name), source_url=url,           # Р7
             extra={"day": start.date().isoformat(), "cid": cid},
         )
         out.append(site_says(program, True if live else None))
