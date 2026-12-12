@@ -1,0 +1,14 @@
+name: Проба epgshare01 (разовая, окно 69)
+on:
+  push:
+    branches: [proba-epg-69]
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Скачать и посмотреть RTSH
+        run: |
+          curl -sS -L --max-time 120 -A "Mozilla/5.0" -o al.xml.gz -w "http=%{http_code} size=%{size_download}\n" https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz
+          python look.py
