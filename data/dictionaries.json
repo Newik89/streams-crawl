@@ -3102,6 +3102,21 @@
       ]
     },
     {
+      "name": "Abibsi A./Domingos D. RETIRED",
+      "country": null,
+      "aliases": [
+        "Abibsi A./Domingos D. FELADTA",
+        "Abibsi A./Domingos D. GERI ÇEKILDI",
+        "Abibsi A./Domingos D. KRECZ",
+        "Abibsi A./Domingos D. RETRAS",
+        "Abibsi A./Domingos D. SKREČ",
+        "Abibsi A./Domingos D. SKREČ",
+        "Abibsi A./Domingos D. ОТКАЗ",
+        "Αμπίσι Α./Domingos D. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Абібсі А./Домінгос Д. ВІДМОВА"
+      ]
+    },
+    {
       "name": "Abibsi A./Jamji A.",
       "country": null,
       "aliases": [
@@ -10497,6 +10512,21 @@
         "Aleshchev A. (Κοσ)",
         "Aleshchev A. (Мир)",
         "Алещев А."
+      ]
+    },
+    {
+      "name": "Aleshchev A. (Wrl) RETIRED",
+      "country": null,
+      "aliases": [
+        "Aleshchev A. (Wrl) FELADTA",
+        "Aleshchev A. (Wrl) GERI ÇEKILDI",
+        "Aleshchev A. (Wrl) KRECZ",
+        "Aleshchev A. (Wrl) RETRAS",
+        "Aleshchev A. (Wrl) SKREČ",
+        "Aleshchev A. (Wrl) SKREČ",
+        "Aleshchev A. (Κοσ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Aleshchev A. (Мир) ОТКАЗ",
+        "Алещев А. (Wrl) ВІДМОВА"
       ]
     },
     {
@@ -20674,6 +20704,7 @@
         "Atlético CP",
         "Liga 3 Placard: ATLÉTICO CP",
         "Атлетико",
+        "Атлетико",
         "Атлетико КП",
         "Атлетику"
       ]
@@ -23996,7 +24027,8 @@
       "name": "BAL Weert",
       "country": null,
       "aliases": [
-        "ΜΑΛ Βιρτ"
+        "ΜΑΛ Βιρτ",
+        "БАЛ Верт"
       ]
     },
     {
@@ -39056,6 +39088,7 @@
       "country": null,
       "aliases": [
         "Borg",
+        "Leo Borg",
         "Λίο Μποργκ",
         "Μποργκ Λ. (Σου)",
         "Борг Л.",
@@ -41776,6 +41809,7 @@
       "name": "Brann",
       "country": null,
       "aliases": [
+        "BRANN",
         "Brann",
         "Brann Bergen",
         "Brann Bergen",
@@ -61312,6 +61346,15 @@
       ]
     },
     {
+      "name": "Cirotte A./Inisan E. WO",
+      "country": null,
+      "aliases": [
+        "Τσιρότε Α./Ινισάν Ε. WO",
+        "Астрид С./Inisan E. WO",
+        "Сіротт А./Інісан Е. WO"
+      ]
+    },
+    {
       "name": "Cirotte A./Leon S.",
       "country": null,
       "aliases": [
@@ -63750,7 +63793,8 @@
       "name": "Colorado Christian",
       "country": null,
       "aliases": [
-        "Κολοράντο Κρίστιαν"
+        "Κολοράντο Κρίστιαν",
+        "Колорадо Кристиан"
       ]
     },
     {
@@ -65121,6 +65165,20 @@
       "aliases": [
         "Κόπεζ Κ./Σιμιονέσκου Ν.",
         "Коппез К./Сіміонеску Д."
+      ]
+    },
+    {
+      "name": "Coppez K./Simionescu D. RETIRED",
+      "country": null,
+      "aliases": [
+        "Coppez K./Simionescu D. FELADTA",
+        "Coppez K./Simionescu D. GERI ÇEKILDI",
+        "Coppez K./Simionescu D. KRECZ",
+        "Coppez K./Simionescu D. RETRAS",
+        "Coppez K./Simionescu D. SKREČ",
+        "Coppez K./Simionescu D. SKREČ",
+        "Κόπεζ Κ./Σιμιονέσκου Ν. ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Коппез К./Сіміонеску Д. ВІДМОВА"
       ]
     },
     {
@@ -73083,6 +73141,7 @@
       "name": "Delaware Valley Aggies W",
       "country": null,
       "aliases": [
+        "Delaware Valley Aggies (Ж)",
         "Delaware Valley Aggies F",
         "Delaware Valley Aggies Ž",
         "Ντέλαγουερ Βάλεϊ Γ"
@@ -73587,7 +73646,8 @@
       "name": "Den Helder",
       "country": null,
       "aliases": [
-        "Ντεν Χέλντερ"
+        "Ντεν Χέλντερ",
+        "Ден-Хелдер"
       ]
     },
     {
@@ -81700,7 +81760,8 @@
       "name": "Eagles",
       "country": null,
       "aliases": [
-        "Ιγκλς (Κοσ)"
+        "Ιγκλς (Κοσ)",
+        "Иглз (Мир)"
       ]
     },
     {
@@ -82868,6 +82929,7 @@
       "name": "Egnatia",
       "country": null,
       "aliases": [
+        "EGNATIA",
         "Egnatia",
         "Egnatia Rrogozhinë",
         "KF EGNATIA",
@@ -91324,7 +91386,8 @@
       "name": "Falcons",
       "country": null,
       "aliases": [
-        "Φάλκονς (Κοσ)"
+        "Φάλκονς (Κοσ)",
+        "Фальконс (Мир)"
       ]
     },
     {
@@ -93543,6 +93606,7 @@
       "country": null,
       "aliases": [
         "BAXI FERROL W",
+        "Baxi Ferrol W",
         "Ferrol (Ж)",
         "Ferrol F",
         "Ferrol K",
@@ -94835,7 +94899,8 @@
       "name": "Fisher",
       "country": null,
       "aliases": [
-        "Φίσερ"
+        "Φίσερ",
+        "Фишер"
       ]
     },
     {
@@ -115470,7 +115535,8 @@
       "name": "Hawks",
       "country": null,
       "aliases": [
-        "Χοκς (Κοσ)"
+        "Χοκς (Κοσ)",
+        "Хокс (Мир)"
       ]
     },
     {
@@ -133013,7 +133079,8 @@
       "name": "Judson",
       "country": null,
       "aliases": [
-        "Τζάντσον"
+        "Τζάντσον",
+        "Джадсон"
       ]
     },
     {
@@ -137429,6 +137496,7 @@
       "country": null,
       "aliases": [
         "FK Kauno Žalgiris",
+        "KAUNO ZALGIRIS",
         "KAUNO ŽALGIRIS",
         "Kauno Zalgirirs",
         "Kauno Zalgiris",
@@ -140929,6 +140997,7 @@
       "name": "Kites",
       "country": null,
       "aliases": [
+        "Kites (Мир)",
         "Κάιτς (Κοσ)"
       ]
     },
@@ -146440,6 +146509,7 @@
         "Kumstat",
         "Kumstat J. (Чех)",
         "Kumstát J.",
+        "Γιαν Κούµστατ",
         "Κούμστατ Γ. (Τσε)",
         "Кумстат Я."
       ]
@@ -150386,9 +150456,11 @@
       "aliases": [
         "FC Lausanne-Sport (Team Vaud M-21) II",
         "Λωζάνη II",
+        "Λωζάνη II (Ελβ)",
         "Лозана II",
         "Лозанна II",
-        "Лозанна II"
+        "Лозанна II",
+        "Лозанна II (Шва)"
       ]
     },
     {
@@ -152049,6 +152121,7 @@
         "Легия",
         "Легия",
         "Легия (Пол)",
+        "Легия (Польша)",
         "Легія",
         "לגיה ורשה"
       ]
@@ -152490,6 +152563,7 @@
       "aliases": [
         "LEIRIA",
         "UD LEIRIA",
+        "UD Leiria",
         "UNIÃO DE LEIRIA",
         "União de Leiria",
         "Λεϊρία",
@@ -153936,6 +154010,15 @@
         "Lew Yan Foon A. (Γαλ)",
         "Lew Yan Foon A. (Фра)",
         "Лю Ян Фун А."
+      ]
+    },
+    {
+      "name": "Lew Yan Foon A. (Fra) WO",
+      "country": null,
+      "aliases": [
+        "Lew Yan Foon A. (Γαλ) WO",
+        "Lew Yan Foon A. (Фра) WO",
+        "Лю Ян Фун А. (Fra) WO"
       ]
     },
     {
@@ -155716,6 +155799,7 @@
       "country": null,
       "aliases": [
         "LINCOLN",
+        "LINCOLN RED IMPS",
         "Lincoln",
         "Lincoln",
         "Lincoln",
@@ -160257,6 +160341,7 @@
         "Lusitania FC",
         "Lusitânia",
         "Λουζιτάνια",
+        "Лузитана Лоуроса",
         "Лузитания",
         "Лузитания ФК",
         "Лузітанія"
@@ -166773,6 +166858,7 @@
         "Μαρίτιμο (Ζ)",
         "Ποδόσφαιρο: Μαρίτιμο",
         "Маритимо",
+        "Маритимо Фуншал",
         "Маритиму",
         "Маритиму",
         "Марітіму",
@@ -172065,6 +172151,7 @@
       "country": null,
       "aliases": [
         "Μφάλμε",
+        "Мфалме",
         "Мфалме"
       ]
     },
@@ -172440,7 +172527,8 @@
       "name": "Mid-Atlantic",
       "country": null,
       "aliases": [
-        "Μιντ-Ατλάντικ"
+        "Μιντ-Ατλάντικ",
+        "Мид-Атлантик"
       ]
     },
     {
@@ -174287,6 +174375,7 @@
       "country": null,
       "aliases": [
         "Missouri",
+        "Nebraska",
         "Μιζούρι",
         "Миссури"
       ]
@@ -178555,8 +178644,14 @@
       "name": "Moyano L.",
       "country": null,
       "aliases": [
+        "Moyano L. (Arg) GERI ÇEKILDI",
+        "Moyano L. (Arg) KRECZ",
+        "Moyano L. (Arg) RETRAS",
+        "Moyano L. (Arg) SKREČ",
+        "Moyano L. (Arg) SKREČ",
         "Μογιάνο Λ. (Αργ)",
         "Мояно Л.",
+        "Мояно Л. (Arg) ВІДМОВА",
         "Мояно Л. (Арг)"
       ]
     },
@@ -182936,6 +183031,7 @@
       "name": "Nebraska",
       "country": null,
       "aliases": [
+        "Missouri",
         "Νεμπράσκα",
         "Небраска"
       ]
@@ -191561,6 +191657,7 @@
       "name": "Oklahoma City Thunder",
       "country": null,
       "aliases": [
+        "OKLAHOMA",
         "OKLAHOMA CITY",
         "OKLAHOMA CITY THUNDER",
         "Oklahoma",
@@ -201071,6 +201168,21 @@
       ]
     },
     {
+      "name": "Peliwo F. (Pol) RETIRED",
+      "country": null,
+      "aliases": [
+        "Peliwo F. (Pol) FELADTA",
+        "Peliwo F. (Pol) GERI ÇEKILDI",
+        "Peliwo F. (Pol) KRECZ",
+        "Peliwo F. (Pol) RETRAS",
+        "Peliwo F. (Pol) SKREČ",
+        "Peliwo F. (Pol) SKREČ",
+        "Πελιβό Φ. (Πολ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Пеливо Ф. (Пол) ОТКАЗ",
+        "Пеліво Ф. (Pol) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Peliwo F./Tamm K.",
       "country": null,
       "aliases": [
@@ -206150,6 +206262,7 @@
       "name": "Police FC",
       "country": null,
       "aliases": [
+        "KENYA POLICE",
         "Police",
         "Πολίς",
         "Полис",
@@ -214920,6 +215033,7 @@
       "name": "Real Avila",
       "country": null,
       "aliases": [
+        "Real Avila",
         "Real Ávila",
         "Real Ávila CF",
         "Ρεάλ Αβίλα",
@@ -216963,6 +217077,7 @@
       "aliases": [
         "Reus",
         "Reus FC Reddis",
+        "Reus Reddis",
         "Ρες",
         "Реус ФК Редис",
         "Реус ФКР",
@@ -218146,6 +218261,21 @@
         "Rispoli N. (Ита)",
         "Ρισπόλι Ν. (Ιτα)",
         "Рісполі Н."
+      ]
+    },
+    {
+      "name": "Rispoli N. (Ita) RETIRED",
+      "country": null,
+      "aliases": [
+        "Rispoli N. (Ita) FELADTA",
+        "Rispoli N. (Ita) GERI ÇEKILDI",
+        "Rispoli N. (Ita) KRECZ",
+        "Rispoli N. (Ita) RETRAS",
+        "Rispoli N. (Ita) SKREČ",
+        "Rispoli N. (Ita) SKREČ",
+        "Rispoli N. (Ита) ОТКАЗ",
+        "Ρισπόλι Ν. (Ιτα) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Рісполі Н. (Ita) ВІДМОВА"
       ]
     },
     {
@@ -224641,6 +224771,7 @@
       "aliases": [
         "Sakamoto",
         "Ρέι Σακαµότο",
+        "Ρέι Σακαµότο (Ζ)",
         "Σακαμότο Ρ. (Ιαπ)",
         "Сакамото Р.",
         "Сакамото Р. (Япо)"
@@ -226612,7 +226743,8 @@
         "בורגוס",
         "סן פאבלו",
         "סן פאבלו בורגוס",
-        "סן פאבלו בורגוס (משולב)"
+        "סן פאבלו בורגוס (משולב)",
+        "סן פבלו בורגוס"
       ]
     },
     {
@@ -241094,6 +241226,7 @@
       "name": "Southwest Mustangs W",
       "country": null,
       "aliases": [
+        "Southwest Mustangs (Ж)",
         "Southwest Mustangs Ž",
         "Σαουθγουέστ Μάστανγκς Γ"
       ]
@@ -253853,7 +253986,8 @@
       "name": "Texas-Permian Basin",
       "country": null,
       "aliases": [
-        "Τέξας-Πέρμιαν Μπαζίν"
+        "Τέξας-Πέρμιαν Μπαζίν",
+        "Техас-Пермиан Басин"
       ]
     },
     {
@@ -260253,6 +260387,7 @@
       "name": "Tusker",
       "country": null,
       "aliases": [
+        "TUSKER FC",
         "Tusker",
         "Τάσκερ",
         "Τάσκερ (Κεν)",
@@ -275668,7 +275803,8 @@
       "name": "Wesleyan Univ.",
       "country": null,
       "aliases": [
-        "TENN Ουέσλεϊαν Univ."
+        "TENN Ουέσλεϊαν Univ.",
+        "ТЕНН Уэслиан Univ."
       ]
     },
     {
@@ -277283,6 +277419,7 @@
       "name": "Wisc. Lutheran W",
       "country": null,
       "aliases": [
+        "Wisc. Lutheran (Ж)",
         "Wisc. Lutheran Ž",
         "Ουισ. Λούθεραν Γ"
       ]
@@ -279775,6 +279912,21 @@
       ]
     },
     {
+      "name": "Yilmaz K. (Tur) RETIRED",
+      "country": null,
+      "aliases": [
+        "Yilmaz K. (Tur) FELADTA",
+        "Yilmaz K. (Tur) GERI ÇEKILDI",
+        "Yilmaz K. (Tur) KRECZ",
+        "Yilmaz K. (Tur) RETRAS",
+        "Yilmaz K. (Tur) SKREČ",
+        "Yilmaz K. (Tur) SKREČ",
+        "Yilmaz K. (Tου) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Yilmaz K. (Тур) ОТКАЗ",
+        "Їлмаз К. (Tur) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Ymer E.",
       "country": null,
       "aliases": [
@@ -280060,9 +280212,11 @@
         "BSC Young Boys II",
         "Young Boys Bern II",
         "Γιουνγκ Μπόιζ II",
+        "Γιουνγκ Μπόιζ II (Ελβ)",
         "Йънг Бойс II",
         "Янг Бойз II",
-        "Янг Бойз II"
+        "Янг Бойз II",
+        "Янг Бойз II (Шва)"
       ]
     },
     {
@@ -286113,6 +286267,7 @@
         "AZIJA: Super Cup UAE / Qatar",
         "ÁZSIA: Super Cup UAE / Katar",
         "ΑΣΙΑ: Σούπερ Καπ ΗΑΕ / Κατάρ",
+        "АЗИЯ: Super Cup UAE / Qatar",
         "АЗИЯ: Суперкупа на ОАЕ/Катар"
       ]
     },
@@ -286801,6 +286956,7 @@
         "ATP - ОДИНОЧНИЙ РОЗРЯД: Next Gen Finals - Reggio Calabria (Світ), хард (indoor)",
         "ATP - ОДИНОЧНЫЙ РАЗРЯД: Next Gen Finals - Reggio Calabria (Мир), хард (в помещении)",
         "ATP NextGen (Reggio Calabria)",
+        "ATP NextGen Reggio Calabria",
         "Next Gen ATP Finals"
       ]
     },
@@ -288307,6 +288463,7 @@
         "BAHREIN: Super Cup",
         "BAHREIN: Szuperkupa",
         "ΜΠΑΧΡΕΙΝ: Σούπερ Καπ",
+        "БАХРЕЙН: Super Cup",
         "БАХРЕЙН: Суперкупа"
       ]
     },
@@ -297681,6 +297838,30 @@
         "ЧИЛІ: Прімера",
         "ЧИЛИ: Liga de Primera",
         "ЧИЛИ: Лига де Примера"
+      ]
+    },
+    {
+      "name": "CHILE: Liga de Primera - Copa Libertadores - Play Offs",
+      "slug": "chile-liga-de-primera-copa-libertadores-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "CHILE: Liga de Primera - Copa Libertadores - Play Off",
+        "CHILE: Liga de Primera - Copa Libertadores - Play Offy",
+        "CHILE: Liga de Primera - Copa Libertadores - Play-off",
+        "CHILE: Liga de Primera - Copa Libertadores - Playoffs",
+        "CHILE: Liga de Primera - Copa Libertadores - Playoffs",
+        "CHILE: Liga de Primera - Taça dos Libertadores - Playoffs",
+        "CHILI: Liga de Primera - Copa Libertadores - Phase Finale",
+        "CHILI: Liga de Primera - Copa Libertadores - Play-offs",
+        "CILE: Liga de Primera - Copa Libertadores - Play Off",
+        "ČILE: Liga de Primera - Copa Libertadores - Play Off",
+        "ČILE: Liga de Primera - Copa Libertadores - Playoff",
+        "ŞİLİ: Liga de Primera - Libertadores Kupası - Playofflar",
+        "ΧΙΛΗ: Λίγκα ντε Πριμέρα - Κόπα Λιμπερταδόρες - Πλέι Οφς",
+        "ЧИЛІ: Прімера - Кубок Лібертадорес - плей-оф",
+        "ЧИЛИ: Liga de Primera - Копа Либертадорес - Плей-офф",
+        "ЧИЛИ: Лига де Примера - Копа Либертадорес - Плейофи"
       ]
     },
     {
@@ -311171,6 +311352,23 @@
       ]
     },
     {
+      "name": "ITF MEN - DOUBLES: M25 Singapore (Singapore), hard (indoor)",
+      "slug": "itf-men-doubles-m25-singapore-singapore-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M25 Singapore (Singapur), sert (kapalı)",
+        "ITF FÉRFI - PÁROS: M25 Szingapúr (Szingapúr), kemény (fedettpályás)",
+        "ITF MASCULIN - DUBLU: M25 Singapore (Singapore), suprafață dură (sală)",
+        "ITF MUŽI - ČTYŘHRY: M25 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF MUŽI - ŠTVORHRY: M25 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF MĘŻCZYŹNI - DEBEL: M25 Singapore (Singapur), twarda (w hali)",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Singapore (Σιγκαπούρη), σκληρή (κλειστό)",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Singapore (Сингапур), хард (в помещении)",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Singapore (Сінгапур), хард (indoor)"
+      ]
+    },
+    {
       "name": "ITF MEN - DOUBLES: M25 Slobozia (Romania), clay",
       "slug": "itf-men-doubles-m25-slobozia-romania-clay",
       "sport": "T",
@@ -314082,6 +314280,23 @@
       ]
     },
     {
+      "name": "ITF MEN - SINGLES: M25 Singapore (Singapore), hard (indoor)",
+      "slug": "itf-men-singles-m25-singapore-singapore-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M25 Singapore (Singapur), sert (kapalı)",
+        "ITF FÉRFI - EGYÉNI: M25 Szingapúr (Szingapúr), kemény (fedettpályás)",
+        "ITF MASCULIN - SIMPLU: M25 Singapore (Singapore), suprafață dură (sală)",
+        "ITF MUŽI - DVOJHRY: M25 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF MUŽI - DVOUHRY: M25 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF MĘŻCZYŹNI - SINGIEL: M25 Singapore (Singapur), twarda (w hali)",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Singapore (Σιγκαπούρη), σκληρή (κλειστό)",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Singapore (Сингапур), хард (в помещении)",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Singapore (Сінгапур), хард (indoor)"
+      ]
+    },
+    {
       "name": "ITF MEN - SINGLES: M25 Slobozia (Romania), clay",
       "slug": "itf-men-singles-m25-slobozia-romania-clay",
       "sport": "T",
@@ -316263,6 +316478,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W35 Singapore (Σιγκαπούρη), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W35 Singapore (Сінгапур), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W35 Singapore (Сингапур), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - DOUBLES: W35 Singapore (Singapore), hard (indoor)",
+      "slug": "itf-women-doubles-w35-singapore-singapore-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W35 Singapore (Singapur), sert (kapalı)",
+        "ITF FEMININ - DUBLU: W35 Singapore (Singapore), suprafață dură (sală)",
+        "ITF KOBIETY - DEBEL: W35 Singapore (Singapur), twarda (w hali)",
+        "ITF NŐI - PÁROS: W35 Szingapúr (Szingapúr), kemény (fedettpályás)",
+        "ITF ŽENY - ČTYŘHRY: W35 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF ŽENY - ŠTVORHRY: W35 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W35 Singapore (Σιγκαπούρη), σκληρή (κλειστό)",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W35 Singapore (Сінгапур), хард (indoor)",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W35 Singapore (Сингапур), хард (в помещении)"
       ]
     },
     {
@@ -319291,6 +319523,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W35 Singapore (Σιγκαπούρη), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W35 Singapore (Сінгапур), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W35 Singapore (Сингапур), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - SINGLES: W35 Singapore (Singapore), hard (indoor)",
+      "slug": "itf-women-singles-w35-singapore-singapore-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W35 Singapore (Singapur), sert (kapalı)",
+        "ITF FEMININ - SIMPLU: W35 Singapore (Singapore), suprafață dură (sală)",
+        "ITF KOBIETY - SINGIEL: W35 Singapore (Singapur), twarda (w hali)",
+        "ITF NŐI - EGYÉNI: W35 Szingapúr (Szingapúr), kemény (fedettpályás)",
+        "ITF ŽENY - DVOJHRY: W35 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF ŽENY - DVOUHRY: W35 Singapore (Singapur), tvrdý povrch (hala)",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W35 Singapore (Σιγκαπούρη), σκληρή (κλειστό)",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W35 Singapore (Сінгапур), хард (indoor)",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W35 Singapore (Сингапур), хард (в помещении)"
       ]
     },
     {
@@ -326805,6 +327054,7 @@
         "VTB WINLINE BASKET CUP",
         "VTB kup",
         "WINLINE Basket Cup",
+        "Winline Basket Cup",
         "ΡΩΣΙΑ: Ουίνλαϊν Μπάσκετ Καπ",
         "РОССИЯ: WINLINE Basket Cup"
       ]
@@ -331597,7 +331847,8 @@
       "country": null,
       "aliases": [
         "CSAPAT - VEGYES: World Tennis League (Világ), kemény (fedettpályás)",
-        "OΜΑΔΕΣ - ΜΙΚΤΑ: Ουόρλντ Τένις Λιγκ (Κόσμος), σκληρή (κλειστό)"
+        "OΜΑΔΕΣ - ΜΙΚΤΑ: Ουόρλντ Τένις Λιγκ (Κόσμος), σκληρή (κλειστό)",
+        "КОМАНДЫ - МИКС: World Tennis League (Мир), хард (в помещении)"
       ]
     },
     {
@@ -345168,7 +345419,7 @@
     "Duisburg": "F",
     "Dukagjini": "F",
     "Duke": "B",
-    "Duke W": "B",
+    "Duke W": "F",
     "Dukla Prague": "F",
     "Dunav Ruse": "F",
     "Dundalk": "F",
@@ -345992,6 +346243,7 @@
     "Leeds": "F",
     "Leeds U21": "F",
     "Leganes": "F",
+    "Legia": "B",
     "Legia W": "F",
     "Legnica": "F",
     "Lehecka J.": "T",
@@ -346763,6 +347015,7 @@
     "Reggiana": "B",
     "Reims": "F",
     "Remo": "F",
+    "Rennes": "F",
     "Reus FCR": "F",
     "Reymond A./Sanchez L.": "T",
     "Ribadesella CF": "F",
@@ -347369,7 +347622,7 @@
     "Vancouver FC": "F",
     "Vancouver Rise W": "F",
     "Vancouver Whitecaps": "F",
-    "Vanderbilt W": "B",
+    "Vanderbilt W": "F",
     "Vandromme J.": "T",
     "Vanspor FK": "F",
     "Varazdin": "F",
@@ -349778,10 +350031,34 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "bs de el hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, tvarenasport.com",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "bs el hr pl ro sq sr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "digisport.ro, epg.cyta.com.cy, primaplay.ro",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bs hr hu nl ro sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, ipko.tv, port.hu",
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта F",
@@ -351367,7 +351644,7 @@
       "team": null,
       "source_domain": "sportklub.hr",
       "led_to": "Rigas Zelli | Riga FC",
-      "truth": "Riga FC",
+      "truth": "Rigas Zelli",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -352077,6 +352354,18 @@
       "led_to": "Hoffenheim | Freiburg",
       "truth": "Hoffenheim",
       "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Telekom Baskets Bonn",
+      "lang": "bs de hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "magentatv.de, tvarenasport.com",
+      "led_to": "Joventut Badalona | Bonn",
+      "truth": "Bonn",
+      "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -353202,7 +353491,7 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "maxsport.live, ntvplus.tv",
-      "led_to": "Atletico F.C. | Atletico CP | Atl. Madrid",
+      "led_to": "Atletico F.C. | Atl. Madrid | Atletico CP",
       "truth": "Atl. Madrid",
       "note": "вид спорта F",
       "answered_by": "программа",
@@ -353479,7 +353768,7 @@
       "team": null,
       "source_domain": "maxsport.live",
       "led_to": "AS Roma | BC Roma",
-      "truth": "AS Roma",
+      "truth": "BC Roma",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -353598,6 +353887,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": null,
+      "led_to": "Joventut Badalona | Juventus",
+      "truth": "Joventut Badalona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Ховентуд",
+      "lang": "el he ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "cosmotetv.gr, ntvplus.tv, sport5.co.il",
       "led_to": "Joventut Badalona | Juventus",
       "truth": "Joventut Badalona",
       "note": "вид спорта B",
@@ -354841,8 +355142,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "sporttv.pt",
-      "led_to": "UNIÃO DE LEIRIA - GD CHAVES",
-      "truth": "LEIRIA - GD CHAVES",
+      "led_to": "UNIÃO DE LEIRIA - FC PORTO",
+      "truth": "LEIRIA - FC PORTO",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
