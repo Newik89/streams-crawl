@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""magentatv.de — телегид немецкого MagentaTV (Telekom), каналы MagentaSport 1–18.
+"""magentatv.de — телегид немецкого MagentaTV (Telekom), каналы MagentaSport 1–18,
+Sky Sport и Eurosport (книга 211).
 
 Слово владельца 27–28.11.2026 (книга 183): «почему нет информации с немецких
 Magenta Sport 10, 11 – 18», имена каналов — «DE| Magenta Sport 1-18». На сайте
@@ -31,6 +32,34 @@ MagentaSport номеров каналов нет; они есть только 
       турнир «FIBA World Cup Qualifiers» (сезон «2026/2027» и номер тура
       «Spieltag 3» турниром не считаются). Вид спорта ещё и из жанра (`genres`);
       общее слово «Sport» видом спорта не считается.
+
+Каналы Sky Sport (книга 211, слово владельца 12.12.2026: «да, заводи все»;
+проба #655 12.12). Название у них другого вида — «[Live ]<турнир>: <передача>»:
+«Live BL: Borussia Dortmund - FC Augsburg, 13. Spieltag», «NHL: New York
+Rangers @ Detroit Red Wings», «Live BL: Highlights XXL: M05 - SCF, 13. Spieltag».
+  С1. Прямой показ Sky помечает сам словом «Live » в начале; без него это
+      запись или повтор — тоже слово сайта (`site_says(False)`), не молчание.
+  С2. Турнир — до первого «: »; короткие имена Sky раскрываются (`SKY_LEAGUES`:
+      «BL» → «Bundesliga»). Двоеточия нет — пары и турнира нет.
+  С3. Пара — сразу за турниром, до первой «, » (дальше тур и стадия): «Хозяева
+      - Гости»; у американских лиг «Гости @ Хозяева» — стороны переставляются.
+      Код страны игрока «(FRA)» в конце стороны убирается.
+  С4. Пары нет: в передаче есть ещё одно двоеточие — это передача О матче
+      («BVB - FCA: NEO.bet Countdown», «Highlights XXL: HSV - S04», «90in30:
+      BRE - MCI», «Vorbericht: …»); делителей « - » больше одного («WRC: Rally
+      Italia Sardegna - SS17 Sassari - Argentiera 2»); правая сторона начинается
+      с «GP » — заезд гонки («F1: Rennen - GP Las Vegas»); «турнир» — слово
+      жанра этой записи или имя самого канала («Fußball: Sammer & Basile - Der
+      Hagedorn-Talk», «Sky Sport News: Guten Morgen Fans! - Der Vodcast»);
+      у пары через « - » нет хвоста «, <тур или стадия>» — так Sky пишет
+      ток-шоу («BL: Sky90 - Die Fußballdebatte», «PL: Box2Box - Dein Spieltag»),
+      у матча хвост есть всегда («…, 13. Spieltag», «…, Viertelfinale»).
+  С5. Заглушки Sky — не передачи: «Sendepause», «Es folgt: …», «<канал>,
+      Momentan kein Programm».
+Предел: ток-шоу с тире И с хвостом после запятой под именем турнира читалось
+бы парой; в пробе #655 таких нет.
+Eurosport 1–2 идут общим ходом (Р1–Р6): пар в названиях нет (зимние виды,
+снукер), приставки эфира нет — сайт молчит.
 """
 
 from __future__ import annotations
@@ -58,7 +87,51 @@ CHANNELS = {
     "629": "Sport 13 - myTeamTV", "628": "Sport 14 - myTeamTV", "367": "Sport 15 - myTeamTV",
     "366": "Sport 16 - myTeamTV", "369": "Sport 17 - myTeamTV", "3686": "Sport 18 - myTeamTV",
     "3757": "MS Sport", "5075": "MagentaSport", "6947": "MS GOLF 1", "6946": "MS GOLF 2",
+    # книга 211: Sky Sport и Eurosport — номера из открытого списка iptv-org/epg
+    # (`sites/web.magentatv.de`), сетка проверена пробой #655 12.12.2026
+    "389": "Eurosport 1",
+    "18": "Eurosport 2",
+    "192": "Sky Sport 1",
+    "212": "Sky Sport 2",
+    "189": "Sky Sport 3",
+    "111": "Sky Sport 4",
+    "114": "Sky Sport 5",
+    "113": "Sky Sport 6",
+    "127": "Sky Sport 7",
+    "261": "Sky Sport 8",
+    "187": "Sky Sport 9",
+    "5554": "Sky Sport 10",
+    "42": "Sky Sport Bundesliga",
+    "206": "Sky Sport Bundesliga 1",
+    "211": "Sky Sport Bundesliga 2",
+    "199": "Sky Sport Bundesliga 3",
+    "232": "Sky Sport Bundesliga 4",
+    "234": "Sky Sport Bundesliga 5",
+    "231": "Sky Sport Bundesliga 6",
+    "258": "Sky Sport Bundesliga 7",
+    "219": "Sky Sport Bundesliga 8",
+    "237": "Sky Sport Bundesliga 9",
+    "5557": "Sky Sport Bundesliga 10",
+    "4889": "Sky Sport F1",
+    "5558": "Sky Sport Golf",
+    "637": "Sky Sport Kompakt 1",
+    "5556": "Sky Sport Mix",
+    "190": "Sky Sport News",
+    "5555": "Sky Sport Premier League",
+    "198": "Sky Sport Tennis",
+    "31": "Sky Sport Top Event",
 }
+
+#: С1–С5: каналы с названиями вида Sky
+SKY = "Sky Sport"
+#: С2: короткие имена турниров в сетке Sky → как их знает словарь лиг
+SKY_LEAGUES = {"BL": "Bundesliga", "2. BL": "2. Bundesliga", "PL": "Premier League",
+               "UEFA CL": "UEFA Champions League", "UEFA EL": "UEFA Europa League",
+               "UEFA ECL": "UEFA Conference League"}
+_SKY_LIVE = re.compile(r"^\s*live\s+", re.I)                    # С1
+_SKY_CODE = re.compile(r"\s*\([A-Z]{3}\)\s*$")                  # С3: «(FRA)»
+#: С5: заглушки Sky
+_SKY_EMPTY = re.compile(r"^(sendepause|es folgt\s*:.*|.*,\s*momentan kein programm)$", re.I)
 
 #: Р3: заглушки канала вместо программы (сравнение без регистра)
 PLACEHOLDERS = ("myteamtv: momentan kein programm", "magentasport programmübersicht")
@@ -84,6 +157,31 @@ def _pair(name: str) -> str:
     if sep and home.strip() and away.strip():
         return f"{home.strip()} - {away.strip()}"
     return " "
+
+
+def sky(name: str, genres: str = "", channel: str = "") -> tuple[str, str]:
+    """С2–С4: (турнир, пара) из названия Sky без слова «Live». Пары нет — пробел."""
+    head, sep, tail = name.partition(": ")
+    head = head.strip()
+    if not sep or not head:
+        return "", " "                                                      # С2
+    words = {g.strip().casefold() for g in str(genres or "").split(",") if g.strip()}
+    if head.casefold() in words | {channel.casefold()}:
+        return "", " "                                                      # С4: жанр или канал
+    league = SKY_LEAGUES.get(head, head)
+    if ":" in tail:
+        return league, " "                                                  # С4: передача о матче
+    body, stage, _rest = tail.partition(", ")                               # С3
+    if " @ " in body:
+        away, _, home = body.partition(" @ ")
+    elif body.count(" - ") == 1 and stage:                                  # С4: без тура — ток-шоу
+        home, _, away = body.partition(" - ")
+    else:
+        return league, " "                                                  # С4: делителей не один
+    home, away = _SKY_CODE.sub("", home.strip()), _SKY_CODE.sub("", away.strip())
+    if not home or not away or away.startswith("GP "):
+        return league, " "                                                  # С4: заезд гонки
+    return league, f"{home} - {away}"
 
 
 def _sport(genres: str) -> list[str]:
@@ -146,6 +244,21 @@ def parse(html: str, *, day=None, tz: str | None = None,
         if not title or moment is None or title.casefold() in PLACEHOLDERS:             # Р3
             continue
         start = moment.astimezone(zone)                                                 # Р2
+        if channel.startswith(SKY):                                                     # С1–С5
+            if _SKY_EMPTY.match(title):
+                continue
+            live = bool(_SKY_LIVE.match(title))
+            league, pair = sky(_SKY_LIVE.sub("", title), show.get("genres"), channel)
+            program = Program(
+                channel_raw=channel, title=title, start=start,
+                raw_time=start.strftime("%H:%M"),
+                description=" ".join(str(show.get("introduce") or "").split())[:300],
+                league_raw=league[:120], sport_raw=" ".join(_sport(show.get("genres")))[:80],
+                match_raw=pair, source_url=url,
+                extra={"day": start.date().isoformat(), "cid": cid},
+            )
+            out.append(site_says(program, live))
+            continue
         live = bool(_LIVE.match(title))                                                 # Р4
         name = _LIVE.sub("", title)
         sports = _sport(show.get("genres"))
