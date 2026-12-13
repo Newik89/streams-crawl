@@ -126,7 +126,9 @@ def silence_keys(payload: dict, previous: dict, parsed: dict, full: bool) -> lis
     Возвращает записи о молчащих каналах."""
     if full:
         payload[silence.COUNTS_KEY] = silence.channel_counts(payload.get("games") or [])
-        payload[silence.SILENT_KEY] = silence.check(payload[silence.COUNTS_KEY], previous, parsed)
+        # книга 215 (М7): «было» — только игры прошлого сбора, что ещё впереди
+        payload[silence.SILENT_KEY] = silence.check(payload[silence.COUNTS_KEY], previous, parsed,
+                                                    now_utc=str(payload.get("собрано") or ""))
     else:
         payload[silence.COUNTS_KEY] = previous.get(silence.COUNTS_KEY) or {}
         payload[silence.SILENT_KEY] = previous.get(silence.SILENT_KEY) or []
