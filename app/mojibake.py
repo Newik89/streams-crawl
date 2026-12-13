@@ -44,6 +44,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from . import viewer
+
 #: Б1: знаки Windows-1252, которыми читаются байты 80…9F
 _CP1252 = {ch: byte for byte, ch in (
     (0x80, "€"), (0x82, "‚"), (0x83, "ƒ"), (0x84, "„"),
@@ -124,7 +126,10 @@ STATS: dict[str, list[int]] = {}
 def read_page(path: Path, site: str = "") -> str:
     """Сохранённая страница сайта для разбора: текст в UTF-8, битые знаки
     починены (Б1–Б4); починки считаются в `STATS` по сайту `site`."""
-    text, count = repair(Path(path).read_text(encoding="utf-8", errors="replace"))
+    # книга 214: страница-текст, скачанная браузером, приходит в обёртке
+    # просмотрщика — снимаем её до всего остального (`app/viewer.py`)
+    сырой = viewer.unwrap(Path(path).read_text(encoding="utf-8", errors="replace"), site)
+    text, count = repair(сырой)
     if count and site:
         seen = STATS.setdefault(site, [0, 0])
         seen[0] += 1

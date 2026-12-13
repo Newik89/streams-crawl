@@ -31,6 +31,16 @@
       копилось. Строка — одна, когда просадка держится `DROP_RUNS` сбора
       подряд; по одному сбору не судим — сайты часто дозаполняют день позже.
 
+  М7. (книга 215) «Было» у замолчавшего канала — только игры прошлого
+      сбора, которые к этому сбору ЕЩЁ ВПЕРЕДИ (`ahead_counts`): время игры
+      позже метки «собрано» этого сбора. Игры канала просто сыграны, а новых
+      сайт пока не объявил (канал вещает по выходным — port.hu «M4 Sport+»
+      13.12.2026: три матча субботы прошли, сетка на будни пуста) — это не
+      тишина: записи нет, уведомления нет. Игры были впереди и пропали —
+      тишина, как раньше (М1). Времени у игры нет — считаем, что она
+      впереди: не знаем — тревогу не глушим. Метка сбора не передана или в
+      прошлом сборе нет списка игр — счёт берётся по-старому, из `COUNTS_KEY`.
+
 Сторож ничего не чинит и ничего не снимает с витрины — только сообщает.
 Пороги — в константах ниже; менять их — слово владельца.
 """
@@ -72,14 +82,33 @@ def channel_counts(games: list) -> dict[str, dict[str, int]]:
     return out
 
 
-def check(counts: dict, previous: dict | None, parsed: dict | None) -> list[dict]:
-    """М1–М2: записи о молчащих каналах этого сбора.
+def _stamp(value) -> str:
+    """Время одной записью `ГГГГ-ММ-ДД ЧЧ:ММ` — чтобы сравнивать строками."""
+    return str(value or "").replace("T", " ")[:16]
+
+
+def ahead_counts(games: list, now_utc: str) -> dict[str, dict[str, int]]:
+    """М7: счёт игр по каналам, как `channel_counts`, но только по играм,
+    которые в момент `now_utc` (метка «собрано», UTC) ещё впереди. Игра без
+    времени считается впереди."""
+    now = _stamp(now_utc)
+    return channel_counts([g for g in games or []
+                           if not _stamp(g.get("start_utc")) or _stamp(g.get("start_utc")) > now])
+
+
+def check(counts: dict, previous: dict | None, parsed: dict | None,
+          now_utc: str = "") -> list[dict]:
+    """М1–М2, М7: записи о молчащих каналах этого сбора.
     `counts` — `channel_counts` этого сбора; `previous` — прошлый games.json
-    (его `COUNTS_KEY` и `SILENT_KEY`); `parsed` — «разобрано» этого сбора
-    ({сайт: строк}). Запись: {сайт, канал, было, подряд}."""
+    (его `COUNTS_KEY`, `SILENT_KEY` и список игр `games`); `parsed` —
+    «разобрано» этого сбора ({сайт: строк}); `now_utc` — метка «собрано»
+    этого сбора. Запись: {сайт, канал, было, подряд}."""
     previous = previous or {}
     parsed = {bare(k): v for k, v in (parsed or {}).items()}
-    before = previous.get(COUNTS_KEY) or {}
+    if now_utc and isinstance(previous.get("games"), list):
+        before = ahead_counts(previous["games"], now_utc)            # М7
+    else:
+        before = previous.get(COUNTS_KEY) or {}
     silent_before = {(r.get("сайт"), r.get("канал")): r
                      for r in previous.get(SILENT_KEY) or [] if isinstance(r, dict)}
     out = []

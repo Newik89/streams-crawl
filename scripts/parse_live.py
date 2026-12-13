@@ -36,6 +36,7 @@ from app import channel_spelling                            # noqa: E402
 from app import played                                      # noqa: E402
 from app import etalon_live                                 # noqa: E402
 from app import mojibake                                    # noqa: E402
+from app import viewer                                      # noqa: E402
 from app import etalon_prev                                 # noqa: E402
 from app.parsers import get as parser_for                   # noqa: E402
 from app.parsers import flashscore_mobi                     # noqa: E402
@@ -125,7 +126,9 @@ def silence_keys(payload: dict, previous: dict, parsed: dict, full: bool) -> lis
     Возвращает записи о молчащих каналах."""
     if full:
         payload[silence.COUNTS_KEY] = silence.channel_counts(payload.get("games") or [])
-        payload[silence.SILENT_KEY] = silence.check(payload[silence.COUNTS_KEY], previous, parsed)
+        # книга 215 (М7): «было» — только игры прошлого сбора, что ещё впереди
+        payload[silence.SILENT_KEY] = silence.check(payload[silence.COUNTS_KEY], previous, parsed,
+                                                    now_utc=str(payload.get("собрано") or ""))
     else:
         payload[silence.COUNTS_KEY] = previous.get(silence.COUNTS_KEY) or {}
         payload[silence.SILENT_KEY] = previous.get(silence.SILENT_KEY) or []
@@ -1628,6 +1631,8 @@ def main() -> int:
 
     if mojibake.stats_line():
         print(mojibake.stats_line())                 # книга 188
+    if viewer.stats_line():
+        print(viewer.stats_line())                   # книга 214
 
     # Эталон flashscore: один матч — одна запись и одно время (сбор #205:
     # 103 матча стояли дважды с разницей в сутки, и живой эфир Instituto —

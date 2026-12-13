@@ -28,6 +28,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from . import viewer
+
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / "pages"
 
@@ -430,7 +432,9 @@ def browser_get(url: str, agent: str, locale: str = "en-GB") -> Page:
                 pass
             if urlsplit(url).netloc.removeprefix("www.") in CONSENT_SITES:
                 _accept_consent(page)
-            html = page.content()
+            # книга 214: ответ-текст (не HTML) браузер отдаёт в обёртке
+            # своего просмотрщика — в архив сбора кладём без неё
+            html = viewer.unwrap(page.content())
             browser.close()
     except Exception as exc:
         return Page(url, "", False, f"браузер: {type(exc).__name__}: {exc}")
