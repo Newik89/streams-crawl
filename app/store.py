@@ -181,6 +181,9 @@ class SaveStats:
     #: отметки, отозванные мультикастом (`multicast_rows`): канал сайта
     #: показывает несколько игр разом — сайт сам сказал, что это не канал игры
     multicast_gone: int = 0
+    #: книга 213: отметки, отозванные списком «не_матч» (`not_match_rows`):
+    #: строку, из которой отметка заведена, разбор теперь считает передачей
+    not_match_gone: int = 0
     #: строки сайта со старой датой, севшие к перенесённой эталоном игре
     #: (`_moved_event`), и тени таких игр, влитые в игру эталона
     moved: int = 0
@@ -689,6 +692,82 @@ def multicast_rows(data: dict) -> set[tuple[str, str, str]]:
     return out
 
 
+#: книга 213: на сколько минут игра может отстоять от строки-передачи, из
+#: которой старый код завёл её отметку. Передача без имён команд садится к
+#: игре только «того же часа» (#13609) либо встаёт своей игрой на своё
+#: время. Шире нельзя: у сайта прямой показ и его запись с ТЕМ ЖЕ заголовком
+#: (слово записи — в описании) стоят через 2–3 часа, и строка записи отозвала
+#: бы отметку прямого показа, удержанного в этом сборе фильтром
+НЕ_МАТЧ_МИН = 60
+
+
+def not_match_rows(data: dict) -> set[tuple[str, str, str, str]]:
+    """Книга 213: строки сбора, которые разбор счёл ПЕРЕДАЧЕЙ, а не матчем
+    (ключ «не_матч» файла, `pipeline.not_a_match`): (сайт, канал сайта,
+    заголовок строки до 200 знаков, «ГГГГ-ММ-ДД ЧЧ:ММ» по Киеву). Это слово
+    сайта в этом же сборе: отметку, заведённую из ТОЙ ЖЕ строки (тот же сайт,
+    канал и заголовок), `save_games` гасит сразу, без правил гашения по неполному
+    сбору (`_retract_not_match`). Старые файлы ключа не несут — пусто."""
+    out: set[tuple[str, str, str, str]] = set()
+    for r in (data.get("не_матч") or []):
+        if not isinstance(r, dict):
+            continue
+        домен = _bare(r.get("домен") or "")
+        когда = (r.get("start_kyiv") or "").replace("T", " ")[:16]
+        заголовок = (r.get("заголовок") or "")[:200]
+        if домен and когда and заголовок and r.get("канал"):
+            out.add((домен, r["канал"], заголовок, когда))
+    return out
+
+
+def _retract_not_match(conn: sqlite3.Connection,
+                       rows: set[tuple[str, str, str, str]],
+                       подтверждены: set[tuple[int, int, int]]) -> int:
+    """Книга 213: погасить отметки, заведённые из строк, которые этот сбор
+    счёл передачей, а не матчем. Правила:
+      О1. Отметка — того же сайта, того же канала сайта (по его странице
+          `source_channels` или по написанию канала, как у мультикаста) и с
+          тем же исходным заголовком (`raw_title`, первые 200 знаков), что
+          строка списка «не_матч».
+      О2. Игра отметки стоит не дальше `НЕ_МАТЧ_МИН` минут от строки: тот же
+          заголовок в другой день — другая строка, о ней скажет свой сбор.
+      О3. Отметку, которую ЭТОТ ЖЕ сбор подтвердил (сайт дал игру на этом
+          канале — `подтверждены`: игра, канал, сайт), не трогаем: значит,
+          у сайта рядом есть и настоящая строка матча.
+    Зачем: правка-отсев убрала единственную «игру» сайта за день — сайт дал
+    на день 0 игр, и правило 6 `app/miss.py` не вправе считать пропуск;
+    ложная отметка висела бы до времени игры (#13609, «BG Ring», 12.12.2026:
+    передача-обзор двух еврокубков стояла каналом у матча Кубка Испании)."""
+    gone = 0
+    for домен, канал, заголовок, когда in rows:
+        try:
+            t = datetime.strptime(когда, "%Y-%m-%d %H:%M")
+        except ValueError:
+            continue
+        lo = (t - timedelta(minutes=НЕ_МАТЧ_МИН)).strftime("%Y-%m-%d %H:%M")
+        hi = (t + timedelta(minutes=НЕ_МАТЧ_МИН)).strftime("%Y-%m-%d %H:%M")
+        for r in conn.execute(
+                "SELECT ec.id, ec.event_id, ec.channel_id, ec.source_id "
+                "FROM event_channels ec "
+                "JOIN events e ON e.id = ec.event_id "
+                "JOIN sources s ON s.id = ec.source_id "
+                "WHERE s.domain = ? AND ec.miss_count < ? "                 # О1
+                "AND substr(ec.raw_title, 1, 200) = ? "
+                "AND (ec.channel_id IN (SELECT channel_id FROM source_channels "
+                "                       WHERE source_id = s.id AND raw_name = ?) "
+                "  OR ec.channel_id IN (SELECT channel_id FROM channel_aliases "
+                "                       WHERE alias = ?)) "
+                "AND replace(substr(e.start_kyiv, 1, 16), 'T', ' ') "       # О2
+                "    BETWEEN ? AND ?",
+                (домен, MISS_LIMIT, заголовок, канал, канал, lo, hi)).fetchall():
+            if (r["event_id"], r["channel_id"], r["source_id"]) in подтверждены:
+                continue                                                    # О3
+            conn.execute("UPDATE event_channels SET miss_count = ? WHERE id = ?",
+                         (MISS_LIMIT, r["id"]))
+            gone += 1
+    return gone
+
+
 #: начало фильтра «матч уже сыгран» в «снято» (`parse_live.СНЯТО_СЫГРАН`)
 ПОВТОР_СЫГРАН = "повтор по flashscore"
 
@@ -1007,6 +1086,7 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
                withheld: set[tuple[str, str]] | None = None,
                add_only: bool = False,
                multicast: set[tuple[str, str, str]] | None = None,
+               not_match: set[tuple[str, str, str, str]] | None = None,
                moved_rows: list[tuple[str, str, str, str]] | None = None) -> SaveStats:
     """Вливает игры из `games.json`. Формат: список словарей с полями
     sport / league / home / away / start_kyiv / start_utc / entries,
@@ -1392,6 +1472,14 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
     # (`multicast_rows`); переналивка и дозабор старого файла — не отзывают
     if punish and not add_only and multicast:
         stats.multicast_gone = _retract_multicast(conn, multicast)
+    # книга 213: строка-передача — тоже слово сайта в этом же сборе: отметка,
+    # заведённая из неё старым кодом, отзывается сразу (`not_match_rows`)
+    if punish and not add_only and not_match:
+        stats.not_match_gone = _retract_not_match(
+            conn, not_match,
+            {(event_id, channel_id, source_id)
+             for (source_id, _день), пары in гашение.дал.items()
+             for event_id, channel_id in пары})
     # строки старой сетки у перенесённой игры — ПОСЛЕ гашения и сирот: иначе
     # их отметки тут же погасли бы как не подтверждённые этим сбором
     if not add_only and moved_rows:
