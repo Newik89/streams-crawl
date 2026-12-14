@@ -6242,7 +6242,8 @@
       "name": "Al Amir Dongola",
       "country": null,
       "aliases": [
-        "Ал Амир Донгола"
+        "Ал Амир Донгола",
+        "Аль-Амір Донгола"
       ]
     },
     {
@@ -8196,7 +8197,8 @@
       "name": "Al Shabab Al Managil",
       "country": null,
       "aliases": [
-        "Ал Шабаб Ал Манагил"
+        "Ал Шабаб Ал Манагил",
+        "Аль-Шабах Аль-Манагіл"
       ]
     },
     {
@@ -9962,7 +9964,8 @@
       "country": null,
       "aliases": [
         "Albertus Magnus Ž",
-        "Αλμπέρτους Μάγκνους Γ"
+        "Αλμπέρτους Μάγκνους Γ",
+        "Альбертус Магнус (Ж)"
       ]
     },
     {
@@ -22867,6 +22870,16 @@
         "Αβντίβα Τ. (Κοσ)",
         "Авдеева Ю. (Мир)",
         "Авдєєва Ю."
+      ]
+    },
+    {
+      "name": "Avdeeva J./Iatcenko P.",
+      "country": null,
+      "aliases": [
+        "Avdeeva J./Jacenko P.",
+        "Αβντίβα Τ./Ιατσένκο Π.",
+        "Авдеева Ю./Яценко П.",
+        "Авдєєва Ю./Яценко П."
       ]
     },
     {
@@ -36967,6 +36980,7 @@
       "name": "Blockx A.",
       "country": null,
       "aliases": [
+        "Alexander Blockx",
         "Blockx",
         "Blockx A. (Блг)",
         "Onclin G.",
@@ -44200,6 +44214,15 @@
         "Brooks M./Раецки А.",
         "Μπρουκς Μ./Ραγέτσκι Α.",
         "Брукс М./Раєцкі А."
+      ]
+    },
+    {
+      "name": "Brooks M./Salden L.",
+      "country": null,
+      "aliases": [
+        "Brooks M./Солден Л.",
+        "Μπρουκς Μ./Σάλντεν Λ.",
+        "Брукс М./Салден Л."
       ]
     },
     {
@@ -64534,6 +64557,7 @@
       "name": "Concord Mountain Lions W",
       "country": null,
       "aliases": [
+        "Concord Mountain Lions (Ж)",
         "Concord Mountain Lions Ž",
         "Κόνκορντ Μάουντεν Λάιονς Γ"
       ]
@@ -70093,7 +70117,8 @@
       "name": "Dabrosa Halfa",
       "country": null,
       "aliases": [
-        "Даброс Халфа"
+        "Даброс Халфа",
+        "Даброса Халфа"
       ]
     },
     {
@@ -71472,6 +71497,7 @@
       "name": "Daurama",
       "country": null,
       "aliases": [
+        "Даурама",
         "Даурама"
       ]
     },
@@ -84041,6 +84067,20 @@
       ]
     },
     {
+      "name": "El Aouni A. (Mar) RETIRED",
+      "country": null,
+      "aliases": [
+        "El Aouni A. (Mar) FELADTA",
+        "El Aouni A. (Mar) GERI ÇEKILDI",
+        "El Aouni A. (Mar) KRECZ",
+        "El Aouni A. (Mar) RETRAS",
+        "El Aouni A. (Mar) SKREČ",
+        "El Aouni A. (Mar) SKREČ",
+        "Ελ Αουνί Α. (Mαρ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Ель-Ауні А. (Mar) ВІДМОВА"
+      ]
+    },
+    {
       "name": "El Aouni A./Saffar Y.",
       "country": null,
       "aliases": [
@@ -86949,6 +86989,7 @@
         "ES Tunis",
         "Esperance",
         "Espérance Sportive de Tunis",
+        "TUNIS / Espérance",
         "Σεντ Εσπεράνς",
         "Σεντ Εσπεράνς (Τυν)",
         "Есперанс Тунис",
@@ -91659,6 +91700,15 @@
         "Φαλκόφσκα Β. (Πολ)",
         "Фалковска В. (Пол)",
         "Фальковска В."
+      ]
+    },
+    {
+      "name": "Falkowska W./Haverlag I.",
+      "country": null,
+      "aliases": [
+        "Φαλκόφσκα Β./Χάβερλαγκ Ι.",
+        "Фалковска В./Ховерлаг И.",
+        "Фальковска В./Хаверлаг І."
       ]
     },
     {
@@ -97889,7 +97939,8 @@
       "name": "Franklin Pierce",
       "country": null,
       "aliases": [
-        "Φράνκλιν Πιρς"
+        "Φράνκλιν Πιρς",
+        "Франклин Пирс"
       ]
     },
     {
@@ -122466,6 +122517,7 @@
       "name": "Huracan de Balazote",
       "country": null,
       "aliases": [
+        "Huracán de Balazote",
         "Ουρακάν ντε Μπαλαζότε",
         "Уракан де Баласоте",
         "Уракан де Баласоте",
@@ -124655,7 +124707,8 @@
       "name": "Immaculata",
       "country": null,
       "aliases": [
-        "Ιμακουλάτα"
+        "Ιμακουλάτα",
+        "Иммакулата"
       ]
     },
     {
@@ -129732,6 +129785,15 @@
       ]
     },
     {
+      "name": "Jacquemot E./Ponchet J.",
+      "country": null,
+      "aliases": [
+        "Ζακεμό Ε./Πονσέ Τ.",
+        "Жакемо Е./Понше Дж.",
+        "Жакмо Э./Понше Дж."
+      ]
+    },
+    {
       "name": "Jacquet K.",
       "country": null,
       "aliases": [
@@ -133955,6 +134017,7 @@
         "Γιουβέντους Γ",
         "Ювентус (Ж)",
         "Ювентус W",
+        "Ювентус W",
         "Ювентус Ж"
       ]
     },
@@ -134643,7 +134706,8 @@
         "KTP Kotka",
         "КТП",
         "КТП",
-        "КТП"
+        "КТП",
+        "КТП (Фин)"
       ]
     },
     {
@@ -143840,6 +143904,15 @@
         "Κόρπατς Τ./Tagger L.",
         "Корпач Т./Tagger L.",
         "Корпач Т./Таггер Л."
+      ]
+    },
+    {
+      "name": "Korpatsch T./Webley-Smith E.",
+      "country": null,
+      "aliases": [
+        "Κόρπατς Τ./Ουέμπλεϊ-Σμιθ Ε.",
+        "Корпач Т./Веблі-Сміт Е.",
+        "Корпач Т./Уэбли-Смит Э."
       ]
     },
     {
@@ -155830,6 +155903,15 @@
       ]
     },
     {
+      "name": "Lim J./Monnot A.",
+      "country": null,
+      "aliases": [
+        "Λιμ Τ./Monnot A.",
+        "Лим Дж./Монно А.",
+        "Лім Дж./Монно А."
+      ]
+    },
+    {
       "name": "Lim L. E. T.",
       "country": null,
       "aliases": [
@@ -158706,6 +158788,21 @@
         "Λουφ Τ. (Ολλ)",
         "Лоф Т.",
         "Лоф Т. (Нид)"
+      ]
+    },
+    {
+      "name": "Loof T. (Ned) RETIRED",
+      "country": null,
+      "aliases": [
+        "Loof T. (Ned) FELADTA",
+        "Loof T. (Ned) GERI ÇEKILDI",
+        "Loof T. (Ned) KRECZ",
+        "Loof T. (Ned) RETRAS",
+        "Loof T. (Ned) SKREČ",
+        "Loof T. (Ned) SKREČ",
+        "Λουφ Τ. (Ολλ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Лоф Т. (Ned) ВІДМОВА",
+        "Лоф Т. (Нид) ОТКАЗ"
       ]
     },
     {
@@ -166516,6 +166613,7 @@
       "name": "Marata",
       "country": null,
       "aliases": [
+        "Марата",
         "Марата"
       ]
     },
@@ -173475,6 +173573,7 @@
         "Μικέλι (Φιν)",
         "Микели",
         "Миккели",
+        "Миккели (Фин)",
         "Міккелі"
       ]
     },
@@ -196780,6 +196879,7 @@
         "Pariž SG Ž",
         "Παρί Σεντ Ζερμέν Γ",
         "ПСЖ (Ж)",
+        "ПСЖ W",
         "ПСЖ W",
         "ПСЖ Ж",
         "Пари Сен-Жермен W",
@@ -223025,6 +223125,7 @@
       "country": null,
       "aliases": [
         "SCM Universitatea Craiova",
+        "SCM Universitatea Craiova Liga Nationala Masculin",
         "SCMU Craiova",
         "Κραϊόβα",
         "Κραϊόβα (Ρου)",
@@ -241528,7 +241629,8 @@
       "country": null,
       "aliases": [
         "Southern Arkansas Ž",
-        "Σάουδερν Αρκάνσαν Γ"
+        "Σάουδερν Αρκάνσαν Γ",
+        "Саутерн Арканзас (Ж)"
       ]
     },
     {
@@ -245254,6 +245356,7 @@
       "name": "Stade Tunisien",
       "country": null,
       "aliases": [
+        "Stade Tunisien",
         "Σταντ Τυνισιέν",
         "Стад Тунизиен",
         "Стад Тунизье",
@@ -260212,6 +260315,20 @@
         "Tunas G. (Μεξ)",
         "Tunas G. (Мек)",
         "Тунас Г."
+      ]
+    },
+    {
+      "name": "Tunas G. (Mex) RETIRED",
+      "country": null,
+      "aliases": [
+        "Tunas G. (Mex) FELADTA",
+        "Tunas G. (Mex) GERI ÇEKILDI",
+        "Tunas G. (Mex) KRECZ",
+        "Tunas G. (Mex) RETRAS",
+        "Tunas G. (Mex) SKREČ",
+        "Tunas G. (Mex) SKREČ",
+        "Tunas G. (Μεξ) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Тунас Г. (Mex) ВІДМОВА"
       ]
     },
     {
@@ -276849,6 +276966,7 @@
       "name": "Western Colorado W",
       "country": null,
       "aliases": [
+        "Western Colorado (Ж)",
         "Western Colorado Ž",
         "Ουέστερν Κολοράντο Μαουντανίερς Γ"
       ]
@@ -279375,7 +279493,8 @@
       "country": null,
       "aliases": [
         "Ζεουκίγια",
-        "Ксевкия"
+        "Ксевкия",
+        "Ксукижа"
       ]
     },
     {
@@ -297812,6 +297931,23 @@
         "ΤΣΑΛΕΝΤΖΕΡ ΓΥΝΑΙΚΩΝ - ΔΙΠΛΑ: Γινγκσάν (Κίνα), σκληρή",
         "ЧЕЛЛЕНДЖЕР ЖІНКИ - ПАРНИЙ РОЗРЯД: Jingshan (Китай), хард",
         "ЧЕЛЛЕНДЖЕР ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: Jingshan (Китай), хард"
+      ]
+    },
+    {
+      "name": "CHALLENGER WOMEN - DOUBLES: Limoges (France), hard (indoor)",
+      "slug": "challenger-women-doubles-limoges-france-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "CHALLENGER BAYANLAR - ÇİFT: Limoges (Fransa), sert (kapalı)",
+        "CHALLENGER FEMININ - DUBLU: Limoges (Franţa), suprafață dură (sală)",
+        "CHALLENGER KOBIETY - DEBEL: Limoges (Francja), twarda (w hali)",
+        "CHALLENGER NŐI - PÁROS: Limoges (Franciaország), kemény (fedettpályás)",
+        "CHALLENGER ŽENY - ČTYŘHRY: Limoges (Francie), tvrdý povrch (hala)",
+        "CHALLENGER ŽENY - ŠTVORHRY: Limoges (Francúzsko), tvrdý povrch (hala)",
+        "ΤΣΑΛΕΝΤΖΕΡ ΓΥΝΑΙΚΩΝ - ΔΙΠΛΑ: Λιμόζ (Γαλλία), σκληρή (κλειστό)",
+        "ЧЕЛЛЕНДЖЕР ЖІНКИ - ПАРНИЙ РОЗРЯД: Лімож (Франція), хард (indoor)",
+        "ЧЕЛЛЕНДЖЕР ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: Лимож (Франция), хард (в помещении)"
       ]
     },
     {
@@ -325254,6 +325390,34 @@
       ]
     },
     {
+      "name": "NORWAY: Eliteserien - Relegation",
+      "slug": "norway-eliteserien-relegation",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "Kvalifisering Eliteserien",
+        "NOORWEGEN: Eliteserien - Nacompetitie",
+        "NORGE: Eliteserien - Direktkval",
+        "NORGE: Eliteserien - Nedrykning",
+        "NORSKO: Eliteserien - Baráž o udržení",
+        "NORUEGA: Eliteserien - Descenso",
+        "NORUEGA: Liga de Elite - Despromoção",
+        "NORVEGIA: Eliteserien - Retrogradare",
+        "NORVEGIA: Eliteserien - Spareggio",
+        "NORVEÇ: Eliteserien - Düşme Grubu",
+        "NORVEŠKA: Eliteserien - Relegacija",
+        "NORVÈGE: Eliteserien - Relégation",
+        "NORVÉGIA: Eliteserien - Osztályozó",
+        "NORWEGEN: Eliteserien - Relegation",
+        "NORWEGIA: Eliteserien - Baraż o utrzymanie",
+        "NÓRSKO: Eliteserien - Baráž o udržanie",
+        "ΝΟΡΒΗΓΙΑ: Ελίτσεριεν - Γκρουπ υποβιβασμού",
+        "НОРВЕГІЯ: Елітсеріен - Вибування",
+        "НОРВЕГИЯ: Высшая лига - Понижение (плей-офф)",
+        "НОРВЕГИЯ: Елитсериен - Изпадане"
+      ]
+    },
+    {
       "name": "NORWAY: NM Cup",
       "slug": "norway-nm-cup",
       "sport": "F",
@@ -328194,7 +328358,8 @@
         "SZAÚD-ARÁBIA: Szuperkupa",
         "Saudi Super Cup",
         "ΣΑΟΥΔΙΚΗ ΑΡΑΒΙΑ: Σούπερ Κύπελλο",
-        "САУДИТСКА АРАБИЯ: Суперкупа"
+        "САУДИТСКА АРАБИЯ: Суперкупа",
+        "САУДОВСКАЯ АРАВИЯ: Суперкубок"
       ]
     },
     {
@@ -333016,6 +333181,7 @@
       "sport": "F",
       "country": null,
       "aliases": [
+        "DERBY",
         "TUNESIEN: Ligue Professionnelle 1",
         "TUNESIEN: Ligue Professionnelle 1+",
         "TUNESIË: Ligue Professionnelle 1",
@@ -335974,6 +336140,19 @@
         "WELT: World Tour Final 3x3",
         "ΚΟΣΜΟΣ: World Tour Final 3x3",
         "МИР: World Tour Final 3x3"
+      ]
+    },
+    {
+      "name": "WORLD: World Tour Final 3x3 - Play Offs",
+      "slug": "world-world-tour-final-3x3-play-offs",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "DÜNYA: World Tour Final 3x3 - Playofflar",
+        "SVIJET: World Tour Final 3x3 - Playoff",
+        "WELT: World Tour Final 3x3 - Playoffs",
+        "ΚΟΣΜΟΣ: World Tour Final 3x3 - Πλέι Οφς",
+        "МИР: World Tour Final 3x3 - Плей-офф"
       ]
     },
     {
@@ -345911,6 +346090,7 @@
     "Argentina W": "F",
     "Argentinos Jrs": "F",
     "Arges Pitesti": "F",
+    "Aris": "B",
     "Arit Kayadibi": "F",
     "Arizona": "B",
     "Arka Gdynia": "F",
@@ -347549,6 +347729,7 @@
     "Mainz": "F",
     "Mainz W": "F",
     "Majchrzak K.": "T",
+    "Malaga": "F",
     "Malawi": "F",
     "Maleckova J./Skoch M.": "T",
     "Maleyeit Kafr El Zayiat": "F",
@@ -347934,6 +348115,7 @@
     "Oxford City": "F",
     "Oxford Utd": "F",
     "PAEEK": "F",
+    "PAOK": "B",
     "PAOK B": "F",
     "PAOK U19": "F",
     "PAOK W": "F",
@@ -349197,7 +349379,7 @@
       "team": null,
       "source_domain": "epg.cyta.com.cy, tvarenasport.com",
       "led_to": "AEK Athens | AEK Larnaca",
-      "truth": "AEK Larnaca",
+      "truth": "AEK Athens",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -349618,6 +349800,18 @@
       "source_domain": null,
       "led_to": "Atletico Madrid | Atl. Madrid",
       "truth": null,
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Atletico Madryt",
+      "lang": "bg pl ro",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, maxsport.live, primaplay.ro",
+      "led_to": "Atletico Madrid | Atl. Madrid",
+      "truth": "Atl. Madrid",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -350524,6 +350718,18 @@
     },
     {
       "alias": "E.Frankfurt",
+      "lang": "de el ro sq",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, magentatv.de",
+      "led_to": "Eintracht Frankfurt | FC Koln | Hamburger SV",
+      "truth": "Eintracht Frankfurt",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "E.Frankfurt",
       "lang": "el pl ro sq",
       "class": "двусмысленно",
       "team": null,
@@ -351172,6 +351378,18 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "bg pl",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "maxsport.live, teleman.pl",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "bs cs da el es fi he hr lt nl pl ro sq sr sv",
       "class": "двусмысленно",
       "team": null,
@@ -351308,6 +351526,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "epg.cyta.com.cy, magentatv.de, sport5.co.il",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bs de el hr pl sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, teleman.pl",
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта B",
@@ -352012,6 +352242,18 @@
     },
     {
       "alias": "Leverkusen",
+      "lang": "de el ro sq",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, epg.cyta.com.cy, magentatv.de",
+      "led_to": "Bayer Leverkusen | Bayern Munich",
+      "truth": "Bayer Leverkusen",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Leverkusen",
       "lang": "el ro sq",
       "class": "двусмысленно",
       "team": null,
@@ -352424,6 +352666,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "oneplay.cz, port.hu, sport5.co.il",
+      "led_to": "Orlando Pirates | Orlando Magic",
+      "truth": "Orlando Magic",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Orlando",
+      "lang": "bs de es fr hr hu pl sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "magentatv.de, movistarplus.es, port.hu",
       "led_to": "Orlando Pirates | Orlando Magic",
       "truth": "Orlando Magic",
       "note": "вид спорта B",
@@ -353609,6 +353863,18 @@
     {
       "alias": "TSG 1899 Hoffenheim",
       "lang": "bg bs cs da el fi fr he hr hu lt no pl ro sq sr sv",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, diemaxtra.nova.bg, digisport.ro",
+      "led_to": "Hoffenheim | Freiburg",
+      "truth": "Hoffenheim",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "TSG 1899 Hoffenheim",
+      "lang": "bg bs cs da el fi fr he hr hu lt no ro sq sr sv",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "allente.no, diemaxtra.nova.bg, digisport.ro",
@@ -356072,6 +356338,20 @@
       ]
     },
     {
+      "alias": "La Molisana",
+      "lang": "it",
+      "class": "лишнее перед хозяевами",
+      "team": null,
+      "source_domain": "raiplay.it",
+      "led_to": "La Molisana Campobasso - Umana Reyer Venezia",
+      "truth": "Campobasso W - Umana Reyer Venezia W",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "campobasso"
+      ]
+    },
+    {
       "alias": "Liga e Kampioneve",
       "lang": "sq",
       "class": "лишнее перед хозяевами",
@@ -357354,6 +357634,18 @@
     {
       "alias": "Promo - Mrkonjic Grad",
       "lang": "hr",
+      "class": "пара",
+      "team": null,
+      "source_domain": null,
+      "led_to": "Promo - Mrkonjic Grad",
+      "truth": null,
+      "note": "каноническое имя — пара матча, команда не заведена",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Promo - Mrkonjic Grad",
+      "lang": "ru",
       "class": "пара",
       "team": null,
       "source_domain": null,
