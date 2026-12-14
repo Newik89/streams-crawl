@@ -1,6 +1,6 @@
 {
  "days": 2,
- "built": "2026-12-08",
+ "built": "2026-12-15",
  "note": "дата в адресах — метка, подставляется в день обхода",
  "sources": [
   {
@@ -904,6 +904,7 @@
    "grid": false,
    "marks": {},
    "include": [
+    "Duna World",
     "M4 Sport",
     "M4 Sport+"
    ],
@@ -919,9 +920,9 @@
    "by_server": false,
    "channel_days": {},
    "post_fields": {
-    "ChannelIds": "30,34,",
-    "ShortCodes": "m4,m4p,",
-    "Names": "M4 Sport,M4 Sport +,",
+    "ChannelIds": "30,34,4,",
+    "ShortCodes": "m4,m4p,dw,",
+    "Names": "M4 Sport,M4 Sport +,Duna World,",
     "Date": "{YYYY-MM-DD}",
     "Type": "0",
     "buttonType": "text_type",
@@ -5306,78 +5307,6 @@
    "base_url": "https://web.magentatv.de/tv-guide",
    "channels": [
     {
-     "name": "Sport 1 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=550"
-    },
-    {
-     "name": "Sport 10 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=624"
-    },
-    {
-     "name": "Sport 11 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=625"
-    },
-    {
-     "name": "Sport 12 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=627"
-    },
-    {
-     "name": "Sport 13 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=629"
-    },
-    {
-     "name": "Sport 14 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=628"
-    },
-    {
-     "name": "Sport 15 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=367"
-    },
-    {
-     "name": "Sport 16 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=366"
-    },
-    {
-     "name": "Sport 17 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=369"
-    },
-    {
-     "name": "Sport 18 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=3686"
-    },
-    {
-     "name": "Sport 2 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=548"
-    },
-    {
-     "name": "Sport 3 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=549"
-    },
-    {
-     "name": "Sport 4 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=648"
-    },
-    {
-     "name": "Sport 5 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=645"
-    },
-    {
-     "name": "Sport 6 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=647"
-    },
-    {
-     "name": "Sport 7 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=646"
-    },
-    {
-     "name": "Sport 8 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=623"
-    },
-    {
-     "name": "Sport 9 - myTeamTV",
-     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=626"
-    },
-    {
      "name": "Eurosport 1",
      "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=389"
     },
@@ -5500,6 +5429,78 @@
     {
      "name": "Sky Sport Top Event",
      "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=31"
+    },
+    {
+     "name": "Sport 1 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=550"
+    },
+    {
+     "name": "Sport 10 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=624"
+    },
+    {
+     "name": "Sport 11 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=625"
+    },
+    {
+     "name": "Sport 12 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=627"
+    },
+    {
+     "name": "Sport 13 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=629"
+    },
+    {
+     "name": "Sport 14 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=628"
+    },
+    {
+     "name": "Sport 15 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=367"
+    },
+    {
+     "name": "Sport 16 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=366"
+    },
+    {
+     "name": "Sport 17 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=369"
+    },
+    {
+     "name": "Sport 18 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=3686"
+    },
+    {
+     "name": "Sport 2 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=548"
+    },
+    {
+     "name": "Sport 3 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=549"
+    },
+    {
+     "name": "Sport 4 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=648"
+    },
+    {
+     "name": "Sport 5 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=645"
+    },
+    {
+     "name": "Sport 6 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=647"
+    },
+    {
+     "name": "Sport 7 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=646"
+    },
+    {
+     "name": "Sport 8 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=623"
+    },
+    {
+     "name": "Sport 9 - myTeamTV",
+     "pattern": "https://api.prod.sngtv.magentatv.de/EPG/JSON/PlayBillList?channel_id=626"
     }
    ]
   }
