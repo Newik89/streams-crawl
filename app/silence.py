@@ -41,6 +41,19 @@
       впереди: не знаем — тревогу не глушим. Метка сбора не передана или в
       прошлом сборе нет списка игр — счёт берётся по-старому, из `COUNTS_KEY`.
 
+  М8. (книга 216) «Ещё впереди» — только в пределах окна ЭТОГО сбора. Сбор
+      бывает короткий (дневной — на 2 дня) после длинного (на 6 дней): игры
+      канала на третий–шестой день он увидеть не может, и это не тишина.
+      Граница — `window_until`: полдень последнего дня окна по UTC (полсуток
+      запаса на сайты, чей день кончается раньше нашего). Окно не передано
+      (0) — границы нет, как в М7.
+  М9. (книга 216) Уведомление привязано к сбору, который тишину СУДИЛ
+      (`JUDGED_KEY`), а не к файлу, который её привёз. Неполный сбор
+      (точечный обход сайта, скан даты) переносит записи как есть (М5) — и
+      вместе с ними метку судившего сбора; сервер по ней видит, что об этом
+      уже сказано, и второй строки не пишет (14.12.2026: точечный обход
+      sportklub.hr повторил вчерашнюю строку про port.hu «M4 Sport+»).
+
 Сторож ничего не чинит и ничего не снимает с витрины — только сообщает.
 Пороги — в константах ниже; менять их — слово владельца.
 """
@@ -58,6 +71,10 @@ SILENT_RUNS = 3
 #: просадки подряд сообщаем
 DROPS_KEY = "просадки"
 DROP_RUNS = 2
+#: М9: ключ games.json — метка «собрано» полного сбора, который судил тишину
+JUDGED_KEY = "молчат_судил"
+#: М8: запас до конца окна сбора, часов (день сайта кончается раньше UTC)
+WINDOW_MARGIN_HOURS = 12
 
 
 def bare(domain: str) -> str:
@@ -87,18 +104,43 @@ def _stamp(value) -> str:
     return str(value or "").replace("T", " ")[:16]
 
 
-def ahead_counts(games: list, now_utc: str) -> dict[str, dict[str, int]]:
+def window_until(now_utc: str, window_days: int) -> str:
+    """М8: до какого времени (UTC) сбор с окном `window_days` суток, собранный
+    в `now_utc`, видит игры: последний день окна, минус запас
+    `WINDOW_MARGIN_HOURS`. Окна нет (0) или метка не читается — пусто
+    (границы нет)."""
+    from datetime import datetime, timedelta
+    try:
+        day = datetime.strptime(_stamp(now_utc)[:10], "%Y-%m-%d")
+        days = int(window_days or 0)
+    except ValueError:
+        return ""
+    if days <= 0:
+        return ""
+    return (day + timedelta(days=days, hours=-WINDOW_MARGIN_HOURS)).strftime("%Y-%m-%d %H:%M")
+
+
+def ahead_counts(games: list, now_utc: str, window_days: int = 0) -> dict[str, dict[str, int]]:
     """М7: счёт игр по каналам, как `channel_counts`, но только по играм,
     которые в момент `now_utc` (метка «собрано», UTC) ещё впереди. Игра без
-    времени считается впереди."""
+    времени считается впереди. М8: задано окно сбора `window_days` — игра
+    позже границы окна (`window_until`) в счёт не идёт."""
     now = _stamp(now_utc)
-    return channel_counts([g for g in games or []
-                           if not _stamp(g.get("start_utc")) or _stamp(g.get("start_utc")) > now])
+    until = window_until(now_utc, window_days)
+
+    def впереди(game: dict) -> bool:
+        start = _stamp(game.get("start_utc"))
+        if not start:
+            return True
+        return start > now and (not until or start <= until)
+
+    return channel_counts([g for g in games or [] if впереди(g)])
 
 
 def check(counts: dict, previous: dict | None, parsed: dict | None,
-          now_utc: str = "") -> list[dict]:
-    """М1–М2, М7: записи о молчащих каналах этого сбора.
+          now_utc: str = "", window_days: int = 0) -> list[dict]:
+    """М1–М2, М7–М8: записи о молчащих каналах этого сбора (`window_days` —
+    окно этого сбора в сутках, М8).
     `counts` — `channel_counts` этого сбора; `previous` — прошлый games.json
     (его `COUNTS_KEY`, `SILENT_KEY` и список игр `games`); `parsed` —
     «разобрано» этого сбора ({сайт: строк}); `now_utc` — метка «собрано»
@@ -106,7 +148,7 @@ def check(counts: dict, previous: dict | None, parsed: dict | None,
     previous = previous or {}
     parsed = {bare(k): v for k, v in (parsed or {}).items()}
     if now_utc and isinstance(previous.get("games"), list):
-        before = ahead_counts(previous["games"], now_utc)            # М7
+        before = ahead_counts(previous["games"], now_utc, window_days)   # М7, М8
     else:
         before = previous.get(COUNTS_KEY) or {}
     silent_before = {(r.get("сайт"), r.get("канал")): r
@@ -186,7 +228,8 @@ def after_import(conn, data: dict) -> list[str]:
     from . import db, watch
     lines = words(data.get(SILENT_KEY) or [], data.get(COUNTS_KEY) or {})
     lines += drop_words(data.get(DROPS_KEY) or [])                     # М6
-    stamp = str(data.get("собрано") or "")
+    # М9: метка сбора, который тишину судил; файл старого кода — «собрано»
+    stamp = str(data.get(JUDGED_KEY) or data.get("собрано") or "")
     if not lines or not stamp or db.get_setting(conn, NOTED_KEY) == stamp:
         return []
     for line in lines:

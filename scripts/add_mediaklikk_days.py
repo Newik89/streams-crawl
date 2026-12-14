@@ -50,7 +50,9 @@ URL = ("https://mediaklikk.hu/wp-content/plugins/hms-global-widgets/widgets/"
 
 #: (номер канала у MTVA, короткий код, имя на сайте, имя в разборе = на витрине)
 CHANNELS = [("30", "m4", "M4 Sport", "M4 Sport"),
-            ("34", "m4p", "M4 Sport +", "M4 Sport+")]
+            ("34", "m4p", "M4 Sport +", "M4 Sport+"),
+            # книга 218: матч OTP Bank Liga 14.12.2026 шёл на Duna World
+            ("4", "dw", "Duna World", "Duna World")]
 
 #: поля формы, как их шлёт сам сайт (`getChanelGuides`): номера и коды через
 #: запятую С хвостовой запятой, дата — меткой, её подставит обход

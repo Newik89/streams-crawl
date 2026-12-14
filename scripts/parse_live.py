@@ -127,11 +127,17 @@ def silence_keys(payload: dict, previous: dict, parsed: dict, full: bool) -> lis
     if full:
         payload[silence.COUNTS_KEY] = silence.channel_counts(payload.get("games") or [])
         # книга 215 (М7): «было» — только игры прошлого сбора, что ещё впереди
+        # книга 216 (М8): и только в пределах окна этого сбора
         payload[silence.SILENT_KEY] = silence.check(payload[silence.COUNTS_KEY], previous, parsed,
-                                                    now_utc=str(payload.get("собрано") or ""))
+                                                    now_utc=str(payload.get("собрано") or ""),
+                                                    window_days=int(payload.get("окно") or 0))
+        payload[silence.JUDGED_KEY] = str(payload.get("собрано") or "")        # М9
     else:
         payload[silence.COUNTS_KEY] = previous.get(silence.COUNTS_KEY) or {}
         payload[silence.SILENT_KEY] = previous.get(silence.SILENT_KEY) or []
+        # книга 216 (М9): перенос — вместе с меткой сбора, который судил
+        payload[silence.JUDGED_KEY] = str(previous.get(silence.JUDGED_KEY)
+                                          or previous.get("собрано") or "")
     return payload[silence.SILENT_KEY]
 
 

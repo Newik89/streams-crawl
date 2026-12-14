@@ -60,7 +60,13 @@ DOMAIN = "mediaklikk.hu"
 TZ = "Europe/Budapest"
 
 #: номер в адресе логотипа → имя канала. Пополнять по мере опознания.
-CHANNELS = {"30": "M4 Sport", "34": "M4 Sport+"}
+#: `4` — Duna World: общий канал, но матчи OTP Bank Liga MTVA ставит и туда
+#: (проба #677 14.12.2026: у обёртки `data-channelid="4"`,
+#: `data-channelshortcode="dw"`; в 19:20 «OTP Bank Liga | Ferencvárosi TC -
+#: Puskás Akadémia FC mérkőzés», а на M4 Sport шёл гандбол — книга 218).
+#: Прочие общие каналы MTVA (Duna — 3 `dn`, M1 — 1, M2 — 2, M5 — 33)
+#: опознаны той же пробой, но в обход не взяты: решает владелец.
+CHANNELS = {"30": "M4 Sport", "34": "M4 Sport+", "4": "Duna World"}
 
 _LOGO = re.compile(r"/(\d+)_h\.png")
 _STAMP = re.compile(r"^(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})")

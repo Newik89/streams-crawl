@@ -227,6 +227,9 @@ def main() -> int:
                                  # книга 213: строки-передачи — отметки той же
                                  # строки отзываются
                                  not_match=store.not_match_rows(data),
+                                 # книга 217: на канале в минуту игры — другой
+                                 # вид спорта: отметка отзывается
+                                 other_sport=store.other_sport_slots(data),
                                  # строки старой сетки у перенесённых игр (#7999)
                                  moved_rows=store.moved_repeat_rows(data))
         # другой вид спорта — отдельной таблицей для вкладки «Other Sport»
@@ -404,6 +407,9 @@ def main() -> int:
               + (f", строк-передач (разбор отсеял как «не матч», книга 213) — "
                  f"прежних отметок погашено: {stats.not_match_gone}"
                  if stats.not_match_gone else "")
+              + (f", на канале в минуту игры сайт показывает другой вид спорта "
+                 f"(книга 217) — отметок погашено: {stats.other_sport_gone}"
+                 if stats.other_sport_gone else "")
               + (f", каналов со старой сеткой у перенесённых игр оставлено "
                  f"(«время?»): {stats.moved_kept}"
                  if stats.moved_kept else ""))
