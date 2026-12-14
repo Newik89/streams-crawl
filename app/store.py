@@ -184,6 +184,9 @@ class SaveStats:
     #: книга 213: отметки, отозванные списком «не_матч» (`not_match_rows`):
     #: строку, из которой отметка заведена, разбор теперь считает передачей
     not_match_gone: int = 0
+    #: книга 217: отметки, отозванные потому, что у того же сайта на том же
+    #: канале в минуту игры идёт не матч (другой вид спорта, запись, заставка)
+    other_sport_gone: int = 0
     #: строки сайта со старой датой, севшие к перенесённой эталоном игре
     #: (`_moved_event`), и тени таких игр, влитые в игру эталона
     moved: int = 0
@@ -768,6 +771,132 @@ def _retract_not_match(conn: sqlite3.Connection,
     return gone
 
 
+#: книга 217: ближе стольких минут к началу игры у сайта на канале не должно
+#: начинаться НИЧЕГО — иначе не судим (это может быть строка самого матча)
+ЧУЖОЙ_ЭФИР_ДОПУСК = 20
+#: книга 217: передача другого вида началась не раньше, чем за столько часов
+#: до игры (дальше — дыра в сетке сайта, а не идущая передача)
+ЧУЖОЙ_ЭФИР_ЧАСОВ = 3
+#: книга 217: начало фильтра «снято», который значит «запись или заставка:
+#: эфир угадан, а пары в эталоне нет» (`parse_live.СНЯТО_НЕТ_В_ЭТАЛОНЕ` и его
+#: вариант для баскетбола и тенниса). Остальные фильтры «снято» снимают
+#: второй показ НАСТОЯЩЕГО матча — промежуток они не открывают
+СНЯТО_НЕ_МАТЧ = "угаданный эфир без эталона"
+
+
+def other_sport_slots(data: dict) -> set[tuple[str, str, str, str, str]]:
+    """Книга 217: промежутки, когда у сайта на канале идёт НЕ МАТЧ — передача
+    другого вида спорта, запись, заставка: (сайт, канал сайта, «с», «по»,
+    заголовок передачи) — время по Киеву `ГГГГ-ММ-ДД ЧЧ:ММ`. Правила:
+      Ч1. Берутся ВСЕ строки сайта на канале, что несёт файл сбора: игры,
+          «другие_виды», «не_матч», «снято», «на_разбор». По ним — сетка
+          канала по времени.
+      Ч2. Промежуток открывает строка «другие_виды» (другой вид спорта) или
+          строка «снято» с фильтром `СНЯТО_НЕ_МАТЧ` (запись, заставка) и
+          закрывает следующая по времени строка канала (любая). Следующей
+          нет — промежутка нет: где кончилась передача, не знаем. В ту же
+          минуту у канала стоит ещё и любая другая строка (игра, «не_матч»,
+          «на_разбор», снятый второй показ матча) — минута промежуток не
+          открывает. Замер 14.12 на 40 сборах: шире (любая строка «не_матч»
+          и «снято») — под отзыв шли каналы, где в это время стоял другой
+          НАСТОЯЩИЙ матч того же турнира.
+      Ч3. С обоих краёв срезается `ЧУЖОЙ_ЭФИР_ДОПУСК` минут, длина — не больше
+          `ЧУЖОЙ_ЭФИР_ЧАСОВ` часов от начала передачи. Что осталось — время,
+          когда на канале точно идёт не матч и ничего не начинается.
+    Старый файл без этих ключей — пусто."""
+    сетка: dict[tuple[str, str], dict[str, dict]] = {}
+
+    def строка(домен, канал, когда, заголовок="", не_матч=False):
+        домен = _bare(домен or "")
+        когда = (когда or "").replace("T", " ")[:16]
+        if not (домен and канал and len(когда) == 16):
+            return
+        минута = сетка.setdefault((домен, канал), {}).setdefault(
+            когда, {"не_матч": True, "заголовок": ""})
+        минута["не_матч"] = минута["не_матч"] and не_матч
+        if не_матч and not минута["заголовок"]:
+            минута["заголовок"] = (заголовок or "")[:200]
+
+    for r in data.get("другие_виды") or []:                                # Ч2
+        if isinstance(r, dict):
+            строка(r.get("домен"), r.get("канал"), r.get("start_kyiv"),
+                   r.get("заголовок"), True)
+    for r in data.get("снято") or []:
+        if isinstance(r, dict):
+            строка(r.get("домен"), r.get("канал"), r.get("start_kyiv"), r.get("заголовок"),
+                   str(r.get("фильтр") or "").startswith(СНЯТО_НЕ_МАТЧ))
+    if not сетка:
+        return set()
+    for ключ in ("не_матч", "на_разбор"):                                  # Ч1
+        for r in data.get(ключ) or []:
+            if isinstance(r, dict):
+                строка(r.get("домен"), r.get("канал"), r.get("start_kyiv"))
+    for game in data.get("games") or []:
+        for e in game.get("entries") or []:
+            строка(e.get("source"), e.get("channel"),
+                   e.get("start_kyiv") or game.get("start_kyiv"))
+    out: set[tuple[str, str, str, str, str]] = set()
+    вид = "%Y-%m-%d %H:%M"
+    for (домен, канал), минуты in сетка.items():
+        времена = sorted(минуты)
+        for i, когда in enumerate(времена[:-1]):                           # Ч2
+            if not минуты[когда]["не_матч"]:
+                continue
+            try:
+                с = datetime.strptime(когда, вид)
+                по = datetime.strptime(времена[i + 1], вид)
+            except ValueError:
+                continue
+            по = min(по, с + timedelta(hours=ЧУЖОЙ_ЭФИР_ЧАСОВ))            # Ч3
+            с += timedelta(minutes=ЧУЖОЙ_ЭФИР_ДОПУСК)
+            по -= timedelta(minutes=ЧУЖОЙ_ЭФИР_ДОПУСК)
+            if с <= по:
+                out.add((домен, канал, с.strftime(вид), по.strftime(вид),
+                         минуты[когда]["заголовок"]))
+    return out
+
+
+def _retract_other_sport(conn: sqlite3.Connection,
+                         slots: set[tuple[str, str, str, str, str]],
+                         подтверждены: set[tuple[int, int, int]]) -> int:
+    """Книга 217: погасить отметки канала, у которого сайт в минуту игры
+    показывает не матч (`other_sport_slots`). Правила:
+      Ч4. Отметка — того же сайта и того же канала сайта (как О1 книги 213:
+          по `source_channels` или по написанию канала).
+      Ч5. Начало игры отметки лежит внутри промежутка (края включены).
+      Ч6. Отметку, которую ЭТОТ ЖЕ сбор подтвердил (`подтверждены`), не
+          трогаем.
+      Ч7. Заголовок отметки тот же, что у передачи промежутка, — это та же
+          строка сайта, её судит книга 213 (`_retract_not_match`), не мы.
+    Зачем: сайт перенёс матч на канал, которого мы не обходим, а день у
+    сайта остался без игр — правило 6 `app/miss.py` пропуск не считает, и
+    канал висит до времени игры (#13545, 14.12.2026: Ferencvaros — Puskas
+    Academy стоял на «M4 Sport», где в это время шёл женский гандбол; матч
+    показывал «Duna World»)."""
+    gone = 0
+    for домен, канал, с, по, заголовок in slots:
+        for r in conn.execute(
+                "SELECT ec.id, ec.event_id, ec.channel_id, ec.source_id "
+                "FROM event_channels ec "
+                "JOIN events e ON e.id = ec.event_id "
+                "JOIN sources s ON s.id = ec.source_id "
+                "WHERE s.domain = ? AND ec.miss_count < ? "                 # Ч4
+                "AND substr(coalesce(ec.raw_title, ''), 1, 200) <> ? "       # Ч7
+                "AND (ec.channel_id IN (SELECT channel_id FROM source_channels "
+                "                       WHERE source_id = s.id AND raw_name = ?) "
+                "  OR ec.channel_id IN (SELECT channel_id FROM channel_aliases "
+                "                       WHERE alias = ?)) "
+                "AND replace(substr(e.start_kyiv, 1, 16), 'T', ' ') "       # Ч5
+                "    BETWEEN ? AND ?",
+                (домен, MISS_LIMIT, заголовок, канал, канал, с, по)).fetchall():
+            if (r["event_id"], r["channel_id"], r["source_id"]) in подтверждены:
+                continue                                                    # Ч6
+            conn.execute("UPDATE event_channels SET miss_count = ? WHERE id = ?",
+                         (MISS_LIMIT, r["id"]))
+            gone += 1
+    return gone
+
+
 #: начало фильтра «матч уже сыгран» в «снято» (`parse_live.СНЯТО_СЫГРАН`)
 ПОВТОР_СЫГРАН = "повтор по flashscore"
 
@@ -1087,6 +1216,7 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
                add_only: bool = False,
                multicast: set[tuple[str, str, str]] | None = None,
                not_match: set[tuple[str, str, str, str]] | None = None,
+               other_sport: set[tuple[str, str, str, str, str]] | None = None,
                moved_rows: list[tuple[str, str, str, str]] | None = None) -> SaveStats:
     """Вливает игры из `games.json`. Формат: список словарей с полями
     sport / league / home / away / start_kyiv / start_utc / entries,
@@ -1477,6 +1607,14 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
     if punish and not add_only and not_match:
         stats.not_match_gone = _retract_not_match(
             conn, not_match,
+            {(event_id, channel_id, source_id)
+             for (source_id, _день), пары in гашение.дал.items()
+             for event_id, channel_id in пары})
+    # книга 217: на канале в минуту игры сайт показывает другой вид спорта —
+    # тоже слово сайта в этом же сборе (`other_sport_slots`)
+    if punish and not add_only and other_sport:
+        stats.other_sport_gone = _retract_other_sport(
+            conn, other_sport,
             {(event_id, channel_id, source_id)
              for (source_id, _день), пары in гашение.дал.items()
              for event_id, channel_id in пары})
