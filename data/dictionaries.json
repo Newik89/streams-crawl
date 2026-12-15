@@ -2749,6 +2749,14 @@
       ]
     },
     {
+      "name": "Abd Hazli I. D./Host T.",
+      "country": null,
+      "aliases": [
+        "Abd Hazli I. D./Χοστ Τ.",
+        "Абд Хазлі І. Д./Хост Т."
+      ]
+    },
+    {
       "name": "Abd Hazli I. D./Wong M. Z.",
       "country": null,
       "aliases": [
@@ -3412,6 +3420,7 @@
       "aliases": [
         "Ακαντέμικα Βιτόρια (Bρα)",
         "Академика Витория",
+        "Академика Витория (Бра)",
         "Академіка Віторія"
       ]
     },
@@ -9338,6 +9347,15 @@
       ]
     },
     {
+      "name": "Alam S./Mehrotra A.",
+      "country": null,
+      "aliases": [
+        "Alam S./Μεχρότα Α.",
+        "Алам Ш./Мехротра А.",
+        "Алам Ш./Мехротра А."
+      ]
+    },
+    {
       "name": "Alam S./Mischker F.",
       "country": null,
       "aliases": [
@@ -11664,6 +11682,13 @@
       ]
     },
     {
+      "name": "Alletti S./De Angelis G.",
+      "country": null,
+      "aliases": [
+        "Аллетті С./Де Анджеліс Дж."
+      ]
+    },
+    {
       "name": "Alliance Aischdall",
       "country": null,
       "aliases": [
@@ -13013,6 +13038,13 @@
         "Ambarzumjan E. (Γερ)",
         "Ambarzumjan E. (Гер)",
         "Амбарцумян Е."
+      ]
+    },
+    {
+      "name": "Ambarzumjan E./Peranovic L.",
+      "country": null,
+      "aliases": [
+        "Амбарцумян Е./Перанович Л."
       ]
     },
     {
@@ -15175,6 +15207,15 @@
         "Anikina E. (Eσθ)",
         "Anikina E. (Эст)",
         "Анікіна Є."
+      ]
+    },
+    {
+      "name": "Anikina E./Malygina E.",
+      "country": null,
+      "aliases": [
+        "Anikina E./Μαλιγκίνα Ε.",
+        "Anikina E./Малыгина Е.",
+        "Анікіна Є./Малигіна Є."
       ]
     },
     {
@@ -21037,8 +21078,10 @@
       "country": null,
       "aliases": [
         "Ατλέτικο ΠΕ",
+        "Ατλέτικο ΠΕ (Bρα)",
         "Атлетико ПЕ",
         "Атлетико ПЕ",
+        "Атлетико ПЕ (Бра)",
         "Атлетіку Пернамбукану"
       ]
     },
@@ -24737,6 +24780,15 @@
         "Μπαμπέλ Ο./Μπερετσοετσέα Ν.",
         "Бабель О./Берекоечеа Н.",
         "Бабель О./Берекоэчэа Н."
+      ]
+    },
+    {
+      "name": "Babel O./Boehner L.",
+      "country": null,
+      "aliases": [
+        "Μπαμπέλ Ο./Μπένερ Λ.",
+        "Бабель О./Бенер Л.",
+        "Бабель О./Бёнер Л."
       ]
     },
     {
@@ -31329,6 +31381,7 @@
         "Бейтар Єрусалим",
         "Бейтар Йерусалим",
         "בית\"ר ירושלים",
+        "בית''ר ירושלים",
         "בית״ר ירושלים"
       ]
     },
@@ -32347,6 +32400,15 @@
       ]
     },
     {
+      "name": "Bellifemine A./Pennaforti G.",
+      "country": null,
+      "aliases": [
+        "Bellifemine A./Пеннафорти Г.",
+        "Μπελιφεμίν Α./Πεναφόρτι Γ.",
+        "Белліфеміне А./Пеннафорті Г."
+      ]
+    },
+    {
       "name": "Bellifemine A./Perfetti N.",
       "country": null,
       "aliases": [
@@ -32475,6 +32537,13 @@
       "aliases": [
         "Belozertsev N./Χατζηαβραάμ Ν.",
         "Білозерцев Н./Хаціавраам Н."
+      ]
+    },
+    {
+      "name": "Belozertsev N./Duran T.",
+      "country": null,
+      "aliases": [
+        "Білозерцев Н./Дуран Дж. Т."
       ]
     },
     {
@@ -32706,6 +32775,15 @@
         "Бендел",
         "Бендел",
         "Бендел"
+      ]
+    },
+    {
+      "name": "Bendhia S.",
+      "country": null,
+      "aliases": [
+        "Bendhia S. (Τυν)",
+        "Bendhia S. (Тун)",
+        "Бендія С."
       ]
     },
     {
@@ -34798,6 +34876,14 @@
         "Bhamidipaty S. R./Rajeshwaran Revathi M.",
         "Bhamidipaty/Revathi",
         "Бхамідіпаті Ш. Р./Раджешваран Реваті М."
+      ]
+    },
+    {
+      "name": "Bhandari N. H.",
+      "country": null,
+      "aliases": [
+        "Bhandari N. H. (Iνδ)",
+        "Bhandari N. H. (Инд)"
       ]
     },
     {
@@ -38565,6 +38651,20 @@
       ]
     },
     {
+      "name": "Bolkvadze M. (Geo) RETIRED",
+      "country": null,
+      "aliases": [
+        "Bolkvadze M. (Geo) FELADTA",
+        "Bolkvadze M. (Geo) GERI ÇEKILDI",
+        "Bolkvadze M. (Geo) KRECZ",
+        "Bolkvadze M. (Geo) RETRAS",
+        "Bolkvadze M. (Geo) SKREČ",
+        "Bolkvadze M. (Geo) SKREČ",
+        "Μπολκβάντζε Μ. (Γεω) ΠΑΡΑΙΤΉΘΗΚΕ",
+        "Болквадзе М. (Geo) ВІДМОВА"
+      ]
+    },
+    {
       "name": "Bollstanas",
       "country": null,
       "aliases": [
@@ -38614,6 +38714,7 @@
         "FC Bologna",
         "Fotbal: Bologna",
         "Italijos lyga. \"Napoli\" - \"Bologna",
+        "Kupa e Italise Bologna",
         "Labdarúgás: Olasz Bajnokság Serie A: Bologna",
         "Serie A Bologna",
         "Μπολόνια",
@@ -40070,7 +40171,9 @@
       "country": null,
       "aliases": [
         "Μποταφόγκο PB",
+        "Μποταφόγκο PB (Bρα)",
         "Ботафого ПБ",
+        "Ботафого ПБ (Бра)",
         "Ботафогу ПБ"
       ]
     },
@@ -40476,6 +40579,13 @@
         "Bouchelaghem C. (Γαλ)",
         "Bouchelaghem C. (Фра)",
         "Бушелагем С."
+      ]
+    },
+    {
+      "name": "Bouchelaghem C./Gales R.",
+      "country": null,
+      "aliases": [
+        "Бушелагем С./Гале Р."
       ]
     },
     {
@@ -41781,6 +41891,14 @@
       "aliases": [
         "Μπρανκατέλι Γ. Τ./Omarkhanov A.",
         "Бранкателлі Г. Т./Омарханов А."
+      ]
+    },
+    {
+      "name": "Brancatelli G. T./Reilly F.",
+      "country": null,
+      "aliases": [
+        "Μπρανκατέλι Γ. Τ./Ρέιλι Φ.",
+        "Бранкателлі Г. Т./Райллі Ф."
       ]
     },
     {
@@ -44370,6 +44488,15 @@
         "Μπρόσκα Φ./Κούμστατ Γ.",
         "Брозка Ф./Кумстат Я.",
         "Броска Ф./Kumstat J."
+      ]
+    },
+    {
+      "name": "Brotea A. M./Dinu C.",
+      "country": null,
+      "aliases": [
+        "Brotea A. M./Дину К.",
+        "Μπροτέα Α. Μ./Ντίνου Κ.",
+        "Бротя А. М./Діну К."
       ]
     },
     {
@@ -48445,6 +48572,14 @@
       ]
     },
     {
+      "name": "CHEN N.",
+      "country": null,
+      "aliases": [
+        "CHEN N. (Σγπ)",
+        "CHEN N. (Син)"
+      ]
+    },
+    {
       "name": "CHORA B. E. S.",
       "country": null,
       "aliases": [
@@ -49451,6 +49586,14 @@
         "Καμπρέρα Λ./Wan I W.",
         "Кабрера Л./Wan I W.",
         "Кабрера Л./Вань І В."
+      ]
+    },
+    {
+      "name": "Cacace Gismondi L. S./De Ezcurra L.",
+      "country": null,
+      "aliases": [
+        "Κάκατσε Γκισμόντι Λ. Σ./De Ezcurra L.",
+        "Какаче Джізмонді Л. С./Де Ескурра Л."
       ]
     },
     {
@@ -50561,6 +50704,16 @@
         "Камбоджа U20",
         "Камбоджа U20",
         "Камбоджа U20"
+      ]
+    },
+    {
+      "name": "Camboriu",
+      "country": null,
+      "aliases": [
+        "Camboriu (Бра)",
+        "Καμπόριου (Bρα)",
+        "Камбориу",
+        "Камборіу"
       ]
     },
     {
@@ -51940,6 +52093,14 @@
       ]
     },
     {
+      "name": "Car H./Matsuoka S.",
+      "country": null,
+      "aliases": [
+        "Car H./Мацуока С.",
+        "Кар У./Мацуока Ш."
+      ]
+    },
+    {
       "name": "Car H./Pietri B.",
       "country": null,
       "aliases": [
@@ -52114,6 +52275,15 @@
         "Carboni L. (Ита) ОТКАЗ",
         "Καρμπόνι Λ. (Ιτα) ΠΑΡΑΙΤΉΘΗΚΕ",
         "Карбоні Л. (Ita) ВІДМОВА"
+      ]
+    },
+    {
+      "name": "Carboni L./Radu A.",
+      "country": null,
+      "aliases": [
+        "Carboni L./Раду А.",
+        "Καρμπόνι Λ./Radu A.",
+        "Карбоні Л./Раду А."
       ]
     },
     {
@@ -54549,6 +54719,14 @@
         "Celik C. (Tου)",
         "Челик Дж. (Тур)",
         "Челік Ч."
+      ]
+    },
+    {
+      "name": "Celik C./Karakaya M.",
+      "country": null,
+      "aliases": [
+        "Челик Дж./Karakaya M.",
+        "Челік Ч./Каракая М."
       ]
     },
     {
@@ -58207,6 +58385,14 @@
       ]
     },
     {
+      "name": "Chen M./Wu R. X.",
+      "country": null,
+      "aliases": [
+        "Τσεν Μ-Γ./Wu R. X.",
+        "Чень М./Ву Р. С."
+      ]
+    },
+    {
       "name": "Chen M./Xu J.",
       "country": null,
       "aliases": [
@@ -58310,6 +58496,15 @@
       ]
     },
     {
+      "name": "Chen X. D./Zhang M.",
+      "country": null,
+      "aliases": [
+        "Chen X. D./Τζανγκ Μ.",
+        "Chen X. D./Чжан Мэн-Шуан",
+        "Чень С. Д./Чжан М."
+      ]
+    },
+    {
       "name": "Chen X./Te R.",
       "country": null,
       "aliases": [
@@ -58379,6 +58574,15 @@
       ]
     },
     {
+      "name": "Chen Y./Ren K.",
+      "country": null,
+      "aliases": [
+        "Τσεν Γ./Ren K.",
+        "Чень Я./Рень К.",
+        "Чэнь Янь/Ren K."
+      ]
+    },
+    {
       "name": "Chen Y./Tang X.",
       "country": null,
       "aliases": [
@@ -58392,6 +58596,13 @@
       "country": null,
       "aliases": [
         "Chen Ya-Chun/Му Цзіє Ц."
+      ]
+    },
+    {
+      "name": "Chen Ya-Chun/Sodeyama H.",
+      "country": null,
+      "aliases": [
+        "Чень Я-Ч./Содеяма Х."
       ]
     },
     {
@@ -59643,6 +59854,15 @@
         "Чили (Ж)",
         "Чили W",
         "Чилі Ж"
+      ]
+    },
+    {
+      "name": "Chimchum Y.",
+      "country": null,
+      "aliases": [
+        "Chimchum Y. (Ταϊ)",
+        "Chimchum Y. (Таи)",
+        "Чімчум Я."
       ]
     },
     {
@@ -63430,6 +63650,14 @@
         "Collignon K. (Блг)",
         "Κολινιόν Κ. (Bελ)",
         "Колліньйон К."
+      ]
+    },
+    {
+      "name": "Collignon K./Knani O.",
+      "country": null,
+      "aliases": [
+        "Κολινιόν Κ./Knani O.",
+        "Колліньйон К./Кнані О."
       ]
     },
     {
@@ -68203,6 +68431,7 @@
       "aliases": [
         "CRVENA ZVEZDA",
         "CZ Bělehrad",
+        "Crvena Zvezda",
         "Crvena zvezda",
         "Estrela Vermelha",
         "Estrella Roja",
@@ -69668,6 +69897,15 @@
         "Ντ'Αγκοστίνο Σ. (Ιτα)",
         "Д'Aгостіно С.",
         "Д'Агостино С. (Ита)"
+      ]
+    },
+    {
+      "name": "D'Agostino S./Simoncelli D.",
+      "country": null,
+      "aliases": [
+        "Ντ'Αγκοστίνο Σ./Simoncelli D.",
+        "Д'Aгостіно С./Сімончеллі Д.",
+        "Д'Агостино С./Simoncelli D."
       ]
     },
     {
@@ -71865,6 +72103,14 @@
       ]
     },
     {
+      "name": "De Baene R./Feldmane D. D.",
+      "country": null,
+      "aliases": [
+        "Ντε Μπαένε Ρ./Φελντμάν Ν. Ν.",
+        "Де Бане Р./Фельдмане Д. Д."
+      ]
+    },
+    {
       "name": "De Baene R./Pikkaart C.",
       "country": null,
       "aliases": [
@@ -72138,6 +72384,14 @@
         "De Felipe Garcia S./Dominguez Alonso J. SKREČ",
         "Ντε Φελίπε Γκαρσία Σ./Ντομίνγκεζ Αλόνσο Χ.",
         "Де Феліпе Гарсія С./Домінгес Алонсо Х."
+      ]
+    },
+    {
+      "name": "De Felipe Garcia S./Marques D.",
+      "country": null,
+      "aliases": [
+        "Ντε Φελίπε Γκαρσία Σ./Μαρκές Ν.",
+        "Де Феліпе Гарсія С./Маркеш Д."
       ]
     },
     {
@@ -74018,6 +74272,14 @@
       ]
     },
     {
+      "name": "Deng T. T./Hansen S. O.",
+      "country": null,
+      "aliases": [
+        "Deng T. T./Χάνσεν Σ. Ο.",
+        "Ден Т. Т./Гансен С. О."
+      ]
+    },
+    {
       "name": "Deng T. T./Sato H.",
       "country": null,
       "aliases": [
@@ -75487,6 +75749,15 @@
         "Destreza Aventura Ž",
         "Ντεστρέζα Αβεντούρα Γ",
         "Дестреза Авентура Ж"
+      ]
+    },
+    {
+      "name": "Desvignes E. M.",
+      "country": null,
+      "aliases": [
+        "Desvignes E. M. (Σγπ)",
+        "Desvignes E. M. (Син)",
+        "Девіньє Е. М."
       ]
     },
     {
@@ -78050,6 +78321,13 @@
       "aliases": [
         "Domingos D./Норти А.",
         "Домінгос Д./Норті А."
+      ]
+    },
+    {
+      "name": "Domingos D./Shah K. S.",
+      "country": null,
+      "aliases": [
+        "Домінгос Д./Шах К. Ш."
       ]
     },
     {
@@ -89084,6 +89362,15 @@
       ]
     },
     {
+      "name": "Ezzat Y./Villet M.",
+      "country": null,
+      "aliases": [
+        "Εζζάτ Γ./Βιλέτ Μ.",
+        "Еззат Я./Війє М.",
+        "Эззат Я./Вилле М."
+      ]
+    },
+    {
       "name": "Ezzat Y./Vladson L.",
       "country": null,
       "aliases": [
@@ -99009,6 +99296,15 @@
       ]
     },
     {
+      "name": "Frydrych V./Manuel J.",
+      "country": null,
+      "aliases": [
+        "Frydrych V./Мануэль Ж.",
+        "Φρίντριχ Β./Μανουέλ Τ.",
+        "Фрідріх В./Мануел Ж."
+      ]
+    },
+    {
       "name": "Fryer C./McKay K.",
       "country": null,
       "aliases": [
@@ -99196,6 +99492,15 @@
         "Φουφιγκίν Μ./Σαρίτας Γ.",
         "Фуфигін М./Саріташ Г.",
         "Фуфыгин М./Саритас Г."
+      ]
+    },
+    {
+      "name": "Fufygin M./Yazdani A.",
+      "country": null,
+      "aliases": [
+        "Φουφιγκίν Μ./Yazdani A.",
+        "Фуфигін М./Яздані А.",
+        "Фуфыгин М./Yazdani A."
       ]
     },
     {
@@ -99632,6 +99937,15 @@
       "country": null,
       "aliases": [
         "Фанк Е./Мауте Я."
+      ]
+    },
+    {
+      "name": "Funk A./Mueller C.",
+      "country": null,
+      "aliases": [
+        "Funk A./Μιούλερ Κ.",
+        "Funk A./Мюллер К.",
+        "Фанк Е./Мюллер К."
       ]
     },
     {
@@ -101671,6 +101985,14 @@
       ]
     },
     {
+      "name": "Garakani S./Hays G.",
+      "country": null,
+      "aliases": [
+        "Garakani S./Χέιζ Τ.",
+        "Гаракані С./Хейс Дж."
+      ]
+    },
+    {
       "name": "Garay M./Mondati O. L.",
       "country": null,
       "aliases": [
@@ -102572,6 +102894,7 @@
         "Gaziantep Fk",
         "Gaziantepe F.K.A.Ş",
         "Gazientep",
+        "Superliga e Turqise Gaziantep",
         "Γκαζιαντέπ",
         "Γκαζιαντέπ (Tου)",
         "Газиантеп",
@@ -108750,6 +109073,15 @@
       ]
     },
     {
+      "name": "Grasso F./Kosinski F.",
+      "country": null,
+      "aliases": [
+        "Γκράζο Φ./Kosinski F.",
+        "Грассо С./Kosinski F.",
+        "Грассо С./Косінський Ф."
+      ]
+    },
+    {
       "name": "Grasso F./Oueslati M. A.",
       "country": null,
       "aliases": [
@@ -112399,6 +112731,13 @@
       ]
     },
     {
+      "name": "Ha S. M./Matsumoto Y.",
+      "country": null,
+      "aliases": [
+        "Ха С. М./Мацумото Ю."
+      ]
+    },
+    {
       "name": "Haavisto E.",
       "country": null,
       "aliases": [
@@ -113822,6 +114161,15 @@
         "Χαμζά Ρεγκουίγκ Σ./Smiej Y.",
         "Хамза Регуиг С./Smiej Y.",
         "Хамза Регіг С./Смеж Я."
+      ]
+    },
+    {
+      "name": "Hamza Reguig S./Trifi A.",
+      "country": null,
+      "aliases": [
+        "Χαμζά Ρεγκουίγκ Σ./Trifi A.",
+        "Хамза Регуиг С./Trifi A.",
+        "Хамза Регіг С./Тріфі А."
       ]
     },
     {
@@ -118844,6 +119192,15 @@
         "Χο Ρ./Πόλιτσακ Μ.",
         "Хо Р./Поличак М.",
         "Хо Рей/Польїчак М."
+      ]
+    },
+    {
+      "name": "Hobbs R./Sharma A. R.",
+      "country": null,
+      "aliases": [
+        "Χομπς Ρ./Σάρμα Α. Ρ.",
+        "Хоббс Р./Sharma A. R.",
+        "Хоббс Р./Шарма А. Р."
       ]
     },
     {
@@ -126609,6 +126966,13 @@
       ]
     },
     {
+      "name": "Inui Y./Taguchi R.",
+      "country": null,
+      "aliases": [
+        "Інуї Й./Тагучі Р."
+      ]
+    },
+    {
       "name": "Inui Y./Yang Z.",
       "country": null,
       "aliases": [
@@ -130519,12 +130883,27 @@
       ]
     },
     {
+      "name": "Jang G./Son H. Y.",
+      "country": null,
+      "aliases": [
+        "Γιάνγκ Γ./Son H. Y.",
+        "Джанг Г./Сон Х. Ю."
+      ]
+    },
+    {
       "name": "Jang S. H.",
       "country": null,
       "aliases": [
         "Jang S. H. (Кор)",
         "Γιάνγκ Σ. Χ. (Kορ)",
         "Чан С. Х."
+      ]
+    },
+    {
+      "name": "Jani V./Shroff S.",
+      "country": null,
+      "aliases": [
+        "Джані В./Шрофф С."
       ]
     },
     {
@@ -136549,6 +136928,13 @@
       ]
     },
     {
+      "name": "Kapcia V./Sahnoun N.",
+      "country": null,
+      "aliases": [
+        "Капція В./Сахнун Н."
+      ]
+    },
+    {
       "name": "Kapcia V./Salaiova V.",
       "country": null,
       "aliases": [
@@ -139360,6 +139746,14 @@
       ]
     },
     {
+      "name": "Kenzhibayeva S./Snigireva A.",
+      "country": null,
+      "aliases": [
+        "Кенжибаева С./Snigireva A.",
+        "Кенжибаєва С./Снігірьова А."
+      ]
+    },
+    {
       "name": "Kenzhibayeva S./Yoruk I.",
       "country": null,
       "aliases": [
@@ -140179,6 +140573,15 @@
         "Khramtsova J./Λασκούτοβα Κ.",
         "Khramtsova J./Ласкутова К.",
         "Храмцова Ю./Ласкутова К."
+      ]
+    },
+    {
+      "name": "Khramtsova J./Strykova J. A.",
+      "country": null,
+      "aliases": [
+        "Khramtsova J./Stryková J. A.",
+        "Khramtsova J./Στρίκοβα Τ. Α.",
+        "Храмцова Ю./Стрикова А."
       ]
     },
     {
@@ -143514,6 +143917,14 @@
         "KK Nis",
         "Κονσταντίν (Σερ)",
         "Константин (Сер)"
+      ]
+    },
+    {
+      "name": "Konstantin A.",
+      "country": null,
+      "aliases": [
+        "Konstantin A. (Γερ)",
+        "Konstantin A. (Гер)"
       ]
     },
     {
@@ -149094,6 +149505,13 @@
       ]
     },
     {
+      "name": "Lacinova A./Sribna Y.",
+      "country": null,
+      "aliases": [
+        "Лачінова А./Sribna Y."
+      ]
+    },
+    {
       "name": "Lacis R.",
       "country": null,
       "aliases": [
@@ -149527,6 +149945,7 @@
       "name": "Lake Erie W",
       "country": null,
       "aliases": [
+        "Lake Erie (Ж)",
         "Lake Erie Ž",
         "Λέικ Εριέ Γ"
       ]
@@ -150662,6 +151081,7 @@
       "name": "Latina",
       "country": null,
       "aliases": [
+        "Latina",
         "US Latina",
         "Λατίνα",
         "Латина",
@@ -152354,6 +152774,15 @@
       ]
     },
     {
+      "name": "Lee K. K.",
+      "country": null,
+      "aliases": [
+        "Lee K. K. (Сша)",
+        "Λι Κ. Κ. (Ηπα)",
+        "Лі К. К."
+      ]
+    },
+    {
       "name": "Lee Man Warriors",
       "country": null,
       "aliases": [
@@ -152374,6 +152803,15 @@
         "Ли Ман Уорриорс U22",
         "Лий Мен Уориърс U22",
         "Лі Мань Ворріорз U22"
+      ]
+    },
+    {
+      "name": "Lee P.-C.",
+      "country": null,
+      "aliases": [
+        "Λι Π. (Ταϊ)",
+        "Ли Пэй-Чи (Твн)",
+        "Лі П. Ч."
       ]
     },
     {
@@ -153340,6 +153778,15 @@
       ]
     },
     {
+      "name": "Lekomtseva U./Prisacariu A.",
+      "country": null,
+      "aliases": [
+        "Lekomtseva U./Πρισακάριου Α.",
+        "Lekomtseva U./Пришакариу А.",
+        "Лекомцева У./Прісакаріу А."
+      ]
+    },
+    {
       "name": "Lekomtseva U./Tupitsyna E.",
       "country": null,
       "aliases": [
@@ -154078,6 +154525,15 @@
       "aliases": [
         "Lessard H./Μίλερ Κ.",
         "Lessard H./Міллер К."
+      ]
+    },
+    {
+      "name": "Lestir L.",
+      "country": null,
+      "aliases": [
+        "Lestir L. (Γαλ)",
+        "Lestir L. (Фра)",
+        "Лестір Л."
       ]
     },
     {
@@ -160133,6 +160589,14 @@
       ]
     },
     {
+      "name": "Lu C./Oh Chan-Yeong",
+      "country": null,
+      "aliases": [
+        "Λου Τ./Ο Τσαν-Γεόνγκ",
+        "Лу Ч./О Чан-Єнг"
+      ]
+    },
+    {
       "name": "Lu C./Tan J. D.",
       "country": null,
       "aliases": [
@@ -160961,6 +161425,7 @@
       "country": null,
       "aliases": [
         "Λούγκα",
+        "Лука",
         "Лука"
       ]
     },
@@ -172204,6 +172669,14 @@
       ]
     },
     {
+      "name": "Meshcheryakova K./Podgorichani L.",
+      "country": null,
+      "aliases": [
+        "Мещерякова К./Подгоричани Л.",
+        "Мещерякова К./Подгоричани Л."
+      ]
+    },
+    {
       "name": "Meshcheryakova K./Wildgruber A.",
       "country": null,
       "aliases": [
@@ -177173,6 +177646,15 @@
         "Montana W",
         "Μοντάνα 2003 Γ",
         "Монтана-2003 (Ж)"
+      ]
+    },
+    {
+      "name": "Montana F.",
+      "country": null,
+      "aliases": [
+        "Montana F. (Сша)",
+        "Μοντάνα Φ. (Ηπα)",
+        "Монтана Ф."
       ]
     },
     {
@@ -182410,6 +182892,15 @@
       ]
     },
     {
+      "name": "Nakao K.",
+      "country": null,
+      "aliases": [
+        "Nakao K. (Ιαπ)",
+        "Nakao K. (Япо)",
+        "Накао К."
+      ]
+    },
+    {
       "name": "Nakashima B.",
       "country": null,
       "aliases": [
@@ -182963,6 +183454,7 @@
       "country": null,
       "aliases": [
         "2026/27,Napoli",
+        "Kupa e Italise Napoli",
         "Labdarúgás: Napoli",
         "Labdarúgás: UEFA Bajnokok Ligája: Napoli",
         "NAPOLI",
@@ -183341,7 +183833,8 @@
       "country": null,
       "aliases": [
         "Naswardhani L. (Ινσ)",
-        "Naswardhani L. (Инз)"
+        "Naswardhani L. (Инз)",
+        "Насвардані Л."
       ]
     },
     {
@@ -184404,6 +184897,15 @@
         "Nepliy E./Стаматова Ю.",
         "Νέπλιγι Ε./Σταματόβα Τ.",
         "Неплій Е./Стаматова Ю."
+      ]
+    },
+    {
+      "name": "Nepliy E./Yuldasheva S.",
+      "country": null,
+      "aliases": [
+        "Nepliy E./Юлдашева С.",
+        "Νέπλιγι Ε./Yuldasheva S.",
+        "Неплій Е./Юлдашева С."
       ]
     },
     {
@@ -187142,6 +187644,15 @@
         "Nishimoto S. (Ιαπ) ΠΑΡΑΙΤΉΘΗΚΕ",
         "Nishimoto S. (Япо) ОТКАЗ",
         "Нісімото С. (Jpn) ВІДМОВА"
+      ]
+    },
+    {
+      "name": "Nishimoto S./Yang A.",
+      "country": null,
+      "aliases": [
+        "Nishimoto S./Γιάνγκ Α.",
+        "Nishimoto S./Янг Э.",
+        "Нісімото С./Янг Е."
       ]
     },
     {
@@ -190619,6 +191130,13 @@
       ]
     },
     {
+      "name": "Nurlanuly Z./Rahmani K.",
+      "country": null,
+      "aliases": [
+        "Нурланули З./Рахмані К."
+      ]
+    },
+    {
       "name": "Nurlanuly Z./Shebekin G.",
       "country": null,
       "aliases": [
@@ -191093,6 +191611,14 @@
       "aliases": [
         "ΟΣΠΑΜ",
         "ОШПАМ"
+      ]
+    },
+    {
+      "name": "OEzay M. D.",
+      "country": null,
+      "aliases": [
+        "OEzay M. D. (Tου)",
+        "OEzay M. D. (Тур)"
       ]
     },
     {
@@ -194102,6 +194628,13 @@
       ]
     },
     {
+      "name": "Onozawa N./Panwar Y.",
+      "country": null,
+      "aliases": [
+        "Онозава Н./Павар Я."
+      ]
+    },
+    {
       "name": "Onsala",
       "country": null,
       "aliases": [
@@ -196222,6 +196755,15 @@
       "country": null,
       "aliases": [
         "Удомсай Ентрементс"
+      ]
+    },
+    {
+      "name": "Oueslati M. A.",
+      "country": null,
+      "aliases": [
+        "Oueslati M. A. (Тун)",
+        "Ουεσλάτι Μ. Α. (Τυν)",
+        "Уеслаті М. А."
       ]
     },
     {
@@ -217813,6 +218355,15 @@
       ]
     },
     {
+      "name": "Repakis W.",
+      "country": null,
+      "aliases": [
+        "Repakis W. (Σου)",
+        "Repakis W. (Шве)",
+        "Репакіс В."
+      ]
+    },
+    {
       "name": "Resistencia",
       "country": null,
       "aliases": [
@@ -220194,6 +220745,15 @@
         "Рогожник",
         "Рогожник",
         "Рохожник"
+      ]
+    },
+    {
+      "name": "Rohseano L.",
+      "country": null,
+      "aliases": [
+        "Rohseano L. (Авт)",
+        "Ροζεάνο Λ. (Αυτ)",
+        "Лукас Р."
       ]
     },
     {
@@ -223537,6 +224097,16 @@
       ]
     },
     {
+      "name": "SER Caxias",
+      "country": null,
+      "aliases": [
+        "ΣΕΡ Καγίας (Bρα)",
+        "СЕР Кашиас",
+        "СЕР Кашіас",
+        "СЭР Кашиас (Бра)"
+      ]
+    },
+    {
       "name": "SESI Araraquara W",
       "country": null,
       "aliases": [
@@ -225563,6 +226133,13 @@
         "Sakagawa H. (Ιαπ)",
         "Sakagawa H. (Япо)",
         "Сакагава Х."
+      ]
+    },
+    {
+      "name": "Sakagawa H./Wong M. Z.",
+      "country": null,
+      "aliases": [
+        "Сакагава Х./Вонг М. З."
       ]
     },
     {
@@ -237913,6 +238490,13 @@
       ]
     },
     {
+      "name": "Skopintseva P./Srutwa M.",
+      "country": null,
+      "aliases": [
+        "Скопінцева П./Срутва М."
+      ]
+    },
+    {
       "name": "Skovbakken W",
       "country": null,
       "aliases": [
@@ -244309,6 +244893,13 @@
         "Шри Ланка U20",
         "Шри-Ланка U20",
         "Шрі-Ланка U20"
+      ]
+    },
+    {
+      "name": "Srimuk P./Tadkaew P.",
+      "country": null,
+      "aliases": [
+        "Срімук П./Тадкаев П."
       ]
     },
     {
@@ -251108,7 +251699,8 @@
         "TPV Τάμπερε (Φιν)",
         "ТПВ",
         "ТПВ",
-        "ТПВ"
+        "ТПВ",
+        "ТПВ (Фин)"
       ]
     },
     {
@@ -253845,6 +254437,15 @@
         "Тегебаджаро Миядзаки",
         "Тегевадзаро Міязакі",
         "Тегевахаро Миазаки"
+      ]
+    },
+    {
+      "name": "Teglas I. A.",
+      "country": null,
+      "aliases": [
+        "Teglas I. A. (Рум)",
+        "Τέγκλας Ι. Α. (Ρου)",
+        "Теглас Й. А."
       ]
     },
     {
@@ -259283,6 +259884,15 @@
       ]
     },
     {
+      "name": "Trifi A.",
+      "country": null,
+      "aliases": [
+        "Trifi A. (Τυν)",
+        "Trifi A. (Тун)",
+        "Тріфі А."
+      ]
+    },
+    {
       "name": "Triglav",
       "country": null,
       "aliases": [
@@ -262735,6 +263345,16 @@
         "ΟΡΣΟ Γ",
         "УРСО W",
         "УРСО Ж"
+      ]
+    },
+    {
+      "name": "URT",
+      "country": null,
+      "aliases": [
+        "Ουνιάο Ρεκρεατίβα Τραμπαλαντόρες (Bρα)",
+        "УРТ",
+        "УРТ",
+        "УРТ (Бра)"
       ]
     },
     {
@@ -266375,6 +266995,23 @@
         "Уругвай U19",
         "Уругвай U19",
         "Уругвай U19"
+      ]
+    },
+    {
+      "name": "Uruguay U20",
+      "country": null,
+      "aliases": [
+        "Uruguai U20",
+        "Uruguaj U20",
+        "Uruguay -20",
+        "Uruguay -20",
+        "Uruguay Sub-20",
+        "Urugvaj U20",
+        "Urugwaj U20",
+        "Ουρουγουάη U20",
+        "Уругвай U20",
+        "Уругвай U20",
+        "Уругвай U20"
       ]
     },
     {
@@ -283076,6 +283713,13 @@
       ]
     },
     {
+      "name": "Zelenska Y./Zhaxembay Z.",
+      "country": null,
+      "aliases": [
+        "Зеленська Є./Zhaxembay Z."
+      ]
+    },
+    {
       "name": "Zeleznicar Indjija",
       "country": null,
       "aliases": [
@@ -284930,6 +285574,15 @@
       ]
     },
     {
+      "name": "Zyryanova A.",
+      "country": null,
+      "aliases": [
+        "Ζιριάνοβα Α. (Κοσ)",
+        "Зир'янова А.",
+        "Зырянова А. (Мир)"
+      ]
+    },
+    {
       "name": "da Silva Fick G./Kulambayeva Z.",
       "country": null,
       "aliases": [
@@ -285994,6 +286647,33 @@
       ]
     },
     {
+      "name": "ARGENTINA: Primera A Women - Promotion - Play Offs",
+      "slug": "argentina-primera-a-women-promotion-play-offs",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "ARGENTINA: Primeira A Feminina - Playoffs de Promoção",
+        "ARGENTINA: Primera A Femenina - Ascenso - Playoffs",
+        "ARGENTINA: Primera A Feminin - Play Off-uri promovare",
+        "ARGENTINA: Primera A Femminile - Play Off Promozione",
+        "ARGENTINA: Primera A Kvinder - Oprykning Play Offs",
+        "ARGENTINA: Primera A Women - Promocija - Playoff",
+        "ARGENTINA: Primera A Women - Uppflyttningsslutspel",
+        "ARGENTINA: Primera A ženy - Postupové Play Off",
+        "ARGENTINE: Primera A Women - Promotion - Phase Finale",
+        "ARGENTINIEN: Primera A - Frauen - Aufstieg - Playoffs",
+        "ARGENTINIË: Primera A Vrouwen - Promotie play offs",
+        "ARGENTYNA: Primera A Kobiety - Play Offy o awans",
+        "ARGENTÍNA: Primera A - női - Osztályozó - Play Offs",
+        "ARGENTÍNA: Primera A - ženy - Postup - Play off",
+        "ARJANTİN: Primera A Women - Terfi Playofflar",
+        "ΑΡΓΕΝΤΙΝΗ: Πριμέρα Α Γυναικών - Πλέι Οφς Προβιβασμού",
+        "АРГЕНТИНА: Примера А Женщины - Повышение - плей-офф",
+        "АРГЕНТИНА: Прімера А (Жінки) - Підвищення у класі - плей-оф",
+        "АРЖЕНТИНА: Примера А - жени - Промоция - Плейофи"
+      ]
+    },
+    {
       "name": "ARGENTINA: Primera B",
       "slug": "argentina-primera-b",
       "sport": "F",
@@ -286501,8 +287181,10 @@
         "ARGENTYNA: Trofeo de Campeones",
         "ARGENTÍNA: Trofeo de Campeones",
         "ARGENTÍNA: Trofeo de Campeones",
+        "CAMPEONATO DA ARGENTINA",
         "ΑΡΓΕΝΤΙΝΗ: Τρόφεο ντε Καμπεόνες",
         "АРГЕНТИНА: Trofeo de Campeones",
+        "АРГЕНТИНА: Трофей Чемпионов",
         "АРЖЕНТИНА: Трофей на шампионите"
       ]
     },
@@ -299781,7 +300463,8 @@
         "ΚΟΛΟΜΒΙΑ: Πριμέρα Α - Κλαουζούρα - Πλέι Οφς",
         "КОЛУМБІЯ: Прімера А - Клаусура - плей-оф",
         "КОЛУМБИЯ: Примера А - Клаусура - Плейофи",
-        "КОЛУМБИЯ: Примера А - Клаусура - плей-офф"
+        "КОЛУМБИЯ: Примера А - Клаусура - плей-офф",
+        "Колумбия Примера А Клаусура 2026 Финал Ответный матч"
       ]
     },
     {
@@ -303122,6 +303805,7 @@
         "FIBA BCL",
         "FIBA LIGA ŠAMPIONA",
         "FIBA Liga prvaka",
+        "FIBA liga prvkaa",
         "FIBA čempionų lyga",
         "FIBA čempionų lyga. A grupė",
         "FIBA čempionų lyga. E grupė",
@@ -310058,6 +310742,23 @@
       ]
     },
     {
+      "name": "ITF MEN - DOUBLES: M15 Antalya 12 (Turkey), clay",
+      "slug": "itf-men-doubles-m15-antalya-12-turkey-clay",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M15 Antalya 12 (Türkiye), toprak",
+        "ITF FÉRFI - PÁROS: M15 Antalya 12 (Törökország), salak",
+        "ITF MASCULIN - DUBLU: M15 Antalya 12 (Turcia), zgură",
+        "ITF MUŽI - ČTYŘHRY: M15 Antalya 12 (Turecko), antuka",
+        "ITF MUŽI - ŠTVORHRY: M15 Antalya 12 (Turecko), antuka",
+        "ITF MĘŻCZYŹNI - DEBEL: M15 Antalya 12 (Turcja), ziemna",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Antalya 12 (Τουρκία), χώμα",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Antalya 12 (Турция), грунт",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Antalya 12 (Туреччина), грунт"
+      ]
+    },
+    {
       "name": "ITF MEN - DOUBLES: M15 Antalya 6 (Turkey), clay",
       "slug": "itf-men-doubles-m15-antalya-6-turkey-clay",
       "sport": "T",
@@ -311669,6 +312370,23 @@
       ]
     },
     {
+      "name": "ITF MEN - DOUBLES: M15 Singapore 5 (Singapore), hard",
+      "slug": "itf-men-doubles-m15-singapore-5-singapore-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M15 Singapore 5 (Singapur), sert",
+        "ITF FÉRFI - PÁROS: M15 Singapore 5 (Szingapúr), kemény",
+        "ITF MASCULIN - DUBLU: M15 Singapore 5 (Singapore), suprafață dură",
+        "ITF MUŽI - ČTYŘHRY: M15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF MUŽI - ŠTVORHRY: M15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - DEBEL: M15 Singapore 5 (Singapur), twarda",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Singapore 5 (Σιγκαπούρη), σκληρή",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Singapore 5 (Сингапур), хард",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Singapore 5 (Сінгапур), хард"
+      ]
+    },
+    {
       "name": "ITF MEN - DOUBLES: M15 Szabolcsveresmart (Hungary), hard",
       "slug": "itf-men-doubles-m15-szabolcsveresmart-hungary-hard",
       "sport": "T",
@@ -312330,6 +313048,23 @@
       ]
     },
     {
+      "name": "ITF MEN - DOUBLES: M25 Monastir 9 (Tunisia), hard",
+      "slug": "itf-men-doubles-m25-monastir-9-tunisia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M25 Monastir 9 (Tunus), sert",
+        "ITF FÉRFI - PÁROS: M25 Monastir 9 (Tunézia), kemény",
+        "ITF MASCULIN - DUBLU: M25 Monastir 9 (Tunisia), suprafață dură",
+        "ITF MUŽI - ČTYŘHRY: M25 Monastir 9 (Tunisko), tvrdý povrch",
+        "ITF MUŽI - ŠTVORHRY: M25 Monastir 9 (Tunisko), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - DEBEL: M25 Monastir 9 (Tunezja), twarda",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Monastir 9 (Τυνησία), σκληρή",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Monastir 9 (Тунис), хард",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Monastir 9 (Туніс), хард"
+      ]
+    },
+    {
       "name": "ITF MEN - DOUBLES: M25 Montreal (Canada), hard",
       "slug": "itf-men-doubles-m25-montreal-canada-hard",
       "sport": "T",
@@ -312933,6 +313668,23 @@
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Antalya 11 (Τουρκία), χώμα",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Antalya 11 (Турция), грунт",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Antalya 11 (Туреччина), грунт"
+      ]
+    },
+    {
+      "name": "ITF MEN - SINGLES: M15 Antalya 12 (Turkey), clay",
+      "slug": "itf-men-singles-m15-antalya-12-turkey-clay",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M15 Antalya 12 (Türkiye), toprak",
+        "ITF FÉRFI - EGYÉNI: M15 Antalya 12 (Törökország), salak",
+        "ITF MASCULIN - SIMPLU: M15 Antalya 12 (Turcia), zgură",
+        "ITF MUŽI - DVOJHRY: M15 Antalya 12 (Turecko), antuka",
+        "ITF MUŽI - DVOUHRY: M15 Antalya 12 (Turecko), antuka",
+        "ITF MĘŻCZYŹNI - SINGIEL: M15 Antalya 12 (Turcja), ziemna",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Antalya 12 (Τουρκία), χώμα",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Antalya 12 (Турция), грунт",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Antalya 12 (Туреччина), грунт"
       ]
     },
     {
@@ -313892,6 +314644,23 @@
       ]
     },
     {
+      "name": "ITF MEN - SINGLES: M15 Monastir 44 (Tunisia), hard",
+      "slug": "itf-men-singles-m15-monastir-44-tunisia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M15 Monastir 44 (Tunus), sert",
+        "ITF FÉRFI - EGYÉNI: M15 Monastir 44 (Tunézia), kemény",
+        "ITF MASCULIN - SIMPLU: M15 Monastir 44 (Tunisia), suprafață dură",
+        "ITF MUŽI - DVOJHRY: M15 Monastir 44 (Tunisko), tvrdý povrch",
+        "ITF MUŽI - DVOUHRY: M15 Monastir 44 (Tunisko), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - SINGIEL: M15 Monastir 44 (Tunezja), twarda",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Monastir 44 (Τυνησία), σκληρή",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Monastir 44 (Тунис), хард",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Monastir 44 (Туніс), хард"
+      ]
+    },
+    {
       "name": "ITF MEN - SINGLES: M15 Naples, FL 4 (USA), clay",
       "slug": "itf-men-singles-m15-naples-fl-4-usa-clay",
       "sport": "T",
@@ -314557,6 +315326,23 @@
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: Μ15 Σινγκαπούρη 4 (Σιγκαπούρη), σκληρή (κλειστό)",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Singapore 4 (Сингапур), хард (в помещении)",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Singapore 4 (Сінгапур), хард (indoor)"
+      ]
+    },
+    {
+      "name": "ITF MEN - SINGLES: M15 Singapore 5 (Singapore), hard",
+      "slug": "itf-men-singles-m15-singapore-5-singapore-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M15 Singapore 5 (Singapur), sert",
+        "ITF FÉRFI - EGYÉNI: M15 Singapore 5 (Szingapúr), kemény",
+        "ITF MASCULIN - SIMPLU: M15 Singapore 5 (Singapore), suprafață dură",
+        "ITF MUŽI - DVOJHRY: M15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF MUŽI - DVOUHRY: M15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - SINGIEL: M15 Singapore 5 (Singapur), twarda",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M15 Singapore 5 (Σιγκαπούρη), σκληρή",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M15 Singapore 5 (Сингапур), хард",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M15 Singapore 5 (Сінгапур), хард"
       ]
     },
     {
@@ -315271,6 +316057,23 @@
       ]
     },
     {
+      "name": "ITF MEN - SINGLES: M25 Monastir 9 (Tunisia), hard",
+      "slug": "itf-men-singles-m25-monastir-9-tunisia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M25 Monastir 9 (Tunus), sert",
+        "ITF FÉRFI - EGYÉNI: M25 Monastir 9 (Tunézia), kemény",
+        "ITF MASCULIN - SIMPLU: M25 Monastir 9 (Tunisia), suprafață dură",
+        "ITF MUŽI - DVOJHRY: M25 Monastir 9 (Tunisko), tvrdý povrch",
+        "ITF MUŽI - DVOUHRY: M25 Monastir 9 (Tunisko), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - SINGIEL: M25 Monastir 9 (Tunezja), twarda",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Monastir 9 (Τυνησία), σκληρή",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Monastir 9 (Тунис), хард",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Monastir 9 (Туніс), хард"
+      ]
+    },
+    {
       "name": "ITF MEN - SINGLES: M25 Montreal (Canada), hard",
       "slug": "itf-men-singles-m25-montreal-canada-hard",
       "sport": "T",
@@ -315967,6 +316770,23 @@
       ]
     },
     {
+      "name": "ITF WOMEN - DOUBLES: W15 Antalya 12 (Turkey), clay",
+      "slug": "itf-women-doubles-w15-antalya-12-turkey-clay",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W15 Antalya 12 (Türkiye), toprak",
+        "ITF FEMININ - DUBLU: W15 Antalya 12 (Turcia), zgură",
+        "ITF KOBIETY - DEBEL: W15 Antalya 12 (Turcja), ziemna",
+        "ITF NŐI - PÁROS: W15 Antalya 12 (Törökország), salak",
+        "ITF ŽENY - ČTYŘHRY: W15 Antalya 12 (Turecko), antuka",
+        "ITF ŽENY - ŠTVORHRY: W15 Antalya 12 (Turecko), antuka",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Antalya 12 (Τουρκία), χώμα",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Antalya 12 (Туреччина), грунт",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Antalya 12 (Турция), грунт"
+      ]
+    },
+    {
       "name": "ITF WOMEN - DOUBLES: W15 Antalya 6 (Turkey), clay",
       "slug": "itf-women-doubles-w15-antalya-6-turkey-clay",
       "sport": "T",
@@ -316240,6 +317060,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Hua Hin (Ταϊλάνδη), σκληρή",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Hua Hin (Таїланд), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Hua Hin (Таиланд), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - DOUBLES: W15 Hua Hin 2 (Thailand), hard",
+      "slug": "itf-women-doubles-w15-hua-hin-2-thailand-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W15 Hua Hin 2 (Tayland), sert",
+        "ITF FEMININ - DUBLU: W15 Hua Hin 2 (Tailanda), suprafață dură",
+        "ITF KOBIETY - DEBEL: W15 Hua Hin 2 (Tajlandia), twarda",
+        "ITF NŐI - PÁROS: W15 Hua Hin 2 (Thaiföld), kemény",
+        "ITF ŽENY - ČTYŘHRY: W15 Hua Hin 2 (Thajsko), tvrdý povrch",
+        "ITF ŽENY - ŠTVORHRY: W15 Hua Hin 2 (Thajsko), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Hua Hin 2 (Ταϊλάνδη), σκληρή",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Hua Hin 2 (Таїланд), хард",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Hua Hin 2 (Таиланд), хард"
       ]
     },
     {
@@ -316777,6 +317614,23 @@
       ]
     },
     {
+      "name": "ITF WOMEN - DOUBLES: W15 Monastir 36 (Tunisia), hard",
+      "slug": "itf-women-doubles-w15-monastir-36-tunisia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W15 Monastir 36 (Tunus), sert",
+        "ITF FEMININ - DUBLU: W15 Monastir 36 (Tunisia), suprafață dură",
+        "ITF KOBIETY - DEBEL: W15 Monastir 36 (Tunezja), twarda",
+        "ITF NŐI - PÁROS: W15 Monastir 36 (Tunézia), kemény",
+        "ITF ŽENY - ČTYŘHRY: W15 Monastir 36 (Tunisko), tvrdý povrch",
+        "ITF ŽENY - ŠTVORHRY: W15 Monastir 36 (Tunisko), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Monastir 36 (Τυνησία), σκληρή",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Monastir 36 (Туніс), хард",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Monastir 36 (Тунис), хард"
+      ]
+    },
+    {
       "name": "ITF WOMEN - DOUBLES: W15 Nashville, TN (USA), hard",
       "slug": "itf-women-doubles-w15-nashville-tn-usa-hard",
       "sport": "T",
@@ -317176,6 +318030,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Σινγκαπούρη 4 (Σιγκαπούρη), σκληρή (κλειστό)",
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Singapore 4 (Сінгапур), хард (indoor)",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Singapore 4 (Сингапур), хард (в помещении)"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - DOUBLES: W15 Singapore 5 (Singapore), hard",
+      "slug": "itf-women-doubles-w15-singapore-5-singapore-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W15 Singapore 5 (Singapur), sert",
+        "ITF FEMININ - DUBLU: W15 Singapore 5 (Singapore), suprafață dură",
+        "ITF KOBIETY - DEBEL: W15 Singapore 5 (Singapur), twarda",
+        "ITF NŐI - PÁROS: W15 Singapore 5 (Szingapúr), kemény",
+        "ITF ŽENY - ČTYŘHRY: W15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF ŽENY - ŠTVORHRY: W15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W15 Singapore 5 (Σιγκαπούρη), σκληρή",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W15 Singapore 5 (Сінгапур), хард",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W15 Singapore 5 (Сингапур), хард"
       ]
     },
     {
@@ -318948,6 +319819,23 @@
       ]
     },
     {
+      "name": "ITF WOMEN - SINGLES: W15 Antalya 12 (Turkey), clay",
+      "slug": "itf-women-singles-w15-antalya-12-turkey-clay",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W15 Antalya 12 (Türkiye), toprak",
+        "ITF FEMININ - SIMPLU: W15 Antalya 12 (Turcia), zgură",
+        "ITF KOBIETY - SINGIEL: W15 Antalya 12 (Turcja), ziemna",
+        "ITF NŐI - EGYÉNI: W15 Antalya 12 (Törökország), salak",
+        "ITF ŽENY - DVOJHRY: W15 Antalya 12 (Turecko), antuka",
+        "ITF ŽENY - DVOUHRY: W15 Antalya 12 (Turecko), antuka",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Antalya 12 (Τουρκία), χώμα",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Antalya 12 (Туреччина), грунт",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Antalya 12 (Турция), грунт"
+      ]
+    },
+    {
       "name": "ITF WOMEN - SINGLES: W15 Antalya 6 (Turkey), clay",
       "slug": "itf-women-singles-w15-antalya-6-turkey-clay",
       "sport": "T",
@@ -319222,6 +320110,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Hua Hin (Ταϊλάνδη), σκληρή",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Hua Hin (Таїланд), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Hua Hin (Таиланд), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - SINGLES: W15 Hua Hin 2 (Thailand), hard",
+      "slug": "itf-women-singles-w15-hua-hin-2-thailand-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W15 Hua Hin 2 (Tayland), sert",
+        "ITF FEMININ - SIMPLU: W15 Hua Hin 2 (Tailanda), suprafață dură",
+        "ITF KOBIETY - SINGIEL: W15 Hua Hin 2 (Tajlandia), twarda",
+        "ITF NŐI - EGYÉNI: W15 Hua Hin 2 (Thaiföld), kemény",
+        "ITF ŽENY - DVOJHRY: W15 Hua Hin 2 (Thajsko), tvrdý povrch",
+        "ITF ŽENY - DVOUHRY: W15 Hua Hin 2 (Thajsko), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Hua Hin 2 (Ταϊλάνδη), σκληρή",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Hua Hin 2 (Таїланд), хард",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Hua Hin 2 (Таиланд), хард"
       ]
     },
     {
@@ -319763,6 +320668,23 @@
       ]
     },
     {
+      "name": "ITF WOMEN - SINGLES: W15 Monastir 36 (Tunisia), hard",
+      "slug": "itf-women-singles-w15-monastir-36-tunisia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W15 Monastir 36 (Tunus), sert",
+        "ITF FEMININ - SIMPLU: W15 Monastir 36 (Tunisia), suprafață dură",
+        "ITF KOBIETY - SINGIEL: W15 Monastir 36 (Tunezja), twarda",
+        "ITF NŐI - EGYÉNI: W15 Monastir 36 (Tunézia), kemény",
+        "ITF ŽENY - DVOJHRY: W15 Monastir 36 (Tunisko), tvrdý povrch",
+        "ITF ŽENY - DVOUHRY: W15 Monastir 36 (Tunisko), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Monastir 36 (Τυνησία), σκληρή",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Monastir 36 (Туніс), хард",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Monastir 36 (Тунис), хард"
+      ]
+    },
+    {
       "name": "ITF WOMEN - SINGLES: W15 Nashville, TN (USA), hard",
       "slug": "itf-women-singles-w15-nashville-tn-usa-hard",
       "sport": "T",
@@ -320169,6 +321091,23 @@
         "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Σινγκαπούρη 4 (Σιγκαπούρη), σκληρή (κλειστό)",
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Singapore 4 (Сінгапур), хард (indoor)",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Singapore 4 (Сингапур), хард (в помещении)"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - SINGLES: W15 Singapore 5 (Singapore), hard",
+      "slug": "itf-women-singles-w15-singapore-5-singapore-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W15 Singapore 5 (Singapur), sert",
+        "ITF FEMININ - SIMPLU: W15 Singapore 5 (Singapore), suprafață dură",
+        "ITF KOBIETY - SINGIEL: W15 Singapore 5 (Singapur), twarda",
+        "ITF NŐI - EGYÉNI: W15 Singapore 5 (Szingapúr), kemény",
+        "ITF ŽENY - DVOJHRY: W15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF ŽENY - DVOUHRY: W15 Singapore 5 (Singapur), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W15 Singapore 5 (Σιγκαπούρη), σκληρή",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W15 Singapore 5 (Сінгапур), хард",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W15 Singapore 5 (Сингапур), хард"
       ]
     },
     {
@@ -329842,6 +330781,16 @@
       ]
     },
     {
+      "name": "SLOVAKIA: Slovakia Cup",
+      "slug": "slovakia-slovakia-cup",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "SLOVAKYA: Slovakia Cup",
+        "SLOVAČKA: Slovakia Cup"
+      ]
+    },
+    {
       "name": "SLOVAKIA: Super Cup",
       "slug": "slovakia-super-cup",
       "sport": "B",
@@ -330999,6 +331948,7 @@
         "ŠPANJOLSKA: Copa del Rey",
         "ŠPANSKI KUP",
         "ŠPANĚLSKO: Copa del Rey",
+        "Španski kup",
         "ΙΣΠΑΝΙΑ: Κόπα ντελ Ρέι",
         "ІСПАНІЯ: Кубок Іспанії",
         "ИСПАНИЯ: Кубок Испании",
@@ -341167,6 +342117,13 @@
       "source": "sportklub.hr"
     },
     {
+      "name": "Duna World",
+      "country": "HU",
+      "language": null,
+      "alias": "Duna World",
+      "source": "mediaklikk.hu"
+    },
+    {
       "name": "Eurosport 1",
       "country": "HU",
       "language": null,
@@ -350297,6 +351254,18 @@
     },
     {
       "alias": "Atletico Madryt",
+      "lang": "bs hr pl ro sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro, primaplay.ro, ssport.tv",
+      "led_to": "Atletico Madrid | Atl. Madrid",
+      "truth": "Atl. Madrid",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Atletico Madryt",
       "lang": "pl",
       "class": "двусмысленно",
       "team": null,
@@ -351125,6 +352094,18 @@
     },
     {
       "alias": "E. Braunschweig",
+      "lang": "bs de hr ro sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "magentatv.de, primaplay.ro, tvarenasport.ba",
+      "led_to": "Braunschweig | Hannover | Cottbus",
+      "truth": "Braunschweig",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "E. Braunschweig",
       "lang": "bs el he hr ro sr",
       "class": "двусмысленно",
       "team": null,
@@ -351450,6 +352431,18 @@
     {
       "alias": "FC Barcelona",
       "lang": "be bg bs cs da el es fi fr hr lt nl no ro ru sq sr sv tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, cosmotetv.gr, digisport.ro",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "be bg bs cs da el es fi he hr lt nl no ro ru sq sr sv tr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "allente.no, cosmotetv.gr, digisport.ro",
@@ -352073,10 +353066,34 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "bs de el he hr lt pl sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, sport5.co.il",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "bs de el hr pl sr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "epg.cyta.com.cy, magentatv.de, teleman.pl",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bs de el hr pl sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, sportklub.hr",
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта B",
@@ -352565,6 +353582,18 @@
     },
     {
       "alias": "Joventut",
+      "lang": "bs cs de es hr sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "magentatv.de, movistarplus.es, oneplay.cz",
+      "led_to": "Joventut Badalona | Juventus",
+      "truth": "Joventut Badalona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Joventut",
       "lang": "bs cs de hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -352725,6 +353754,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "cosmotetv.gr, ipko.tv, maxsport.live",
+      "led_to": "Bayer Leverkusen | Bayern Munich",
+      "truth": "Bayer Leverkusen",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Leverkusen",
+      "lang": "bg bs de el hr ro sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "diemaxtra.nova.bg, digisport.ro, epg.cyta.com.cy",
       "led_to": "Bayer Leverkusen | Bayern Munich",
       "truth": "Bayer Leverkusen",
       "note": "вид спорта F",
@@ -352961,10 +354002,46 @@
     },
     {
       "alias": "Milano",
+      "lang": "bs cs de el he hr lt sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, novasports.gr",
+      "led_to": "Olimpia Milano | Urania Milano",
+      "truth": "Olimpia Milano",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Milano",
       "lang": "bs cs de el he hr sr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "epg.cyta.com.cy, magentatv.de, novasports.gr",
+      "led_to": "Olimpia Milano | Urania Milano",
+      "truth": "Olimpia Milano",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Milano",
+      "lang": "bs cs de el he hr sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, novasports.gr",
+      "led_to": "Olimpia Milano | Urania Milano",
+      "truth": "Olimpia Milano",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Milano",
+      "lang": "bs el hr sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, ssport.tv, tvarenasport.ba",
       "led_to": "Olimpia Milano | Urania Milano",
       "truth": "Olimpia Milano",
       "note": "вид спорта B",
@@ -353181,6 +354258,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "diemaxtra.nova.bg, tring.al, tvarenasport.ba",
+      "led_to": "Orlando Pirates | Orlando Magic",
+      "truth": "Orlando Magic",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Orlando",
+      "lang": "bs cs de es fr he hr hu lt pl sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ipko.tv, magentatv.de, movistarplus.es",
       "led_to": "Orlando Pirates | Orlando Magic",
       "truth": "Orlando Magic",
       "note": "вид спорта B",
@@ -353602,7 +354691,7 @@
       "team": null,
       "source_domain": "tvarenasport.com",
       "led_to": "Radnicki Nis | Radnicki Obrenovac | Radnicki | Mladost",
-      "truth": "Radnicki Nis",
+      "truth": "Radnicki",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -354789,6 +355878,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "allente.no, digisport.ro, epg.cyta.com.cy",
+      "led_to": "Real Sociedad | Villarreal",
+      "truth": "Villarreal",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Villarreal CF",
+      "lang": "be bg bs cs da es fi hr nl no pl ro ru sq sr sv tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, digisport.ro, ipko.tv",
       "led_to": "Real Sociedad | Villarreal",
       "truth": "Villarreal",
       "note": "вид спорта F",
@@ -356374,7 +357475,7 @@
       "team": null,
       "source_domain": "sport1.maariv.co.il",
       "led_to": "Unicaja | Malaga",
-      "truth": null,
+      "truth": "Unicaja",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -356682,15 +357783,18 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "Conference League Brighton - Monaco",
-      "truth": "Brighton - Monaco",
+      "led_to": "Conference League Ajax - Getafe",
+      "truth": "Ajax - Getafe",
       "note": "сбор 15.11",
       "answered_by": "владелец 15.11",
       "seen_with": [
         "ajax",
+        "atalanta",
         "brighton",
         "cska sofia",
         "hajduk split",
+        "midtjylland",
+        "panathinaikos",
         "trabzonspor"
       ]
     },
@@ -356931,8 +358035,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "La Liga Real Sociedad - Getafe",
-      "truth": "Real Sociedad - Getafe",
+      "led_to": "La Liga Espanyol - Celta Vigo",
+      "truth": "Espanyol - Celta Vigo",
       "note": "сбор 15.11",
       "answered_by": "владелец 15.11",
       "seen_with": [
@@ -357328,8 +358432,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "Serie A Lazio - Roma",
-      "truth": "Lazio - Roma",
+      "led_to": "Serie A Milan - Como",
+      "truth": "Milan - Como",
       "note": "срезано у пары, раз за сбор: 4",
       "answered_by": "программа",
       "seen_with": [
@@ -357910,8 +359014,8 @@
       "class": "лишнее после гостей",
       "team": null,
       "source_domain": "sporttv.pt",
-      "led_to": "ST. MIRREN - HEART OF MIDLOTHIAN",
-      "truth": "ST. MIRREN - HEART",
+      "led_to": "RANGERS - HEART OF MIDLOTHIAN",
+      "truth": "RANGERS - HEART",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
