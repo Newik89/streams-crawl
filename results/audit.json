@@ -1,14 +1,8 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-16 07:47",
- "подозрений": 30,
+ "собрано": "2026-12-16 14:57",
+ "подозрений": 27,
  "разделы": [
-  {
-   "название": "1/9. Признак эфира или повтора есть, а разбор его не читает",
-   "строки": [
-    "vsetv.com: в данных class:onair ×4 (~0.3 на страницу — похоже на «идёт сейчас»), честного эфира 0 — проверить и внести в KNOWN_NOT_FLAGS"
-   ]
-  },
   {
    "название": "2. Слово эфира не в словаре markers.json",
    "строки": [
@@ -19,7 +13,7 @@
    "название": "3. Расписание есть, а игр нет (или резко меньше)",
    "строки": [
     "tv-program.aktuality.sk: расписание есть (1 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?",
-    "tv8.com.tr: расписание есть (5 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?"
+    "tv8.com.tr: расписание есть (2 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?"
    ]
   },
   {
@@ -34,91 +28,91 @@
    "строки": [
     "canal11.pt: «RP W» ≠ «Racing Power W»? — 20.12 17:00 «SPORTING CP W — RP W» ↔ эталон «Sporting W — Racing Power W» (PORTUGAL: Liga BPI Women; у сайта лига «Liga BPI»)",
     "digisport.ro: «Copenhaga» ≠ «FC Copenhagen»? — 17.12 21:55 «Universitatea Craiova — Copenhaga» ↔ эталон «Univ. Craiova — FC Copenhagen» (EUROPE: Conference League - League phase; у сайта лига «digisport Conference League»)",
-    "ipko.tv: «Batman Petrol Spor A.Ş» ≠ «Batman Petrolspor»? — 19.12 12:30 «Batman Petrol Spor A.Ş — Antalyaspor A.Ş» ↔ эталон «Batman Petrolspor — Antalyaspor» (TURKEY: 1. Lig; у сайта лига «futbolli») — эфир угадан: сверка с эталоном СНИМЕТ строку",
-    "ipko.tv: «DALLAS» ≠ «Detroit Pistons»? — 19.12 02:25 «DALLAS — CLEVELAND» ↔ эталон «Detroit Pistons — Cleveland Cavaliers» (USA: NBA; у сайта лига «basketboll») — эфир угадан: сверка с эталоном СНИМЕТ строку",
-    "ipko.tv: «M’GLADBACH» ≠ «B. Monchengladbach»? — 20.12 20:20 «SCHALKE — M’GLADBACH» ↔ эталон «Schalke — B. Monchengladbach» (GERMANY: Bundesliga; у сайта лига «futbolli») — канон узнаёт пару через местное имя flashscore, а сверка разбора (английские имена) — нет — эфир угадан: сверка с эталоном СНИМЕТ строку",
+    "digisport.ro: «Nuremberg» ≠ «Nurnberg»? — 18.12 19:30 «Nuremberg — Osnabruck» ↔ эталон «Nurnberg — VfL Osnabruck» (GERMANY: 2. Bundesliga; у сайта лига «digisport Bundesliga 2»)",
+    "digisport.ro: «Sepsi Sfantu Gheorghe» ≠ «Sepsi Sf. Gheorghe»? — 19.12 13:30 «Sepsi Sfantu Gheorghe — Csikszereda» ↔ эталон «Sepsi Sf. Gheorghe — Csikszereda M. Ciuc» (ROMANIA: Superliga; у сайта лига «superliga Superliga»)",
+    "digisport.ro: «Universitatea Craiova» ≠ «Univ. Craiova»? — 21.12 20:00 «Universitatea Craiova — Otelul Galati» ↔ эталон «Univ. Craiova — Otelul» (ROMANIA: Superliga; у сайта лига «superliga Superliga»)",
     "magentatv.de: «Rot-Weiss Essen» ≠ «RW Essen»? — 20.12 20:00 «Fortuna Düsseldorf — Rot-Weiss Essen» ↔ эталон «Dusseldorf — RW Essen» (GERMANY: 3. Liga; у сайта лига «3. Liga»)",
-    "movistarplus.es: «Barcelona» ≠ «Barcelona B»? — 20.12 16:55 «Calamocha — Barcelona» ↔ эталон «Calamocha — Barcelona B» (SPAIN: Segunda RFEF - Group 2; у сайта лига «Segunda Federación») — эфир угадан: сверка с эталоном СНИМЕТ строку",
     "movistarplus.es: «Sporting» ≠ «Gijon»? — 17.12 19:50 «Cádiz — Sporting» ↔ эталон «Cadiz CF — Gijon» (SPAIN: Copa del Rey; у сайта лига «Copa del Rey Mapfre») — канон узнаёт пару через местное имя flashscore, а сверка разбора (английские имена) — нет — эфир угадан: сверка с эталоном СНИМЕТ строку",
-    "port.hu: «Portland TrailBlazers» ≠ «Portland Trail Blazers»? — 20.12 01:00 «Charlotte Hornets — Portland TrailBlazers» ↔ эталон «Charlotte Hornets — Portland Trail Blazers» (USA: NBA; у сайта лига «Kosárlabda: NBA»)",
     "programetv.ro: «Copenhaga» ≠ «FC Copenhagen»? — 17.12 21:55 «Universitatea Craiova — Copenhaga» ↔ эталон «Univ. Craiova — FC Copenhagen» (EUROPE: Conference League - League phase; у сайта лига «Conference League»)",
     "programetv.ro: «Reus Reddis» ≠ «Reus FCR»? — 16.12 20:00 «Reus Reddis — Real Sociedad» ↔ эталон «Reus FCR — Real Sociedad» (SPAIN: Copa del Rey; у сайта лига «COPA DEL REY»)",
     "start.sportdigital.de: «Amed SK» ≠ «Amedspor»? — 22.12 16:55 «Adana 01 FK — Amed SK» ↔ эталон «Adana — Amedspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Tuerkiye Kupasi (5. Runde)»)",
-    "teleman.pl: «LDLC ASVEL Villeurbanne» ≠ «Lyon-Villeurbanne»? — 22.12 20:55 «LDLC ASVEL Villeurbanne — Barca» ↔ эталон «Lyon-Villeurbanne — Barcelona» (EUROPE: Euroleague; у сайта лига «Koszykówka mężczyzn: Euroliga»)",
+    "teleman.pl: «RB Lipsk» ≠ «RB Leipzig»? — 19.12 19:20 «RB Lipsk — Borussia Dortmund» ↔ эталон «RB Leipzig — Dortmund» (GERMANY: Bundesliga; у сайта лига «Piłka nożna: Liga niemiecka»)",
     "teleman.pl: «Reus FC Reddis» ≠ «Reus FCR»? — 16.12 19:55 «Reus FC Reddis — Real Sociedad» ↔ эталон «Reus FCR — Real Sociedad» (SPAIN: Copa del Rey; у сайта лига «Piłka nożna: Puchar Hiszpanii»)",
     "trtspor.com.tr: «BATMAN PETROL SPOR A.Ş» ≠ «Batman Petrolspor»? — 19.12 12:30 «BATMAN PETROL SPOR A.Ş — ANTALYASPOR A.Ş» ↔ эталон «Batman Petrolspor — Antalyaspor» (TURKEY: 1. Lig; у сайта лига «TRENDYOL 1.LİG FUTBOL») — эфир угадан: сверка с эталоном СНИМЕТ строку",
-    "tv3.lt: «Hiustono „Rockets“» ≠ «Houston Rockets»? — 20.12 22:30 «Hiustono „Rockets“ — Toronto „Raptors“» ↔ эталон «Toronto Raptors — Houston Rockets» (USA: NBA; у сайта лига «NBA rungtynės») — эфир угадан: сверка с эталоном СНИМЕТ строку",
     "tvarenasport.ba: «Go Eaels» ≠ «G.A. Eagles»? — 20.12 17:45 «Go Eaels — Ajax» ↔ эталон «G.A. Eagles — Ajax» (NETHERLANDS: Eredivisie; у сайта лига «Nizozemska liga»)"
    ]
   },
   {
    "название": "10. Одна страница на разные дни или каналы",
    "строки": [
-    "movistarplus.es: 3 запрос(ов) впустую — 3 одинаковых (дни 2026-12-17…2026-12-21) — www.movistarplus.es__programacion-tv_multi6_2026-12-17.html; 2 одинаковых (дни 2026-12-19…2026-12-20) — www.movistarplus.es__programacion-tv_multi6_2026-12-19.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
-    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2026-12-16…2026-12-21) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-16.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
-   ]
-  },
-  {
-   "название": "12. Женская лига без слова «женская»: команды шли мужскими",
-   "строки": [
-    "movistarplus.es: 1 строк(и) лиги «copa de la reina» шли мужскими, а эталон знает их женскими (SPAIN: Copa de la Reina Women) — турнир в _WOMEN_LEAGUES (app/leagues.py) — 20.12 20:55 «DUX Logroño — Barcelona»"
+    "movistarplus.es: 1 запрос(ов) впустую — 2 одинаковых (дни 2026-12-16…2026-12-17) — www.movistarplus.es__programacion-tv_multi6_2026-12-16.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
+    "rtp.pt: 11 запрос(ов) впустую — 12 одинаковых (дни 2026-12-16…2026-12-17) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-16.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
    ]
   },
   {
    "название": "13. Сайт показал матч эталона в эфир, а канала у игры на витрине нет",
    "строки": [
-    "movistarplus.es: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «угаданный эфир без эталона» ×1 — 20.12 16:55 Esport 3 «Segunda Federación (T26/27): Calamocha - Barcelona» = эталон Calamocha — Barcelona B 17:00 (QZQTbdOt) [снято фильтром «угаданный эфир без эталона»: эфир угадан, а пары нет в эталоне в ±3 ч — запись]",
+    "port.hu: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: не видно пары команд ×1 — 16.12 17:55 Spíler1 TV «Labdarúgás: Roshn Saudi League: Al Fayha Al Nassr» = эталон Al Fayha — Al Nassr 18:00 (06p6ZkoS) [отсев: не видно пары команд]",
+    "primaplay.ro: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «поздний повтор: пара была раньше у другого сайта» ×1 — 19.12 13:30 Prima Sport 1 «Sepsi Sf. Gheorghe - Csikszereda» = эталон Sepsi Sf. Gheorghe — Csikszereda M. Ciuc 13:30 (6wWMD8uI) [снято фильтром «поздний повтор: пара была раньше у другого сайта»: та же пара раньше: 18.12 17:00 [Arena Premium 1, Arena Sport 1]]",
     "sports.kz: 2 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «мультикаст: канал сайта показывает несколько игр разом» ×2 — 17.12 21:50 Телеканал «Qazsport» «Футбол. УЕФА Конференция Лигасы. 6 тур. «Твенте» (Нидерланд)» = эталон Twente — Kairat Almaty 22:00 (zsATxhmp) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Телеканал «Qazsport»» у sports.kz: 2 игр в 17.12 21:50]; 17.12 22:00 Телеканал «Qazsport» «УЕФА Конференция Лигасы-2026/2027. «Црвена Звезда» — «Трабзо» = эталон Crvena zvezda — Trabzonspor 22:00 (MLnaq09N) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Телеканал «Qazsport»» у sports.kz: 2 игр в 17.12 22:00]",
-    "tring.al: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «мультикаст: канал сайта показывает несколько игр разом» ×1 — 20.12 16:00 Tring Sport 1 «Venezia - Monza» = эталон Venezia — Monza 16:00 (faWVcTdR) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Tring Sport 1» у tring.al: 2 игр в 20.12 16:00]",
+    "teleman.pl: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: на витрине, но не сведена с эталоном: «Bayern — Werder» ×1 — 19.12 19:20 Eleven Sports 2 «Piłka nożna: Liga niemiecka» = эталон RB Leipzig — Dortmund 19:30 (fBvHwft3) [на витрине, но не сведена с эталоном: «Bayern — Werder»]",
+    "tring.al: 2 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «мультикаст: канал сайта показывает несколько игр разом» ×2 — 20.12 16:00 Tring Sport 1 «Torino - Cagliari» = эталон Torino — Cagliari 16:00 (8rYNakSE) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Tring Sport 1» у tring.al: 2 игр в 20.12 16:00]; 20.12 16:00 Tring Sport 1 «Venezia - Monza» = эталон Venezia — Monza 16:00 (faWVcTdR) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Tring Sport 1» у tring.al: 2 игр в 20.12 16:00]",
     "tv3.lt: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «угаданный эфир без эталона (баскет/теннис)» ×1 — 17.12 19:45 Go3 Sport 1 «Eurolygos rungtynės. Tel Avivo „Hapoel“ - Kauno „Žalgiris“» = эталон Hapoel Tel Aviv — Zalgiris Kaunas 20:00 (SvgCn9N0) [снято фильтром «угаданный эфир без эталона (баскет/теннис)»: эфир угадан, а пары нет в эталоне в ±3 ч — запись]"
    ]
   }
  ],
  "справка": [
   "kanal1sport.sk class:live ×66 — проверено: «Vysielame» у всех строк подряд (kanal1sport_sk.py, 01.09)",
-  "mediaklikk.hu class:elo ×577 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
+  "mediaklikk.hu class:elo ×226 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
   "mediaklikk.hu class:live ×6 — проверено: плеер прямого эфира канала, не передача (06.10)",
-  "skai.gr class:live-img ×90 — проверено: LIVE — эфир канала в этот час, не матч (skai_gr.py)",
-  "skai.gr class:live ×6 — проверено: пункт меню «Live» сайта (06.10)",
+  "skai.gr class:live-img ×29 — проверено: LIVE — эфир канала в этот час, не матч (skai_gr.py)",
+  "skai.gr class:live ×2 — проверено: пункт меню «Live» сайта (06.10)",
   "unian.tv class:tv-item__now ×1 — проверено: «Зараз в ефірі» — идёт сейчас (unian_tv.py)",
-  "allente.no: угаданных эфиров снято 59 (повтор / нет в эталоне)",
-  "dagenstv.com: угаданных эфиров снято 3 (повтор / нет в эталоне)",
-  "digisport.ro: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 1",
-  "ert.gr: угаданных эфиров снято 6 (повтор / нет в эталоне)",
-  "ipko.tv: угаданных эфиров снято 175 (повтор / нет в эталоне)",
-  "mediaklikk.hu: угаданных эфиров снято 3 (повтор / нет в эталоне)",
-  "movistarplus.es: угаданных эфиров снято 76 (повтор / нет в эталоне)",
-  "oneplaysport.cz: угаданных эфиров снято 22 (повтор / нет в эталоне)",
-  "port.hu: угаданных эфиров снято 9 (повтор / нет в эталоне)",
-  "programme-tv.net: помеченных эфиром снято фильтром «вторая строка того же канала у той же игры» — 1",
+  "allente.no: угаданных эфиров снято 41 (повтор / нет в эталоне)",
+  "dagenstv.com: угаданных эфиров снято 2 (повтор / нет в эталоне)",
+  "ert.gr: угаданных эфиров снято 4 (повтор / нет в эталоне)",
+  "ipko.tv: угаданных эфиров снято 106 (повтор / нет в эталоне)",
+  "mediaklikk.hu: угаданных эфиров снято 2 (повтор / нет в эталоне)",
+  "movistarplus.es: угаданных эфиров снято 45 (повтор / нет в эталоне)",
+  "oneplaysport.cz: угаданных эфиров снято 14 (повтор / нет в эталоне)",
+  "port.hu: угаданных эфиров снято 5 (повтор / нет в эталоне)",
   "raiplay.it: угаданных эфиров снято 3 (повтор / нет в эталоне)",
   "sports.kz: помеченных эфиром снято фильтром «мультикаст: канал сайта показывает несколько игр разом» — 1",
   "sports.kz: угаданных эфиров снято 5 (повтор / нет в эталоне)",
   "tring.al: помеченных эфиром снято фильтром «мультикаст: канал сайта показывает несколько игр разом» — 2",
-  "trt.net.tr: угаданных эфиров снято 5 (повтор / нет в эталоне)",
-  "tv3.lt: угаданных эфиров снято 90 (повтор / нет в эталоне)",
+  "trt.net.tr: угаданных эфиров снято 4 (повтор / нет в эталоне)",
+  "tv3.lt: угаданных эфиров снято 45 (повтор / нет в эталоне)",
   "tvarenasport.hr: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 1",
-  "tvpassport.com: угаданных эфиров снято 28 (повтор / нет в эталоне)",
+  "tvpassport.com: угаданных эфиров снято 17 (повтор / нет в эталоне)",
   "sportklub.hr: «Trabzon» ≠ «Trabzonspor» — проверено, в словарь не кладём: есть и «1461 Trabzon» — одно слово сводило бы оба клуба (06.10)",
   "magentatv.de: 2 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
-  "oneplay.cz: 3 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
+  "oneplay.cz: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
   "programetv.ro: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
   "start.sportdigital.de: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
-  "tring.al: 2 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
-  "tv24.co.uk: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
+  "tring.al: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
   "tvarenasport.ba: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
   "tvarenasport.com: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)"
  ],
  "показано_нет": [
   {
-   "сайт": "movistarplus.es",
-   "канал": "Esport 3",
-   "показ": "2026-12-20T16:55",
-   "подпись": "Segunda Federación (T26/27): Calamocha - Barcelona",
-   "fs_id": "QZQTbdOt",
-   "эталон": "Calamocha — Barcelona B",
-   "начало": "2026-12-20T17:00",
-   "шаг": "снято фильтром «угаданный эфир без эталона»: эфир угадан, а пары нет в эталоне в ±3 ч — запись"
+   "сайт": "port.hu",
+   "канал": "Spíler1 TV",
+   "показ": "2026-12-16T17:55",
+   "подпись": "Labdarúgás: Roshn Saudi League: Al Fayha Al Nassr",
+   "fs_id": "06p6ZkoS",
+   "эталон": "Al Fayha — Al Nassr",
+   "начало": "2026-12-16T18:00",
+   "шаг": "отсев: не видно пары команд"
+  },
+  {
+   "сайт": "primaplay.ro",
+   "канал": "Prima Sport 1",
+   "показ": "2026-12-19T13:30",
+   "подпись": "Sepsi Sf. Gheorghe - Csikszereda",
+   "fs_id": "6wWMD8uI",
+   "эталон": "Sepsi Sf. Gheorghe — Csikszereda M. Ciuc",
+   "начало": "2026-12-19T13:30",
+   "шаг": "снято фильтром «поздний повтор: пара была раньше у другого сайта»: та же пара раньше: 18.12 17:00 [Arena Premium 1, Arena Sport 1]"
   },
   {
    "сайт": "sports.kz",
@@ -139,6 +133,26 @@
    "эталон": "Crvena zvezda — Trabzonspor",
    "начало": "2026-12-17T22:00",
    "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Телеканал «Qazsport»» у sports.kz: 2 игр в 17.12 22:00"
+  },
+  {
+   "сайт": "teleman.pl",
+   "канал": "Eleven Sports 2",
+   "показ": "2026-12-19T19:20",
+   "подпись": "Piłka nożna: Liga niemiecka",
+   "fs_id": "fBvHwft3",
+   "эталон": "RB Leipzig — Dortmund",
+   "начало": "2026-12-19T19:30",
+   "шаг": "на витрине, но не сведена с эталоном: «Bayern — Werder»"
+  },
+  {
+   "сайт": "tring.al",
+   "канал": "Tring Sport 1",
+   "показ": "2026-12-20T16:00",
+   "подпись": "Torino - Cagliari",
+   "fs_id": "8rYNakSE",
+   "эталон": "Torino — Cagliari",
+   "начало": "2026-12-20T16:00",
+   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Tring Sport 1» у tring.al: 2 игр в 20.12 16:00"
   },
   {
    "сайт": "tring.al",
