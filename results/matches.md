@@ -1,72 +1,21 @@
 # Матчи с живого обхода
 
-Игр: **602** (строк с сайтов: 2246). Время киевское.
+Игр: **592** (строк с сайтов: 2215). Время киевское.
 
 | Когда | Матч | Лига | Каналы |
 |---|---|---|---|
-| 15.12 02:00 | Orlando — Philadelphia | NBA | Sport1 HU, Arena Premium 1, Sport Klub 1, Sport1, Go3 Sport 1, Sport 1, Sky Sport Mix, Sky Sport Top Event, Nova Sport 6 |
-| 15.12 02:29 | BOSTON CELTICS — WASHINGTON WIZARDS | NBA | SPORT.TV1 |
-| 15.12 03:00 | Σικάγο Μπουλς — Μαϊάμι Χιτ |  | Magenta Sport 4 |
-| 15.12 03:30 | New York Knicks — Houston Rockets | NBA | S Sport |
-| 15.12 10:30 | Adelaide United — Brisbane Roar FC | A-League Men | TNT Sports 1 |
-| 15.12 16:00 | Parma — Igokea | VTB Kup | Arena Sport 1, Arena Premium 4 |
-| 15.12 17:00 | الجونة — أبو قير للاسمدة | Egyptian league | ON Sport |
-| 15.12 17:20 | GD CHAVES — FC PORTO B | LIGA PORTUGAL 2 | SPORT.TV2 |
-| 15.12 18:00 | Levski — Ludogorets | Sesame Купа на България | Diema Sport, Sport Klub 2 |
-| 15.12 18:45 | Maccabi Tel Aviv — Zalgiris | Euroliga | Sport 10 - myTeamTV, Novasports 2HD, Arena Premium 2, Sport Klub 6, ערוץ הספורט, ספורט מובייל, Novasports2HD |
-| 15.12 18:55 | Al Ahli — Al Ettifaq | Liga Saudí | M+ Liga de Campeones, M+ Vamos 2, SPORT.TV1, Spíler1 TV |
-| 15.12 19:00 | Concordia Chiajna — Steaua | digisport Liga a 2-a | Digi Sport 1, Prima Sport 1 |
-| 15.12 19:00 | ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ — ΟΜΟΝΟΙΑ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ | Cytavision Sports1 HD, PPV1, OMONOIA TV |
-| 15.12 19:00 | Balkan — BC Roma | Еврокупа | MAX Sport 2, Arena Premium 3, Sport Klub 7 |
-| 15.12 19:00 | Efes — Partizan | EuroLeague | Sport 2 - myTeamTV, Oneplay Sport 1, Oneplay Sport 4, ספורט 5 Live, Novasports 3 HD, MAX Sport 3, S Sport2, Arena Sport 1, Arena Premium 1, Sport Klub 3, Novasports3HD |
-| 15.12 19:20 | הפועל חבל מודיעין — מכבי קרית מוצקין | ליגה לאומית בכדורסל | ספורט 5+ |
-| 15.12 19:25 | Salon Vilpas — AEK BC | Лига Чемпионов | Старт Баскет, Nova Sport 1, Magenta Sport 4, Arena Sport 6, Arena Premium 5, Sport Klub 5 |
-| 15.12 19:45 | Zamora CF — Real Betis | Spanyol Kupa | Sport2 HU, Sport2, M+ LALIGA 2, Eleven Sports 2, Ziggo Sport 1, Ziggo Sport Kanaal 14, Sport1 5, Arena Sport 7 |
-| 15.12 19:50 | Europa — Málaga | Copa del Rey Mapfre | M+ Liga de Campeones 2 |
-| 15.12 19:50 | Аль-Васл — Аль-Иттихад | AFC Champions League Elite | Sport 2 |
-| 15.12 19:50 | Patrioti Levice — Dinamo Bukurešť |  | JOJ Šport 2 |
-| 15.12 19:55 | Самора — Бетис | Кубок Испании | МАТЧ! Футбол 2 (HD) |
-| 15.12 20:00 | القناة — الاتحاد السكندري | Egyptian league | ON Sport |
-| 15.12 20:00 | وادي دجلة — سيراميكا كليوباترا | Egyptian league | ON Sport Max |
-| 15.12 20:15 | Skyliners Frankfurt — London Lions |  | Sport 3 - myTeamTV |
-| 15.12 20:25 | Ντερτόνα — אריס סלוניקי | EuroCup | Sport1 1, Novasports4HD |
-| 15.12 20:30 | Derthona — Aris | EVROKUP | Novasports 4 HD, Arena Sport 3, Sport Klub 9 |
-| 15.12 20:45 | Rostock Seawolves — Le Mans |  | Sport 4 - myTeamTV |
-| 15.12 20:50 | Legia — Cibona | Liga Mistrzów | TVP Sport, Arena Sport 4, Sport Klub 1 |
-| 15.12 20:55 | Pallacanestro Reggiana — Unicaja | Basketball Champions League | Teledeporte, Nova Sport 6 |
-| 15.12 20:55 | Napoli Basketball — WKS Śląsk Wrocław | EuroCup | Polsat Sport Extra 4, Polsat Sport 3 |
-| 15.12 20:55 | Реджана — Уникаха | Лига Чемпионов | СТАРТ HD |
-| 15.12 20:55 | Легия — Цибона | Лига Чемпионов | СТАРТ ТРИУМФ HD |
-| 15.12 20:55 | Strasbourg — Galatasaray | Лига Чемпионов | Старт Баскет, Arena Sport 6 |
-| 15.12 21:00 | Fenerbahce — Hapoel Tel Aviv | Basketbols: Eirolīga | ערוץ הספורט, ספורט מובייל, Go3 Sport 3, Sport 5 - myTeamTV, Novasports 5 HD, S Sport, Arena Sport 1, Arena Premium 2, Sport Klub 6 |
-| 15.12 21:15 | Φενέρμπαχτσε — Χάποελ Τελ Αβίβ | EuroLeague | Novasports5HD |
-| 15.12 21:15 | Valencia — Dubai | Eurolygos rungtynės | Go3 Sport Open, Sport 6 - myTeamTV, 5MAX, Novasports 2HD, M+ Vamos, Arena Premium 4, Arena Premium 3, Sport Klub 2 |
-| 15.12 21:15 | Virtus Bologna — ASVEL Villeurbanne | Euroliga | Sport 7 - myTeamTV, Arena Sport 3, Arena Sport 2, Sport Klub 4, Novasports Start HD |
-| 15.12 21:24 | MANRESA — Bahcesehir | EUROCUP | SPORT.TV3, TRT SPOR YILDIZ, Arena Sport 6, Arena Sport 4, Sport Klub 10 |
-| 15.12 21:30 | Paris — Olympiakos | Euroliga | Arena Sport 5, Go3 Sport 2, Sport 9 - myTeamTV, Oneplay Sport 1, Oneplay Sport 4, ספורט 5+, Novasports PrimeHD, S Sport2, Arena Premium 1, Sport Klub 3, Novasports Prime |
-| 15.12 21:30 | Βαλένθια — Ντουμπάι | EuroLeague | Novasports2HD |
-| 15.12 21:30 | Βίρτους Μπολόνια — Βιλερμπάν | EuroLeague | ΝovasportsStart |
-| 15.12 21:30 | Real — Bayern | Eurolygos rungtynės | Go3 Sport 1, Sport 8 - myTeamTV, ספורט 5 Stars, Novasports 3 HD, Arena Premium 5, Arena Sport 1, Sport Klub 5, Novasports3HD |
-| 15.12 21:45 | Париж — Олимпиакос | Евролига | MAX Sport 2 |
-| 15.12 21:45 | Peterborough United — Notts County | League 1 | Sky Sports |
-| 15.12 21:50 | FC Cartagena — Sevilla FC | Copa del Rey Mapfre | M+ LALIGA, Eleven Sports 2, Arena Sport 8 |
-| 15.12 21:50 | Antequera — Villarreal | Copa del Rey Mapfre | M+ Liga de Campeones |
-| 15.12 21:50 | Bologna FC — Palermo FC | Италия кубогы 1/8 финалы | Телеканал «Qazsport», Tring Sport 1, DAZN 1, SPORT.TV2, Polsat Sport 2, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 4, Cytavision Sports4 HD, PPV2, Azam Sports 3 HD, MAX Sport 3, Sport1 CZ, Sport1 SK, TRT SPOR, Arena Premium 2, Arena 1X2, Arena Sport 3, Arena Sport 2, Sport 1, Novasports1HD, Sport1, SPORT LIVE |
-| 15.12 21:50 | Real Saragossa — FC Barcelona | Кубок Испании | Матч ТВ, Телеканал «Матч ТВ», SPORT.TV6, Eleven Sports 1, МАТЧ! Футбол 2 (HD), Sport1 5, MAX Sport 4, ספורט 4 |
-| 15.12 21:53 | MANCHESTER CITY — BRADFORD CITY | TAÇA DA LIGA INGLESA | SPORT.TV1, TV3+ HD (N), Nova Sport 1, Sky Sport Premier League, Sky Sport Top Event, Sport1 3, Digi Sport 2, Cytavision Sports3 HD, PPV3, Azam Sports 2 HD, SuperSport 3 Digitalb, Sky Sports Main Event, Sky Sports Football, Arena Premium 4, Arena Sport 8, ספורט 2, Match4, SuperSport 3, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
-| 15.12 21:55 | Zaragoza — FC Barcelona | digisport Cupa Spaniei | Ziggo Sport 1, Ziggo Sport 3, Ziggo Sport Kanaal 14, Digi Sport 1, SuperSport 2 Digitalb, Prima Sport 1, Sport2 HU, Arena Premium 3, Arena Premium 5, Arena Sport 6, Arena Sport 1, Sport2, SuperSport 2 |
-| 15.12 22:00 | Манчестър Сити — Брадфорд Сити | Карабао къп | Diema Sport 2, diemasport 2 |
-| 15.12 22:00 | Manchester City — Brentford | Carabao cup | Arena Premium 1, Arena Sport 2 |
-| 15.12 22:15 | SPORTING CP U23 — FC FAMALICÃO U23 | Liga Next Gen | Canal 11 |
-| 16.12 02:59 | CLEVELAND CAVALIERS — San Antonio | NBA | SPORT.TV1, DAZN Baloncesto, S Sport, Eurosport 3, Magenta Sport 4, Diema Sport 3, diemasport 3, Arena Premium 1, Sport Klub 1, ערוץ הספורט, ספורט מובייל, Sport1, TSN5, Go3 Sport 1, Sport 1, Sky Sport 1, Sky Sport Top Event, Nova Sport 6, Sky Sport Mix |
-| 16.12 06:00 | Portland Trail Blazers — Denver Nuggets | NBA | Eurosport 3, ערוץ הספורט, ספורט מובייל, Sky Sport Mix, Sky Sport Top Event |
+| 16.12 02:59 | CLEVELAND CAVALIERS — San Antonio | NBA | SPORT.TV1, Sport1 HU, S Sport, Magenta Sport 4, Arena Premium 1, Sport Klub 1, Sport1, Go3 Sport 1, Sport 1, Sky Sport 1, Sky Sport Top Event, Nova Sport 6, Sky Sport Mix |
+| 16.12 06:00 | Portland Trail Blazers — Denver Nuggets | NBA | ערוץ הספורט, ספורט מובייל, Sky Sport Mix, Sky Sport Top Event |
+| 16.12 12:00 | Mathare United — Mombasa United | Kenyan Premier League | Azam Sports 3 HD |
 | 16.12 12:30 | Перт Уайлдкэтс — Мельбурн Юнайтед | Чемпионат Австралии | Старт Баскет |
-| 16.12 17:00 | Nairobi Utd — Leopards | Kenyan Premier League | Azam Sports 3 HD |
+| 16.12 13:00 | Posta Rangers — Migori | Kenyan Premier League | Azam Sports 3 HD |
+| 16.12 15:00 | Nairobi Utd — Leopards | Kenyan Premier League | Azam Sports 3 HD |
 | 16.12 17:00 | Al Mokawloon — Future | Egyptian Premier League | ON Sport 1, ON Sport |
-| 16.12 17:54 | AL FAYHA — AL NASSR | LIGA ARÁBIA SAUDITA | SPORT.TV2, M+ Vamos 2, Sportdigital FUSSBALL, SuperSport 2 Digitalb, Prima Sport 1, Sport Klub 6 |
+| 16.12 17:54 | AL FAYHA — AL NASSR | LIGA ARÁBIA SAUDITA | SPORT.TV2, M+ Liga de Campeones 3, Sportdigital FUSSBALL, SuperSport 2 Digitalb, Prima Sport 1, Sport Klub 6, SuperSport 2 |
+| 16.12 17:55 | ESENLER EROKSPOR — KOLOSSOS RODOU BK | FIBA EUROPE CUP | TRT SPOR YILDIZ |
 | 16.12 18:00 | Пари Сен Жермен — Мамелоди Съндаунс | ФИФА Междуконтинентална купа | MAX Sport 4 |
 | 16.12 18:25 | Turk Telekom Ankara — Umana Reyer Wenecja | EuroCup | Polsat Sport Extra 4 |
-| 16.12 18:30 | TÜRK TELEKOM — UMANA REYER VENICE | BKT EUROCUP BASKETBOL | TRT SPOR, Arena Premium 3, Sport Klub 7, TRT Spor |
+| 16.12 18:30 | TÜRK TELEKOM — UMANA REYER VENICE | BKT EUROCUP BASKETBOL KARŞILAŞMASI | TRT SPOR, Arena Premium 3, Sport Klub 7, TRT Spor |
 | 16.12 18:45 | Besiktas — Milano | EL | Sport 1 - myTeamTV, Oneplay Sport 1, Oneplay Sport 3, ספורט 5 Stars, Novasports 5 HD, S Sport, Arena Premium 1, Arena Premium 2, Sport Klub 1, Novasports5HD, ערוץ הספורט, ספורט מובייל |
 | 16.12 18:50 | Cluj — Šiauliai | Europos taurė | Go3 Sport 1, Prima Sport 2, Prima Sport 3, Arena Premium 2 |
 | 16.12 18:50 | Pardubice — Juventus | FIBA čempionų lyga | LRT Plius, Nova Sport 1, Arena Sport 4 |
@@ -80,12 +29,12 @@
 | 16.12 19:00 | ΑΕΚ — MZT SKOPJE | FIBA EUROPE CUP | Cytavision Sports8 HD, PPV2 |
 | 16.12 19:00 | Sloboda — Radnički | KLS | Arena Sport 10 |
 | 16.12 19:20 | Cedevita — Riga Zelli | Europos taurė | Go3 Sport Open, Arena Premium 5, Arena Sport 2, Sport Klub 3 |
-| 16.12 19:40 | GVVV Veenendaal — Feyenoord | Puchar Holandii | Polsat Sport Premium 1, Sportdigital FUSSBALL2, Sport1 6, Cablenet Sports 2 HD, ESPN 2 Netherlands, SuperSport 5 Digitalb, Kanal1 Sport, SuperSport 5 |
-| 16.12 19:45 | FC Girona — Alavés | Labdarúgás: Spanyol Kupa | Sport2, M+ Liga de Campeones 2, Ziggo Sport 5, Sport1 5, Arena Sport 8, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
+| 16.12 19:40 | GVVV Veenendaal — Feyenoord | Puchar Holandii | Polsat Sport Premium 1, Sportdigital FUSSBALL2, Sport1 6, Cablenet Sports 2 HD, ESPN 2 Netherlands, SuperSport 5 Digitalb, Kanal 1 Sport, Kanal1 Sport, SuperSport 5 |
+| 16.12 19:45 | FC Girona — Alavés | Spanyol Kupa | Sport2 HU, Sport2, M+ Liga de Campeones 2, Ziggo Sport 5, Sport1 5, Arena Sport 8, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
 | 16.12 19:45 | NINERS Chemnitz — Dolomiti Energia Trento |  | Sport 2 - myTeamTV |
 | 16.12 19:50 | Castellón — Albacete | Copa del Rey Mapfre | M+ LALIGA 4 |
-| 16.12 19:50 | Reus FC Reddis — Real Sociedad | Copa del Rey Mapfre | M+ Liga de Campeones, Eleven Sports 2, МАТЧ! Футбол 3 (HD), Digi Sport 2, Prima Sport 1, Prima Sport 2 |
-| 16.12 19:50 | Budućnost — Tofaš | Eurocup | TVCG 2, Arena Sport 3, Arena Premium 4, Sport Klub 9 |
+| 16.12 19:50 | Reus FC Reddis — Real Sociedad | Copa del Rey Mapfre | M+ Liga de Campeones, Eleven Sports 2, МАТЧ! Футбол 3 (HD), Digi Sport 2, Prima Sport 1 |
+| 16.12 19:50 | BUDUCNOST — Tofaš | BKT EUROCUP SEZONU | TVCG 2, TRT SPOR YILDIZ, Arena Sport 3, Arena Premium 4, Sport Klub 9 |
 | 16.12 19:50 | Paok — Lietkabelis | Basketbols. EuroCup | Go3 Sport 3, Novasports 4 HD, Arena Sport 6, Arena Sport 1, Novasports4HD |
 | 16.12 19:55 | Маритимо Фуншал — Лузитана Лоуроса | Кубок Португалии | СТАРТ ТРИУМФ HD |
 | 16.12 20:00 | Al Masry — Ghazl El Mehalla | Egyptian Premier League | ON Sport 1, ON Sport |
@@ -108,7 +57,7 @@
 | 16.12 21:15 | Panathinaikos — Kızılyıldız | EuroLeague | S Sport2 |
 | 16.12 21:15 | Παναθηναϊκός — Ερυθρός Αστέρας | EuroLeague | Novasports Prime |
 | 16.12 21:15 | Baskonia — FC Barcelona | Eurolygos rungtynės | Go3 Sport 1, Sport 5 - myTeamTV, Polsat Sport Extra 4, ספורט 5 Live, Novasports 5 HD, S Sport, Arena Premium 5, Arena Premium 2, Sport Klub 4 |
-| 16.12 21:22 | CRYSTAL PALACE — Sunderland AFC | TAÇA DA LIGA INGLESA | SPORT.TV6, V sport 2 HD, Sport1 4, Nova Sport 3, Sky Sport Mix, Digi Sport 4, Cytavision Sports5 HD, PPV4, Azam Sports 2 HD, SuperSport 3 Digitalb, Sky Sports+, Arena Premium 4, Arena Premium 5, Arena Sport 6, ספורט 3, SuperSport 3, TV3 Max, V Sport Football, V Sport Football FI, V Sport 1 Suomi |
+| 16.12 21:22 | CRYSTAL PALACE — Sunderland AFC | TAÇA DA LIGA INGLESA | SPORT.TV6, V sport 2 HD, Sport1 4, Nova Sport 3, Sky Sport Mix, Digi Sport 4, Cytavision Sports5 HD, PPV4, Azam Sports 2 HD, SuperSport 3 Digitalb, Sky Sports+, Arena Premium 4, Arena Premium 5, Arena Sport 6, Arena Sport 3, ספורט 3, SuperSport 3, TV3 Max, V Sport Football, V Sport Football FI, V Sport 1 Suomi |
 | 16.12 21:25 | Maxima Roma — Tenerife | EuroCup | M+ Vamos, Arena Sport 4, Arena Sport 2 |
 | 16.12 21:25 | FC Porto — Herzliya | Liga prvaka | ספורט 5+, Nova Sport 6, Sport Klub 6 |
 | 16.12 21:30 | HB Køge W — SL Benfica W | UEFA Women's Champions League | DR2 HD, DR2 |
@@ -116,16 +65,16 @@
 | 16.12 21:30 | Liverpool FC — Bournemouth | EFL Carabao Cup | ITV1, Match4, SPORT.TV3, V sport 1 HD (N), Sport1 3, Nova Sport 1, Sky Sport Premier League, Sky Sport Top Event, Diema Sport 2, Digi Sport 1, Cytavision Sports3 HD, PPV3, Azam Sports HD, SuperSport 2 Digitalb, diemasport 2, Sky Sports Main Event, Sky Sports Football, Arena Premium 1, Arena Premium 3, Arena Sport 1, ספורט 2, SuperSport 2, TV3 Plus, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
 | 16.12 21:30 | Μπασκόνια — Μπαρτσελόνα | EuroLeague | Novasports5HD |
 | 16.12 21:45 | Brystol Flyers — BC Hipocredit Jonava | Šiaurės Europos krepšinio lyga | Sport 1 |
-| 16.12 21:50 | Internazionale W — Arsenal W | Mesterligaen fotball kvinner | NRK2 HD, NRK2 Lydtekst, OneSoccer |
+| 16.12 21:50 | Inter W — Arsenal W | Mesterligaen fotball kvinner | NRK2 HD, NRK2 Lydtekst, OneSoccer, Tabii Spor |
 | 16.12 21:50 | Bayern W — FC Barcelona W | Liga mistryň UEFA | ČT sport, TVP Sport, Cablenet Sports 2 HD |
-| 16.12 21:50 | Arosa SC — Atlético Madrid | TAÇA DO REI | M+ LALIGA, SPORT.TV7, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 2 (HD), Sport1 5, Digi Sport 2, SuperSport 1 Digitalb, MAX Sport 4, Prima Sport 1, Arena Sport 3, Arena Sport 7, Sport2, SuperSport 1 |
+| 16.12 21:50 | Arosa SC — Atlético Madrid | TAÇA DO REI | M+ LALIGA, SPORT.TV7, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 2 (HD), Sport1 5, Digi Sport 2, SuperSport 1 Digitalb, MAX Sport 4, Prima Sport 1, Sport2 HU, Arena Sport 3, Arena Sport 7, Sport2, SuperSport 1 |
 | 16.12 21:50 | Sant Andreu — Valencia | Copa del Rey Mapfre | M+ LALIGA 2 |
 | 16.12 21:50 | Mirandés — Deportivo | Copa del Rey Mapfre | M+ LALIGA 3 |
 | 16.12 21:50 | Rayo Majadahonda — Osasuna | Copa del Rey Mapfre | M+ Liga de Campeones 3 |
 | 16.12 21:50 | Lyon W — BK Häcken W | Ligue des Champions Feminine | L'Equipe, TV12 |
-| 16.12 21:50 | Nápoles — FIORENTINA | Италия кубогы 1/8 финалы | Телеканал «Qazsport», Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD), Tring Sport 1, DAZN 1, SPORT.TV4, Polsat Sport 3, Ziggo Sport 1, Ziggo Sport 3, Ziggo Sport Kanaal 14, Sport1 6, Cytavision Sports4 HD, PPV2, Azam Sports 3 HD, MAX Sport 3, TRT SPOR, Arena Premium 2, Arena Premium 4, Arena Sport 3, Sport 1, Novasports1HD, Sport1 |
+| 16.12 21:50 | Nápoles — FIORENTINA | Италия кубогы 1/8 финалы | Телеканал «Qazsport», Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD), Tring Sport 1, DAZN 1, SPORT.TV4, Polsat Sport 3, Ziggo Sport 1, Ziggo Sport 3, Ziggo Sport Kanaal 14, Sport1 6, Cytavision Sports4 HD, PPV2, ART Sport 1, Azam Sports 3 HD, MAX Sport 3, Sport1 CZ, Sport1 SK, TRT SPOR, Arena Premium 2, Arena Premium 4, Arena Sport 3, Arena Sport 2, Sport 1, Novasports1HD, Sport1 |
 | 16.12 21:50 | ПСЖ W — Ювентус W | Лига чемпионов. Женщины | Суспільне Спорт |
-| 16.12 21:55 | PSV — Vitesse | Puchar Holandii | Polsat Sport Premium 1, Sportdigital FUSSBALL, Cablenet Sports 1 HD, ESPN Netherlands, SuperSport 4 Digitalb, Sport Klub 3, Kanal1 Sport, SuperSport 4 |
+| 16.12 21:55 | PSV — Vitesse | Puchar Holandii | Polsat Sport Premium 1, Sportdigital FUSSBALL, Cablenet Sports 1 HD, ESPN Netherlands, SuperSport 4 Digitalb, Sport Klub 3, Kanal 1 Sport, Kanal1 Sport, SuperSport 4 |
 | 16.12 22:00 | Roma W — Real Madrid W |  | Cablenet Sports 3 HD |
 | 16.12 22:00 | Krka — Ilirija | Slovenska liga | Sport Klub 9 |
 | 16.12 22:10 | Manchester City W — Austria Wien W | Fußball Frauen Champions League | ORF SPORT+ |
@@ -138,12 +87,12 @@
 | 17.12 04:29 | MINNESOTA TIMBERWOLVES — LA LAKERS | NBA | SPORT.TV1, DAZN Baloncesto 2, S Sport, Arena Premium 1, ערוץ הספורט, ספורט מובייל, Go3 Sport 2, Sport 1 |
 | 17.12 04:30 | Минесота Тимбъруулвс — Лос Анджелис Лейкърс |  | Diema Sport 3, diemasport 3 |
 | 17.12 09:30 | Сидней Кингз — Кэрнс Тайпанс | Чемпионат Австралии | Старт Баскет |
-| 17.12 14:00 | 3k FC — Shabana | Kenyan Premier League | Azam Sports 3 HD |
+| 17.12 15:00 | 3k FC — Shabana | Kenyan Premier League | Azam Sports 3 HD |
 | 17.12 16:00 | MARDİN 1969 SPOR — SMS GRUP SARIYER | TRENDYOL 1.LİG FUTBOL | TRT SPOR, TRT Spor |
 | 17.12 16:45 | Riyadh — Ittihad | Saudijska liga | Sport Klub 1 |
-| 17.12 17:00 | Gor Mahia — Ulinzi Stars | Kenyan Premier League | Azam Sports 3 HD |
-| 17.12 17:45 | Al Hilal — Abha | Saudi League Soccer | Fox Soccer Plus, SPORT.TV2, M+ Liga de Campeones, M+ Vamos 2, Sportdigital FUSSBALL2, SuperSport 2 Digitalb, Prima Sport 2, Spíler1 TV, Sport Klub 1 |
+| 17.12 17:45 | Al Hilal — Abha | Saudi League Soccer | Fox Soccer Plus, SPORT.TV2, M+ Liga de Campeones, M+ Vamos 2, Sportdigital FUSSBALL2, SuperSport 2 Digitalb, Prima Sport 2, Sport Klub 1, Sport Klub 7, SuperSport 2, Spíler1 TV |
 | 17.12 17:55 | Zenit — Lokomotiv | Единая лига ВТБ | Матч ТВ, Телеканал «Матч ТВ», Arena Premium 1 |
+| 17.12 18:00 | Gor Mahia — Ulinzi Stars | Kenyan Premier League | Azam Sports 3 HD |
 | 17.12 18:55 | Kongsvinger — Hamkam | Kvalifisering Eliteserien | TV 2 Sport 1 HD, TV 2 Sport 1 |
 | 17.12 19:45 | Excelsior '31 — NEC | KNVB Beker | ESPN Netherlands |
 | 17.12 19:45 | Cadiz — Sporting Gijon | Labdarúgás: Spanyol Kupa | Sport2, M+ LALIGA 3, Sport1 5, Arena Premium 3, Arena Sport 9 |
@@ -159,8 +108,8 @@
 | 17.12 20:55 | Wisla Plock — Lech Posen | Ekstraklasa | Sportdigital FUSSBALL |
 | 17.12 21:00 | Φενέρμπαχτσε — Μακάμπι Τελ Αβίβ | EuroLeague | Novasports4HD |
 | 17.12 21:10 | FC Lugano — St. Truiden | Liga Konferencji UEFA | SRF zwei, Polsat Sport Extra 3, Arena Sport 7, Arena Sport 10 |
-| 17.12 21:30 | Fleetwood Town — Everton FC | EFL Carabao Cup | ITV1, SPORT.TV6, V sport 2 HD, Sport1 4, Nova Sport 1, Sky Sport Premier League, Diema Sport 2, Azam Sports 2 HD, diemasport 2, Arena Sport 1, Arena Sport 5, Match4, TV3 Max, V Sport Premium, V Sport Premium FI, Viaplay TV (FI) |
-| 17.12 21:30 | Panathinaikos AO — Brighton & Hove Albion FC | UEFA Conference League | TNT Sports 1, Ring.bg (bTV Sport), Polsat Sport Premium 2, M+ Liga de Campeones 2, Ziggo Sport 5, Digi Sport 3, Cytavision Sports3 HD, PPV1, SuperSport 3 Digitalb, Prima Sport 3, Arena Premium 4, Arena Premium 2, Arena Sport 2, M4 Sport, Sport 3, SuperSport 3 |
+| 17.12 21:30 | Fleetwood Town — Everton FC | EFL Carabao Cup | ITV1, SPORT.TV6, V sport 2 HD, Sport1 4, Nova Sport 1, Sky Sport Premier League, Diema Sport 2, Azam Sports 2 HD, diemasport 2, Sky Sports Main Event, Arena Sport 1, Arena Sport 5, Match4, TV3 Max, V Sport Premium, V Sport Premium FI, Viaplay TV (FI) |
+| 17.12 21:30 | Panathinaikos AO — Brighton & Hove Albion FC | UEFA Conference League | TNT Sports 1, Ring.bg (bTV Sport), Polsat Sport Premium 2, TV3+ HD (N), M+ Liga de Campeones 2, Ziggo Sport 5, M4 Sport, Digi Sport 3, Cytavision Sports3 HD, PPV1, SuperSport 3 Digitalb, Prima Sport 3, Arena Premium 4, Arena Premium 2, Arena Sport 2, Sport 3, SuperSport 3 |
 | 17.12 21:30 | Pafos FC — Heart of Midlothian | UEFA Conference League | TNT Sports 2, Arena Sport 5 |
 | 17.12 21:30 | Real Madrid — Valencia | Eurolygos rungtynės | Go3 Sport 2, Sport 5 - myTeamTV, SPORT.TV4, Oneplay Sport 1, Oneplay Sport 4, ספורט 5 Live, Novasports PrimeHD, M+ Vamos, S Sport2, Arena Premium 5, Arena Premium 3, Sport Klub 1 |
 | 17.12 21:40 | FK Kauno Zalgiris — SC Freiburg | UEFA Konferencijų lygos rungtynės | RTL, TV6, Sky Sport 1, Cytavision Sports8 HD, PPV6 |
@@ -175,10 +124,10 @@
 | 17.12 21:50 | AS Monaco — Lincoln Red Imps FC | Liga Konferencji UEFA | Polsat Sport Extra 2, Sky Sport 4, M+ Liga de Campeones 5, Magenta Sport 9, Cytavision Sports7 HD, PPV5, Arena Sport 4, Arena Sport 8 |
 | 17.12 21:50 | Ajax Amsterdam — Getafe CF | Liga Konferencji UEFA | Polsat Sport Extra 1, Sport1 3, Sky Sport 2, M+ Liga de Campeones, M+ Vamos 2, Digi Sport 4, JOJ Šport, SuperSport 4 Digitalb, Prima Sport 4, Arena Sport 4, Arena Sport 3, Ziggo Sport 1, Ziggo Sport Kanaal 14, ספורט 2, TNT Sports 3, Sport 1, SuperSport 4, V Sport 1 Suomi |
 | 17.12 21:50 | Roter Stern Belgrad — Trabzonspor | UEFA Conference League | Sky Sport 5 |
-| 17.12 21:55 | Universitatea Craiova — FC Copenhaga | digisport Conference League | Digi Sport 1, Prima Sport 1 |
+| 17.12 21:55 | CS U Craiova — FC Copenhaga | digisport Conference League | Digi Sport 1, Prima Sport 1 |
 | 17.12 21:55 | AA Gent — Brann | UEFA CONFERENCE LEAGUE | Ziggo Sport 6, Cytavision Sports4 HD, PPV2 |
 | 17.12 21:55 | ריאל אוילה — ריאל מדריד | הגביע הספרדי | Sport1 5, ספורט 4 |
-| 17.12 21:55 | Crewe Alexandra — Salford City |  | Nova Sport 3 |
+| 17.12 21:55 | Crewe Alexandra — Salford City | League 2 | Nova Sport 3, Sky Sports Football |
 | 17.12 21:55 | FK Jablonec — FC Iberia 1999 |  | Nova Sport 5 |
 | 17.12 22:00 | Παναθηναϊκός — Μπράιτον |  | Magenta Sport 2, Magenta Sport 4K |
 | 17.12 22:00 | Άγιαξ — Χετάφε |  | Magenta Sport 3, Magenta Sport Start |
@@ -213,29 +162,31 @@
 | 18.12 17:00 | Farul Constanța — FC Argeș |  | Prima Sport 1 |
 | 18.12 17:55 | Trabzonspor — Galatasaray | Чемпионат Турции | Старт Баскет, Arena Sport 5, Arena Sport 1 |
 | 18.12 17:55 | Pyramids FC — Al Hilal Omdurman | CAF Champions League | ספורט 5+, Azam Sports 2 HD |
+| 18.12 18:00 | Trabzon — Galatasaray | Turska liga | Sport Klub 5 |
 | 18.12 18:30 | OGC Nizza — FC Toulouse | Coupe de France | Sportdigital FUSSBALL |
-| 18.12 18:54 | KASIMPASA — FENERBAHÇE | SUPERLIGA TURCA | SPORT.TV2, МАТЧ! Футбол 3 (HD), Sport1 3, Prima Sport 4, Arena Premium 3, Arena Premium 2, Sport2, Sport 4 |
+| 18.12 18:54 | KASIMPASA — FENERBAHÇE | SUPERLIGA TURCA | SPORT.TV2, МАТЧ! Футбол 3 (HD), Sport1 3, Prima Sport 4, Arena Premium 3, Arena Premium 2, Sport Klub 1, Sport2, Sport 4 |
 | 18.12 18:55 | Ostrów Wielkopolski — Enea Łaciate Astoria Bydgoszcz | PGE Basket Liga | Polsat Sport Extra 4 |
-| 18.12 19:00 | 1. FC Nürnberg — Osnabrück | 2. Bundesliga | Novasportsextra1HD, Sky Sport Bundesliga 3, V sport 3 HD, Sport1 1, Eleven Sports 3, Diema Sport 2, diemasport 2, Digi Sport 4, Prima Sport 5, Arena Premium 4, Arena Sport 6, V Sport 1 Suomi |
+| 18.12 19:00 | 1. FC Nürnberg — Osnabrück | 2. Bundesliga | Novasportsextra1HD, Sky Sport Bundesliga 3, V sport 3 HD, Sport1 1, Eleven Sports 3, Diema Sport 2, diemasport 2, Digi Sport 4, Prima Sport 5, Arena Premium 4, Arena Sport 6, Sport Klub 2, V Sport 1 Suomi |
+| 18.12 19:00 | ΑΝΟΡΘΩΣΗ — ΑΠΟΕΛ | ECOMMBX BASKET LEAGUE | Cytavision Sports6 HD |
 | 18.12 19:00 | BURSASPOR — EMİNEVİM ÜMRANİYESPOR | TRENDYOL 1.LİG FUTBOL | TRT SPOR, TRT Spor |
 | 18.12 19:00 | Borac — Cibona | ABA liga | Arena Premium 1, Arena Sport 3, Arena Sport 1 |
-| 18.12 19:00 | Frosinone — SS Lazio | Italijanska liga | Arena Premium 2, SPORT.TV1, Eleven Sports 1, Ziggo Sport 2, Tring Sport 1, TV 2 Sport X, Digi Sport 2, Azam Sports 3 HD, STC TV, Prima Sport 2, Arena Premium 3, Arena Sport 3, Match4, Sport1, TV4 Sportkanalen, MTV Urheilu 1 |
+| 18.12 19:00 | Frosinone — SS Lazio | Italijanska liga | Arena Premium 2, SPORT.TV1, Eleven Sports 1, Ziggo Sport 2, Tring Sport 1, TV 2 Sport X, Digi Sport 2, Cytavision Sports4 HD, Azam Sports 3 HD, STC TV, Prima Sport 2, Arena Premium 3, Arena Sport 3, Match4, Sport1, TV4 Sportkanalen, MTV Urheilu 1 |
 | 18.12 19:00 | Istra — Osijek | HNL | Arena Sport 1 |
 | 18.12 19:00 | Nice — Toulouse | Prancūzijos futbolo taurė | Sport 1 |
-| 18.12 19:00 | FC Energie Cottbus — Kiel | 2. Bundesliga | Sky Sport Bundesliga 4, Eleven Sports 4, Nova Sport 6, PPV1, Arena Sport 3, Arena Sport 4 |
-| 18.12 19:15 | Efes — Milano | Eurolygos rungtynės | Go3 Sport 2, Sport 11 - myTeamTV, Oneplay Sport 1, ספורט 5 Live, S Sport2, Novasports 2HD, Arena Premium 5, Novasports2HD |
+| 18.12 19:00 | FC Energie Cottbus — Kiel | 2. Bundesliga | Sky Sport Bundesliga 4, Eleven Sports 4, Nova Sport 6, PPV1, Arena Sport 3, Arena Sport 4, Sport Klub 3 |
+| 18.12 19:15 | Efes — Milano | Eurolygos rungtynės | Go3 Sport 2, Sport 11 - myTeamTV, Oneplay Sport 1, ספורט 5 Live, S Sport2, Novasports 2HD, Arena Premium 5, Sport Klub 4, Novasports2HD |
 | 18.12 19:15 | Eintracht Frankfurt W — SC Freiburg W | Google Pixel Frauen-Bundesliga | Sport 9 - myTeamTV |
 | 18.12 19:20 | Фрозиноне — Лацио | Чемпионат Италии | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD), Magenta Sport 5, MAX Sport 3 |
 | 18.12 19:25 | 1. FC Norimberk — VfL Osnabrück |  | Nova Sport 4 |
 | 18.12 19:30 | Енерги Котбус — Холщайн Кийл | Втора Бундеслига | nova sport |
 | 18.12 19:30 | Νυρεμβέργη — Όσναμπρικ | 2.Bundesliga | Novasports Εxtra1 |
-| 18.12 19:30 | FC Viktoria Köln — SV Waldhof Mannheim | 3. Liga | Sport 1 - myTeamTV |
+| 18.12 19:30 | FC Viktoria Köln — SV Waldhof Mannheim | 3. Liga | Sport 1 - myTeamTV, Sport Klub 6 |
 | 18.12 20:00 | ESTORIL PRAIA U23 — SL BENFICA U23 | Liga Next Gen | Canal 11 |
 | 18.12 20:00 | CFR Cluj — Corvinul | superliga Superliga | Digi Sport 1, Prima Sport 1, Arena Sport 5, Arena Sport 6 |
 | 18.12 20:00 | Sur — Sur Fisken |  | Viasat Film, Viasat Film Family |
-| 18.12 20:15 | Olympiakos Piräus — Partizan | Eurolygos rungtynės | Go3 Sport 1, Sport 12 - myTeamTV, ספורט 5+, Novasports 4 HD, Arena Premium 1, Novasports4HD, Arena Premium 3 |
-| 18.12 20:30 | FC Bayern München — Werder Bremen | Bundesliga | Sky Sport Bundesliga, Sky Sport Bundesliga 1, Sky Sport News, OneSoccer, V sport 1 HD (N), Eleven Sports 2, Nova Sport 3, Sport1 1, Tring Sport 3, Sky Sport Top Event, Diema Sport 3, Digi Sport 4, Novasports 3 HD, diemasport 3, Prima Sport 3, Arena Premium 4, Arena Sport 2, ספורט 1, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
-| 18.12 20:30 | Bayern — Panathinaikos | Euroliga | Sport 18 - myTeamTV, ספורט 5 Stars, Novasports PrimeHD, Arena Sport 7, Arena Sport 1, Novasports Prime, S Sport |
+| 18.12 20:15 | Olympiakos Piräus — Partizan | Eurolygos rungtynės | Go3 Sport 1, Sport 12 - myTeamTV, ספורט 5+, Novasports 4 HD, Arena Premium 1, Sport Klub 5, Novasports4HD, Arena Premium 3 |
+| 18.12 20:30 | Bayern — Werder | Bundesliga | Sky Sport Bundesliga, Sky Sport Bundesliga 1, Sky Sport News, OneSoccer, V sport 1 HD (N), Eleven Sports 2, Nova Sport 3, Sport1 1, Tring Sport 3, Sky Sport Top Event, Diema Sport 3, Digi Sport 4, Novasports 3 HD, diemasport 3, Prima Sport 3, Arena Premium 4, Arena Sport 2, Sport Klub 2, ספורט 1, Novasports3HD, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
+| 18.12 20:30 | Bayern — Panathinaikos | Euroliga | Sport 18 - myTeamTV, ספורט 5 Stars, Novasports PrimeHD, Arena Sport 7, Arena Sport 1, Sport Klub 7, Novasports Prime, S Sport |
 | 18.12 20:55 | אספרנסה תוניס — אתלטיקו פטרולאוס | ליגת האלופות האפריקאית | 5MAX |
 | 18.12 21:00 | ES Tunis — Petro de Luanda | CAF Champions League | Azam Sports 2 HD |
 | 18.12 21:00 | Telstar — Willem II | Eredivisie | ESPN 2 Netherlands |
@@ -244,20 +195,19 @@
 | 18.12 21:00 | Bosna — Spartak | ABA liga | Arena Sport 1, Arena Sport 3, Arena Sport 4 |
 | 18.12 21:00 | Roanne — Nancy | Francuska liga | Arena Sport 6, Arena Premium 5 |
 | 18.12 21:10 | Lublin — Zastal Zielona Góra | PGE Basket Liga | Polsat Sport 2, Polsat Sport Extra 4 |
-| 18.12 21:15 | Baskonia — Paris | Eurolygos rungtynės | Go3 Sport Open, Sport 14 - myTeamTV, Novasports 5 HD, Arena Sport 4, Novasports5HD |
+| 18.12 21:15 | Baskonia — Paris | Eurolygos rungtynės | Go3 Sport Open, Sport 14 - myTeamTV, Novasports 5 HD, Arena Sport 4, Sport Klub 3, Novasports5HD |
 | 18.12 21:15 | Roter Stern Meridianbet Belgrad — Besiktas Istanbul |  | Sport 13 - myTeamTV |
 | 18.12 21:20 | Scafatese — Savoia | Calcio. Serie C Sky Wifi | Rai Sport |
 | 18.12 21:25 | Queen's Park — Raith Rovers | Sportscene: Championship | BBC Scotland |
 | 18.12 21:25 | Badalona Women W — Sevilla W | Copa de la Reina | Esport 3 |
 | 18.12 21:25 | Verona — Cremonese | Italian Serie B Soccer | ספורט 5 Gold, Fox Soccer Plus, Футбол, Arena Sport 6 |
-| 18.12 21:30 | Crvena Zvezda — Besiktas | Euroliga | Novasports Start HD, Arena Premium 1, Arena Premium 2 |
+| 18.12 21:30 | Crvena Zvezda — Besiktas | Euroliga | Novasports Start HD, Arena Premium 1, Arena Premium 2, Sport Klub 1 |
 | 18.12 21:30 | Цървена Звезда — Бешикташ | Евролига | MAX Sport 2 |
 | 18.12 21:30 | Kızılyıldız — Beşiktaş Fuzul | EuroLeague | S Sport |
-| 18.12 21:30 | US Lecce — Inter | Serie A Football | TNT Sports 3, SPORT.TV2, M+ Vamos, Polsat Sport 3, Eleven Sports 1, Ziggo Sport 2, Tring Sport 1, TV 2 Sport X, Digi Sport 2, Azam Sports 3 HD, STC TV, Prima Sport 2, S Sport2, Arena Premium 2, Arena Premium 3, Arena Sport 1, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
-| 18.12 21:30 | Μπάγερν Μονάχου — Βέρντερ Βρέμης | Bundesliga | Novasports3HD |
+| 18.12 21:30 | US Lecce — Inter | Serie A Football | TNT Sports 3, SPORT.TV2, M+ Vamos, Polsat Sport 3, Eleven Sports 1, Ziggo Sport 2, Tring Sport 1, TV 2 Sport X, Digi Sport 2, Cytavision Sports4 HD, Azam Sports 3 HD, STC TV, Prima Sport 2, S Sport2, Arena Premium 2, Arena Premium 3, Arena Sport 1, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 18.12 21:30 | Ερυθρός Αστέρας — Μπεσίκτας | EuroLeague | ΝovasportsStart |
 | 18.12 21:30 | US Oberlauterbach — Racing Strassburg | Coupe de France | Sportdigital FUSSBALL |
-| 18.12 21:30 | FC Barcelona — Virtus Bologna | EL | Sport 15 - myTeamTV, Oneplay Sport 1, Oneplay Sport 4, ספורט 5 Live, Novasports 2HD, MAX Sport 1, Arena Sport 3, Arena Premium 5, Novasports2HD, Go3 Sport 2 |
+| 18.12 21:30 | FC Barcelona — Virtus Bologna | EL | Sport 15 - myTeamTV, Oneplay Sport 1, Oneplay Sport 4, ספורט 5 Live, Novasports 2HD, MAX Sport 1, Arena Sport 3, Arena Premium 5, Sport Klub 4, Novasports2HD, Go3 Sport 2 |
 | 18.12 21:35 | Лечче — Интер | Чемпионат Италии | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD) |
 | 18.12 21:40 | Stade Bordelais — FC Lorient | Coupe de France | Sportdigital1+, Sport 1 |
 | 18.12 21:45 | Λέτσε — Ίντερ |  | Magenta Sport 2 |
@@ -269,7 +219,6 @@
 | 18.12 22:00 | WBA — Sheffield United | CHAMPIONSHIP | Arena 1X2, Arena Sport 3 |
 | 18.12 22:03 | ACADÉMICA — AFS | LIGA PORTUGAL 2 | SPORT.TV1 |
 | 19.12 03:00 | Minnesota Timberwolves — Los Angeles Lakers | NBA | TVP Sport |
-| 19.12 03:00 | Vancouver Whitecaps FC — New England Revolution | 2026 MLS Cup | TSN5 |
 | 19.12 06:00 | Wellington Phoenix — Auckland FC | A-League Men | TNT Sports 2 |
 | 19.12 07:45 | Melbourne City FC W — Melbourne Victory W | A-League Women | TNT Sports 3 |
 | 19.12 08:00 | Brisbane Roar FC — Western Sydney Wanderers FC | A-League Men | TNT Sports 2 |
@@ -281,7 +230,7 @@
 | 19.12 12:30 | BATMAN PETROL SPOR A.Ş — ANTALYASPOR A.Ş | TRENDYOL 1.LİG FUTBOL | TRT SPOR, TRT Spor |
 | 19.12 12:45 | 1. FC Köln W — VfB Stuttgart W | Google Pixel Frauen-Bundesliga | Sport 7 - myTeamTV |
 | 19.12 13:00 | BELENENSES — VITÓRIA SERNACHE | Liga 3 Placard | Canal 11 |
-| 19.12 13:00 | FC Brentford — Newcastle United FC | Premier League | TNT Sports 1, DAZN 1, Sport1 1, Spíler1 TV, Sky Sport Premier League, V sport Premier League HD, Canal+, CANAL+ Extra 1, SuperSport 3 Digitalb, Arena Premium 1, Arena Sport 1, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
+| 19.12 13:00 | FC Brentford — Newcastle United FC | Premier League | TNT Sports 1, DAZN 1, Sport1 1, Spíler1 TV, Sky Sport Premier League, V sport Premier League HD, Canal+, CANAL+ Extra 1, Cytavision Sports3 HD, SuperSport 3 Digitalb, Arena Premium 1, Arena Sport 1, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
 | 19.12 13:25 | AMW Arka Gdynia — King Szczecin | PGE Basket Liga | Polsat Sport Extra 4 |
 | 19.12 13:30 | Petrolul — FC Voluntari | superliga Superliga | Digi Sport 1, Arena Sport 6, Arena Sport 2, Prima Sport 1 |
 | 19.12 13:30 | Sepsi Sf. Gheorghe — Csikszereda |  | Prima Sport 1 |
@@ -300,13 +249,14 @@
 | 19.12 14:27 | Nyíregyháza Spartacus FC — Vasas FC | OTP Bank Liga | M4 Sport |
 | 19.12 14:30 | Μπέρμιγχαμ — Γουέστ Χαμ |  | Magenta Sport 3 |
 | 19.12 14:30 | Брентфорд — Нюкасъл Юнайтед | Висша лига | Diema Sport 2, diemasport 2 |
+| 19.12 14:30 | ΕΡΜΗΣ — ΔΟΞΑ | ΠΡΩΤΑΘΛΗΜΑ Β’ ΚΑΤΗΓΟΡΙΑΣ | Cytavision Sports2 HD |
 | 19.12 14:30 | Μπρέντφορντ — Νιούκαστλ | Premier League | Novasports Premier League |
 | 19.12 14:30 | Bristol City — Cardiff City | Championship | V Sport 1, V Sport 1 FI |
 | 19.12 14:30 | Millwall FC — Charlton Athletic | Championship | V Sport Football, V Sport Football FI |
 | 19.12 14:40 | Brighton & Hove Albion W — Chelsea FC W | Women's Super League | Ziggo Sport 3, Sport1 6, Sportdigital1+, TV4 Sportkanalen |
 | 19.12 14:40 | הפועל תל אביב — הפועל חיפה | ליגת ווינר | Sport1 5, ספורט 4 |
+| 19.12 14:45 | Sevilla FC — Racing | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, Ziggo Sport 2, Nova Sport 4, Digi Sport 2, Cytavision Sports8 HD, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, Sport 4 |
 | 19.12 14:45 | Ολυμπιακός Β’ — ΠΑΟΚ Β’ | Superbet League 2 | ΕΡΤ2 ΣΠΟΡ |
-| 19.12 14:45 | Sevilla FC — Racing | LaLiga EA Sports | TV 2 Sport Premium, TV 2 Sport Premium HD, Ziggo Sport 2, Nova Sport 4, Digi Sport 2, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, Sport 4 |
 | 19.12 14:45 | MSV Duisburg — Alemannia Aachen | 3. Liga | Sport 2 - myTeamTV |
 | 19.12 14:45 | TSG Hoffenheim II — Wehen Wiesbaden | 3. Liga | Sport 3 - myTeamTV |
 | 19.12 14:45 | Hansa Rostock — Preußen Münster | 3. Liga | Sport 4 - myTeamTV |
@@ -321,12 +271,13 @@
 | 19.12 15:00 | CE Sabadell — UD Las Palmas | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION |
 | 19.12 15:00 | METRO HOLDİNG KAYSERİSPOR — BOLUSPOR | TRENDYOL 1.LİG FUTBOL | TRT SPOR, TRT Spor |
 | 19.12 15:49 | AMARANTE FC — GD CHAVES | LIGA PORTUGAL 2 | SPORT.TV +, SPORT.TV2 |
-| 19.12 15:54 | SASSUOLO — Parma Calcio | SERIE A | SPORT.TV1, Eleven Sports 2, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 1 (HD), Tring Sport 1, Magenta Sport 1, Digi Sport 4, Azam Sports HD, STC TV, MAX Sport 3, Prima Sport 4, S Sport2, Arena Premium 2, Arena Sport 2, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 19.12 15:54 | SASSUOLO — Parma Calcio | SERIE A | SPORT.TV1, Eleven Sports 2, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 1 (HD), Tring Sport 1, Magenta Sport 1, Digi Sport 4, Cytavision Sports4 HD, Azam Sports HD, STC TV, MAX Sport 3, Prima Sport 4, S Sport2, Arena Premium 2, Arena Sport 2, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 19.12 15:55 | Legia Warszawa — Arriva LOTTO Twarde Pierniki Toruń | PGE Basket Liga | Polsat Sport Extra 4 |
 | 19.12 15:55 | Parma — CSKA | Единая лига ВТБ | Матч ТВ, Телеканал «Матч ТВ», Arena Sport 7 |
 | 19.12 15:55 | Benevento — Pisa | Italian Serie B Soccer | ספורט 5+, Fox Soccer Plus, Arena Sport 5 |
 | 19.12 16:00 | Беневенто — Пиза | Serie B | Футбол |
 | 19.12 16:00 | Varaždin — Lokomotiva | HNL | Arena Sport 3 |
+| 19.12 16:00 | Харьковские Соколы — Прикарпатье-Говерла-КФВ | Суперлига GGBET | Суспільне Спорт |
 | 19.12 16:15 | Bayer 04 Leverkusen — Frankfurt | Bundesliga | Sky Sport Bundesliga, Sky Sport Bundesliga 1, Sky Sport Top Event, V sport 1 HD (N), Eleven Sports 1, Sport1 4, Nova Sport 3, Tring Sport 3, Diema Sport 3, Digi Sport 3, Novasports 3 HD, Azam Sports 3 HD, diemasport 3, Prima Sport 3, Arena Premium 4, Arena Sport 1, Novasports3HD, OneSoccer |
 | 19.12 16:15 | FC Augsburg — SC Paderborn 07 | Bundesliga | Sky Sport Bundesliga 2, Tring Sport 6, Novasports 2HD, PPV1, Arena Premium 5 |
 | 19.12 16:15 | SV Elversberg — Hamburger SV | Bundesliga | Sky Sport Bundesliga 3, Nova Sport 5, Tring Sport 4, Diema Sport, Novasports 6 HD, diemasport, PPV2, TV3 Sport |
@@ -337,19 +288,20 @@
 | 19.12 16:30 | Έλβερσμπεργκ — Αμβούργο | Bundesliga | Novasports6HD |
 | 19.12 16:30 | Gargždai — Rytas | LKL čempionatas | BTV |
 | 19.12 16:50 | Southampton — Blackburn | EFL Championship | V sport 2 HD, Sport1 3, Magenta Sport 3, Arena Sport 7, Arena Sport 8, Arena Sport 6, ספורט 2 |
-| 19.12 16:50 | Leeds — FC Fulham | Premier League | V sport Premier League 1 HD, DAZN 2, Sky Sport Mix, nova sport, Arena Sport 1, Arena Premium 2, Arena Sport 3, Viaplay Sport News DK, V Sport Football, V Sport Football FI, V Sport 1 Suomi, Novasports4HD, Sport1 5 |
-| 19.12 16:50 | Bournemouth — Coventry City FC | Premier League | V sport Premier League 2 HD, DAZN 3, CANAL+ Extra 3, Arena Sport 6, Arena Premium 5, Arena Sport 5, Match4, V Sport 1, V Sport 1 FI |
-| 19.12 16:50 | Manchester City FC — Hull City | Premier League | DAZN 1, Spíler1 TV, Sky Sport Premier League, Sport1 1, V sport Premier League HD, CANAL+ Extra 1, Arena Premium 1, Arena Sport 1, ספורט 1, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
+| 19.12 16:50 | Leeds — FC Fulham | Premier League | V sport Premier League 1 HD, DAZN 2, Sky Sport Mix, Cytavision Sports6 HD, nova sport, Arena Sport 1, Arena Premium 2, Arena Sport 3, Viaplay Sport News DK, V Sport Football, V Sport Football FI, V Sport 1 Suomi, Novasports4HD, Sport1 5 |
+| 19.12 16:50 | Bournemouth — Coventry City FC | Premier League | V sport Premier League 2 HD, DAZN 3, CANAL+ Extra 3, Cytavision Sports5 HD, Arena Sport 6, Arena Premium 5, Arena Sport 5, Match4, V Sport 1, V Sport 1 FI |
+| 19.12 16:50 | Manchester City FC — Hull City | Premier League | DAZN 1, Spíler1 TV, Sky Sport Premier League, Sport1 1, V sport Premier League HD, CANAL+ Extra 1, Cytavision Sports3 HD, Arena Premium 1, Arena Sport 1, ספורט 1, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
 | 19.12 16:57 | DVSC — Paksi FC | OTP Bank Liga | M4 Sport |
+| 19.12 17:00 | Valencia CF — RCD Espanyol de Barcelona | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, CANAL+ Sport, Ziggo Sport 2, Nova Sport 4, Digi Sport 2, Cytavision Sports8 HD, Prima Sport 2, S Sport, Arena Premium 3, Sport 4 |
 | 19.12 17:00 | LGC SAD — LOULETANO | Liga 3 Placard | Canal 11 |
 | 19.12 17:00 | MARÍTIMO W — RIO AVE FC W | Liga BPI | Canal 11 |
 | 19.12 17:00 | CALDAS SC — UNIÃO SANTARÉM | Liga 3 Placard | Canal 11 |
 | 19.12 17:00 | TROFENSE — VITÓRIA SC B | Liga 3 Placard | Canal 11 |
 | 19.12 17:00 | MARCO 09 — SÃO JOÃO VER | Liga 3 Placard | Canal 11 |
-| 19.12 17:00 | Βόλος Elabet — Λεβαδειακός |  | Magenta Sport 2 League |
+| 19.12 17:00 | Βόλος Elabet — Λεβαδειακός | SUPER LEAGUE | Magenta Sport 2 League, Cytavision Sports7 HD |
 | 19.12 17:00 | Манчестър Сити — Хъл Сити | Висша лига | Diema Sport 2, diemasport 2 |
+| 19.12 17:00 | ΚΑΡΜΙΩΤΙΣΣΑ — ΟΜΟΝΟΙΑ 29ης ΜΑΙΟΥ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ | Cytavision Sports1 HD |
 | 19.12 17:00 | Αναγέννηση Καρδίτσας — ΑΕ Λάρισα | Superbet League 2 | ΕΡΤ2 ΣΠΟΡ |
-| 19.12 17:00 | Valencia CF — RCD Espanyol de Barcelona | LaLiga EA Sports | TV 2 Sport Premium, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, TV 2 Sport Premium HD, CANAL+ Sport, Ziggo Sport 2, Nova Sport 4, Digi Sport 2, Prima Sport 2, S Sport, Arena Premium 3, Sport 4 |
 | 19.12 17:00 | Μάντσεστερ Σίτι — Χαλ | Premier League | Novasports Premier League |
 | 19.12 17:00 | Μπόρνμουθ — Κόβεντρι | Premier League | ΝovasportsStart |
 | 19.12 17:00 | Middlesbrough FC — Portsmouth FC | Championship | V Sport Extra |
@@ -357,7 +309,7 @@
 | 19.12 17:15 | Βαλένθια — Εσπανιόλ |  | Magenta Sport 4 League |
 | 19.12 17:15 | Ceuta FC — SD Eibar | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION |
 | 19.12 17:15 | SV Meppen — FC Ingolstadt 04 | 3. Liga | Sport 7 - myTeamTV |
-| 19.12 17:20 | Szombathely — NHSZ-Szolnoki Olajbányász | Férfi kosárlabda NB I | M4 Sport+ |
+| 19.12 17:20 | Szombathely — NHSZ-Szolnoki Olajbányász | Falco KC | M4 Sport+ |
 | 19.12 17:25 | Excelsior — AZ Alkmaar | Чемпионат Нидерландов | СТАРТ ТРИУМФ HD, Sportdigital FUSSBALL2, ESPN 2 Netherlands, Arena Sport 4, Kanal1 Sport, Novasports1HD |
 | 19.12 17:30 | VVV — Utrecht II | Eerste Divisie | ESPN Netherlands |
 | 19.12 17:30 | ΜΑΡΟΥΣΙ — ΠΑΟΚ |  | ΣΚΑΪ |
@@ -374,7 +326,7 @@
 | 19.12 18:20 | Pardubice — SK Slavia Praha ERA NBK | Maxa NBL | ČT sport |
 | 19.12 18:25 | WKS Śląsk Wrocław — Energa Czarni Słupsk | PGE Basket Liga | Polsat Sport 3, Polsat Sport Extra 4 |
 | 19.12 18:30 | RB Leipzig — Dortmund | Bundesliga | Sky Sport Bundesliga, Sky Sport Bundesliga 1, Sky Sport Top Event, V sport 1 HD (N), M+ Vamos 3, Sport1 4, Go3 Sport 2, Tring Sport 3, Digi Sport 2, Novasports PrimeHD, Azam Sports 2 HD, Prima Sport 2, Arena Premium 4, ספורט 3, OneSoccer, TV3 Sport, V Sport Premium, V Sport Premium FI |
-| 19.12 18:49 | AC MILAN — COMO | SERIE A | SPORT.TV1, Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD), Go3 Sport 1, Eleven Sports 1, Sport1 5, Tring Sport 1, TV 2 Sport X, Magenta Sport 1, Magenta Sport Start, Digi Sport 3, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 3, S Sport2, Arena Premium 2, Arena Sport 2, Ziggo Sport 1, Ziggo Sport Kanaal 14, ספורט 4, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 19.12 18:49 | AC MILAN — COMO | SERIE A | SPORT.TV1, Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD), Go3 Sport 1, Eleven Sports 1, Sport1 5, Tring Sport 1, TV 2 Sport X, Magenta Sport 1, Magenta Sport Start, Digi Sport 3, Cytavision Sports4 HD, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 3, S Sport2, Arena Premium 2, Arena Sport 2, Ziggo Sport 1, Ziggo Sport Kanaal 14, ספורט 4, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 19.12 18:51 | UCAM Murcia — San Pablo Burgos | Liga Endesa | DAZN Baloncesto 3, Arena Sport 1 |
 | 19.12 18:55 | FC Lannion — FC Le Mans | Coupe de France | Sportdigital1+, Sport 1 |
 | 19.12 19:00 | Anorthosis — Apollon | KIPARSKA LIGA | Magenta Sport 2, Cablenet Sports 1 HD, Arena 1X2 |
@@ -385,8 +337,8 @@
 | 19.12 19:00 | Rijeka — Slven Belupo | HNL | Arena Sport 3 |
 | 19.12 19:00 | מכבי ראשון לציון — הפועל תל אביב | ליגת העל בכדורסל | ערוץ הספורט, ספורט מובייל |
 | 19.12 19:00 | Juventus — Šiauliai | LKL čempionatas | BTV |
-| 19.12 19:15 | CA Osasuna — Villarreal CF | LaLiga EA Sports | TV 2 Sport Premium, M+ LALIGA 2, M+ LALIGA 2 HDR, TV 2 Sport Premium HD, CANAL+ Sport, Ziggo Sport 2, МАТЧ! Футбол 2 (HD), Nova Sport 4, MAX Sport 4, Prima Sport 5, S Sport, Arena Premium 3, Sport 3, Digi Sport 4, Беларусь 5, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
-| 19.12 19:20 | FC Liverpool — Tottenham Hotspur FC | Premier League | DAZN 1, M+ Liga de Campeones, Sport1 1, Sky Sport Premier League, V sport Premier League HD, CANAL+ Extra 1, Spíler1 TV, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 1, ספורט 1, Novasports Premier League, V Sport 2 Suomi |
+| 19.12 19:15 | CA Osasuna — Villarreal CF | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, M+ LALIGA 2, M+ LALIGA 2 HDR, CANAL+ Sport, Ziggo Sport 2, МАТЧ! Футбол 2 (HD), Nova Sport 4, Cytavision Sports8 HD, CVSPORTS 4K2, MAX Sport 4, Prima Sport 5, S Sport, Arena Premium 3, Sport 3, Digi Sport 4, Беларусь 5, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
+| 19.12 19:20 | FC Liverpool — Tottenham Hotspur FC | Premier League | DAZN 1, M+ Liga de Campeones, Sport1 1, Sky Sport Premier League, V sport Premier League HD, CANAL+ Extra 1, Spíler1 TV, Diema Sport 2, Cytavision Sports3 HD, CVSPORTS 4K1, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 1, ספורט 1, Novasports Premier League, V Sport 2 Suomi |
 | 19.12 19:20 | RB Lipsko — Borussia Dortmund | Liga niemiecka | Eleven Sports 2, Nova Sport 3 |
 | 19.12 19:25 | מכבי נתניה — בית"ר ירושלים | ליגת ווינר | Sport1 3 |
 | 19.12 19:27 | Újpest FC — Ferencvárosi TC | OTP Bank Liga | M4 Sport |
@@ -400,7 +352,7 @@
 | 19.12 19:45 | Fortuna Sittard — Sparta Rotterdam | Eredivisie | ESPN Netherlands |
 | 19.12 19:48 | FC ALVERCA — GIL VICENTE FC | LIGA PORTUGAL BETCLIC | SPORT.TV2 |
 | 19.12 19:50 | MBK Baník Handlová — Inter Basket |  | JOJ Šport 2 |
-| 19.12 20:00 | Κηφισιά Tutu Deals — Ατρόμητος |  | Magenta Sport 1 League |
+| 19.12 20:00 | Κηφισιά Tutu Deals — Ατρόμητος | SUPER LEAGUE | Magenta Sport 1 League, Cytavision Sports6 HD |
 | 19.12 20:00 | Krka — Cedevita | ABA liga | Arena Sport 2, Arena Sport 4 |
 | 19.12 20:21 | Unicaja — Joventut | Liga Endesa | DAZN Baloncesto 2, M+ Vamos, Arena Sport 3 |
 | 19.12 20:25 | Уникаха — Ховентуд | Чемпионат Испании | Старт Баскет |
@@ -421,21 +373,21 @@
 | 19.12 21:30 | Basel — Cirih | Švicarska liga | Arena Premium 1 |
 | 19.12 21:30 | Μπόχουμ — Μαγδεμβούργο | 2.Bundesliga | Novasports4HD |
 | 19.12 21:30 | Milizac — Paris Saint-Germain | Coupe de France | Sportdigital FUSSBALL, Sport1 5, Sportdigital1+, Sport 1 |
-| 19.12 21:34 | AS ROMA — Juventus FC | SERIE A | SPORT.TV3, Go3 Sport 2, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Tring Sport 1, TV 2 Sport X, Digi Sport 2, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 2, S Sport2, Arena Premium 2, Arena Sport 1, TV4 Fotboll, MTV Urheilu 1, Телеканал «Qazsport» |
+| 19.12 21:34 | AS ROMA — Juventus FC | SERIE A | SPORT.TV3, Go3 Sport 2, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Tring Sport 1, TV 2 Sport X, Digi Sport 2, Cytavision Sports4 HD, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 2, S Sport2, Arena Premium 2, Arena Sport 1, TV4 Fotboll, MTV Urheilu 1, Телеканал «Qazsport» |
 | 19.12 21:45 | Ρόμα — Γιουβέντους |  | Magenta Sport 1, Magenta Sport 4K |
 | 19.12 21:45 | Řím — Juventus | Serie A | Sport 1, Sport1 |
-| 19.12 21:50 | FC Barcelona — Real Sociedad | Чемпионат Испании | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 2 (HD), Беларусь 5, Go3 Sport 1, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, TV 2 Sport 1 HD, TV 2 Sport 1, Nova Sport 4, Magenta Sport 3 League, Digi Sport 1, MAX Sport 4, S Sport, Arena Premium 3, Arena Premium 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, ערוץ One, Sport 3 |
+| 19.12 21:50 | FC Barcelona — Real Sociedad | Чемпионат Испании | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 2 (HD), Беларусь 5, Go3 Sport 1, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, TV 2 Sport 1 HD, TV 2 Sport 1, Nova Sport 4, Magenta Sport 3 League, Digi Sport 1, Cytavision Sports8 HD, CVSPORTS 4K2, MAX Sport 4, S Sport, Arena Premium 3, Arena Premium 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, ערוץ One, Sport 3 |
 | 19.12 21:51 | Lleida — Breogán | Liga Endesa | DAZN Baloncesto, Diema Sport 2, diemasport 2, Arena Premium 4 |
 | 19.12 22:00 | SC BRAGA W — VITÓRIA SC W | Liga BPI | Canal 11 |
 | 19.12 22:00 | Utrecht — Heerenveen | Eredivisie | ESPN Netherlands |
 | 19.12 22:00 | UD Almería — Real Valladolid CF | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION, LALIGA TV HYPERMOTION 2 |
 | 19.12 22:18 | FC AROUCA — CASA PIA AC | LIGA PORTUGAL BETCLIC | SPORT.TV1 |
 | 19.12 23:00 | Wisconsin — Auburn | College Basketball | TSN4 |
-| 20.12 00:50 | CA River Plate — Belgrano | Trofeo de Campeones | Sport1 3, Sportdigital FUSSBALL, SPORT.TV1 |
-| 20.12 00:58 | CHARLOTTE HORNETS — Portland | NBA | SPORT.TV2, S Sport, Metro TV, Eurosport 3, Go3 Sport 1, Sky Sport 1, Sport2, Sport 1, Tring Sport 1, Nova Sport 2, Sky Sport Mix, Sky Sport Top Event |
+| 20.12 00:20 | CA River Plate — Belgrano | Liga Argentina. Torneo Clausura | M+ Vamos, Sport1 3, Sportdigital FUSSBALL, SPORT.TV1 |
+| 20.12 00:58 | CHARLOTTE HORNETS — PORTLAND | NBA | SPORT.TV2, Cytavision Sports6 HD, S Sport, Metro TV, Eurosport 3, Sport2, Go3 Sport 1, Sport 1, Sky Sport 1, Tring Sport 1, Nova Sport 2, Sky Sport Mix, Sky Sport Top Event |
 | 20.12 01:00 | Шарлът Хорнетс — Портланд Трейл Блейзърс | NBA | Magenta Sport 4, Diema Sport 2, diemasport 2, ערוץ הספורט, ספורט מובייל |
 | 20.12 01:30 | Arkansas — Arizona | College Basketball | TSN4 |
-| 20.12 03:48 | DENVER NUGGETS — LA LAKERS | NBA | SPORT.TV1, DAZN Baloncesto, Arena Premium 1, ערוץ הספורט, ספורט מובייל, TSN4 |
+| 20.12 03:58 | DENVER NUGGETS — LA LAKERS | NBA | SPORT.TV1, DAZN Baloncesto, Arena Premium 1, ערוץ הספורט, ספורט מובייל |
 | 20.12 04:00 | Wellington Phoenix W — Brisbane Roar FC W | A-League Women | TNT Sports 2 |
 | 20.12 06:00 | USC W — Notre Dame W | Women's College Basketball | TSN2 |
 | 20.12 08:00 | Кэрнс Тайпанс — Перт Уайлдкэтс | Чемпионат Австралии | Старт Баскет |
@@ -452,7 +404,7 @@
 | 20.12 13:15 | NEC — ADO Den Haag | Eredivisie | ESPN 2 Netherlands |
 | 20.12 13:15 | PSV W — Feyenoord W | Eredivisie Women | ESPN 3 Netherlands |
 | 20.12 13:15 | Twente W — AZ W | Eredivisie Women | ESPN Netherlands |
-| 20.12 13:20 | FIORENTINA — Bologna FC | Италия Чемпионаты 16 тур | Телеканал «Qazsport», SPORT.TV2, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 5, Tring Sport 1, Magenta Sport 1, Digi Sport 1, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 1, S Sport2, Arena Premium 2, Arena Sport 1, Match4, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 20.12 13:20 | FIORENTINA — Bologna FC | Италия Чемпионаты 16 тур | Телеканал «Qazsport», SPORT.TV2, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 5, Tring Sport 1, Magenta Sport 1, Digi Sport 1, Cytavision Sports4 HD, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 1, S Sport2, Arena Premium 2, Arena Sport 1, Match4, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 20.12 13:21 | Valencia — Tenerife | Liga Endesa | DAZN Baloncesto, Sport1 3, Cablenet Sports 3 HD, SportKlub, Arena Premium 4 |
 | 20.12 13:25 | Dziki Warszawa — MKS Dąbrowa Górnicza | PGE Basket Liga | Polsat Sport Extra 4, Polsat Sport 1 |
 | 20.12 13:25 | Валенсия — Тенерифе | Чемпионат Испании | СТАРТ ТРИУМФ HD, Diema Sport, diemasport |
@@ -474,19 +426,20 @@
 | 20.12 14:30 | Φενέρμπαχτσε — Τουρκ Τέλεκομ |  | Magenta Sport 5 |
 | 20.12 14:30 | Хайденхайм — Айнтрахт Брауншвайг | Втора Бундеслига | nova sport |
 | 20.12 14:30 | Ντάρμσταντ — Γκρόιτερ Φιρτ | 2.Bundesliga | Novasports6HD |
+| 20.12 14:45 | Rayo Vallecano — Málaga CF | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 2 (HD), Nova Sport 4, Digi Sport 2, Cytavision Sports8 HD, MAX Sport 4, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, Sport 5 |
 | 20.12 14:45 | Πανσερραϊκός — Μαρκό | Superbet League 2 | ΕΡΤ2 ΣΠΟΡ |
-| 20.12 14:45 | Rayo Vallecano — Málaga CF | LaLiga EA Sports | TV 2 Sport Premium, TV 2 Sport Premium HD, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 2 (HD), Nova Sport 4, Digi Sport 2, MAX Sport 4, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, Sport 5 |
 | 20.12 14:45 | RB Leipzig W — TSG 1899 Hoffenheim W | Google Pixel Frauen-Bundesliga | Sport 8 - myTeamTV |
 | 20.12 15:00 | Ράγιο Βαγιεκάνο — Μάλαγα |  | Magenta Sport 3 League |
+| 20.12 15:00 | ΑΕΚ — ΝΕΑ ΣΑΛΑΜΙΝΑ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ | Cytavision Sports1 HD, CVSPORTS 4K1 |
 | 20.12 15:00 | Albacete BP — RCD Mallorca | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION, PPV4 |
 | 20.12 15:00 | ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ — ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ | TRENDYOL 1.LİG FUTBOL | TRT SPOR, TRT Spor |
 | 20.12 15:20 | Feyenoord — FC Twente | Eredivisie | Sportdigital FUSSBALL, СТАРТ HD, Sport1 3, Cablenet Sports 2 HD, ESPN Netherlands, Arena Sport 3, Arena 1X2, Kanal1 Sport |
 | 20.12 15:30 | Cambuur — Groningen | Eredivisie | ESPN 3 Netherlands |
 | 20.12 15:30 | Φέγενορντ — Τβέντε | Eredivisie | Novasports2HD |
 | 20.12 15:40 | פריז — סושו | הגביע הצרפתי | Sport1 6 |
-| 20.12 15:50 | Brighton & Hove Albion FC — Ipswich Town FC | Premier League | V sport Premier League 1 HD, DAZN 1, CANAL+ Extra 1, Diema Sport 2, diemasport 2, Arena Premium 1, Arena Sport 1, V Sport Football, V Sport Football FI |
-| 20.12 15:50 | Sunderland — Crystal Palace | Premier League | V sport Premier League 2 HD, DAZN 3, Sport1 1, Spíler1 TV, Sky Sport 7, Arena Premium 5, Arena Premium 4, Arena Sport 4, ספורט 1, TV3 Max, V Sport 1, V Sport 1 FI |
-| 20.12 15:50 | Nottingham Forest FC — FC Everton | Premier League | V sport Premier League 3 HD, DAZN 2, Sport1 5, Sky Sport 6, CANAL+ Extra 3, Arena Sport 2, Arena Premium 2, Arena Sport 6, Novasports4HD, V Sport Extra |
+| 20.12 15:50 | Brighton & Hove Albion FC — Ipswich Town FC | Premier League | V sport Premier League 1 HD, DAZN 1, CANAL+ Extra 1, Diema Sport 2, Cytavision Sports4 HD, diemasport 2, Arena Premium 1, Arena Sport 1, V Sport Football, V Sport Football FI |
+| 20.12 15:50 | Sunderland — Crystal Palace | Premier League | V sport Premier League 2 HD, DAZN 3, Sport1 1, Spíler1 TV, Sky Sport 7, Cytavision Sports3 HD, Arena Premium 5, Arena Premium 4, Arena Sport 4, ספורט 1, TV3 Max, V Sport 1, V Sport 1 FI |
+| 20.12 15:50 | Nottingham Forest FC — FC Everton | Premier League | V sport Premier League 3 HD, DAZN 2, Sport1 5, Sky Sport 6, CANAL+ Extra 3, Cytavision Sports5 HD, Arena Sport 2, Arena Premium 2, Arena Sport 6, Novasports4HD, V Sport Extra |
 | 20.12 15:50 | LEIXÕES SC — SC FARENSE | LIGA PORTUGAL 2 | SPORT.TV + |
 | 20.12 15:50 | Venezia FC — AC Monza | SERIE A | SPORT.TV2, Eleven Sports 3, PPV3, Arena Premium 5, Arena Sport 5, Sport 4, TV4 Sport Live 1, MTV Urheilu 3 |
 | 20.12 15:50 | Torino FC — Cagliari | Чемпионат Италии | МАТЧ! Футбол 1 (HD), Go3 Sport 2, SPORT.TV3, Eleven Sports 1, Ziggo Sport 2, Tring Sport 1, Magenta Sport 1, Digi Sport 3, Azam Sports 3 HD, MAX Sport 3, Prima Sport 5, S Sport2, Arena Premium 2, Arena Sport 2, Arena Sport 8, Match4, Sport1, TV4 Fotboll, MTV Urheilu 1 |
@@ -506,12 +459,18 @@
 | 20.12 16:30 | Hamburger SV W — FC Bayern München W | Google Pixel Frauen-Bundesliga | Sport 9 - myTeamTV |
 | 20.12 16:55 | Efes — Bahcesehir | Чемпионат Турции | Старт Баскет, Arena Sport 6, Arena Sport 7 |
 | 20.12 16:55 | אנדולו אפס — באחצ'שהיר | כדורסל טורקי | Sport1 4 |
-| 20.12 17:00 | Ολυμπιακός — Παναιτωλικός |  | Magenta Sport 1 League |
-| 20.12 17:00 | Ομόνοια — Άρης Λεμεσού | CYPRUS LEAGUE BY STOIXIMAN - Α' ΚΑΤΗΓΟΡΙΑ | Magenta Sport 3, OMONOIA TV |
+| 20.12 17:00 | Celta de Vigo — Atlético de Madrid | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, TSN4, Go3 Sport 1, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, CANAL+ Sport, Ziggo Sport 1, Ziggo Sport Kanaal 14, Nova Sport 4, Digi Sport 2, Cytavision Sports8 HD, Prima Sport 2, S Sport, Arena Premium 3, Sport 1 |
+| 20.12 17:00 | SPORTING CP W — RP W | Liga BPI | Canal 11 |
+| 20.12 17:00 | PAREDES — VARZIM SC | Liga 3 Placard | Canal 11 |
+| 20.12 17:00 | SC COVILHÃ — CD MAFRA | Liga 3 Placard | Canal 11 |
+| 20.12 17:00 | UD OLIVEIRENSE — ATLÉTICO CP | Liga 3 Placard | Canal 11 |
+| 20.12 17:00 | AD FAFE — LEÇA FC | Liga 3 Placard | Canal 11 |
+| 20.12 17:00 | PAÇOS FERREIRA — VIANENSE | Liga 3 Placard | Canal 11 |
+| 20.12 17:00 | Ολυμπιακός — Παναιτωλικός | SUPER LEAGUE | Magenta Sport 1 League, Cytavision Sports6 HD |
+| 20.12 17:00 | ΟΜΟΝΟΙΑ — Άρης Λεμεσού | CYPRUS LEAGUE BY STOIXIMAN - Α' ΚΑΤΗΓΟΡΙΑ | Magenta Sport 3, OMONOIA TV, Cytavision Sports2 HD, CVSPORTS 4K2 |
 | 20.12 17:00 | Αναντολού Εφές — Μπαχτσεσεχίρ |  | Magenta Sport 4 |
 | 20.12 17:00 | UTA Arad — U. CLUJ | superliga Superliga | Digi Sport 1, Prima Sport 1, Arena Sport 9 |
 | 20.12 17:00 | Олимпиакос — Панетоликос | Суперлига на Гърция | nova sport |
-| 20.12 17:00 | Celta de Vigo — Atlético de Madrid | LaLiga EA Sports | TV 2 Sport Premium, TSN4, Go3 Sport 1, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, TV 2 Sport Premium HD, CANAL+ Sport, Ziggo Sport 1, Ziggo Sport Kanaal 14, Nova Sport 4, Digi Sport 2, Prima Sport 2, S Sport, Arena Premium 3, Sport 1 |
 | 20.12 17:00 | Live Tennis: Schlatter Immobilien Open 2026, Finale — tournament |  | Sky Sport Tennis |
 | 20.12 17:10 | Сельта — Атлетико | Чемпионат Испании | МАТЧ! Футбол 2 (HD), Беларусь 5, MAX Sport 4 |
 | 20.12 17:15 | Θέλτα — Ατλέτικο Μαδρίτης |  | Magenta Sport 4 League |
@@ -534,26 +493,26 @@
 | 20.12 18:00 | Zadar — Cluj | ABA liga | Prima Sport 3, Arena Sport 2, Arena Sport 9 |
 | 20.12 18:00 | Beșiktaș — Rizespor | TURSKA LIGA | Prima Sport 5, Arena Premium 5, Sport 4 |
 | 20.12 18:00 | MUĞLASPOR KULÜBÜ — KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ | TRENDYOL 1.LİG FUTBOL | TRT SPOR, TRT Spor |
-| 20.12 18:00 | FC Arsenal — Manchester United FC | Premier League | Sky Sport Premier League, Sky Sport Top Event, Canal+, Sport1 1, DAZN 1, V sport ultra HD, V sport Premier League HD, CANAL+ Extra 1, Spíler1 TV, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 1, ספורט 1, See, Viasat Ultra HD, V Sport Premium, V Ultra HD, V Sport Premium FI, V Sport Ultra HD FI, V Sport 2 Suomi |
+| 20.12 18:00 | FC Arsenal — Manchester United FC | Premier League | Sky Sport Premier League, Sky Sport Top Event, Canal+, Sport1 1, DAZN 1, V sport ultra HD, V sport Premier League HD, CANAL+ Extra 1, Spíler1 TV, Diema Sport 2, CVSPORTS Multiview, Cytavision Sports3 HD, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 1, ספורט 1, See, Viasat Ultra HD, V Sport Premium, V Ultra HD, V Sport Premium FI, V Sport Ultra HD FI, V Sport 2 Suomi |
 | 20.12 18:10 | Palermo — Virtus Entella | Italian Serie B Soccer | Fox Soccer Plus, Футбол |
 | 20.12 18:20 | Puskás Akadémia FC — ZTE FC | OTP Bank Liga | M4 Sport+ |
 | 20.12 18:20 | 1. FC Union Berlin — TSG 1899 Hoffenheim | Liga niemiecka | Eleven Sports 3, Tring Sport 4, V sport 1 HD (N), Nova Sport 3, Diema Sport 3, Digi Sport 4, Novasports 3 HD, diemasport 3, PPV3, Arena Premium 4, Arena Sport 1, Match4, OneSoccer, TV3 Max, V Sport Football, V Sport Football FI, V Sport 1 Suomi |
 | 20.12 18:25 | Górnik Zamek Książ Wałbrzych — Energa Trefl Sopot | PGE Basket Liga | Polsat Sport Extra 4, Polsat Sport 3 |
-| 20.12 18:30 | ΟΦΗ — Καλαμάτα |  | Magenta Sport 2 League |
+| 20.12 18:30 | ΟΦΗ — Καλαμάτα | SUPER LEAGUE | Magenta Sport 2 League, Cytavision Sports5 HD |
 | 20.12 18:30 | Άρσεναλ — Μάντσεστερ Γ. | Premier League | Novasports Prime |
 | 20.12 18:30 | Ουνιόν Βερολίνου — Χόφενχαϊμ | Bundesliga | Novasports3HD |
 | 20.12 18:30 | Riviera FC — AS Monaco | Prancūzijos futbolo taurė | Sport 1, Sportdigital1+ |
 | 20.12 18:55 | Europa — Gimnàstic | Primera Federación | Esport 3 |
-| 20.12 18:55 | Genoa — UDINESE | SERIE A | SPORT.TV6, Eleven Sports 1, Ziggo Sport 2, Sport1 6, Tring Sport 1, Digi Sport 3, STC TV, Prima Sport 4, S Sport2, Arena Premium 2, Arena Sport 2, Arena Sport 4, TV4 Fotboll, MTV Urheilu 1 |
+| 20.12 18:55 | Genoa — UDINESE | SERIE A | SPORT.TV6, Eleven Sports 1, Ziggo Sport 2, Sport1 6, Tring Sport 1, Digi Sport 3, Cytavision Sports4 HD, STC TV, Prima Sport 4, S Sport2, Arena Premium 2, Arena Sport 2, Arena Sport 4, TV4 Fotboll, MTV Urheilu 1 |
 | 20.12 18:55 | Дженоа — Удинезе | Чемпионат Италии | МАТЧ! Футбол 1 (HD), MAX Sport 3 |
 | 20.12 19:00 | Τζένοα — Ουντινέζε |  | Magenta Sport 1 |
-| 20.12 19:00 | ΑΕΛ Λεμεσού — ΑΠΟΕΛ |  | Magenta Sport 2 |
+| 20.12 19:00 | ΑΕΛ — ΑΠΟΕΛ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ | Magenta Sport 2, Cytavision Sports1 HD, CVSPORTS 4K1 |
 | 20.12 19:00 | Vienna — Dubai | ABA liga | Arena Sport 6, Arena Sport 4 |
 | 20.12 19:00 | Tauragė — Neptūnas | LKL čempionatas | BTV |
 | 20.12 19:00 | Janov — Udinese | Serie A | Sport1 |
-| 20.12 19:15 | Alavés — Elche CF | LaLiga EA Sports | TV 2 Sport Premium, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, TV 2 Sport Premium HD, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 2 (HD), MAX Sport 4, Prima Sport 2, Arena Premium 3, ערוץ One, Sport 5 |
+| 20.12 19:15 | Alavés — Elche CF | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 2 (HD), Cytavision Sports8 HD, MAX Sport 4, Prima Sport 2, Arena Premium 3, ערוץ One, Sport 5 |
 | 20.12 19:15 | 1. FSV Mainz 05 W — Bayer 04 Leverkusen W | Google Pixel Frauen-Bundesliga | Sport 8 - myTeamTV |
-| 20.12 19:25 | Getafe CF — UD Levante | Liga hiszpańska | CANAL+ Sport, Nova Sport 4, Digi Sport 2, DAZN LALIGA 2, PPV2, S Sport, Arena Sport 3, Arena Premium 4, Sport 1 |
+| 20.12 19:25 | Getafe CF — UD Levante | Liga hiszpańska | CANAL+ Sport, Nova Sport 4, Digi Sport 2, Cytavision Sports6 HD, DAZN LALIGA 2, PPV2, S Sport, Arena Sport 3, Arena Premium 4, Sport 1 |
 | 20.12 19:25 | Хетафе — Леванте | Чемпионат Испании | МАТЧ! Футбол 3 (HD), Magenta Sport 4 League |
 | 20.12 19:30 | Αλαβές — Έλτσε |  | Magenta Sport 3 League |
 | 20.12 19:30 | Aris — AEK | Суперлига на Гърция | Novasports1 League HD, nova sport, Arena Sport 5, Arena Sport 6, Novasports1 League |
@@ -567,6 +526,7 @@
 | 20.12 19:55 | Панатинаикос — Лефкадас | Чемпионат Греции | Старт Баскет |
 | 20.12 19:55 | הפועל באר שבע — הפועל רמת גן | ליגת ווינר | Sport1 3, ספורט 2 |
 | 20.12 19:57 | Paris Basketball — Dijon | Ball Betclic Elite | L'Equipe, Arena Sport 9 |
+| 20.12 20:00 | SL BENFICA W — VALADARES GAIA W | Liga BPI | Canal 11 |
 | 20.12 20:00 | Dinamo B. — Rapid B. | superliga Superliga | Digi Sport 1, Prima Sport 1, Arena Sport 4 |
 | 20.12 20:00 | DINAMO B — RAPID B | RUMUNJSKA LIGA | Arena Sport 8 |
 | 20.12 20:00 | UConn W — LSU W | Women's College Basketball | TSN3 |
@@ -581,308 +541,102 @@
 | 20.12 21:00 | USM Alger — CS Sfaxien | CAF Confederation Cup | Azam Sports HD |
 | 20.12 21:00 | Άιντχoφεν — Τσβόλε | Eredivisie | ΝovasportsStart |
 | 20.12 21:30 | Avellino — Livorno- 16a g.ta |  | Rai Sport |
-| 20.12 21:30 | Atalanta BC — Napoli | Serie A Football | TNT Sports 1, Go3 Sport 2, SPORT.TV4, Polsat Sport 2, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 4, Tring Sport 1, TV 2 Sport X, Magenta Sport 1, Digi Sport 3, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 3, Arena Premium 2, Arena Sport 1, ספורט 3, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
-| 20.12 21:50 | RC Deportivo — Real | Чемпионат Испании | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 2 (HD), Беларусь 5, Go3 Sport 1, TV 2 Sport 1 HD, TV 2 Sport 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, Nova Sport 4, Magenta Sport 3 League, Digi Sport 2, MAX Sport 4, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, ערוץ One, Sport 1 |
+| 20.12 21:30 | Atalanta BC — Napoli | Serie A Football | TNT Sports 1, Go3 Sport 2, SPORT.TV4, Polsat Sport 2, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 4, Tring Sport 1, TV 2 Sport X, Magenta Sport 1, Digi Sport 3, Cytavision Sports4 HD, Azam Sports 3 HD, STC TV, MAX Sport 3, Prima Sport 3, Arena Premium 2, Arena Sport 1, ספורט 3, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 20.12 21:50 | RC Deportivo — Real | Чемпионат Испании | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 2 (HD), Беларусь 5, Go3 Sport 1, TV 2 Sport 1 HD, TV 2 Sport 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, Nova Sport 4, Magenta Sport 3 League, Digi Sport 2, Cytavision Sports8 HD, CVSPORTS 4K2, MAX Sport 4, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, ערוץ One, Sport 1 |
 | 20.12 21:55 | CD Castellón — Granada CF | LALIGA HYPERMOTION | Nova Sport 3, LALIGA TV HYPERMOTION, LALIGA TV HYPERMOTION 2, PPV1 |
 | 20.12 21:55 | RC Lens — US Reipertswiller | Coupe de France | Sportdigital1+, Sport 1 |
 | 20.12 21:55 | Brooklyn Nets — Washington Wizards | NBA | Sky Sport 4 |
 | 20.12 22:20 | SANTA CLARA — VITÓRIA SC | LIGA PORTUGAL BETCLIC | SPORT.TV1 |
-| 20.12 22:30 | Toronto „Raptors“ — Houston Rockets | NBA | Eurosport 1 HD (N), DAZN Baloncesto 3, S Sport2, TVP Sport, Arena Premium 1, Tring Sport 2, Sport2, TSN4, Magenta Sport 4, Diema Sport 2, diemasport 2, Go3 Sport 3, TV6, Eurosport 1 DK, Nova Sport 1 |
+| 20.12 22:30 | Toronto „Raptors“ — Houston Rockets | NBA | Eurosport 1 HD (N), Cytavision Sports7 HD, DAZN Baloncesto 3, S Sport2, TVP Sport, Arena Premium 1, Tring Sport 2, Sport2, TSN4, Magenta Sport 4, Diema Sport 2, diemasport 2, Go3 Sport 3, TV6, Eurosport 1 DK, Nova Sport 1 |
 | 20.12 22:30 | Σάντα Κλάρα — Βιτόρια Γκιμαράες |  | Magenta Sport 2 |
 | 20.12 23:00 | MEMPHIS GRIZZLIES — PHOENIX SUNS | NBA | SPORT.TV2 |
 | 21.12 00:00 | UCLA W — Texas W | Women's College Basketball | TSN2 |
-| 21.12 01:00 | Sacramento — Miami | NBA | S Sport, Sport2, Tring Sport 1, Nova Sport 2 |
+| 21.12 01:00 | Miami Heat — Sacramento Kings | NBA | Cytavision Sports6 HD, S Sport, Sport2, Go3 Sport 1, Tring Sport 1, Nova Sport 2 |
 | 21.12 02:00 | Atlanta Hawks — Oklahoma City Thunder | NBA | DAZN Baloncesto 2 |
 | 21.12 02:30 | Notre Dame W — South Carolina W | Women's College Basketball | TSN2 |
 | 21.12 03:00 | BOSTON CELTICS — DETROIT PISTONS | NBA | SPORT.TV1 |
 | 21.12 05:00 | Duke W — USC W | Women's College Basketball | TSN2 |
-| 21.12 16:40 | AL RIYADH — AL HILAL | LIGA ARÁBIA SAUDITA | SPORT.TV1, Prima Sport 1 |
-| 21.12 18:45 | VfL Wolfsburg W — 1. FC Union Berlin W | Google Pixel Frauen-Bundesliga | Sport 1 - myTeamTV |
-| 21.12 18:55 | TRABZONSPOR — KOCAELISPOR | SUPERLIGA TURCA | SPORT.TV3, Prima Sport 2 |
-| 21.12 18:55 | AL ITTIHAD — AL SHABAB | LIGA ARÁBIA SAUDITA | SPORT.TV1, Sportdigital FUSSBALL2 |
+| 21.12 10:00 | Macarthur FC — Central Coast Mariners | A-League Men | TNT Sports 2 |
+| 21.12 16:40 | Al Riyadh — Al Hilal | Liga Saudí | M+ Vamos, SPORT.TV1, Prima Sport 1 |
+| 21.12 18:45 | VfL Wolfsburg W — 1. FC Union Berlin W | Google Pixel Frauen-Bundesliga | Sport 1 - myTeamTV, Viaplay TV (FI) |
+| 21.12 18:55 | Hamkam — Kongsvinger | Kvalifisering Eliteserien | TV 2 Sport 1 HD, TV 2 Sport 1 |
+| 21.12 18:55 | Al Ittihad — Al Shabab | Liga Saudí | M+ Vamos 2, SPORT.TV1, Sportdigital FUSSBALL2 |
+| 21.12 18:55 | TRABZONSPOR — KOCAELISPOR | SUPERLIGA TURCA | SPORT.TV3, Sport1 4, Prima Sport 2, Arena Premium 2 |
 | 21.12 18:55 | Euvic GTK Gliwice — Anwil Włocławek | PGE Basket Liga | Polsat Sport Extra 4 |
+| 21.12 19:00 | KRASAVA Ε.Ν.Υ — ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ | Cytavision Sports2 HD |
+| 21.12 19:00 | ΑΕΛ — ΑΠΟΛΛΩΝ | ECOMMBX BASKET LEAGUE | Cytavision Sports6 HD |
+| 21.12 19:00 | ΟΛΥΜΠΙΑΚΟΣ — ΠΑΦΟΣ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ | Cytavision Sports1 HD |
+| 21.12 19:30 | Ilirija — SC Derby | ABA LIGA | Arena Premium 4 |
 | 21.12 20:00 | Universitatea Craiova — Otelul Galati | superliga Superliga | Digi Sport 1, Prima Sport 1 |
-| 21.12 20:35 | RIO AVE FC — SL BENFICA | LIGA PORTUGAL BETCLIC | SPORT.TV2, Eleven Sports 1, Digi Sport 2 |
-| 21.12 21:55 | Athletic Bilbao — Real Betis | Liga hiszpańska | CANAL+ Sport, Digi Sport 4, Prima Sport 2 |
-| 21.12 21:55 | Chelsea FC — Aston Villa FC | Liga angielska | CANAL+ Extra 1, Sky Sport Premier League, Sky Sport Top Event, Diema Sport 2, SuperSport 3 Digitalb |
-| 21.12 22:35 | FC Famalicao — FC PORTO | LIGA PORTUGAL BETCLIC | SPORT.TV1, Eleven Sports 1, Sportdigital FUSSBALL, Digi Sport 2 |
+| 21.12 20:35 | RIO AVE FC — SL BENFICA | LIGA PORTUGAL BETCLIC | SPORT.TV2, Eleven Sports 1, Ziggo Sport 2, Sport1 3, Magenta Sport 2, Magenta Sport Start, Digi Sport 2, Cytavision Sports4 HD, Arena Premium 3, Sport2, Kanal1 Sport, Sport 1 |
+| 21.12 21:30 | RC Celta B — CD Eldense | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION |
+| 21.12 21:45 | Athletic Bilbao — Real Betis Balompie | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, Go3 Sport 1, CANAL+ Sport, Ziggo Sport 3, Spíler2 TV, Nova Sport 4, Magenta Sport 3 League, Digi Sport 4, Cytavision Sports8 HD, CVSPORTS 4K1, MAX Sport 4, DAZN LALIGA, Prima Sport 2, Arena Premium 2, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
+| 21.12 21:45 | Chelsea FC — Aston Villa FC | Labdarúgás: Premier League | Match4, DAZN 1, M+ Vamos, Sport1 1, V sport Premier League HD, CANAL+ Extra 1, Sky Sport Premier League, Sky Sport Top Event, Diema Sport 2, Cytavision Sports3 HD, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, TV3 Plus, Viasat Ultra HD, V Sport Premium, V Ultra HD, V Sport Premium FI, V Sport Ultra HD FI, V Sport 2 Suomi |
+| 21.12 22:00 | Τσέλσι — Άστον Βίλα | Premier League | Novasports Prime |
+| 21.12 22:35 | FC FAMALICÃO — FC PORTO | LIGA PORTUGAL BETCLIC | SPORT.TV1, Eleven Sports 1, Ziggo Sport 2, Ziggo Sport 5, Sport1 3, Sportdigital FUSSBALL, Magenta Sport 3, Digi Sport 2, Cytavision Sports7 HD, Arena Premium 3, Sport2, Kanal1 Sport |
+| 22.12 02:00 | Кливланд Кавалиърс — Ню Йорк Никс |  | Diema Sport 3, diemasport 3 |
+| 22.12 02:00 | CHARLOTTE HORNETS — PHILADELPHIA 76ERS | NBA | SPORT.TV1 |
+| 22.12 02:00 | Cleveland Cavaliers — New York Knicks | NBA | Eurosport 3, Sport1, TSN2, Sky Sport Mix, Sky Sport Top Event |
+| 22.12 13:25 | Konyaspor — Uemraniyespor | Tuerkiye Kupasi | Sportdigital FUSSBALL |
+| 22.12 16:55 | Adana 01 FK — Amed SK | Tuerkiye Kupasi | Sportdigital FUSSBALL |
+| 22.12 18:45 | Besiktas — Fenerbahce | Euroliga | Sport 2 - myTeamTV, Polsat Sport Extra 4, Novasports 5 HD, MAX Sport 3 |
+| 22.12 19:00 | KERAVNOS — SLUC NANCY BASKET | FIBA EUROPE CUP | Cytavision Sports6 HD |
+| 22.12 19:00 | Лиеткабелис Паневезис — Балкан Ботевград | Еврокупа | MAX Sport 2 |
+| 22.12 19:20 | BMA365 Bamberg Baskets — Peristeri Betsson |  | Sport 3 - myTeamTV |
+| 22.12 19:25 | Fenerbahce — Erzincanspor | Tuerkiye Kupasi | Sportdigital FUSSBALL |
+| 22.12 19:50 | LEIRIA — FC FELGUEIRAS | LIGA PORTUGAL 2 | SPORT.TV4, SPORT.TV + |
+| 22.12 19:50 | Aris Thessaloniki — Rostock Seawolves |  | Sport 4 - myTeamTV, Novasports 4 HD |
+| 22.12 19:50 | WKS Śląsk Wrocław — NINERS Chemnitz | EuroCup | Sport 5 - myTeamTV, Polsat Sport 3 |
+| 22.12 20:30 | FC Bayern München — Olympiakos Piräus |  | Sport 6 - myTeamTV, Novasports PrimeHD |
+| 22.12 20:30 | Hapoel IBI Tel Aviv — Partizan Mozzart Bet Belgrad |  | Sport 7 - myTeamTV, Novasports Start HD |
+| 22.12 20:35 | SC BRAGA — ACADÉMICO | LIGA PORTUGAL BETCLIC | SPORT.TV2 |
+| 22.12 20:45 | Villeurbanne — FC Barcelona | Euroliga | Sport 8 - myTeamTV, Polsat Sport Extra 4, Novasports 3 HD |
+| 22.12 20:50 | ALBA BERLIN — SK Slavia Praha ERA NBK |  | Sport 9 - myTeamTV |
+| 22.12 21:15 | Virtus Bologna — Real Madrid | EUROLIGA | Sport 10 - myTeamTV, SPORT.TV6, Novasports 5 HD, MAX Sport 2 |
+| 22.12 21:40 | Sporting CP — GD Estoril Praia | Liga portugalska | Eleven Sports 1, SPORT.TV1, Sportdigital FUSSBALL, Digi Sport 1, Cytavision Sports7 HD |
+| 22.12 21:50 | INTER — SS Lazio | SUPERTAÇA DE ITÁLIA | SPORT.TV3, Polsat Sport 1, Cytavision Sports4 HD, Cytavision Sports5 HD, Tring Sport 1 |
+| 22.12 22:00 | Интер — Лацио | Супер Купа Италия | MAX Sport 3 |
 
 ## Строки по сайтам
 
 | Когда | Сайт | Канал | Матч | Лига |
 |---|---|---|---|---|
-| 15.12 02:00 | sport1tv.hu | Sport1 HU | Orlando Magic — Philadelphia 76ers | NBA |
-| 15.12 02:00 | tvarenasport.ba | Arena Premium 1 | Orlando — Philadelphia | NBA |
-| 15.12 02:00 | tvarenasport.com | Arena Premium 1 | Orlando — Philadelphia | NBA |
-| 15.12 02:00 | sportklub.hr | Sport Klub 1 | Orlando — Philadelphia | NBA liga |
-| 15.12 02:00 | port.hu | Sport1 | Orlando Magic — Philadelphia 76ers | Kosárlabda: NBA |
-| 15.12 02:00 | tv3.lt | Go3 Sport 1 | 76ers — Magic | NBA rungtynės |
-| 15.12 02:00 | ipko.tv | Sport 1 | NBA Philadelphia — Orlando |  |
-| 15.12 02:00 | magentatv.de | Sky Sport Mix | Orlando Magic — Philadelphia 76ers | NBA |
-| 15.12 02:00 | magentatv.de | Sky Sport Top Event | Orlando Magic — Philadelphia 76ers | NBA |
-| 15.12 02:05 | oneplay.cz | Nova Sport 6 | Orlando Magic — Philadelphia 76ers |  |
-| 15.12 02:29 | sporttv.pt | SPORT.TV1 | BOSTON CELTICS — WASHINGTON WIZARDS | NBA |
-| 15.12 03:00 | cosmotetv.gr | Magenta Sport 4 | Σικάγο Μπουλς — Μαϊάμι Χιτ |  |
-| 15.12 03:30 | ssport.tv | S Sport | New York Knicks — Houston Rockets | NBA |
-| 15.12 10:30 | tv24.co.uk | TNT Sports 1 | Adelaide United — Brisbane Roar FC | A-League Men |
-| 15.12 16:00 | tvarenasport.ba | Arena Sport 1 | Parma — Igokea | VTB Kup |
-| 15.12 16:30 | tvarenasport.com | Arena Premium 4 | Parma — Igokea | VTB KUP |
-| 15.12 17:00 | yallakora.com | ON Sport | الجونة — أبو قير للاسمدة | Egyptian league |
-| 15.12 17:20 | sporttv.pt | SPORT.TV2 | GD CHAVES — FC PORTO B | LIGA PORTUGAL 2 |
-| 15.12 18:00 | diemaxtra.nova.bg | Diema Sport | Левски — Лудогорец | Sesame Купа на България |
-| 15.12 18:00 | sportklub.hr | Sport Klub 2 | Levski — Ludogorets | Nogomet - Bugarski kup |
-| 15.12 18:45 | magentatv.de | Sport 10 - myTeamTV | Maccabi Rapyd Tel Aviv — Zalgiris Kaunas |  |
-| 15.12 18:55 | movistarplus.es | M+ Liga de Campeones | Al Ahli — Al Ettifaq | Liga Saudí |
-| 15.12 18:55 | movistarplus.es | M+ Vamos 2 | Al Ahli — Al Ettifaq | Liga Saudí |
-| 15.12 18:55 | sporttv.pt | SPORT.TV1 | AL AHLI — AL ETTIFAQ | LIGA ARÁBIA SAUDITA |
-| 15.12 19:00 | digisport.ro | Digi Sport 1 | Concordia Chiajna — Steaua | digisport Liga a 2-a |
-| 15.12 19:00 | epg.cyta.com.cy | Cytavision Sports1 HD | ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ — ΟΜΟΝΟΙΑ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
-| 15.12 19:00 | epg.cyta.com.cy | PPV1 | ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ — ΟΜΟΝΟΙΑ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
-| 15.12 19:00 | epg.cyta.com.cy | OMONOIA TV | ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ — ΟΜΟΝΟΙΑ | CYPRUS LEAGUE BY STOIXIMAN - Α' ΚΑΤΗΓΟΡΙΑ |
-| 15.12 19:00 | epg.cyta.com.cy | Novasports 2HD | Maccabi Tel Aviv — Zalgiris Kaunas |  |
-| 15.12 19:00 | maxsport.live | MAX Sport 2 | Балкан Ботевград — Рома | Еврокупа |
-| 15.12 19:00 | programetv.ro | Digi Sport 1 | Concordia Chiajna — Steaua | Liga a 2-a |
-| 15.12 19:00 | programetv.ro | Prima Sport 1 | Concordia Chiajna — Steaua | LIGA 2 |
-| 15.12 19:00 | tvarenasport.ba | Arena Premium 2 | Maccabi Tel Aviv — Žalgiris | Euroliga |
-| 15.12 19:00 | tvarenasport.ba | Arena Premium 3 | Balkan — BC Roma | Eurocup |
-| 15.12 19:00 | tvarenasport.com | Arena Premium 2 | Maccabi Tel Aviv — Zalgiris | EVROLIGA |
-| 15.12 19:00 | sportklub.hr | Sport Klub 6 | Maccabi — Zalgiris | Euroleague |
-| 15.12 19:00 | sportklub.hr | Sport Klub 7 | Balkan Botevgrad — Roma | Eurocup |
-| 15.12 19:00 | sport5.co.il | ערוץ הספורט | מכבי תל אביב — ז׳לגיריס | יורוליג |
-| 15.12 19:00 | sport5.co.il | ספורט מובייל | מכבי תל אביב — ז׳לגיריס | יורוליג |
-| 15.12 19:00 | novasports.gr | Novasports2HD | Μακάμπι Τελ Αβίβ — Ζάλγκιρις Κάουνας | EuroLeague |
-| 15.12 19:00 | magentatv.de | Sport 2 - myTeamTV | Anadolu Efes Istanbul — Partizan Mozzart Bet Belgrad | EuroLeague |
-| 15.12 19:10 | oneplaysport.cz | Oneplay Sport 1 | Anadolu Efes Istanbul — Partizan Bělehrad | EL |
-| 15.12 19:10 | oneplaysport.cz | Oneplay Sport 4 | Anadolu Efes Istanbul — Partizan Bělehrad | EL |
-| 15.12 19:10 | sport5.co.il | ספורט 5 Live | אנדולו אפס — פרטיזן בלגרד | יורוליג |
-| 15.12 19:10 | oneplay.cz | Oneplay Sport 1 | Anadolu Efes Istanbul — Partizan Bělehrad | EL |
-| 15.12 19:10 | oneplay.cz | Oneplay Sport 4 | Anadolu Efes Istanbul — Partizan Bělehrad | EL |
-| 15.12 19:15 | epg.cyta.com.cy | Novasports 3 HD | Anadolu Efes — Partizan |  |
-| 15.12 19:15 | maxsport.live | MAX Sport 3 | Анадолу Ефес — Партизан | Евролига |
-| 15.12 19:15 | ssport.tv | S Sport2 | Anadolu Efes — Partizan | EuroLeague |
-| 15.12 19:15 | tvarenasport.ba | Arena Sport 1 | Anadolu Efes — Partizan | Euroliga |
-| 15.12 19:15 | tvarenasport.com | Arena Premium 1 | Efes — Partizan | EVROLIGA |
-| 15.12 19:15 | sportklub.hr | Sport Klub 3 | Efes — Partizan | Euroleague |
-| 15.12 19:15 | novasports.gr | Novasports3HD | Αναντολού Εφές — Παρτίζαν | EuroLeague |
-| 15.12 19:20 | sport5.co.il | ספורט 5+ | הפועל חבל מודיעין — מכבי קרית מוצקין | ליגה לאומית בכדורסל |
-| 15.12 19:25 | ntvplus.tv | Старт Баскет | Вилпас — АЕК | Лига Чемпионов |
-| 15.12 19:25 | port.hu | Spíler1 TV | Al Ahli — Al Ettifaq | Labdarúgás: Roshn Saudi League |
-| 15.12 19:25 | webtv.sk | Nova Sport 1 | Salon Vilpas — AEK BC |  |
-| 15.12 19:25 | oneplay.cz | Nova Sport 1 | Salon Vilpas — AEK BC |  |
-| 15.12 19:30 | cosmotetv.gr | Magenta Sport 4 | Σαλόν Βίλπας — ΑΕΚ |  |
-| 15.12 19:30 | tvarenasport.ba | Arena Sport 6 | Salon — AEK | Eurocup |
-| 15.12 19:30 | tvarenasport.com | Arena Premium 5 | Salon — AEK | FIBA LIGA ŠAMPIONA |
-| 15.12 19:30 | sportklub.hr | Sport Klub 5 | Vilpas — AEK | Liga prvaka |
-| 15.12 19:45 | sport1tv.hu | Sport2 HU | Zamora CF — Betis | Spanyol Kupa |
-| 15.12 19:45 | port.hu | Sport2 | Zamora CF — Betis | Labdarúgás: Spanyol Kupa |
-| 15.12 19:50 | movistarplus.es | M+ LALIGA 2 | Zamora — Real Betis | Copa del Rey Mapfre |
-| 15.12 19:50 | movistarplus.es | M+ Liga de Campeones 2 | Europa — Málaga | Copa del Rey Mapfre |
-| 15.12 19:50 | poverkhnost.tv | Sport 2 | Аль-Васл — Аль-Иттихад | AFC Champions League Elite |
-| 15.12 19:50 | webtv.sk | JOJ Šport 2 | Patrioti Levice — Dinamo Bukurešť |  |
-| 15.12 19:55 | teleman.pl | Eleven Sports 2 | Zamora CF — Real Betis Balompie | Puchar Hiszpanii |
-| 15.12 19:55 | ziggosport.nl | Ziggo Sport 1 | Zamora — Real Betis |  |
-| 15.12 19:55 | ziggosport.nl | Ziggo Sport Kanaal 14 | Zamora — Real Betis |  |
-| 15.12 19:55 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Самора — Бетис | Кубок Испании |
-| 15.12 19:55 | sport1.maariv.co.il | Sport1 5 | זמורה — ריאל בטיס | הגביע הספרדי |
-| 15.12 20:00 | digisport.ro | Digi Sport 1 | Concordia Chiajna — Steaua | digisport Liga a 2-a |
-| 15.12 20:00 | tvarenasport.hr | Arena Sport 7 | ZAMORA — BETIS | COPA DEL REY |
-| 15.12 20:00 | yallakora.com | ON Sport | القناة — الاتحاد السكندري | Egyptian league |
-| 15.12 20:00 | yallakora.com | ON Sport Max | وادي دجلة — سيراميكا كليوباترا | Egyptian league |
-| 15.12 20:15 | magentatv.de | Sport 3 - myTeamTV | Skyliners Frankfurt — London Lions |  |
-| 15.12 20:25 | sport1.maariv.co.il | Sport1 1 | דרטונה — אריס סלוניקי | היורוקאפ |
-| 15.12 20:30 | epg.cyta.com.cy | Novasports 4 HD | Derthona — Aris |  |
-| 15.12 20:30 | tvarenasport.com | Arena Sport 3 | Tortona — Aris | EVROKUP |
-| 15.12 20:30 | sportklub.hr | Sport Klub 9 | Tortona — Aris | Eurocup |
-| 15.12 20:30 | novasports.gr | Novasports4HD | Ντερτόνα — Άρης | EuroCup |
-| 15.12 20:45 | magentatv.de | Sport 4 - myTeamTV | Rostock Seawolves — Le Mans |  |
-| 15.12 20:50 | teleman.pl | TVP Sport | Legia Warszawa — KK Cibona Zagrzeb | Liga Mistrzów |
-| 15.12 20:55 | movistarplus.es | Teledeporte | Reggiana — Unicaja | Basketball Champions League |
-| 15.12 20:55 | teleman.pl | Polsat Sport Extra 4 | Napoli Basketball — WKS Śląsk Wrocław | EuroCup |
-| 15.12 20:55 | teleman.pl | Polsat Sport 3 | Napoli Basketball — WKS Śląsk Wrocław | EuroCup |
-| 15.12 20:55 | ntvplus.tv | СТАРТ HD | Реджана — Уникаха | Лига Чемпионов |
-| 15.12 20:55 | ntvplus.tv | СТАРТ ТРИУМФ HD | Легия — Цибона | Лига Чемпионов |
-| 15.12 20:55 | ntvplus.tv | Старт Баскет | Страсбур — Галатасарай | Лига Чемпионов |
-| 15.12 20:55 | oneplay.cz | Nova Sport 6 | Pallacanestro Reggiana — Unicaja |  |
-| 15.12 21:00 | tvarenasport.ba | Arena Sport 4 | Legia — Cibona | FIBA Liga prvaka |
-| 15.12 21:00 | tvarenasport.com | Arena Sport 6 | Strasbourg — Galatasaray | FIBA LIGA ŠAMPIONA |
-| 15.12 21:00 | sportklub.hr | Sport Klub 1 | Legia — Cibona | Liga prvaka |
-| 15.12 21:00 | sport5.co.il | ערוץ הספורט | פנרבחצ׳ה — הפועל תל אביב | יורוליג |
-| 15.12 21:00 | sport5.co.il | ספורט מובייל | פנרבחצ׳ה — הפועל תל אביב | יורוליג |
-| 15.12 21:00 | tv3.lt | Go3 Sport 3 | Fenerbahce — Hapoel TA | Basketbols: Eirolīga |
-| 15.12 21:00 | magentatv.de | Sport 5 - myTeamTV | Fenerbahce Tarfin Istanbul — Hapoel IBI Tel Aviv |  |
-| 15.12 21:15 | epg.cyta.com.cy | Novasports 5 HD | Fenerbahce — Hapoel Tel Aviv |  |
-| 15.12 21:15 | ssport.tv | S Sport | Fenerbahçe Tarfin — Hapoel Tel Aviv | EuroLeague |
-| 15.12 21:15 | tvarenasport.ba | Arena Sport 1 | Fenerbahce — Hapoel | Euroliga |
-| 15.12 21:15 | tvarenasport.com | Arena Premium 2 | Fenerbahce — Hapoel Tel Aviv | EVROLIGA |
-| 15.12 21:15 | sportklub.hr | Sport Klub 6 | Fenerbahce — Hapoel Tel Aviv | Euroleague |
-| 15.12 21:15 | novasports.gr | Novasports5HD | Φενέρμπαχτσε — Χάποελ Τελ Αβίβ | EuroLeague |
-| 15.12 21:15 | tv3.lt | Go3 Sport Open | Valencia — Dubai | Eurolygos rungtynės |
-| 15.12 21:15 | magentatv.de | Sport 6 - myTeamTV | Valencia Basket — Dubai Basketball |  |
-| 15.12 21:15 | magentatv.de | Sport 7 - myTeamTV | Virtus Bologna — ASVEL Villeurbanne |  |
-| 15.12 21:24 | sporttv.pt | SPORT.TV3 | MANRESA — BAHCESEHIR ISTANBUL | EUROCUP |
-| 15.12 21:25 | trt.net.tr | TRT SPOR YILDIZ | MANRESA — BAHÇEŞEHİR KOLEJİ | BKT EUROCUP SEZONU |
-| 15.12 21:25 | sport5.co.il | 5MAX | ולנסיה — דובאי | יורוליג |
-| 15.12 21:30 | epg.cyta.com.cy | Novasports 2HD | Valencia — Dubai Basketball |  |
-| 15.12 21:30 | movistarplus.es | M+ Vamos | Valencia Basket — Dubai | Euroliga de baloncesto |
-| 15.12 21:30 | tvarenasport.ba | Arena Premium 4 | Valencia — Dubai | Euroliga |
-| 15.12 21:30 | tvarenasport.ba | Arena Sport 3 | Bologna — Asvel | Euroliga |
-| 15.12 21:30 | tvarenasport.ba | Arena Sport 5 | Paris — Olympiakos | Euroliga |
-| 15.12 21:30 | tvarenasport.ba | Arena Sport 6 | Manresa — Bahcesehir | Eurocup |
-| 15.12 21:30 | tvarenasport.com | Arena Premium 3 | Valencia — Dubai | EVROLIGA |
-| 15.12 21:30 | tvarenasport.com | Arena Sport 2 | Virtus Bologna — ASVEL | EVROLIGA |
-| 15.12 21:30 | tvarenasport.com | Arena Sport 4 | Manresa — Bahcesehir | EVROKUP |
-| 15.12 21:30 | sportklub.hr | Sport Klub 10 | Manresa — Bahcesehir | Eurocup |
-| 15.12 21:30 | sportklub.hr | Sport Klub 2 | Valencia — Dubai | Euroleague |
-| 15.12 21:30 | sportklub.hr | Sport Klub 4 | Virtus — Asvel | Euroleague |
-| 15.12 21:30 | novasports.gr | Novasports2HD | Βαλένθια — Ντουμπάι | EuroLeague |
-| 15.12 21:30 | novasports.gr | ΝovasportsStart | Βίρτους Μπολόνια — Βιλερμπάν | EuroLeague |
-| 15.12 21:30 | tv3.lt | Go3 Sport 1 | Real — Bayern | Eurolygos rungtynės |
-| 15.12 21:30 | tv3.lt | Go3 Sport 2 | Paris — Olympiacos | Eurolygos rungtynės |
-| 15.12 21:30 | magentatv.de | Sport 8 - myTeamTV | Real Madrid — FC Bayern München |  |
-| 15.12 21:30 | magentatv.de | Sport 9 - myTeamTV | Paris Basketball — Olympiakos Piräus |  |
-| 15.12 21:30 | epg.cyta.com.cy | Novasports Start HD | Virtus Bologna — ASVEL Villeurbanne |  |
-| 15.12 21:40 | oneplaysport.cz | Oneplay Sport 1 | Paris Basketball — Olympiakos Pireus | EL |
-| 15.12 21:40 | oneplaysport.cz | Oneplay Sport 4 | Paris Basketball — Olympiakos Pireus | EL |
-| 15.12 21:40 | sport5.co.il | ספורט 5+ | פריז — אולימפיאקוס | יורוליג |
-| 15.12 21:40 | sport5.co.il | ספורט 5 Stars | ריאל מדריד — באיירן מינכן | יורוליג |
-| 15.12 21:40 | oneplay.cz | Oneplay Sport 1 | Paris Basketball — Olympiakos Pireus | EL |
-| 15.12 21:40 | oneplay.cz | Oneplay Sport 4 | Paris Basketball — Olympiakos Pireus | EL |
-| 15.12 21:45 | epg.cyta.com.cy | Novasports PrimeHD | Paris Basketball — Olympiacos |  |
-| 15.12 21:45 | epg.cyta.com.cy | Novasports 3 HD | Real Madrid — Bayern Munich |  |
-| 15.12 21:45 | maxsport.live | MAX Sport 2 | Париж — Олимпиакос | Евролига |
-| 15.12 21:45 | skysports.com | Sky Sports+ | Barnsley — Milton Keynes Dons | League 1 |
-| 15.12 21:45 | skysports.com | Sky Sports+ | Colchester United — Port Vale | League 2 |
-| 15.12 21:45 | skysports.com | Sky Sports+ | Doncaster Rovers — Oxford United | League 1 |
-| 15.12 21:45 | skysports.com | Sky Sports | Peterborough United — Notts County | League 1 |
-| 15.12 21:45 | ssport.tv | S Sport2 | Paris Basket — Olympiacos | EuroLeague |
-| 15.12 21:45 | tvarenasport.ba | Arena Premium 5 | Real Madrid — Bayern | Euroliga |
-| 15.12 21:45 | tvarenasport.com | Arena Premium 1 | Paris — Olympiacos | EVROLIGA |
-| 15.12 21:45 | tvarenasport.com | Arena Sport 1 | Real Madrid — Bayern | EVROLIGA |
-| 15.12 21:45 | sportklub.hr | Sport Klub 3 | Paris — Olympiacos | Euroleague |
-| 15.12 21:45 | sportklub.hr | Sport Klub 5 | Real Madrid — Bayern | Euroleague |
-| 15.12 21:45 | novasports.gr | Novasports Prime | Παρί — Ολυμπιακός | EuroLeague |
-| 15.12 21:45 | novasports.gr | Novasports3HD | Ρεάλ Μαδρίτης — Μπάγερν Μονάχου | EuroLeague |
-| 15.12 21:50 | movistarplus.es | M+ LALIGA | Cartagena — Sevilla FC | Copa del Rey Mapfre |
-| 15.12 21:50 | movistarplus.es | M+ Liga de Campeones | Antequera — Villarreal | Copa del Rey Mapfre |
-| 15.12 21:50 | sports.kz | Телеканал «Qazsport» | Болонья — Палермо | Италия кубогы 1/8 финалы |
-| 15.12 21:50 | ntvplus.tv | Матч ТВ | Сарагоса — Барселона | Кубок Испании |
-| 15.12 21:50 | ntvplus.tv | Телеканал «Матч ТВ» | Сарагоса — Барселона | Кубок Испании |
-| 15.12 21:50 | ipko.tv | Tring Sport 1 | BOLOGNA — PALERMO |  |
-| 15.12 21:53 | movistarplus.es | DAZN 1 | Bolonia — Palermo | Copa de Italia |
-| 15.12 21:53 | sporttv.pt | SPORT.TV1 | MANCHESTER CITY — BRADFORD CITY | TAÇA DA LIGA INGLESA |
-| 15.12 21:54 | sporttv.pt | SPORT.TV2 | BOLONHA — PALERMO | TAÇA DE ITÁLIA |
-| 15.12 21:55 | allente.no | TV3+ HD (N) | Manchester City — Bradford | League Cup |
-| 15.12 21:55 | sporttv.pt | SPORT.TV6 | SARAGOÇA — BARCELONA | TAÇA DO REI |
-| 15.12 21:55 | teleman.pl | Polsat Sport 2 | Bologna FC — Palermo FC | Puchar Włoch |
-| 15.12 21:55 | teleman.pl | Eleven Sports 1 | Real Saragossa — FC Barcelona | Puchar Hiszpanii |
-| 15.12 21:55 | teleman.pl | Eleven Sports 2 | FC Cartagena — Sevilla FC | Puchar Hiszpanii |
-| 15.12 21:55 | ziggosport.nl | Ziggo Sport 1 | Real Zaragoza — FC Barcelona |  |
-| 15.12 21:55 | ziggosport.nl | Ziggo Sport 2 | Bologna — Palermo |  |
-| 15.12 21:55 | ziggosport.nl | Ziggo Sport 3 | Real Zaragoza — FC Barcelona |  |
-| 15.12 21:55 | ziggosport.nl | Ziggo Sport Kanaal 14 | Real Zaragoza — FC Barcelona |  |
-| 15.12 21:55 | ntvplus.tv | МАТЧ! Футбол 1 (HD) | Болонья — Палермо | Кубок Италии |
-| 15.12 21:55 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Сарагоса — Барселона | Кубок Испании |
-| 15.12 21:55 | sport1.maariv.co.il | Sport1 3 | מנ' סיטי — ברדפורד | גביע הליגה האנגלית |
-| 15.12 21:55 | sport1.maariv.co.il | Sport1 4 | בולוניה — פאלרמו | הגביע האיטלקי |
-| 15.12 21:55 | sport1.maariv.co.il | Sport1 5 | ריאל סראגוסה — ברצלונה | הגביע הספרדי |
-| 15.12 21:55 | webtv.sk | Nova Sport 1 | Manchester City — Bradford City |  |
-| 15.12 21:55 | oneplay.cz | Nova Sport 1 | Manchester City — Bradford City |  |
-| 15.12 21:55 | magentatv.de | Sky Sport Premier League | Manchester City — Bradford City | Carabao Cup |
-| 15.12 21:55 | magentatv.de | Sky Sport Top Event | Manchester City — Bradford City | Carabao Cup |
-| 15.12 22:00 | diemaxtra.nova.bg | Diema Sport 2 | Манчестър Сити — Брадфорд Сити | Карабао къп |
-| 15.12 22:00 | digisport.ro | Digi Sport 1 | Real Zaragoza — Barcelona | digisport Cupa Spaniei |
-| 15.12 22:00 | digisport.ro | Digi Sport 2 | Manchester City — Bradford | premier league Cupa Ligii Angliei |
-| 15.12 22:00 | epg.cyta.com.cy | Cytavision Sports3 HD | MANCHESTER CITY — BRADFORD | EFL CARABAO CUP |
-| 15.12 22:00 | epg.cyta.com.cy | PPV3 | MANCHESTER CITY — BRADFORD | EFL CARABAO CUP |
-| 15.12 22:00 | epg.cyta.com.cy | Cytavision Sports4 HD | BOLOGNA — PALERMO | COPPA ITALIA |
-| 15.12 22:00 | epg.cyta.com.cy | PPV2 | BOLOGNA — PALERMO | COPPA ITALIA |
-| 15.12 22:00 | livesoccertv.com | Azam Sports 2 HD | Manchester City — Bradford City | League Cup |
-| 15.12 22:00 | livesoccertv.com | Azam Sports 3 HD | Bologna — Palermo | Coppa Italia |
-| 15.12 22:00 | livesoccertv.com | SuperSport 2 Digitalb | Real Zaragoza — Barcelona | Copa del Rey |
-| 15.12 22:00 | livesoccertv.com | SuperSport 3 Digitalb | Manchester City — Bradford City | League Cup |
-| 15.12 22:00 | maxsport.live | MAX Sport 3 | Болоня — Палермо | Купа на Италия Фречароса |
-| 15.12 22:00 | maxsport.live | MAX Sport 4 | Сарагоса — Барселона | Купа на Краля |
-| 15.12 22:00 | nova.bg | diemasport 2 | Манчестър Сити — Брадфорд Сити | Карабао къп |
-| 15.12 22:00 | primaplay.ro | Prima Sport 1 | Zaragoza — Barcelona |  |
-| 15.12 22:00 | programetv.ro | Digi Sport 1 | Real Zaragoza — Barcelona | Cupa Spaniei |
-| 15.12 22:00 | programetv.ro | Digi Sport 2 | Manchester City — Bradford | Cupa Ligii Angliei |
-| 15.12 22:00 | programetv.ro | Prima Sport 1 | Zaragoza — Bareclona | COPA DEL REY |
-| 15.12 22:00 | skysports.com | Sky Sports Main Event | Manchester City — Bradford City | Carabao Cup - Quarter-Final |
-| 15.12 22:00 | skysports.com | Sky Sports Football | Manchester City — Bradford City | Carabao Cup - Quarter-Final |
-| 15.12 22:00 | sport1tv.cz | Sport1 CZ | Bologna — Palermo | Coppa Italia |
-| 15.12 22:00 | sport1tv.cz | Sport1 SK | Bologna — Palermo | Coppa Italia |
-| 15.12 22:00 | sport1tv.hu | Sport2 HU | Zaragoza — Barcelona | Spanyol Kupa |
-| 15.12 22:00 | trt.net.tr | TRT SPOR | BOLOGNA — PALERMO | İTALYA KUPASI SON 16 TURU FUTBOL KARŞILAŞMASI |
-| 15.12 22:00 | trtspor.com.tr | TRT SPOR | BOLOGNA — PALERMO | İTALYA KUPASI SON 16 TURU FUTBOL |
-| 15.12 22:00 | tvarenasport.ba | Arena Premium 1 | Manchester City — Brentford | Carabao cup |
-| 15.12 22:00 | tvarenasport.ba | Arena Premium 2 | Bologna — Palermo | Italijanska kup |
-| 15.12 22:00 | tvarenasport.ba | Arena Premium 3 | Zaragoza — Barcelona | Španski kup |
-| 15.12 22:00 | tvarenasport.com | Arena Premium 4 | Manchester City — Bradford | ENGLESKI LIGA KUP |
-| 15.12 22:00 | tvarenasport.com | Arena Premium 5 | Zaragoza — Barcelona | ŠPANSKI KUP |
-| 15.12 22:00 | tvarenasport.com | Arena 1X2 | Bologna — Palermo | ITALIJANSKI KUP |
-| 15.12 22:00 | tvarenasport.hr | Arena Sport 2 | MANCHESTER CITY — BRENTFORD | CARABAO |
-| 15.12 22:00 | tvarenasport.hr | Arena Sport 3 | BOLOGNA — PALERMO | COPPA ITALIA |
-| 15.12 22:00 | tvarenasport.hr | Arena Sport 6 | ZARAGOZA — BARCELONA | COPA DEL REY |
-| 15.12 22:00 | tvarenasport.hr | Arena Sport 8 | CARTAGENA — SEVILLA | COPA DEL REY |
-| 15.12 22:00 | tvarenasport.si | Arena Sport 8 | Manchester City — Bradford City | Carabao Cup - Četrtfinale |
-| 15.12 22:00 | tvarenasport.si | Arena Sport 1 | Real Zaragoza — Barcelona | Copa del Rey - Šestnajstina finala |
-| 15.12 22:00 | tvarenasport.si | Arena Sport 2 | Bologna — Palermo | Coppa Italia - Osmina finala |
-| 15.12 22:00 | tring.al | Tring Sport 1 | Bologna — Palermo | Coppa Italia |
-| 15.12 22:00 | sport5.co.il | ספורט 2 | מנצ'סטר סיטי — ברדפורד | גביע הליגה האנגלי |
-| 15.12 22:00 | port.hu | Match4 | Manchester City — Bradford | Labdarúgás: Angol Ligakupa |
-| 15.12 22:00 | port.hu | Sport2 | Zaragoza — Barcelona | Labdarúgás: Spanyol Kupa |
-| 15.12 22:00 | webtv.sk | Sport 1 | Bologna — Palermo |  |
-| 15.12 22:00 | novasports.gr | Novasports1HD | Μπολόνια — Παλέρμο | Coppa Italia , Φάση των 16 |
-| 15.12 22:00 | oneplay.cz | Sport1 | Bologna — Palermo | Coppa Italia |
-| 15.12 22:00 | ipko.tv | SuperSport 2 | Zaragoza — Barcelona |  |
-| 15.12 22:00 | ipko.tv | SuperSport 3 | Man City — Bradford |  |
-| 15.12 22:00 | tvsporten.dk | SPORT LIVE | Bologna FC — Palermo | Coppa Italia |
-| 15.12 22:00 | tvsporten.dk | TV3 Max | Manchester City — Bradford City | League Cup |
-| 15.12 22:00 | tvmatchen.nu | V Sport Premium | Manchester City — Bradford City | EFL-cupen |
-| 15.12 22:00 | tvmatsit.com | V Sport Premium FI | Manchester City — Bradford City | Englannin liigacup |
-| 15.12 22:00 | tvmatsit.com | V Sport 2 Suomi | Manchester City — Bradford City | Englannin liigacup |
-| 15.12 22:00 | sport5.co.il | ספורט 4 | סראגוסה — ברצלונה | גביע ספרדי |
-| 15.12 22:15 | canal11.pt | Canal 11 | SPORTING CP U23 — FC FAMALICÃO U23 | Liga Next Gen |
-| 15.12 23:00 | digisport.ro | Digi Sport 1 | Real Zaragoza — Barcelona | digisport Cupa Spaniei |
-| 16.12 01:00 | port.hu | Sport1 | Antequera — Villarreal | Labdarúgás: Spanyol Kupa |
 | 16.12 02:59 | sporttv.pt | SPORT.TV1 | CLEVELAND CAVALIERS — SAN ANTONIO SPURS | NBA |
 | 16.12 03:00 | cosmotetv.gr | Magenta Sport 4 | Κλίβελαντ Καβαλίερς — Σαν Αντόνιο Σπερς |  |
-| 16.12 03:00 | diemaxtra.nova.bg | Diema Sport 3 | Кливланд Кавалиърс — Сан Антонио Спърс |  |
-| 16.12 03:00 | movistarplus.es | DAZN Baloncesto | Cleveland Cavaliers — San Antonio Spurs | NBA |
-| 16.12 03:00 | nova.bg | diemasport 3 | Кливланд Кавалиърс — Сан Антонио Спърс |  |
+| 16.12 03:00 | sport1tv.hu | Sport1 HU | Cleveland Cavaliers — San Antonio Spurs | NBA |
 | 16.12 03:00 | ssport.tv | S Sport | San Antonio Spurs — Cleveland Cavaliers | NBA |
-| 16.12 03:00 | teleman.pl | Eurosport 3 | Cleveland Cavaliers — San Antonio Spurs | NBA |
 | 16.12 03:00 | tvarenasport.ba | Arena Premium 1 | Cleveland — San Antonio | NBA |
 | 16.12 03:00 | tvarenasport.com | Arena Premium 1 | Cleveland — San Antonio | NBA |
 | 16.12 03:00 | sportklub.hr | Sport Klub 1 | Cleveland — San Antonio | NBA liga |
-| 16.12 03:00 | sport5.co.il | ערוץ הספורט | קליבלנד — סן אנטוניו | NBA |
-| 16.12 03:00 | sport5.co.il | ספורט מובייל | קליבלנד — סן אנטוניו | NBA |
 | 16.12 03:00 | port.hu | Sport1 | Cleveland Cavaliers — San Antonio Spurs | Kosárlabda: NBA |
-| 16.12 03:00 | tvpassport.com | TSN5 | Cleveland Cavaliers — San Antonio Spurs | NBA Basketball |
 | 16.12 03:00 | tv3.lt | Go3 Sport 1 | Spurs — Cavaliers | NBA rungtynės |
 | 16.12 03:00 | ipko.tv | Sport 1 | NBA San Antonio — Cleveland |  |
 | 16.12 03:00 | magentatv.de | Sky Sport 1 | Cleveland Cavaliers — San Antonio Spurs | NBA |
 | 16.12 03:00 | magentatv.de | Sky Sport Top Event | Cleveland Cavaliers — San Antonio Spurs | NBA |
 | 16.12 03:05 | oneplay.cz | Nova Sport 6 | Cleveland Cavaliers — San Antonio Spurs |  |
 | 16.12 05:00 | magentatv.de | Sky Sport Mix | Cleveland Cavaliers — San Antonio Spurs | NBA |
-| 16.12 06:00 | teleman.pl | Eurosport 3 | Portland Trail Blazers — Denver Nuggets | NBA |
 | 16.12 06:00 | sport5.co.il | ערוץ הספורט | פורטלנד — דנבר | NBA |
 | 16.12 06:00 | sport5.co.il | ספורט מובייל | פורטלנד — דנבר | NBA |
 | 16.12 06:00 | magentatv.de | Sky Sport Mix | Portland Trail Blazers — Denver Nuggets | NBA |
 | 16.12 06:00 | magentatv.de | Sky Sport Top Event | Portland Trail Blazers — Denver Nuggets | NBA |
+| 16.12 12:00 | livesoccertv.com | Azam Sports 3 HD | Mathare United — Mombasa United | Kenyan Premier League |
 | 16.12 12:30 | ntvplus.tv | Старт Баскет | Перт Уайлдкэтс — Мельбурн Юнайтед | Чемпионат Австралии |
-| 16.12 14:00 | livesoccertv.com | Azam Sports 3 HD | Mathare United — Mombasa United | Kenyan Premier League |
-| 16.12 14:00 | livesoccertv.com | Azam Sports 3 HD | Posta Rangers — Migori | Kenyan Premier League |
-| 16.12 17:00 | livesoccertv.com | Azam Sports 3 HD | Nairobi Utd — Leopards | Kenyan Premier League |
+| 16.12 13:00 | livesoccertv.com | Azam Sports 3 HD | Posta Rangers — Migori | Kenyan Premier League |
+| 16.12 15:00 | livesoccertv.com | Azam Sports 3 HD | Nairobi Utd — Leopards | Kenyan Premier League |
 | 16.12 17:00 | livesoccertv.com | ON Sport 1 | Al Mokawloon — Future | Egyptian Premier League |
 | 16.12 17:00 | yallakora.com | ON Sport | المقاولون العرب — مودرن سبورت | Egyptian league |
 | 16.12 17:54 | sporttv.pt | SPORT.TV2 | AL FAYHA — AL NASSR | LIGA ARÁBIA SAUDITA |
-| 16.12 17:55 | movistarplus.es | M+ Vamos 2 | Al Fayha — Al Nasser | Liga Saudí |
+| 16.12 17:55 | movistarplus.es | M+ Liga de Campeones 3 | Al Fayha — Al Nasser | Liga Saudí |
+| 16.12 17:55 | trt.net.tr | TRT SPOR YILDIZ | ESENLER EROKSPOR — KOLOSSOS RODOU BK | FIBA EUROPE CUP |
 | 16.12 17:55 | start.sportdigital.de | Sportdigital FUSSBALL | Al-Fayha — Al-Nassr | Saudi Pro League |
 | 16.12 18:00 | livesoccertv.com | SuperSport 2 Digitalb | Al-Fayha — Al Nassr | Pro League |
 | 16.12 18:00 | maxsport.live | MAX Sport 4 | Пари Сен Жермен — Мамелоди Съндаунс | ФИФА Междуконтинентална купа |
 | 16.12 18:00 | primaplay.ro | Prima Sport 1 | Al Fayha — Al Nassr |  |
+| 16.12 18:00 | programetv.ro | Prima Sport 1 | Al Fayha — Al Nassr | ARABIA SAUDITĂ |
+| 16.12 18:00 | sportklub.hr | Sport Klub 6 | Fayha — Nassr | Saudijska liga |
+| 16.12 18:00 | ipko.tv | SuperSport 2 | Al Fayha — Al Nassr |  |
 | 16.12 18:25 | teleman.pl | Polsat Sport Extra 4 | Turk Telekom Ankara — Umana Reyer Wenecja | EuroCup |
+| 16.12 18:30 | trt.net.tr | TRT SPOR | TÜRK TELEKOM — UMANA REYER VENICE | BKT EUROCUP BASKETBOL KARŞILAŞMASI |
 | 16.12 18:30 | trtspor.com.tr | TRT SPOR | TÜRK TELEKOM — UMANA REYER VENICE | BKT EUROCUP BASKETBOL |
 | 16.12 18:30 | tvarenasport.ba | Arena Premium 3 | Turk Telekom — Venezia | Eurocup |
 | 16.12 18:30 | tvarenasport.com | Arena Premium 3 | Turk Telekom — Venezia | EVROKUP |
@@ -915,6 +669,7 @@
 | 16.12 19:00 | livesoccertv.com | SuperSport 3 Digitalb | Atromitos — AEK Athens | Super League |
 | 16.12 19:00 | primaplay.ro | Prima Sport 2 | UBT Cluj — Siauliai |  |
 | 16.12 19:00 | programetv.ro | Digi Sport 3 | CSM CSU Oradea — Parnu Neftchi | FIBA Europe Cup |
+| 16.12 19:00 | programetv.ro | Prima Sport 2 | U Cluj — Siauliai | EUROCUP |
 | 16.12 19:00 | programetv.ro | Prima Sport 3 | U Cluj — Siauliai | Eurocup |
 | 16.12 19:00 | ssport.tv | S Sport | Beşiktaş Fuzul — Olimpia Milano | EuroLeague |
 | 16.12 19:00 | tvarenasport.ba | Arena Premium 1 | Besiktas — Milano | Euroliga |
@@ -931,11 +686,9 @@
 | 16.12 19:00 | ipko.tv | SuperSport 3 | Atromitos — AEK | Super League 1 |
 | 16.12 19:00 | tvsporten.dk | SPORT LIVE | Bakken Bears — BC Prievidza | FIBA Europe Cup |
 | 16.12 19:20 | tv3.lt | Go3 Sport Open | Cedevita — Riga Zelli | Europos taurė |
-| 16.12 19:30 | programetv.ro | Prima Sport 1 | Al Fayha — Al Nassr | ARABIA SAUDITĂ |
 | 16.12 19:30 | tvarenasport.ba | Arena Premium 5 | Cedevita Olimpija — Zelli | Eurocup |
 | 16.12 19:30 | tvarenasport.com | Arena Sport 2 | Cedevita Olimpija — Riga | EVROKUP |
 | 16.12 19:30 | sportklub.hr | Sport Klub 3 | Cedevita Olimpija — Riga | Eurocup |
-| 16.12 19:30 | sportklub.hr | Sport Klub 6 | Fayha — Nassr | Saudijska liga |
 | 16.12 19:30 | sport5.co.il | ערוץ הספורט | בשיקטאש — מילאנו | יורוליג |
 | 16.12 19:30 | sport5.co.il | ספורט מובייל | בשיקטאש — מילאנו | יורוליג |
 | 16.12 19:40 | teleman.pl | Polsat Sport Premium 1 | GVVV — Feyenoord Rotterdam | Puchar Holandii |
@@ -944,6 +697,8 @@
 | 16.12 19:45 | epg.cyta.com.cy | Cablenet Sports 2 HD | GVVV — Feyenoord |  |
 | 16.12 19:45 | livesoccertv.com | ESPN 2 Netherlands | GVVV — Feyenoord | KNVB Beker |
 | 16.12 19:45 | livesoccertv.com | SuperSport 5 Digitalb | GVVV — Feyenoord | KNVB Beker |
+| 16.12 19:45 | sport1tv.hu | Sport2 HU | Girona — Alavés | Spanyol Kupa |
+| 16.12 19:45 | kanal1sport.sk | Kanal 1 Sport | GVVV — Feyenoord |  |
 | 16.12 19:45 | port.hu | Sport2 | Girona — Alavés | Labdarúgás: Spanyol Kupa |
 | 16.12 19:45 | webtv.sk | Kanal1 Sport | GVVV — Feyenoord |  |
 | 16.12 19:45 | ipko.tv | SuperSport 5 | GVVV — Feyenoord | KNVB Cup |
@@ -954,6 +709,7 @@
 | 16.12 19:50 | rtcg.me | TVCG 2 | Budućnost — Tofaš |  |
 | 16.12 19:50 | tv3.lt | Go3 Sport 3 | Paok — Lietkabelis | Basketbols. EuroCup |
 | 16.12 19:55 | teleman.pl | Eleven Sports 2 | Reus FC Reddis — Real Sociedad | Puchar Hiszpanii |
+| 16.12 19:55 | trt.net.tr | TRT SPOR YILDIZ | BUDUCNOST — TOFAŞ | BKT EUROCUP SEZONU |
 | 16.12 19:55 | ziggosport.nl | Ziggo Sport 5 | FC Girona — Alavés |  |
 | 16.12 19:55 | ntvplus.tv | МАТЧ! Футбол 3 (HD) | Реус Реддис — Реал Сосьедад | Кубок Испании |
 | 16.12 19:55 | ntvplus.tv | СТАРТ ТРИУМФ HD | Маритимо Фуншал — Лузитана Лоуроса | Кубок Португалии |
@@ -964,7 +720,7 @@
 | 16.12 20:00 | livesoccertv.com | ON Sport Max | ENPPI — El Geish | Egyptian Premier League |
 | 16.12 20:00 | primaplay.ro | Prima Sport 1 | Reus Reddis — Real Sociedad |  |
 | 16.12 20:00 | programetv.ro | Digi Sport 2 | Reus — Real Sociedad Saisprezecimi | Cupa Spaniei |
-| 16.12 20:00 | programetv.ro | Prima Sport 2 | Reus Reddis — Real Sociedad | COPA DEL REY |
+| 16.12 20:00 | programetv.ro | Prima Sport 1 | Reus Reddis — Real Sociedad | COPA DEL REY |
 | 16.12 20:00 | tvarenasport.ba | Arena Sport 3 | Buducnost — Tofas | Eurocup |
 | 16.12 20:00 | tvarenasport.ba | Arena Sport 6 | PAOK — Lietkabelis | Eurocup |
 | 16.12 20:00 | tvarenasport.com | Arena Premium 4 | Budućnost — Tofas | EVROKUP |
@@ -1052,6 +808,7 @@
 | 16.12 21:30 | tvarenasport.com | Arena Premium 5 | Crystal Palace — Sunderland | ENGLESKI LIGA KUP |
 | 16.12 21:30 | tvarenasport.com | Arena Sport 2 | Maxima Roma — Tenerife | EVROKUP |
 | 16.12 21:30 | tvarenasport.hr | Arena Sport 6 | CRYSTAL PALACE — SUNDERLAND | CARABAO |
+| 16.12 21:30 | tvarenasport.si | Arena Sport 3 | Crystal Palace — Sunderland | Carabao Cup - Četrtfinale |
 | 16.12 21:30 | sportklub.hr | Sport Klub 4 | Baskonia — Barcelona | Euroleague |
 | 16.12 21:30 | sportklub.hr | Sport Klub 6 | Porto — Herzliya | Liga prvaka |
 | 16.12 21:30 | sport5.co.il | ספורט 3 | קריסטל פאלאס — סנדרלנד | גביע הליגה האנגלי |
@@ -1112,6 +869,7 @@
 | 16.12 22:00 | epg.cyta.com.cy | Cablenet Sports 1 HD | PSV Eindhoven — Vitesse |  |
 | 16.12 22:00 | epg.cyta.com.cy | Cablenet Sports 2 HD | Bayern W — Barcelona W |  |
 | 16.12 22:00 | epg.cyta.com.cy | Cablenet Sports 3 HD | Roma W — Real Madrid W |  |
+| 16.12 22:00 | livesoccertv.com | ART Sport 1 | Napoli — Fiorentina | Coppa Italia |
 | 16.12 22:00 | livesoccertv.com | Azam Sports 3 HD | Napoli — Fiorentina | Coppa Italia |
 | 16.12 22:00 | livesoccertv.com | Azam Sports HD | Liverpool — AFC Bournemouth | League Cup |
 | 16.12 22:00 | livesoccertv.com | ESPN Netherlands | PSV — Vitesse | KNVB Beker |
@@ -1127,6 +885,11 @@
 | 16.12 22:00 | programetv.ro | Prima Sport 1 | Arosa — Atletico Madrid | COPA DEL REY |
 | 16.12 22:00 | skysports.com | Sky Sports Main Event | Liverpool — Bournemouth | Carabao Cup - Quarter-Final |
 | 16.12 22:00 | skysports.com | Sky Sports Football | Liverpool — Bournemouth | Carabao Cup - Quarter-Final |
+| 16.12 22:00 | sport1tv.cz | Sport1 CZ | Neapol — Fiorentina | Coppa Italia |
+| 16.12 22:00 | sport1tv.cz | Sport1 SK | Neapol — Fiorentina | Coppa Italia |
+| 16.12 22:00 | sport1tv.hu | Sport2 HU | Arosa — Atlético Madrid | Spanyol Kupa |
+| 16.12 22:00 | trt.net.tr | Tabii Spor | Inter W — Arsenal W | Kadınlar Şampiyonlar Ligi Futbol Karşılaşması " |
+| 16.12 22:00 | trt.net.tr | TRT SPOR | NAPOLİ — FIORENTINA | İTALYA KUPASI SON 16 TURU FUTBOL KARŞILAŞMASI |
 | 16.12 22:00 | trtspor.com.tr | TRT SPOR | NAPOLİ — FIORENTINA | İTALYA KUPASI SON 16 TURU FUTBOL |
 | 16.12 22:00 | tvarenasport.ba | Arena Premium 1 | Liverpool — Bournemouth | Carabao cup |
 | 16.12 22:00 | tvarenasport.ba | Arena Premium 2 | Napoli — Fiorentina | Italijanska kup |
@@ -1136,10 +899,13 @@
 | 16.12 22:00 | tvarenasport.hr | Arena Sport 1 | LIVERPOOL — BOURNEMOUTH | CARABAO |
 | 16.12 22:00 | tvarenasport.hr | Arena Sport 3 | NAPOLI — FIORENTINA | COPPA ITALIA |
 | 16.12 22:00 | tvarenasport.hr | Arena Sport 7 | AROSA — ATLETICO MADRID | COPA DEL REY |
+| 16.12 22:00 | tvarenasport.si | Arena Sport 1 | Liverpool — Bournemouth | Carabao Cup - Četrtfinale |
+| 16.12 22:00 | tvarenasport.si | Arena Sport 2 | Napoli — Fiorentina | Coppa Italia - Osmina finala |
 | 16.12 22:00 | sportklub.hr | Sport Klub 3 | PSV — Vitesse | Nizozemski kup |
 | 16.12 22:00 | sportklub.hr | Sport Klub 9 | Krka — Ilirija | Slovenska liga |
 | 16.12 22:00 | tring.al | Tring Sport 1 | Napoli — Fiorentina | Coppa Italia |
 | 16.12 22:00 | sport5.co.il | ספורט 2 | ליברפול — בורנמות | גביע הליגה האנגלי |
+| 16.12 22:00 | kanal1sport.sk | Kanal 1 Sport | PSV — Vitesse |  |
 | 16.12 22:00 | port.hu | Sport2 | Arosa — Atlético Madrid | Labdarúgás: Spanyol Kupa |
 | 16.12 22:00 | webtv.sk | Kanal1 Sport | PSV — Vitesse |  |
 | 16.12 22:00 | webtv.sk | Sport 1 | Neapol — Fiorentina |  |
@@ -1186,11 +952,10 @@
 | 17.12 04:30 | tv3.lt | Go3 Sport 2 | Lakers — Timberwolves | NBA rungtynės |
 | 17.12 04:30 | ipko.tv | Sport 1 | NBA LA Lakers — Minnesota |  |
 | 17.12 09:30 | ntvplus.tv | Старт Баскет | Сидней Кингз — Кэрнс Тайпанс | Чемпионат Австралии |
-| 17.12 14:00 | livesoccertv.com | Azam Sports 3 HD | 3k FC — Shabana | Kenyan Premier League |
+| 17.12 15:00 | livesoccertv.com | Azam Sports 3 HD | 3k FC — Shabana | Kenyan Premier League |
 | 17.12 16:00 | trtspor.com.tr | TRT SPOR | MARDİN 1969 SPOR — SMS GRUP SARIYER | TRENDYOL 1.LİG FUTBOL |
 | 17.12 16:00 | ipko.tv | TRT Spor | Mardin 1969 Spor — SMS Grup Sarıyer |  |
 | 17.12 16:45 | sportklub.hr | Sport Klub 1 | Riyadh — Ittihad | Saudijska liga |
-| 17.12 17:00 | livesoccertv.com | Azam Sports 3 HD | Gor Mahia — Ulinzi Stars | Kenyan Premier League |
 | 17.12 17:45 | tvpassport.com | Fox Soccer Plus | Al Hilal — Abha | Saudi League Soccer |
 | 17.12 17:54 | sporttv.pt | SPORT.TV2 | AL HILAL — ABHA | LIGA ARÁBIA SAUDITA |
 | 17.12 17:55 | movistarplus.es | M+ Liga de Campeones | Al Hilal — Abha | Liga Saudí |
@@ -1198,13 +963,17 @@
 | 17.12 17:55 | ntvplus.tv | Матч ТВ | Зенит — Локомотив-Кубань | Единая лига ВТБ |
 | 17.12 17:55 | ntvplus.tv | Телеканал «Матч ТВ» | Зенит — Локомотив-Кубань | Единая лига ВТБ |
 | 17.12 17:55 | start.sportdigital.de | Sportdigital FUSSBALL2 | Al-Hilal — Abha Club | Saudi Pro League |
+| 17.12 18:00 | livesoccertv.com | Azam Sports 3 HD | Gor Mahia — Ulinzi Stars | Kenyan Premier League |
 | 17.12 18:00 | livesoccertv.com | SuperSport 2 Digitalb | Al Hilal — Abha | Pro League |
 | 17.12 18:00 | primaplay.ro | Prima Sport 2 | Al Hilal — Abha |  |
+| 17.12 18:00 | programetv.ro | Prima Sport 2 | Al Hilal — Abha | ARABIA SAUDITĂ |
 | 17.12 18:00 | tvarenasport.com | Arena Premium 1 | Zenit — Lokomotiv | VTB LIGA |
+| 17.12 18:00 | sportklub.hr | Sport Klub 1 | Hilal — Abha | Saudijska liga |
+| 17.12 18:00 | sportklub.hr | Sport Klub 7 | Hilal — Abha | Saudijska liga |
+| 17.12 18:00 | ipko.tv | SuperSport 2 | Al Hilal — Abha |  |
 | 17.12 18:55 | allente.no | TV 2 Sport 1 HD | Kongsvinger — Hamkam | Kvalifisering Eliteserien |
 | 17.12 18:55 | tv2.no | TV 2 Sport 1 | Kongsvinger — HamKam | Kvalifisering Eliteserien |
 | 17.12 19:25 | port.hu | Spíler1 TV | Al Hilal — Abha | Labdarúgás: Roshn Saudi League |
-| 17.12 19:30 | sportklub.hr | Sport Klub 1 | Hilal — Abha | Saudijska liga |
 | 17.12 19:45 | livesoccertv.com | ESPN Netherlands | Excelsior '31 — NEC | KNVB Beker |
 | 17.12 19:45 | port.hu | Sport2 | Cádiz — Sporting Gijón | Labdarúgás: Spanyol Kupa |
 | 17.12 19:45 | magentatv.de | Sport 2 - myTeamTV | Hapoel IBI Tel Aviv — Zalgiris Kaunas |  |
@@ -1295,12 +1064,15 @@
 | 17.12 21:53 | movistarplus.es | M+ Vamos 2 | Ajax — Getafe | UEFA Conference League |
 | 17.12 21:53 | sporttv.pt | SPORT.TV6 | FLEETWOOD TOWN — EVERTON | TAÇA DA LIGA INGLESA |
 | 17.12 21:54 | sporttv.pt | SPORT.TV3 | REAL ÁVILA — REAL MADRID | TAÇA DO REI |
+| 17.12 21:55 | allente.no | TV3+ HD (N) | Panathinaikos — Brighton | UEFA Europa League og Conference League |
 | 17.12 21:55 | allente.no | V sport 2 HD | Fleetwood — Everton | Carabao Cup |
 | 17.12 21:55 | digisport.ro | Digi Sport 1 | Universitatea Craiova — Copenhaga | digisport Conference League |
 | 17.12 21:55 | digisport.ro | Digi Sport 4 | Ajax Amsterdam — Getafe | digisport |
 | 17.12 21:55 | movistarplus.es | M+ Liga de Campeones 2 | Panathinaikos — Brighton | UEFA Conference League |
 | 17.12 21:55 | movistarplus.es | M+ Liga de Campeones 4 | Atalanta — Mjällby | UEFA Conference League |
 | 17.12 21:55 | movistarplus.es | M+ Liga de Campeones 5 | Mónaco — Lincoln Red Imps | UEFA Conference League |
+| 17.12 21:55 | programetv.ro | Digi Sport 1 | Universitatea Craiova — Copenhaga | Conference League |
+| 17.12 21:55 | programetv.ro | Digi Sport 4 | Ajax Amsterdam — Getafe |  |
 | 17.12 21:55 | teleman.pl | Eleven Sports 2 | Granada CF — Athletic Club | Puchar Hiszpanii |
 | 17.12 21:55 | teleman.pl | Eleven Sports 1 | Real Ávila CF — Real Madryt CF | Puchar Hiszpanii |
 | 17.12 21:55 | ziggosport.nl | Ziggo Sport 3 | Atalanta — Mjällby |  |
@@ -1317,6 +1089,7 @@
 | 17.12 21:55 | oneplay.cz | Nova Sport 3 | Crewe Alexandra — Salford City |  |
 | 17.12 21:55 | oneplay.cz | Nova Sport 5 | FK Jablonec — FC Iberia 1999 |  |
 | 17.12 21:55 | magentatv.de | Sky Sport Premier League | Fleetwood Town — FC Everton | Carabao Cup |
+| 17.12 21:57 | mediaklikk.hu | M4 Sport | Panathinaikos — Brighton & Hove Albion mérkőzés |  |
 | 17.12 22:00 | cosmotetv.gr | Magenta Sport 2 | Παναθηναϊκός — Μπράιτον |  |
 | 17.12 22:00 | cosmotetv.gr | Magenta Sport 3 | Άγιαξ — Χετάφε |  |
 | 17.12 22:00 | cosmotetv.gr | Magenta Sport 4 | Αταλάντα — Μιάλμπι |  |
@@ -1357,6 +1130,12 @@
 | 17.12 22:00 | primaplay.ro | Prima Sport 3 | Panathinaikos — Brighton |  |
 | 17.12 22:00 | primaplay.ro | Prima Sport 4 | Ajax — Getafe |  |
 | 17.12 22:00 | primaplay.ro | Prima Sport 5 | Steaua Roșie Belgrad — Trabzonspor |  |
+| 17.12 22:00 | programetv.ro | Digi Sport 2 | Real Avila — Real Madrid Saisprezecimi | Cupa Spaniei |
+| 17.12 22:00 | programetv.ro | Digi Sport 3 | Panathinaikos — Brighton |  |
+| 17.12 22:00 | programetv.ro | Prima Sport 1 | CS U Craiova — Copenhaga | UEFA CONFERENCE LEAGUE |
+| 17.12 22:00 | programetv.ro | Prima Sport 2 | Real Avila — Real Madrid | COPA DEL REY |
+| 17.12 22:00 | skysports.com | Sky Sports Football | Crewe Alexandra — Salford City | League 2 |
+| 17.12 22:00 | skysports.com | Sky Sports Main Event | Fleetwood Town — Everton | Carabao Cup - Quarter-Final |
 | 17.12 22:00 | sports.kz | Телеканал «Qazsport» | Црвена Звезда — Трабзонспор | УЕФА Конференция Лигасы |
 | 17.12 22:00 | tvarenasport.ba | Arena Premium 1 | Borac — Riga | Konferencijska liga |
 | 17.12 22:00 | tvarenasport.ba | Arena Premium 2 | Midtjylland — Hajduk | Konferencijska liga |
@@ -1452,12 +1231,14 @@
 | 18.12 18:00 | livesoccertv.com | Azam Sports 2 HD | Pyramids FC — Al Hilal Omdurman | CAF Champions League |
 | 18.12 18:00 | tvarenasport.ba | Arena Sport 5 | Trabzonspor — Galatasaray | Turska liga |
 | 18.12 18:00 | tvarenasport.com | Arena Sport 1 | Trabzonspor — Galatasaray | TURSKA LIGA |
+| 18.12 18:00 | sportklub.hr | Sport Klub 5 | Trabzon — Galatasaray | Turska liga |
 | 18.12 18:30 | start.sportdigital.de | Sportdigital FUSSBALL | OGC Nizza — FC Toulouse | Coupe de France |
 | 18.12 18:54 | sporttv.pt | SPORT.TV2 | KASIMPASA — FENERBAHÇE | SUPERLIGA TURCA |
 | 18.12 18:55 | teleman.pl | Polsat Sport Extra 4 | Ostrów Wielkopolski — Enea Łaciate Astoria Bydgoszcz | PGE Basket Liga |
 | 18.12 18:55 | ntvplus.tv | МАТЧ! Футбол 3 (HD) | Касымпаша — Фенербахче | Чемпионат Турции |
 | 18.12 18:55 | sport1.maariv.co.il | Sport1 3 | קסימפאשה — פנרבחצ'ה | הליגה הטורקית (כדורגל) |
 | 18.12 19:00 | epg.cyta.com.cy | Novasportsextra1HD | Nurnberg — Osnabruck |  |
+| 18.12 19:00 | epg.cyta.com.cy | Cytavision Sports6 HD | ΑΝΟΡΘΩΣΗ — ΑΠΟΕΛ | ECOMMBX BASKET LEAGUE |
 | 18.12 19:00 | primaplay.ro | Prima Sport 4 | Kasimpașa — Fenerbahce |  |
 | 18.12 19:00 | trtspor.com.tr | TRT SPOR | BURSASPOR — EMİNEVİM ÜMRANİYESPOR | TRENDYOL 1.LİG FUTBOL |
 | 18.12 19:00 | tvarenasport.ba | Arena Premium 1 | Borac — Cibona | ABA liga |
@@ -1467,6 +1248,7 @@
 | 18.12 19:00 | tvarenasport.com | Arena Premium 2 | Kasimpasa — Fenerbahce | TURSKA LIGA |
 | 18.12 19:00 | tvarenasport.com | Arena Sport 3 | Borac — Cibona | ABA LIGA |
 | 18.12 19:00 | tvarenasport.hr | Arena Sport 1 | BORAC — CIBONA | ABA LIGA |
+| 18.12 19:00 | sportklub.hr | Sport Klub 1 | Kasimpasa — Fenerbahce | Turska liga |
 | 18.12 19:00 | port.hu | Sport2 | Kasimpasa — Fenerbahce | Labdarúgás: Török bajnokság |
 | 18.12 19:00 | tv3.lt | Sport 1 | Nice — Toulouse | Prancūzijos futbolo taurė |
 | 18.12 19:00 | ipko.tv | Sport 4 | Kasimpasa — Fenerbahce |  |
@@ -1482,9 +1264,9 @@
 | 18.12 19:20 | ntvplus.tv | Телеканал «Матч ТВ» | Фрозиноне — Лацио | Чемпионат Италии |
 | 18.12 19:20 | ntvplus.tv | МАТЧ! Футбол 1 (HD) | Фрозиноне — Лацио | Чемпионат Италии |
 | 18.12 19:20 | sport1.maariv.co.il | Sport1 1 | נירנברג — אוסנברוק | הליגה הגרמנית השנייה |
+| 18.12 19:25 | teleman.pl | Eleven Sports 1 | Frosinone Calcio — SS Lazio | Liga włoska |
 | 18.12 19:25 | teleman.pl | Eleven Sports 3 | 1. FC Nürnberg — VfL Osnabrück | 2. liga niemiecka |
 | 18.12 19:25 | teleman.pl | Eleven Sports 4 | FC Energie Cottbus — Holstein Kiel | 2. liga niemiecka |
-| 18.12 19:25 | teleman.pl | Eleven Sports 1 | Frosinone Calcio — SS Lazio | Liga włoska |
 | 18.12 19:25 | ziggosport.nl | Ziggo Sport 2 | Frosinone Calcio — Lazio |  |
 | 18.12 19:25 | oneplaysport.cz | Oneplay Sport 1 | Anadolu Efes Istanbul — Olimpia Milán | EL |
 | 18.12 19:25 | sport5.co.il | ספורט 5 Live | אנדולו אפס — ארמאני מילאנו | יורוליג |
@@ -1498,6 +1280,7 @@
 | 18.12 19:30 | digisport.ro | Digi Sport 2 | Frosinone — Lazio | serie a Serie A |
 | 18.12 19:30 | digisport.ro | Digi Sport 4 | Nuremberg — Osnabruck | digisport Bundesliga 2 |
 | 18.12 19:30 | epg.cyta.com.cy | Novasports 2HD | Anadolu Efes — Armani Milano |  |
+| 18.12 19:30 | epg.cyta.com.cy | Cytavision Sports4 HD | FROSINONE — LAZIO | ITALIAN SERIE A |
 | 18.12 19:30 | livesoccertv.com | Azam Sports 3 HD | Frosinone — Lazio | Serie A |
 | 18.12 19:30 | livesoccertv.com | STC TV | Frosinone — Lazio | Serie A |
 | 18.12 19:30 | maxsport.live | MAX Sport 3 | Фрозиноне — Лацио | Серия А |
@@ -1515,6 +1298,9 @@
 | 18.12 19:30 | tvarenasport.com | Arena Sport 4 | Cottbus — Kiel | NEMAČKA 2. LIGA |
 | 18.12 19:30 | tvarenasport.com | Arena Sport 6 | Nurnberg — Osnabruck | NEMAČKA 2. LIGA |
 | 18.12 19:30 | tvarenasport.hr | Arena Sport 3 | FROSINONE — LAZIO | TALIJANSKA LIGA |
+| 18.12 19:30 | sportklub.hr | Sport Klub 2 | Nurnberg — Osnabruck | 2. Bundesliga |
+| 18.12 19:30 | sportklub.hr | Sport Klub 3 | Cottbus — Kiel | 2. Bundesliga |
+| 18.12 19:30 | sportklub.hr | Sport Klub 4 | Efes — Armani | Euroleague |
 | 18.12 19:30 | tring.al | Tring Sport 1 | Frosinone — Lazio | Serie A |
 | 18.12 19:30 | port.hu | Match4 | Frosinone — Lazio | Labdarúgás: Olasz Bajnokság Serie A |
 | 18.12 19:30 | novasports.gr | Novasports2HD | Αναντολού Εφές — Αρμάνι Μιλάνο | EuroLeague |
@@ -1532,11 +1318,13 @@
 | 18.12 20:00 | tv2.no | Viasat Film Family | Sur — Sur Fisken |  |
 | 18.12 20:00 | tvarenasport.ba | Arena Sport 5 | CFR Cluj — Corvinul | Rumunska liga |
 | 18.12 20:00 | tvarenasport.hr | Arena Sport 6 | CFR CLUJ — CORVINUL | RUMUNJSKA LIGA |
+| 18.12 20:00 | sportklub.hr | Sport Klub 6 | Viktoria Koln — Mannheim | 3. Bundesliga |
 | 18.12 20:15 | tv3.lt | Go3 Sport 1 | Olympiacos — Partizan | Eurolygos rungtynės |
 | 18.12 20:15 | magentatv.de | Sport 12 - myTeamTV | Olympiakos Piräus — Partizan Mozzart Bet Belgrad |  |
 | 18.12 20:25 | sport5.co.il | ספורט 5+ | אולימפיאקוס — פרטיזן בלגרד | יורוליג |
 | 18.12 20:30 | epg.cyta.com.cy | Novasports 4 HD | Olympiacos — Partizan |  |
 | 18.12 20:30 | tvarenasport.com | Arena Premium 1 | Olympiacos — Partizan | EVROLIGA |
+| 18.12 20:30 | sportklub.hr | Sport Klub 5 | Olympiacos — Partizan | Euroleague |
 | 18.12 20:30 | novasports.gr | Novasports4HD | Ολυμπιακός — Παρτίζαν | EuroLeague |
 | 18.12 20:30 | magentatv.de | Sky Sport Bundesliga | FC Bayern München — Werder Bremen | Bundesliga |
 | 18.12 20:30 | magentatv.de | Sky Sport Bundesliga 1 | FC Bayern München — Werder Bremen | Bundesliga |
@@ -1556,6 +1344,7 @@
 | 18.12 21:00 | tvarenasport.com | Arena Sport 1 | Bayern — Panathinaikos | EVROLIGA |
 | 18.12 21:00 | tvarenasport.com | Arena Sport 3 | Bosna — Spartak | ABA LIGA |
 | 18.12 21:00 | tvarenasport.hr | Arena Sport 4 | BOSNA — SPARTAK | ABA LIGA |
+| 18.12 21:00 | sportklub.hr | Sport Klub 7 | Bayern — Panathinaikos | Euroleague |
 | 18.12 21:00 | novasports.gr | Novasports Prime | Μπάγερν Μονάχου — Παναθηναϊκός | EuroLeague |
 | 18.12 21:00 | tvpassport.com | OneSoccer | Bayern Munich — Werder Bremen | Bundesliga Soccer |
 | 18.12 21:10 | teleman.pl | Polsat Sport 2 | Lublin — Zastal Zielona Góra | PGE Basket Liga |
@@ -1593,6 +1382,9 @@
 | 18.12 21:30 | tvarenasport.com | Arena Sport 2 | Bayern — Werder Bremen | NEMAČKA LIGA |
 | 18.12 21:30 | tvarenasport.com | Arena Sport 4 | Baskonia — Paris | EVROLIGA |
 | 18.12 21:30 | tvarenasport.com | Arena Sport 6 | Verona — Cremonese | ITALIJANSKA 2. LIGA |
+| 18.12 21:30 | sportklub.hr | Sport Klub 1 | Crvena zvezda — Besiktas | Euroleague |
+| 18.12 21:30 | sportklub.hr | Sport Klub 2 | Bayern — Werder | Bundesliga |
+| 18.12 21:30 | sportklub.hr | Sport Klub 3 | Baskonia — Paris | Euroleague |
 | 18.12 21:30 | tring.al | Tring Sport 3 | Bayern — Werder Bremen | Bundesliga |
 | 18.12 21:30 | sport5.co.il | ספורט 1 | באיירן מינכן — ורדר ברמן | בונדסליגה |
 | 18.12 21:30 | tv24.co.uk | TNT Sports 3 | Lecce — Internazionale | Serie A Football |
@@ -1624,6 +1416,7 @@
 | 18.12 21:45 | cosmotetv.gr | Magenta Sport 2 | Λέτσε — Ίντερ |  |
 | 18.12 21:45 | digisport.ro | Digi Sport 2 | Lecce — Inter | serie a Serie A |
 | 18.12 21:45 | epg.cyta.com.cy | Novasports 2HD | Barcelona — Virtus Bologna |  |
+| 18.12 21:45 | epg.cyta.com.cy | Cytavision Sports4 HD | LECCE — INTER | ITALIAN SERIE A |
 | 18.12 21:45 | livesoccertv.com | Azam Sports 3 HD | Lecce — Internazionale | Serie A |
 | 18.12 21:45 | livesoccertv.com | STC TV | Lecce — Internazionale | Serie A |
 | 18.12 21:45 | maxsport.live | MAX Sport 1 | Барселона — Болоня | Евролига |
@@ -1635,6 +1428,7 @@
 | 18.12 21:45 | tvarenasport.com | Arena Premium 3 | Lecce — Inter | ITALIJANSKA LIGA |
 | 18.12 21:45 | tvarenasport.com | Arena Premium 5 | Barcelona — Virtus Bologna | EVROLIGA |
 | 18.12 21:45 | tvarenasport.hr | Arena Sport 1 | LECCE — INTER | TALIJANSKA LIGA |
+| 18.12 21:45 | sportklub.hr | Sport Klub 4 | Barcelona — Virtus | Euroleague |
 | 18.12 21:45 | tring.al | Tring Sport 1 | Lecce — Inter | Serie A |
 | 18.12 21:45 | port.hu | Match4 | Lecce — Inter | Labdarúgás: Olasz Bajnokság Serie A |
 | 18.12 21:45 | webtv.sk | Sport 1 | Lecce — Inter |  |
@@ -1663,7 +1457,6 @@
 | 18.12 22:30 | tvarenasport.com | Arena Premium 1 | Crvena zvezda — Besiktas | EVROLIGA |
 | 18.12 23:30 | ssport.tv | S Sport | Bayern Münih — Panathinaikos | EuroLeague |
 | 19.12 03:00 | teleman.pl | TVP Sport | Minnesota Timberwolves — Los Angeles Lakers | NBA |
-| 19.12 03:00 | tvpassport.com | TSN5 | Vancouver Whitecaps FC — New England Revolution | 2026 MLS Cup |
 | 19.12 06:00 | tv24.co.uk | TNT Sports 2 | Wellington Phoenix — Auckland FC | A-League Men |
 | 19.12 07:45 | tv24.co.uk | TNT Sports 3 | Melbourne City FC W — Melbourne Victory W | A-League Women |
 | 19.12 08:00 | tv24.co.uk | TNT Sports 2 | Brisbane Roar FC — Western Sydney Wanderers FC | A-League Men |
@@ -1734,6 +1527,8 @@
 | 19.12 14:30 | cosmotetv.gr | Magenta Sport 3 | Μπέρμιγχαμ — Γουέστ Χαμ |  |
 | 19.12 14:30 | diemaxtra.nova.bg | Diema Sport 2 | Брентфорд — Нюкасъл Юнайтед | Висша лига |
 | 19.12 14:30 | digisport.ro | Digi Sport 1 | Petrolul — Voluntari | superliga Superliga |
+| 19.12 14:30 | epg.cyta.com.cy | Cytavision Sports2 HD | ΕΡΜΗΣ — ΔΟΞΑ | ΠΡΩΤΑΘΛΗΜΑ Β’ ΚΑΤΗΓΟΡΙΑΣ |
+| 19.12 14:30 | epg.cyta.com.cy | Cytavision Sports3 HD | BRENTFORD — NEWCASTLE | PREMIER LEAGUE |
 | 19.12 14:30 | livesoccertv.com | SuperSport 3 Digitalb | Brentford — Newcastle United | Premier League |
 | 19.12 14:30 | nova.bg | diemasport 2 | Брентфорд — Нюкасъл Юнайтед | Висша лига |
 | 19.12 14:30 | nova.bg | nova sport | Бирмингам Сити — Уест Хям Юнайтед | Чемпиъншип |
@@ -1762,6 +1557,7 @@
 | 19.12 14:40 | sport1.maariv.co.il | Sport1 6 | ברייטון W — צ'לסי W | כדורגל נשים |
 | 19.12 14:40 | sport1.maariv.co.il | Sport1 5 | הפועל ת"א — הפועל חיפה | ליגת ווינר |
 | 19.12 14:40 | start.sportdigital.de | Sportdigital1+ | Brighton & Hove Albion W — Chelsea FC W | Women's Super League |
+| 19.12 14:45 | allente.no | TV 2 Sport Premium HD | Sevilla — Racing | LaLiga EA Sports |
 | 19.12 14:45 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ολυμπιακός Β’ — ΠΑΟΚ Β’ | Superbet League 2 |
 | 19.12 14:45 | tv2.no | TV 2 Sport Premium | Sevilla — Racing | LaLiga EA Sports |
 | 19.12 14:45 | tvmatchen.nu | TV4 Sportkanalen | Brighton & Hove Albion W — Chelsea Women W | Women's Super League |
@@ -1771,13 +1567,13 @@
 | 19.12 14:45 | magentatv.de | Sport 5 - myTeamTV | Würzburger Kickers — Sonnenhof Großaspach | 3. Liga |
 | 19.12 14:45 | magentatv.de | Sport 6 - myTeamTV | Jahn Regensburg — Fortuna Köln | 3. Liga |
 | 19.12 14:45 | magentatv.de | Sport 8 - myTeamTV | 1. FC Nürnberg W — SV Werder Bremen W | Google Pixel Frauen-Bundesliga |
-| 19.12 14:55 | allente.no | TV 2 Sport Premium HD | Sevilla — Racing | LaLiga EA Sports |
 | 19.12 14:55 | ziggosport.nl | Ziggo Sport 2 | Sevilla FC — Racing Santander |  |
 | 19.12 14:55 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Севилья — Расинг | Чемпионат Испании |
 | 19.12 14:55 | sport5.co.il | ספורט 5 Live | רד ארוס — סינגידה בלאק סטארס | גביע הקונפדרציה של אפריקה |
 | 19.12 14:55 | oneplay.cz | Nova Sport 4 | Sevilla FC — Racing Santander |  |
 | 19.12 15:00 | cosmotetv.gr | Magenta Sport 3 League | Σεβίλη — Ρασίνγκ Σανταντέρ |  |
 | 19.12 15:00 | digisport.ro | Digi Sport 2 | Sevilla — Racing Santander | la liga La Liga |
+| 19.12 15:00 | epg.cyta.com.cy | Cytavision Sports8 HD | SEVILLA — RACING | LA LIGA |
 | 19.12 15:00 | livesoccertv.com | Azam Sports 2 HD | Red Arrows — Singida Black Stars | CAF Confederation Cup |
 | 19.12 15:00 | livesoccertv.com | ESPN Netherlands | ADO Den Haag W — PEC Zwolle W | Eredivisie Women |
 | 19.12 15:00 | maxsport.live | MAX Sport 4 | Севиля — Расинг Сантандер | Ла Лига |
@@ -1807,6 +1603,7 @@
 | 19.12 16:00 | cosmotetv.gr | Magenta Sport 1 | Σασουόλο — Πάρμα |  |
 | 19.12 16:00 | digisport.ro | Digi Sport 1 | Farul Constanta — FC Arges | superliga Superliga |
 | 19.12 16:00 | digisport.ro | Digi Sport 4 | Sassuolo — Parma | serie a Serie A |
+| 19.12 16:00 | epg.cyta.com.cy | Cytavision Sports4 HD | SASSUOLO — PARMA | ITALIAN SERIE A |
 | 19.12 16:00 | football-tv.ru | Футбол | Беневенто — Пиза | Serie B |
 | 19.12 16:00 | livesoccertv.com | Azam Sports HD | Sassuolo — Parma | Serie A |
 | 19.12 16:00 | livesoccertv.com | STC TV | Sassuolo — Parma | Serie A |
@@ -1821,6 +1618,7 @@
 | 19.12 16:00 | tvarenasport.com | Arena Sport 7 | Parma — CSKA | VTB LIGA |
 | 19.12 16:00 | tvarenasport.hr | Arena Sport 2 | SASSUOLO — PARMA | TALIJANSKA LIGA |
 | 19.12 16:00 | tvarenasport.hr | Arena Sport 4 | FARUL — ARGES | RUMUNJSKA LIGA |
+| 19.12 16:00 | vsetv.com | Суспільне Спорт | Харьковские Соколы — Прикарпатье-Говерла-КФВ | Суперлига GGBET |
 | 19.12 16:00 | tring.al | Tring Sport 1 | Sassuolo — Parma | Serie A |
 | 19.12 16:00 | webtv.sk | Sport 1 | Sassuolo — Parma |  |
 | 19.12 16:00 | oneplay.cz | Sport1 | Sassuolo — Parma | Serie A |
@@ -1887,6 +1685,7 @@
 | 19.12 16:55 | teleman.pl | CANAL+ Extra 1 | Manchester City FC — Hull City AFC | Liga angielska |
 | 19.12 16:55 | sport1.maariv.co.il | Sport1 3 | סאותהמפטון — בלקבורן | צ'מפיונשיפ |
 | 19.12 16:57 | mediaklikk.hu | M4 Sport | DVSC — Paksi FC | OTP Bank Liga |
+| 19.12 17:00 | allente.no | TV 2 Sport Premium HD | Valencia — Espanyol | LaLiga EA Sports |
 | 19.12 17:00 | canal11.pt | Canal 11 | LGC SAD — LOULETANO | Liga 3 Placard |
 | 19.12 17:00 | canal11.pt | Canal 11 | MARÍTIMO W — RIO AVE FC W | Liga BPI |
 | 19.12 17:00 | canal11.pt | Canal 11 | CALDAS SC — UNIÃO SANTARÉM | Liga 3 Placard |
@@ -1896,6 +1695,11 @@
 | 19.12 17:00 | cosmotetv.gr | Magenta Sport 3 | Σαουθάμπτον — Μπλάκμπερν |  |
 | 19.12 17:00 | diemaxtra.nova.bg | Diema Sport 2 | Манчестър Сити — Хъл Сити | Висша лига |
 | 19.12 17:00 | digisport.ro | Digi Sport 1 | Farul Constanta — FC Arges | superliga Superliga |
+| 19.12 17:00 | epg.cyta.com.cy | Cytavision Sports5 HD | BOURNEMOUTH — COVENTRY CITY | PREMIER LEAGUE |
+| 19.12 17:00 | epg.cyta.com.cy | Cytavision Sports6 HD | LEEDS — FULHAM | PREMIER LEAGUE |
+| 19.12 17:00 | epg.cyta.com.cy | Cytavision Sports1 HD | ΚΑΡΜΙΩΤΙΣΣΑ — ΟΜΟΝΟΙΑ 29ης ΜΑΙΟΥ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 19.12 17:00 | epg.cyta.com.cy | Cytavision Sports3 HD | MANCHESTER CITY — HULL CITY | PREMIER LEAGUE |
+| 19.12 17:00 | epg.cyta.com.cy | Cytavision Sports7 HD | ΒΟΛΟΣ — ΛΕΒΑΔΕΙΑΚΟΣ | SUPER LEAGUE |
 | 19.12 17:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Αναγέννηση Καρδίτσας — ΑΕ Λάρισα | Superbet League 2 |
 | 19.12 17:00 | nova.bg | diemasport 2 | Манчестър Сити — Хъл Сити | Висша лига |
 | 19.12 17:00 | nova.bg | nova sport | Лийдс Юнайтед — Фулъм | Висша лига |
@@ -1933,13 +1737,13 @@
 | 19.12 17:09 | movistarplus.es | M+ LALIGA | Valencia CF — RCD Espanyol de Barcelona | LALIGA EA SPORTS |
 | 19.12 17:09 | movistarplus.es | M+ LALIGA 3 | Valencia CF — RCD Espanyol de Barcelona | LALIGA EA SPORTS |
 | 19.12 17:09 | movistarplus.es | M+ LALIGA HDR | Valencia CF — RCD Espanyol de Barcelona | LALIGA EA SPORTS |
-| 19.12 17:10 | allente.no | TV 2 Sport Premium HD | Valencia — Espanyol | LaLiga EA Sports |
 | 19.12 17:10 | teleman.pl | CANAL+ Sport | Valencia CF — RCD Espanyol | Liga hiszpańska |
 | 19.12 17:10 | ziggosport.nl | Ziggo Sport 2 | Valencia CF — RCD Espanyol |  |
 | 19.12 17:10 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Валенсия — Эспаньол | Чемпионат Испании |
 | 19.12 17:10 | oneplay.cz | Nova Sport 4 | Valencia CF — Espanyol Barcelona |  |
 | 19.12 17:15 | cosmotetv.gr | Magenta Sport 4 League | Βαλένθια — Εσπανιόλ |  |
 | 19.12 17:15 | digisport.ro | Digi Sport 2 | Valencia — Espanyol | la liga La Liga |
+| 19.12 17:15 | epg.cyta.com.cy | Cytavision Sports8 HD | VALENCIA — ESPANYOL | LA LIGA |
 | 19.12 17:15 | maxsport.live | MAX Sport 4 | Валенсия — Еспаньол | Ла Лига |
 | 19.12 17:15 | movistarplus.es | LALIGA TV HYPERMOTION | Ceuta FC — SD Eibar | LALIGA HYPERMOTION |
 | 19.12 17:15 | primaplay.ro | Prima Sport 2 | Valencia — Espanyol |  |
@@ -1949,8 +1753,8 @@
 | 19.12 17:15 | sport1.maariv.co.il | Sport1 5 | לידס — פולהאם | הליגה האנגלית |
 | 19.12 17:15 | ipko.tv | Sport 4 | Valencia — Espanyol |  |
 | 19.12 17:15 | magentatv.de | Sport 7 - myTeamTV | SV Meppen — FC Ingolstadt 04 | 3. Liga |
+| 19.12 17:20 | mediaklikk.hu | M4 Sport+ | Szombathely — NHSZ-Szolnoki Olajbányász | Falco KC |
 | 19.12 17:20 | port.hu | M4 Sport+ | Szombathely — NHSZ-Szolnoki Olajbányász | Férfi kosárlabda NB I |
-| 19.12 17:24 | mediaklikk.hu | M4 Sport+ | Szombathely — NHSZ-Szolnoki Olajbányász | Falco KC |
 | 19.12 17:25 | ntvplus.tv | СТАРТ ТРИУМФ HD | Эксельсиор — АЗ Алкмаар | Чемпионат Нидерландов |
 | 19.12 17:25 | start.sportdigital.de | Sportdigital FUSSBALL2 | Excelsior Rotterdam — AZ Alkmaar | Eredivisie |
 | 19.12 17:30 | livesoccertv.com | ESPN 2 Netherlands | Excelsior — AZ | Eredivisie |
@@ -2007,6 +1811,7 @@
 | 19.12 19:00 | digisport.ro | Digi Sport 1 | Botosani — FCSB | superliga Superliga |
 | 19.12 19:00 | digisport.ro | Digi Sport 3 | Milan — Como | serie a Serie A Episodul 16 |
 | 19.12 19:00 | epg.cyta.com.cy | Cablenet Sports 1 HD | Ανόρθωση — Απόλλων |  |
+| 19.12 19:00 | epg.cyta.com.cy | Cytavision Sports4 HD | MILAN — COMO | ITALIAN SERIE A |
 | 19.12 19:00 | livesoccertv.com | Azam Sports 3 HD | Milan — Como | Serie A |
 | 19.12 19:00 | livesoccertv.com | STC TV | Milan — Como | Serie A |
 | 19.12 19:00 | maxsport.live | MAX Sport 3 | Милан — Комо | Серия А |
@@ -2041,6 +1846,7 @@
 | 19.12 19:00 | tvsporten.dk | TV 2 Sport X | AC Milan — Como | Serie A |
 | 19.12 19:00 | tvmatchen.nu | TV4 Fotboll | AC Milan — Como | Serie A |
 | 19.12 19:00 | tvmatsit.com | MTV Urheilu 1 | AC Milan — Como | Serie A |
+| 19.12 19:15 | allente.no | TV 2 Sport Premium HD | Osasuna — Villarreal | LaLiga EA Sports |
 | 19.12 19:15 | tv2.no | TV 2 Sport Premium | Osasuna — Villarreal | LaLiga EA Sports |
 | 19.12 19:20 | allente.no | V sport 1 HD (N) | Leipzig — Dortmund | Bundesliga |
 | 19.12 19:20 | movistarplus.es | DAZN 1 | Liverpool — Tottenham | Premier League |
@@ -2055,7 +1861,6 @@
 | 19.12 19:20 | magentatv.de | Sky Sport Premier League | FC Liverpool — Tottenham Hotspur | Premier League |
 | 19.12 19:24 | movistarplus.es | M+ LALIGA 2 | CA Osasuna — Villarreal CF | LALIGA EA SPORTS |
 | 19.12 19:24 | movistarplus.es | M+ LALIGA 2 HDR | CA Osasuna — Villarreal CF | LALIGA EA SPORTS |
-| 19.12 19:25 | allente.no | TV 2 Sport Premium HD | Osasuna — Villarreal | LaLiga EA Sports |
 | 19.12 19:25 | allente.no | V sport Premier League HD | Liverpool — Tottenham | Premier League |
 | 19.12 19:25 | teleman.pl | CANAL+ Sport | CA Osasuna — Villarreal CF | Liga hiszpańska |
 | 19.12 19:25 | teleman.pl | CANAL+ Extra 1 | Liverpool FC — Tottenham Hotspur FC | Liga angielska |
@@ -2072,6 +1877,10 @@
 | 19.12 19:30 | digisport.ro | Digi Sport 2 | Leipzig — Borussia Dortmund | bundesliga Bundesliga |
 | 19.12 19:30 | epg.cyta.com.cy | Novasports PrimeHD | RB Leipzig — Borussia Dortmund |  |
 | 19.12 19:30 | epg.cyta.com.cy | Novasports1 League HD | Asteras AKTOR — PAOK |  |
+| 19.12 19:30 | epg.cyta.com.cy | Cytavision Sports3 HD | LIVERPOOL — TOTTENHAM | PREMIER LEAGUE |
+| 19.12 19:30 | epg.cyta.com.cy | CVSPORTS 4K1 | LIVERPOOL — TOTTENHAM | PREMIER LEAGUE |
+| 19.12 19:30 | epg.cyta.com.cy | Cytavision Sports8 HD | OSASUNA — VILLARREAL | LA LIGA |
+| 19.12 19:30 | epg.cyta.com.cy | CVSPORTS 4K2 | OSASUNA — VILLARREAL | LA LIGA |
 | 19.12 19:30 | livesoccertv.com | Azam Sports 2 HD | RB Leipzig — Borussia Dortmund | Bundesliga |
 | 19.12 19:30 | livesoccertv.com | SuperSport 3 Digitalb | Liverpool — Tottenham Hotspur | Premier League |
 | 19.12 19:30 | maxsport.live | MAX Sport 4 | Осасуна — Виляреал | Ла Лига |
@@ -2113,6 +1922,7 @@
 | 19.12 19:50 | webtv.sk | JOJ Šport 2 | MBK Baník Handlová — Inter Basket |  |
 | 19.12 20:00 | cosmotetv.gr | Magenta Sport 1 League | Κηφισιά Tutu Deals — Ατρόμητος |  |
 | 19.12 20:00 | digisport.ro | Digi Sport 1 | Botosani — FCSB | superliga Superliga |
+| 19.12 20:00 | epg.cyta.com.cy | Cytavision Sports6 HD | ΚΗΦΙΣΙΑ — ΑΤΡΟΜΗΤΟΣ | SUPER LEAGUE |
 | 19.12 20:00 | tvarenasport.ba | Arena Sport 2 | Krka — Cedevita | ABA liga |
 | 19.12 20:00 | tvarenasport.com | Arena Sport 2 | Krka — Cedevita Olimpija | ABA LIGA |
 | 19.12 20:00 | tvarenasport.hr | Arena Sport 4 | KRKA — CEDEVITA | ABA LIGA |
@@ -2168,6 +1978,7 @@
 | 19.12 21:45 | cosmotetv.gr | Magenta Sport 1 | Ρόμα — Γιουβέντους |  |
 | 19.12 21:45 | cosmotetv.gr | Magenta Sport 4K | Ρόμα — Γιουβέντους |  |
 | 19.12 21:45 | digisport.ro | Digi Sport 2 | Roma — Juventus | serie a Serie A |
+| 19.12 21:45 | epg.cyta.com.cy | Cytavision Sports4 HD | ROMA — JUVENTUS | ITALIAN SERIE A |
 | 19.12 21:45 | livesoccertv.com | Azam Sports 3 HD | Roma — Juventus | Serie A |
 | 19.12 21:45 | livesoccertv.com | STC TV | Roma — Juventus | Serie A |
 | 19.12 21:45 | maxsport.live | MAX Sport 3 | Рома — Ювентус | Серия А |
@@ -2201,6 +2012,8 @@
 | 19.12 22:00 | cosmotetv.gr | Magenta Sport 3 League | Μπαρτσελόνα — Ρεάλ Σοσιεδάδ |  |
 | 19.12 22:00 | diemaxtra.nova.bg | Diema Sport 2 | Леида — Рио Бреоган | Лига Ендеса |
 | 19.12 22:00 | digisport.ro | Digi Sport 1 | Barcelona — Real Sociedad | la liga La Liga |
+| 19.12 22:00 | epg.cyta.com.cy | Cytavision Sports8 HD | BARCELONA — REAL SOCIEDAD | LA LIGA |
+| 19.12 22:00 | epg.cyta.com.cy | CVSPORTS 4K2 | BARCELONA — REAL SOCIEDAD | LA LIGA |
 | 19.12 22:00 | livesoccertv.com | ESPN Netherlands | Utrecht — Heerenveen | Eredivisie |
 | 19.12 22:00 | maxsport.live | MAX Sport 4 | Барселона — Реал Сосиедад | Ла Лига |
 | 19.12 22:00 | movistarplus.es | LALIGA TV HYPERMOTION | UD Almería — Real Valladolid CF | LALIGA HYPERMOTION |
@@ -2218,11 +2031,13 @@
 | 19.12 22:18 | sporttv.pt | SPORT.TV1 | FC AROUCA — CASA PIA AC | LIGA PORTUGAL BETCLIC |
 | 19.12 23:00 | digisport.ro | Digi Sport 1 | Barcelona — Real Sociedad | la liga La Liga |
 | 19.12 23:00 | tvpassport.com | TSN4 | Wisconsin — Auburn | College Basketball |
+| 20.12 00:20 | movistarplus.es | M+ Vamos | River Plate — Belgrano | Liga Argentina. Torneo Clausura |
 | 20.12 00:50 | sport1.maariv.co.il | Sport1 3 | ריבר פלייט — בלגראנו | הליגה הארגנטינאית |
 | 20.12 00:55 | start.sportdigital.de | Sportdigital FUSSBALL | CA River Plate — Belgrano | Trofeo de Campeones |
 | 20.12 00:58 | sporttv.pt | SPORT.TV2 | CHARLOTTE HORNETS — PORTLAND TRAIL BLAZERS | NBA |
 | 20.12 01:00 | cosmotetv.gr | Magenta Sport 4 | Σάρλοτ Χόρνετς — Πόρτλαντ Τρέιλ Μπλέιζερς |  |
 | 20.12 01:00 | diemaxtra.nova.bg | Diema Sport 2 | Шарлът Хорнетс — Портланд Трейл Блейзърс |  |
+| 20.12 01:00 | epg.cyta.com.cy | Cytavision Sports6 HD | CHARLOTTE — PORTLAND | NBA |
 | 20.12 01:00 | nova.bg | diemasport 2 | Шарлът Хорнетс — Портланд Трейл Блейзърс |  |
 | 20.12 01:00 | ssport.tv | S Sport | Portland Trail Blazers — Charlotte Hornets | NBA |
 | 20.12 01:00 | teleman.pl | Metro TV | Portland Trail Blazers — Charlotte Hornets | NBA |
@@ -2241,14 +2056,13 @@
 | 20.12 01:30 | tvpassport.com | TSN4 | Arkansas — Arizona | College Basketball |
 | 20.12 01:30 | magentatv.de | Sky Sport Mix | Charlotte Hornets — Portland Trail Blazers | NBA |
 | 20.12 01:30 | magentatv.de | Sky Sport Top Event | Charlotte Hornets — Portland Trail Blazers | NBA |
-| 20.12 03:48 | sporttv.pt | SPORT.TV1 | DENVER NUGGETS — LA LAKERS | NBA |
+| 20.12 03:58 | sporttv.pt | SPORT.TV1 | DENVER NUGGETS — LA LAKERS | NBA |
 | 20.12 04:00 | movistarplus.es | DAZN Baloncesto | Denver Nuggets — LA Lakers | NBA |
 | 20.12 04:00 | tvarenasport.ba | Arena Premium 1 | Denver — LA Lakers | NBA |
 | 20.12 04:00 | tvarenasport.com | Arena Premium 1 | Denver — LA Lakers | NBA |
 | 20.12 04:00 | sport5.co.il | ערוץ הספורט | דנבר — לוס אנג׳לס לייקרס | NBA |
 | 20.12 04:00 | sport5.co.il | ספורט מובייל | דנבר — לוס אנג׳לס לייקרס | NBA |
 | 20.12 04:00 | tv24.co.uk | TNT Sports 2 | Wellington Phoenix W — Brisbane Roar FC W | A-League Women |
-| 20.12 04:00 | tvpassport.com | TSN4 | Denver Nuggets — Los Angeles Lakers | NBA Basketball |
 | 20.12 06:00 | tvpassport.com | TSN2 | USC W — Notre Dame W | Women's College Basketball |
 | 20.12 08:00 | ntvplus.tv | Старт Баскет | Кэрнс Тайпанс — Перт Уайлдкэтс | Чемпионат Австралии |
 | 20.12 08:00 | tv24.co.uk | TNT Sports 2 | Adelaide United — Newcastle Jets | A-League Men |
@@ -2290,6 +2104,7 @@
 | 20.12 13:30 | diemaxtra.nova.bg | Diema Sport | Валенсия — Тенерифе | Лига Ендеса |
 | 20.12 13:30 | digisport.ro | Digi Sport 1 | Fiorentina — Bologna | serie a Serie A |
 | 20.12 13:30 | epg.cyta.com.cy | Cablenet Sports 3 HD | Valencia Basket — La Laguna Tenerife |  |
+| 20.12 13:30 | epg.cyta.com.cy | Cytavision Sports4 HD | FIORENTINA — BOLOGNA | ITALIAN SERIE A |
 | 20.12 13:30 | livesoccertv.com | Azam Sports 3 HD | Fiorentina — Bologna | Serie A |
 | 20.12 13:30 | livesoccertv.com | STC TV | Fiorentina — Bologna | Serie A |
 | 20.12 13:30 | maxsport.live | MAX Sport 3 | Фиорентина — Болоня | Серия А |
@@ -2357,10 +2172,10 @@
 | 20.12 14:30 | novasports.gr | Novasports3HD | Ανόβερο — Καϊζερσλάουτερν | 2.Bundesliga |
 | 20.12 14:30 | novasports.gr | Novasports6HD | Ντάρμσταντ — Γκρόιτερ Φιρτ | 2.Bundesliga |
 | 20.12 14:30 | tvmatsit.com | V Sport 2 Suomi | Hannover 96 — Kaiserslautern | 2. Bundesliiga |
+| 20.12 14:45 | allente.no | TV 2 Sport Premium HD | Rayo Vallecano — Málaga | LaLiga EA Sports |
 | 20.12 14:45 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Πανσερραϊκός — Μαρκό | Superbet League 2 |
 | 20.12 14:45 | tv2.no | TV 2 Sport Premium | Rayo Vallecano — Málaga | LaLiga EA Sports |
 | 20.12 14:45 | magentatv.de | Sport 8 - myTeamTV | RB Leipzig W — TSG 1899 Hoffenheim W | Google Pixel Frauen-Bundesliga |
-| 20.12 14:55 | allente.no | TV 2 Sport Premium HD | Rayo Vallecano — Málaga | LaLiga EA Sports |
 | 20.12 14:55 | ziggosport.nl | Ziggo Sport 1 | Rayo Vallecano — Málaga CF |  |
 | 20.12 14:55 | ziggosport.nl | Ziggo Sport Kanaal 14 | Rayo Vallecano — Málaga CF |  |
 | 20.12 14:55 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Райо Вальекано — Малага | Чемпионат Испании |
@@ -2368,6 +2183,9 @@
 | 20.12 14:55 | oneplay.cz | Nova Sport 4 | Rayo Vallecano — Málaga CF |  |
 | 20.12 15:00 | cosmotetv.gr | Magenta Sport 3 League | Ράγιο Βαγιεκάνο — Μάλαγα |  |
 | 20.12 15:00 | digisport.ro | Digi Sport 2 | Rayo Vallecano — Malaga | la liga La Liga |
+| 20.12 15:00 | epg.cyta.com.cy | Cytavision Sports1 HD | ΑΕΚ — ΝΕΑ ΣΑΛΑΜΙΝΑ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 20.12 15:00 | epg.cyta.com.cy | CVSPORTS 4K1 | ΑΕΚ — ΝΕΑ ΣΑΛΑΜΙΝΑ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 20.12 15:00 | epg.cyta.com.cy | Cytavision Sports8 HD | RAYO VALLECANO — MALAGA | LA LIGA |
 | 20.12 15:00 | maxsport.live | MAX Sport 4 | Райо Валекано — Малага | Ла Лига |
 | 20.12 15:00 | movistarplus.es | DAZN LALIGA | Rayo Vallecano — Málaga CF | LALIGA EA SPORTS |
 | 20.12 15:00 | movistarplus.es | LALIGA TV HYPERMOTION | Albacete BP — RCD Mallorca | LALIGA HYPERMOTION |
@@ -2419,6 +2237,9 @@
 | 20.12 16:00 | diemaxtra.nova.bg | Diema Sport | Съндърланд — Кристъл Палас | Висша лига |
 | 20.12 16:00 | diemaxtra.nova.bg | Diema Sport 2 | Брайтън & Хоув Албиън — Ипсуич Таун | Висша лига |
 | 20.12 16:00 | digisport.ro | Digi Sport 3 | Torino — Cagliari | serie a Serie A |
+| 20.12 16:00 | epg.cyta.com.cy | Cytavision Sports4 HD | BRIGHTON — IPSWICH | PREMIER LEAGUE |
+| 20.12 16:00 | epg.cyta.com.cy | Cytavision Sports5 HD | NOTTINGHAM FOREST — EVERTON | PREMIER LEAGUE |
+| 20.12 16:00 | epg.cyta.com.cy | Cytavision Sports3 HD | SUNDERLAND — CRYSTAL PALACE | PREMIER LEAGUE |
 | 20.12 16:00 | livesoccertv.com | Azam Sports 3 HD | Torino — Cagliari | Serie A |
 | 20.12 16:00 | livesoccertv.com | STC TV | Torino — Cagliari | Serie A |
 | 20.12 16:00 | livesoccertv.com | STC TV | Venezia — Monza | Serie A |
@@ -2496,11 +2317,21 @@
 | 20.12 16:30 | magentatv.de | Sport 9 - myTeamTV | Hamburger SV W — FC Bayern München W | Google Pixel Frauen-Bundesliga |
 | 20.12 16:55 | ntvplus.tv | Старт Баскет | Анадолу Эфес — Бахчешехир | Чемпионат Турции |
 | 20.12 16:55 | sport1.maariv.co.il | Sport1 4 | אנדולו אפס — באחצ'שהיר | כדורסל טורקי |
+| 20.12 17:00 | allente.no | TV 2 Sport Premium HD | Celta — Atlético | LaLiga EA Sports |
+| 20.12 17:00 | canal11.pt | Canal 11 | SPORTING CP W — RP W | Liga BPI |
+| 20.12 17:00 | canal11.pt | Canal 11 | PAREDES — VARZIM SC | Liga 3 Placard |
+| 20.12 17:00 | canal11.pt | Canal 11 | SC COVILHÃ — CD MAFRA | Liga 3 Placard |
+| 20.12 17:00 | canal11.pt | Canal 11 | UD OLIVEIRENSE — ATLÉTICO CP | Liga 3 Placard |
+| 20.12 17:00 | canal11.pt | Canal 11 | AD FAFE — LEÇA FC | Liga 3 Placard |
+| 20.12 17:00 | canal11.pt | Canal 11 | PAÇOS FERREIRA — VIANENSE | Liga 3 Placard |
 | 20.12 17:00 | cosmotetv.gr | Magenta Sport 1 League | Ολυμπιακός — Παναιτωλικός |  |
 | 20.12 17:00 | cosmotetv.gr | Magenta Sport 3 | Ομόνοια — Άρης Λεμεσού |  |
 | 20.12 17:00 | cosmotetv.gr | Magenta Sport 4 | Αναντολού Εφές — Μπαχτσεσεχίρ |  |
 | 20.12 17:00 | digisport.ro | Digi Sport 1 | UTA Arad — Universitatea Cluj | superliga Superliga |
 | 20.12 17:00 | epg.cyta.com.cy | OMONOIA TV | ΟΜΟΝΟΙΑ — ΑΡΗΣ | CYPRUS LEAGUE BY STOIXIMAN - Α' ΚΑΤΗΓΟΡΙΑ |
+| 20.12 17:00 | epg.cyta.com.cy | Cytavision Sports2 HD | ΟΜΟΝΟΙΑ — ΑΡΗΣ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 20.12 17:00 | epg.cyta.com.cy | CVSPORTS 4K2 | ΟΜΟΝΟΙΑ — ΑΡΗΣ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 20.12 17:00 | epg.cyta.com.cy | Cytavision Sports6 HD | ΟΛΥΜΠΙΑΚΟΣ — ΠΑΝΑΙΤΩΛΙΚΟΣ | SUPER LEAGUE |
 | 20.12 17:00 | nova.bg | nova sport | Олимпиакос — Панетоликос | Суперлига на Гърция |
 | 20.12 17:00 | primaplay.ro | Prima Sport 1 | UTA Arad — U Cluj |  |
 | 20.12 17:00 | tv2.no | TV 2 Sport Premium | Celta — Atlético | LaLiga EA Sports |
@@ -2513,7 +2344,6 @@
 | 20.12 17:09 | movistarplus.es | M+ LALIGA | RC Celta — Atlético de Madrid | LALIGA EA SPORTS |
 | 20.12 17:09 | movistarplus.es | M+ LALIGA 3 | RC Celta — Atlético de Madrid | LALIGA EA SPORTS |
 | 20.12 17:09 | movistarplus.es | M+ LALIGA HDR | RC Celta — Atlético de Madrid | LALIGA EA SPORTS |
-| 20.12 17:10 | allente.no | TV 2 Sport Premium HD | Celta — Atlético | LaLiga EA Sports |
 | 20.12 17:10 | teleman.pl | CANAL+ Sport | Celta Vigo — Atletico Madryt | Liga hiszpańska |
 | 20.12 17:10 | ziggosport.nl | Ziggo Sport 1 | Celta de Vigo — Atlético Madrid |  |
 | 20.12 17:10 | ziggosport.nl | Ziggo Sport Kanaal 14 | Celta de Vigo — Atlético Madrid |  |
@@ -2522,6 +2352,7 @@
 | 20.12 17:10 | oneplay.cz | Nova Sport 4 | Celta Vigo — Atlético Madrid |  |
 | 20.12 17:15 | cosmotetv.gr | Magenta Sport 4 League | Θέλτα — Ατλέτικο Μαδρίτης |  |
 | 20.12 17:15 | digisport.ro | Digi Sport 2 | Celta Vigo — Atletico Madrid | la liga La Liga |
+| 20.12 17:15 | epg.cyta.com.cy | Cytavision Sports8 HD | CELTA VIGO — ATLETICO MADRID | LA LIGA |
 | 20.12 17:15 | maxsport.live | MAX Sport 4 | Селта — Атлетико Мадрид | Ла Лига |
 | 20.12 17:15 | movistarplus.es | LALIGA TV HYPERMOTION | CD Tenerife — Real Oviedo | LALIGA HYPERMOTION |
 | 20.12 17:15 | primaplay.ro | Prima Sport 2 | Celta Vigo — Atletico Madrid |  |
@@ -2595,6 +2426,9 @@
 | 20.12 18:30 | diemaxtra.nova.bg | Diema Sport 3 | Унион Берлин — Хофенхайм | Бундеслига |
 | 20.12 18:30 | digisport.ro | Digi Sport 4 | Union Berlin — Hoffenheim | bundesliga Bundesliga |
 | 20.12 18:30 | epg.cyta.com.cy | Novasports 3 HD | Union Berlin — Hoffenheim |  |
+| 20.12 18:30 | epg.cyta.com.cy | CVSPORTS Multiview | ARSENAL — MANCHESTER UTD | PREMIER LEAGUE |
+| 20.12 18:30 | epg.cyta.com.cy | Cytavision Sports3 HD | ARSENAL — MANCHESTER UTD | PREMIER LEAGUE |
+| 20.12 18:30 | epg.cyta.com.cy | Cytavision Sports5 HD | ΟΦΗ — ΚΑΛΑΜΑΤΑ | SUPER LEAGUE |
 | 20.12 18:30 | livesoccertv.com | SuperSport 3 Digitalb | Arsenal — Manchester United | Premier League |
 | 20.12 18:30 | nova.bg | diemasport 2 | Арсенал — Манчестър Юнайтед | Висша лига |
 | 20.12 18:30 | nova.bg | diemasport 3 | Унион Берлин — Хофенхайм | Бундеслига |
@@ -2634,6 +2468,9 @@
 | 20.12 19:00 | cosmotetv.gr | Magenta Sport 1 | Τζένοα — Ουντινέζε |  |
 | 20.12 19:00 | cosmotetv.gr | Magenta Sport 2 | ΑΕΛ Λεμεσού — ΑΠΟΕΛ |  |
 | 20.12 19:00 | digisport.ro | Digi Sport 3 | Genoa — Udinese | serie a Serie A |
+| 20.12 19:00 | epg.cyta.com.cy | Cytavision Sports4 HD | GENOA — UDINESE | ITALIAN SERIE A |
+| 20.12 19:00 | epg.cyta.com.cy | Cytavision Sports1 HD | ΑΕΛ — ΑΠΟΕΛ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 20.12 19:00 | epg.cyta.com.cy | CVSPORTS 4K1 | ΑΕΛ — ΑΠΟΕΛ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
 | 20.12 19:00 | livesoccertv.com | STC TV | Genoa — Udinese | Serie A |
 | 20.12 19:00 | maxsport.live | MAX Sport 3 | Дженоа — Удинезе | Серия А |
 | 20.12 19:00 | primaplay.ro | Prima Sport 4 | Genoa — Udinese |  |
@@ -2649,13 +2486,13 @@
 | 20.12 19:00 | oneplay.cz | Sport1 | Janov — Udinese | Serie A |
 | 20.12 19:00 | tvmatchen.nu | TV4 Fotboll | Genoa — Udinese | Serie A |
 | 20.12 19:00 | tvmatsit.com | MTV Urheilu 1 | Genoa — Udinese | Serie A |
+| 20.12 19:15 | allente.no | TV 2 Sport Premium HD | Alavés — Elche | LaLiga EA Sports |
 | 20.12 19:15 | football-tv.ru | Футбол | Палермо — Виртус Энтелла | Serie B |
 | 20.12 19:15 | tv2.no | TV 2 Sport Premium | Alavés — Elche | LaLiga EA Sports |
 | 20.12 19:15 | magentatv.de | Sport 8 - myTeamTV | 1. FSV Mainz 05 W — Bayer 04 Leverkusen W | Google Pixel Frauen-Bundesliga |
 | 20.12 19:24 | movistarplus.es | M+ LALIGA | Deportivo Alavés — Elche CF | LALIGA EA SPORTS |
 | 20.12 19:24 | movistarplus.es | M+ LALIGA 3 | Deportivo Alavés — Elche CF | LALIGA EA SPORTS |
 | 20.12 19:24 | movistarplus.es | M+ LALIGA HDR | Deportivo Alavés — Elche CF | LALIGA EA SPORTS |
-| 20.12 19:25 | allente.no | TV 2 Sport Premium HD | Alavés — Elche | LaLiga EA Sports |
 | 20.12 19:25 | teleman.pl | CANAL+ Sport | Getafe CF — UD Levante | Liga hiszpańska |
 | 20.12 19:25 | ziggosport.nl | Ziggo Sport 1 | Alavés — Elche |  |
 | 20.12 19:25 | ziggosport.nl | Ziggo Sport Kanaal 14 | Alavés — Elche |  |
@@ -2667,6 +2504,8 @@
 | 20.12 19:30 | cosmotetv.gr | Novasports1 League HD | Άρης — ΑΕΚ |  |
 | 20.12 19:30 | digisport.ro | Digi Sport 2 | Getafe — Levante | la liga La Liga |
 | 20.12 19:30 | epg.cyta.com.cy | Novasports1 League HD | Aris — AEK |  |
+| 20.12 19:30 | epg.cyta.com.cy | Cytavision Sports6 HD | GETAFE — LEVANTE | LA LIGA |
+| 20.12 19:30 | epg.cyta.com.cy | Cytavision Sports8 HD | ALAVES — ELCHE | LA LIGA |
 | 20.12 19:30 | maxsport.live | MAX Sport 4 | Алавес — Елче | Ла Лига |
 | 20.12 19:30 | movistarplus.es | DAZN Baloncesto | Basket Zaragoza — Real Madrid | Liga Endesa |
 | 20.12 19:30 | movistarplus.es | DAZN LALIGA 2 | Getafe CF — Levante UD | LALIGA EA SPORTS |
@@ -2697,6 +2536,7 @@
 | 20.12 19:55 | sport1.maariv.co.il | Sport1 3 | הפועל ב"ש — הפועל ר"ג | ליגת ווינר |
 | 20.12 19:55 | sport1.maariv.co.il | Sport1 5 | סראגוסה — ריאל מדריד | כדורסל ספרדי |
 | 20.12 19:57 | programme-tv.net | L'Equipe | Paris Basketball — Dijon | Ball Betclic Elite |
+| 20.12 20:00 | canal11.pt | Canal 11 | SL BENFICA W — VALADARES GAIA W | Liga BPI |
 | 20.12 20:00 | diemaxtra.nova.bg | Diema Sport | Сарагоса — Реал Мадрид | Лига Ендеса |
 | 20.12 20:00 | digisport.ro | Digi Sport 1 | Dinamo — Rapid | superliga Superliga |
 | 20.12 20:00 | epg.cyta.com.cy | Cablenet Sports 3 HD | Casademont Zaragoza — Real Madrid |  |
@@ -2760,6 +2600,7 @@
 | 20.12 21:40 | tvtid.tv2.dk | TV 2 Sport X | Atalanta — Napoli | Serie A |
 | 20.12 21:45 | cosmotetv.gr | Magenta Sport 1 | Αταλάντα — Νάπολι |  |
 | 20.12 21:45 | digisport.ro | Digi Sport 3 | Atalanta — Napoli | serie a Serie A |
+| 20.12 21:45 | epg.cyta.com.cy | Cytavision Sports4 HD | ATALANTA — NAPOLI | ITALIAN SERIE A |
 | 20.12 21:45 | livesoccertv.com | Azam Sports 3 HD | Atalanta — Napoli | Serie A |
 | 20.12 21:45 | livesoccertv.com | STC TV | Atalanta — Napoli | Serie A |
 | 20.12 21:45 | maxsport.live | MAX Sport 3 | Аталанта — Наполи | Серия А |
@@ -2790,6 +2631,8 @@
 | 20.12 21:55 | magentatv.de | Sky Sport 4 | Brooklyn Nets — Washington Wizards | NBA |
 | 20.12 22:00 | cosmotetv.gr | Magenta Sport 3 League | Ντεπορτίβο λα Κορούνια — Ρεάλ Μαδρίτης |  |
 | 20.12 22:00 | digisport.ro | Digi Sport 2 | Deportivo — Real Madrid | la liga La Liga |
+| 20.12 22:00 | epg.cyta.com.cy | Cytavision Sports8 HD | DEPORTIVO LA CORUNA — REAL MADRID | LA LIGA |
+| 20.12 22:00 | epg.cyta.com.cy | CVSPORTS 4K2 | DEPORTIVO LA CORUNA — REAL MADRID | LA LIGA |
 | 20.12 22:00 | maxsport.live | MAX Sport 4 | Депортиво ла Коруня — Реал Мадрид | Ла Лига |
 | 20.12 22:00 | movistarplus.es | DAZN LALIGA | RC Deportivo — Real Madrid | LALIGA EA SPORTS |
 | 20.12 22:00 | movistarplus.es | LALIGA TV HYPERMOTION | CD Castellón — Granada CF | LALIGA HYPERMOTION |
@@ -2807,6 +2650,7 @@
 | 20.12 22:30 | cosmotetv.gr | Magenta Sport 2 | Σάντα Κλάρα — Βιτόρια Γκιμαράες |  |
 | 20.12 22:30 | cosmotetv.gr | Magenta Sport 4 | Τορόντο Ράπτορς — Χιούστον Ρόκετς |  |
 | 20.12 22:30 | diemaxtra.nova.bg | Diema Sport 2 | Торонто Раптърс — Хюстън Рокетс |  |
+| 20.12 22:30 | epg.cyta.com.cy | Cytavision Sports7 HD | TORONTO — HOUSTON | NBA |
 | 20.12 22:30 | movistarplus.es | DAZN Baloncesto 3 | Toronto Raptors — Houston Rockets | NBA |
 | 20.12 22:30 | nova.bg | diemasport 2 | Торонто Раптърс — Хюстън Рокетс |  |
 | 20.12 22:30 | ssport.tv | S Sport2 | Houston Rockets — Toronto Raptors | NBA |
@@ -2823,242 +2667,186 @@
 | 20.12 22:35 | oneplay.cz | Nova Sport 1 | Toronto Raptors — Houston Rockets |  |
 | 20.12 23:00 | sporttv.pt | SPORT.TV2 | MEMPHIS GRIZZLIES — PHOENIX SUNS | NBA |
 | 21.12 00:00 | tvpassport.com | TSN2 | UCLA W — Texas W | Women's College Basketball |
+| 21.12 01:00 | epg.cyta.com.cy | Cytavision Sports6 HD | MIAMI — SACRAMENTO | NBA |
 | 21.12 01:00 | ssport.tv | S Sport | Sacramento Kings — Miami Heat | NBA |
 | 21.12 01:00 | port.hu | Sport2 | Miami Heat — Sacramento Kings | Kosárlabda: NBA |
+| 21.12 01:00 | tv3.lt | Go3 Sport 1 | Kings — Heat | NBA rungtynės |
 | 21.12 01:05 | tring.al | Tring Sport 1 | Sacramento — Miami | NBA |
+| 21.12 01:05 | webtv.sk | Nova Sport 2 | Miami Heat — Sacramento Kings |  |
 | 21.12 01:05 | oneplay.cz | Nova Sport 2 | Miami Heat — Sacramento Kings |  |
+| 21.12 01:05 | ipko.tv | Tring Sport 1 | SACRAMENTO — MIAMI |  |
 | 21.12 02:00 | movistarplus.es | DAZN Baloncesto 2 | Atlanta Hawks — Oklahoma City Thunder | NBA |
 | 21.12 02:30 | tvpassport.com | TSN2 | Notre Dame W — South Carolina W | Women's College Basketball |
 | 21.12 03:00 | sporttv.pt | SPORT.TV1 | BOSTON CELTICS — DETROIT PISTONS | NBA |
 | 21.12 05:00 | tvpassport.com | TSN2 | Duke W — USC W | Women's College Basketball |
+| 21.12 10:00 | tv24.co.uk | TNT Sports 2 | Macarthur FC — Central Coast Mariners | A-League Men |
+| 21.12 16:40 | movistarplus.es | M+ Vamos | Al Riyadh — Al Hilal | Liga Saudí |
 | 21.12 16:40 | sporttv.pt | SPORT.TV1 | AL RIYADH — AL HILAL | LIGA ARÁBIA SAUDITA |
 | 21.12 16:45 | primaplay.ro | Prima Sport 1 | Al Riyad — Al Hilal |  |
+| 21.12 18:00 | tvarenasport.com | Arena Sport 10 | SPD Radnički — Tamiš | KLS |
 | 21.12 18:45 | magentatv.de | Sport 1 - myTeamTV | VfL Wolfsburg W — 1. FC Union Berlin W | Google Pixel Frauen-Bundesliga |
+| 21.12 18:55 | allente.no | TV 2 Sport 1 HD | Hamkam — Kongsvinger | Kvalifisering Eliteserien |
+| 21.12 18:55 | movistarplus.es | M+ Vamos 2 | Al Ittihad — Al Shabab | Liga Saudí |
 | 21.12 18:55 | sporttv.pt | SPORT.TV3 | TRABZONSPOR — KOCAELISPOR | SUPERLIGA TURCA |
 | 21.12 18:55 | sporttv.pt | SPORT.TV1 | AL ITTIHAD — AL SHABAB | LIGA ARÁBIA SAUDITA |
 | 21.12 18:55 | teleman.pl | Polsat Sport Extra 4 | Euvic GTK Gliwice — Anwil Włocławek | PGE Basket Liga |
+| 21.12 18:55 | tv2.no | TV 2 Sport 1 | HamKam — Kongsvinger | Kvalifisering Eliteserien |
+| 21.12 18:55 | sport1.maariv.co.il | Sport1 4 | טרבזונספור — קוצ'אליספור | הליגה הטורקית (כדורגל) |
 | 21.12 18:55 | start.sportdigital.de | Sportdigital FUSSBALL2 | Al-Ittihad — Al-Shabab | Saudi Pro League |
+| 21.12 19:00 | epg.cyta.com.cy | Cytavision Sports2 HD | KRASAVA Ε.Ν.Υ — ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
+| 21.12 19:00 | epg.cyta.com.cy | Cytavision Sports6 HD | ΑΕΛ — ΑΠΟΛΛΩΝ | ECOMMBX BASKET LEAGUE |
+| 21.12 19:00 | epg.cyta.com.cy | Cytavision Sports1 HD | ΟΛΥΜΠΙΑΚΟΣ — ΠΑΦΟΣ | ΚΥΠΡΙΑΚΟ ΠΡΩΤΑΘΛΗΜΑ |
 | 21.12 19:00 | primaplay.ro | Prima Sport 2 | Trabzonspor — Kocaelispor |  |
+| 21.12 19:00 | tvarenasport.com | Arena Premium 2 | Trabzonspor — Kocaelispor | TURSKA LIGA |
+| 21.12 19:00 | tvmatsit.com | Viaplay TV (FI) | VfL Wolfsburg W — Union Berlin W | Naisten Bundesliiga |
+| 21.12 19:30 | tvarenasport.com | Arena Premium 4 | Ilirija — SC Derby | ABA LIGA |
 | 21.12 20:00 | digisport.ro | Digi Sport 1 | Universitatea Craiova — Otelul Galati | superliga Superliga |
 | 21.12 20:00 | primaplay.ro | Prima Sport 1 | Universitatea Craiova — Oțelul Galați |  |
 | 21.12 20:35 | sporttv.pt | SPORT.TV2 | RIO AVE FC — SL BENFICA | LIGA PORTUGAL BETCLIC |
 | 21.12 20:40 | teleman.pl | Eleven Sports 1 | Rio Ave FC — SL Benfica | Liga portugalska |
+| 21.12 20:40 | ziggosport.nl | Ziggo Sport 2 | Rio Ave FC — Benfica |  |
+| 21.12 20:40 | sport1.maariv.co.il | Sport1 3 | ריו אבה — בנפיקה | הליגה הפורטוגלית |
+| 21.12 20:45 | cosmotetv.gr | Magenta Sport 2 | Ρίο Άβε — Μπενφίκα |  |
+| 21.12 20:45 | cosmotetv.gr | Magenta Sport Start | Ρίο Άβε — Μπενφίκα |  |
 | 21.12 20:45 | digisport.ro | Digi Sport 2 | Rio Ave — Benfica | digisport Liga Portugal |
+| 21.12 20:45 | epg.cyta.com.cy | Cytavision Sports4 HD | RIO AVE — BENFICA | PORTUGUESE LEAGUE |
+| 21.12 20:45 | tvarenasport.com | Arena Premium 3 | Rio Ave — Benfica | PORTUGALSKA LIGA |
+| 21.12 20:45 | port.hu | Sport2 | Rio Ave — Benfica | Labdarúgás: Portugál bajnokság |
+| 21.12 20:45 | webtv.sk | Kanal1 Sport | Rio Ave — Benfica |  |
+| 21.12 20:45 | tv3.lt | Sport 1 | Rio Ave — SL Benfica | Portugalijos "Primeira" futbolo lyga |
+| 21.12 20:55 | ntvplus.tv | СТАРТ HD | ПСВ — Зволле | Чемпионат Нидерландов |
 | 21.12 21:00 | digisport.ro | Digi Sport 1 | Universitatea Craiova — Otelul Galati | superliga Superliga |
+| 21.12 21:30 | movistarplus.es | LALIGA TV HYPERMOTION | RC Celta B — CD Eldense | LALIGA HYPERMOTION |
+| 21.12 21:45 | allente.no | TV 2 Sport Premium HD | Athletic — Real Betis | LaLiga EA Sports |
+| 21.12 21:45 | tv2.no | TV 2 Sport Premium | Athletic — Real Betis | LaLiga EA Sports |
+| 21.12 21:45 | port.hu | Match4 | Chelsea — Aston Villa | Labdarúgás: Premier League |
+| 21.12 21:50 | movistarplus.es | DAZN 1 | Chelsea — Aston Villa | Premier League |
+| 21.12 21:50 | movistarplus.es | M+ Vamos | Chelsea — Aston Villa | Premier League |
+| 21.12 21:50 | sport1.maariv.co.il | Sport1 1 | צ'לסי — אסטון וילה | הליגה האנגלית |
+| 21.12 21:50 | tv3.lt | Go3 Sport 1 | Athletic — Real Betis | LaLiga |
+| 21.12 21:55 | allente.no | V sport Premier League HD | Chelsea — Aston Villa | Premier League |
 | 21.12 21:55 | teleman.pl | CANAL+ Sport | Athletic Club — Real Betis Balompie | Liga hiszpańska |
 | 21.12 21:55 | teleman.pl | CANAL+ Extra 1 | Chelsea FC — Aston Villa FC | Liga angielska |
+| 21.12 21:55 | ziggosport.nl | Ziggo Sport 3 | Athletic Club — Real Betis |  |
+| 21.12 21:55 | port.hu | Spíler2 TV | Athletic Club — Real Betis | Labdarúgás: La Liga |
+| 21.12 21:55 | oneplay.cz | Nova Sport 4 | Athletic Bilbao — Real Betis |  |
 | 21.12 21:55 | magentatv.de | Sky Sport Premier League | FC Chelsea — Aston Villa | Premier League |
 | 21.12 21:55 | magentatv.de | Sky Sport Top Event | FC Chelsea — Aston Villa | Premier League |
+| 21.12 22:00 | cosmotetv.gr | Magenta Sport 3 League | Μπιλμπάο — Μπέτις |  |
 | 21.12 22:00 | diemaxtra.nova.bg | Diema Sport 2 | Челси — Астън Вила | Висша лига |
 | 21.12 22:00 | digisport.ro | Digi Sport 4 | Athletic Bilbao — Betis | la liga La Liga |
+| 21.12 22:00 | epg.cyta.com.cy | Cytavision Sports3 HD | CHELSEA — ASTON VILLA | PREMIER LEAGUE |
+| 21.12 22:00 | epg.cyta.com.cy | Cytavision Sports8 HD | ATHLETIC BILBAO — REAL BETIS | LA LIGA |
+| 21.12 22:00 | epg.cyta.com.cy | CVSPORTS 4K1 | ATHLETIC BILBAO — REAL BETIS | LA LIGA |
 | 21.12 22:00 | livesoccertv.com | SuperSport 3 Digitalb | Chelsea — Aston Villa | Premier League |
+| 21.12 22:00 | maxsport.live | MAX Sport 4 | Атлетик Билбао — Бетис | Ла Лига |
+| 21.12 22:00 | movistarplus.es | DAZN LALIGA | Athletic Club — Real Betis | LALIGA EA SPORTS |
+| 21.12 22:00 | nova.bg | diemasport 2 | Челси — Астън Вила | Висша лига |
 | 21.12 22:00 | primaplay.ro | Prima Sport 2 | Athletic Bilbao — Real Betis |  |
+| 21.12 22:00 | tvarenasport.com | Arena Premium 1 | Chelsea — Aston Villa | ENGLESKA LIGA |
+| 21.12 22:00 | tvarenasport.com | Arena Premium 2 | Athletic Bilbao — Betis | ŠPANSKA LIGA |
+| 21.12 22:00 | novasports.gr | Novasports Prime | Τσέλσι — Άστον Βίλα | Premier League |
+| 21.12 22:00 | tvsporten.dk | TV3 Plus | Chelsea FC — Aston Villa | Premier League |
+| 21.12 22:00 | tvsporten.dk | Viasat Ultra HD | Chelsea FC — Aston Villa | Premier League |
+| 21.12 22:00 | tvmatchen.nu | V Sport Premium | Chelsea FC — Aston Villa | Premier League |
+| 21.12 22:00 | tvmatchen.nu | V Ultra HD | Chelsea FC — Aston Villa | Premier League |
+| 21.12 22:00 | tvmatsit.com | V Sport Premium FI | Chelsea — Aston Villa | Valioliiga |
+| 21.12 22:00 | tvmatsit.com | V Sport Ultra HD FI | Chelsea — Aston Villa | Valioliiga |
+| 21.12 22:00 | tvmatsit.com | V Sport 2 Suomi | Chelsea — Aston Villa | Valioliiga |
 | 21.12 22:35 | sporttv.pt | SPORT.TV1 | FC FAMALICÃO — FC PORTO | LIGA PORTUGAL BETCLIC |
 | 21.12 22:40 | teleman.pl | Eleven Sports 1 | FC Famalicao — FC Porto | Liga portugalska |
+| 21.12 22:40 | ziggosport.nl | Ziggo Sport 2 | FC Famalicão — FC Porto |  |
+| 21.12 22:40 | ziggosport.nl | Ziggo Sport 5 | FC Famalicão — FC Porto |  |
+| 21.12 22:40 | sport1.maariv.co.il | Sport1 3 | פמליקאו — פורטו | הליגה הפורטוגלית |
 | 21.12 22:40 | start.sportdigital.de | Sportdigital FUSSBALL | FC Famalicao — FC Porto | Primeira Liga |
+| 21.12 22:45 | cosmotetv.gr | Magenta Sport 3 | Φαμαλικάο — Πόρτο |  |
 | 21.12 22:45 | digisport.ro | Digi Sport 2 | Famalicao — Porto | digisport Liga Portugal |
+| 21.12 22:45 | epg.cyta.com.cy | Cytavision Sports7 HD | FAMALICAO — PORTO | PORTUGUESE LEAGUE |
+| 21.12 22:45 | tvarenasport.com | Arena Premium 3 | Famalicao — Porto | PORTUGALSKA LIGA |
+| 21.12 22:45 | ziggosport.nl | Ziggo Sport 1 | Athletic Club — Real Betis |  |
+| 21.12 22:45 | ziggosport.nl | Ziggo Sport Kanaal 14 | Athletic Club — Real Betis |  |
+| 21.12 22:45 | port.hu | Sport2 | Famalicao — FC Portom | Labdarúgás: Portugál bajnokság |
+| 21.12 22:45 | webtv.sk | Kanal1 Sport | Famalicao — FC Porto |  |
+| 22.12 02:00 | diemaxtra.nova.bg | Diema Sport 3 | Кливланд Кавалиърс — Ню Йорк Никс |  |
+| 22.12 02:00 | nova.bg | diemasport 3 | Кливланд Кавалиърс — Ню Йорк Никс |  |
+| 22.12 02:00 | sporttv.pt | SPORT.TV1 | CHARLOTTE HORNETS — PHILADELPHIA 76ERS | NBA |
+| 22.12 02:00 | teleman.pl | Eurosport 3 | Cleveland Cavaliers — New York Knicks | NBA |
+| 22.12 02:00 | port.hu | Sport1 | Cleveland Cavaliers — New York Knicks | Kosárlabda: NBA |
+| 22.12 02:00 | tvpassport.com | TSN2 | Cleveland Cavaliers — New York Knicks | NBA Basketball |
+| 22.12 02:00 | magentatv.de | Sky Sport Mix | Cleveland Cavaliers — New York Knicks | NBA |
+| 22.12 02:00 | magentatv.de | Sky Sport Top Event | Cleveland Cavaliers — New York Knicks | NBA |
+| 22.12 13:25 | start.sportdigital.de | Sportdigital FUSSBALL | Konyaspor — Uemraniyespor | Tuerkiye Kupasi |
+| 22.12 16:55 | start.sportdigital.de | Sportdigital FUSSBALL | Adana 01 FK — Amed SK | Tuerkiye Kupasi |
+| 22.12 18:45 | magentatv.de | Sport 2 - myTeamTV | Besiktas Istanbul — Fenerbahce |  |
+| 22.12 18:55 | teleman.pl | Polsat Sport Extra 4 | Besiktas JK — Fenerbahce | Euroliga |
+| 22.12 19:00 | epg.cyta.com.cy | Cytavision Sports6 HD | KERAVNOS — SLUC NANCY BASKET | FIBA EUROPE CUP |
+| 22.12 19:00 | epg.cyta.com.cy | Novasports 5 HD | Besiktas — Fenerbahce |  |
+| 22.12 19:00 | maxsport.live | MAX Sport 2 | Лиеткабелис Паневезис — Балкан Ботевград | Еврокупа |
+| 22.12 19:00 | maxsport.live | MAX Sport 3 | Бешикташ — Фенербахче | Евролига |
+| 22.12 19:20 | magentatv.de | Sport 3 - myTeamTV | BMA365 Bamberg Baskets — Peristeri Betsson |  |
+| 22.12 19:25 | start.sportdigital.de | Sportdigital FUSSBALL | Fenerbahce — Erzincanspor | Tuerkiye Kupasi |
+| 22.12 19:50 | sporttv.pt | SPORT.TV4 | LEIRIA — FC FELGUEIRAS | LIGA PORTUGAL 2 |
+| 22.12 19:50 | sporttv.pt | SPORT.TV + | LEIRIA — FC FELGUEIRAS | LIGA PORTUGAL 2 |
+| 22.12 19:50 | magentatv.de | Sport 4 - myTeamTV | Aris Thessaloniki — Rostock Seawolves |  |
+| 22.12 19:50 | magentatv.de | Sport 5 - myTeamTV | Slask Wroclaw — NINERS Chemnitz |  |
+| 22.12 19:55 | teleman.pl | Polsat Sport 3 | WKS Śląsk Wrocław — NINERS Chemnitz | EuroCup |
+| 22.12 20:00 | epg.cyta.com.cy | Novasports 4 HD | Aris — Rostock |  |
+| 22.12 20:30 | magentatv.de | Sport 6 - myTeamTV | FC Bayern München — Olympiakos Piräus |  |
+| 22.12 20:30 | magentatv.de | Sport 7 - myTeamTV | Hapoel IBI Tel Aviv — Partizan Mozzart Bet Belgrad |  |
+| 22.12 20:35 | sporttv.pt | SPORT.TV2 | SC BRAGA — ACADÉMICO | LIGA PORTUGAL BETCLIC |
+| 22.12 20:45 | epg.cyta.com.cy | Novasports Start HD | Hapoel Tel Aviv — Partizan |  |
+| 22.12 20:45 | magentatv.de | Sport 8 - myTeamTV | ASVEL Villeurbanne — FC Barcelona |  |
+| 22.12 20:50 | magentatv.de | Sport 9 - myTeamTV | ALBA BERLIN — SK Slavia Praha ERA NBK |  |
+| 22.12 20:55 | teleman.pl | Polsat Sport Extra 4 | Villeurbanne — Barca | Euroliga |
+| 22.12 21:00 | epg.cyta.com.cy | Novasports PrimeHD | Bayern Munich — Olympiacos |  |
+| 22.12 21:00 | epg.cyta.com.cy | Novasports 3 HD | ASVEL Villeurbanne — Barcelona |  |
+| 22.12 21:15 | magentatv.de | Sport 10 - myTeamTV | Virtus Bologna — Real Madrid |  |
+| 22.12 21:25 | sporttv.pt | SPORT.TV6 | VIRTUS BOLONHA — REAL MADRID | EUROLIGA |
+| 22.12 21:30 | epg.cyta.com.cy | Novasports 5 HD | Virtus Bologna — Real Madrid |  |
+| 22.12 21:30 | maxsport.live | MAX Sport 2 | Болоня — Реал Мадрид | Евролига |
+| 22.12 21:40 | teleman.pl | Eleven Sports 1 | Sporting CP — GD Estoril Praia | Liga portugalska |
+| 22.12 21:50 | sporttv.pt | SPORT.TV3 | INTER — LAZIO | SUPERTAÇA DE ITÁLIA |
+| 22.12 21:50 | teleman.pl | Polsat Sport 1 | Inter Mediolan — SS Lazio | Superpuchar Włoch |
+| 22.12 22:00 | epg.cyta.com.cy | Cytavision Sports4 HD | INTER — LAZIO | ITALIAN SUPER CUP |
+| 22.12 22:00 | epg.cyta.com.cy | Cytavision Sports5 HD | INTER — LAZIO | ITALIAN SUPER CUP |
+| 22.12 22:00 | maxsport.live | MAX Sport 3 | Интер — Лацио | Супер Купа Италия |
+| 22.12 22:00 | tring.al | Tring Sport 1 | Inter — Lazio | Supercoppa Italiana |
+| 22.12 22:35 | sporttv.pt | SPORT.TV1 | SPORTING CP — ESTORIL PRAIA | LIGA PORTUGAL BETCLIC |
+| 22.12 22:40 | start.sportdigital.de | Sportdigital FUSSBALL | Sporting Lissabon — GD Estoril Praia | Primeira Liga |
+| 22.12 22:45 | digisport.ro | Digi Sport 1 | Sporting — Estoril Praia | digisport Liga Portugal |
+| 22.12 22:45 | epg.cyta.com.cy | Cytavision Sports7 HD | SPORTING — ESTORIL | PORTUGUESE LEAGUE |
+| 22.12 23:45 | digisport.ro | Digi Sport 1 | Sporting — Estoril Praia | digisport Liga Portugal |
 
 ## Снято фильтрами повторов
 
 | Когда | Сайт | Канал | Заголовок | Фильтр | Почему |
 |---|---|---|---|---|---|
-| 2026-12-15 00:00 | tv3.lt | Go3 Sport Open | Krepšinis: ACB league 2023/24. "Breogán" - "Real" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Espanyol - Celta | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:05 | ipko.tv | Tring Sport 1 | AEK vs REAL MADRID | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:05 | ipko.tv | Tring Sport 3 | CLEVELAND vs NEW YORK | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:07 | ipko.tv | Tring Sport 2 | ATALANTA vs SASSUOLO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:35 | tv3.lt | Go3 Sport Open | Krepšinis: ACB league 2023/24. "Coruña" - "Baskonia" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:40 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve AEK Athens - Galatasaray | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 01:55 | raiplay.it | Rai Sport | Calcio: Mondiali U17 2026 - Finale: Spagna - Italia | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 02:00 | port.hu | Match4 | Labdarúgás: Premier League: Hull City - Tottenham | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 02:05 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "Raptors" - "Thunder" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 02:15 | ipko.tv | Sport 2 | Futboll: Serie A Atalanta - Genoa | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 03:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Deportivo - Athletic | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 03:00 | ipko.tv | Tring Sport 1 | GALATASARAY vs ASTON VILLA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 03:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 03:05 | ipko.tv | Tring Sport 2 | VENEZIA vs LECCE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 03:30 | ipko.tv | Tring Sport 3 | DENVER vs GOLDEN STATE | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 03:50 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Slovan Bratislava - Shakhtar | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 04:10 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: NBA Cup: Finale, Spurs - Celtics | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 04:25 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 04:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Golden Eagle Ylli - Sigal Prishtina | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 04:40 | ipko.tv | Sport 1 | Futboll: La Liga Espanyol - Celta Vigo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 04:55 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. "Panathinaikos" - "Olympiacos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Atlético - Valencia | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 05:00 | ipko.tv | Tring Sport 2 | SASSUOLO vs TORINO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 05:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 05:15 | tv3.lt | Go3 Sport 2 | Serie A. "Napoli" - "Milan" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Stuttgart - Lille | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:00 | movistarplus.es | Teledeporte | Liga F (T26/27): RCD Espanyol - Sevilla FC | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:03 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Málaga CF - FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:15 | ipko.tv | Tring Sport 1 | STUTTGART vs VIKING | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:30 | ipko.tv | TRT Spor | EuroLeague. Maccabi Rapyd Tel Aviv - Real Madrid | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:45 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Rahoveci - Bora | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 06:50 | ipko.tv | Sport 1 | Futboll: Serie A Udinese - Frosinone | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:00 | ipko.tv | Tring Sport 2 | ELVERSBERG vs LEVERKUSEN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:00 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Lazio - Roma | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:00 | tv3.lt | Go3 Sport 1 | Krepšinis: ACB league 2023/24. "Breogán" - "Real" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:06 | movistarplus.es | M+ Vamos | Liga Argentina. Torneo Clausura (T2026): Rosario Central - River Plate | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:10 | ipko.tv | Tring Sport 3 | HOUSTON vs NEW YORK | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Youth League (T26/27): Bayern München - Slavia Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 08:10 | ipko.tv | Tring Sport 1 | FENERBAHCE vs ROMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 08:34 | tv.orf.at | ORF SPORT+ | Silent Sports + Tennis Herren Einzel Davis Cup 2025 Qualifikation Österreich - F | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 08:35 | tv3.lt | Go3 Sport 1 | Krepšinis: ACB league 2023/24. "Coruña" - "Baskonia" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 08:55 | ipko.tv | Tring Sport 2 | KOLN vs HOFFENHEIM | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 08:55 | trt.net.tr | Tabii Spor | UEFA AVRUPA KONFERANS LİGİ FUTBOL KARŞILAŞMASI KAIRAT ALMATY - UNIV. CRAIOVA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Real Betis - Racing | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:00 | ipko.tv | Sport 1 | Futboll: La Liga Elche - Sevilla | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Napoli - Club Brugge | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:00 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Bora - Bashkimi | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:15 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:20 | tv3.lt | Go3 Sport Open | Serie A. "Inter" - "Torino" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:20 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. Santa Clara - FC Porto | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:30 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Napoli - Milan | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 09:30 | raiplay.it | Rai Sport | Calcio: Serie C 2026-2027 - 18a giornata: Latina - Livorno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 10:00 | allente.no | V sport Premier League HD | Premier League: Hull - Tottenham | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 10:05 | ipko.tv | Tring Sport 1 | REAL MADRID vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 10:45 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο | Superbet League 2 | Αστέρας Τρίπολης Β’ – Μαρκό | 15η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 10:45 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "Knicks" - "Heat" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 10:55 | ipko.tv | Tring Sport 2 | DORTMUND vs HAMBURG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Real Madrid - Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:00 | trt.net.tr | Tabii Spor | UEFA AVRUPA LİGİ FUTBOL KARŞILAŞMASI RENNES - DİNAMO ZAGREB | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:05 | tv3.lt | Go3 Sport Open | Serie A. "Juventus" - "Monza" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:10 | ipko.tv | Sport 1 | Futboll: Serie A Inter - Torino | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:10 | tv3.lt | Go3 Sport 1 | Bundesliga. "Dortmund" - "Augsburg" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Bayern Munich - Slavia Prague | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:15 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Sigal Prishtina - Rahoveci | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:33 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:35 | ipko.tv | Tring Sport 3 | SAN ANTONIO vs NEW YORK | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 11:50 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Partizan - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:00 | ipko.tv | Tring Sport 1 | DORTMUND vs VILLARREAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:15 | allente.no | V sport Premier League HD | Premier League: Fulham - Brentford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:20 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. FC Porto - Sporting CP | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:45 | port.hu | Match4 | Labdarúgás: Premier League: Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:53 | ipko.tv | Tring Sport 2 | FROSINONE vs JUVENTUS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:55 | allente.no | V sport 2 HD | 2. Bundesliga: Bochum - Heidenheim | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 12:55 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "76ers" - "Magic" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 13:00 | allente.no | V sport 3 HD | Bundesliga: Köln - Leipzig | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 13:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): RCD Espanyol de Barcelona - RC Celta | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 13:10 | tv3.lt | Go3 Sport 1 | LaLiga. "Málaga" - "Barcelona" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 13:20 | ipko.tv | Sport 1 | Futboll: Serie A Roma - Lazio | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 13:30 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 13:30 | ipko.tv | Sport 2 | Basketboll: ProCredit Superliga Vellaznimi - Trepça | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 14:00 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): Villarreal - Sabah | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 14:02 | tvpassport.com | OneSoccer | Concacaf Central American Cup Soccer: Cartaginés vs. Alajuelense | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 14:05 | ipko.tv | Tring Sport 1 | PSV vs SHAKHTAR | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 14:30 | allente.no | V sport Premier League HD | Premier League: Ipswich - Newcastle | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 14:55 | allente.no | V sport 2 HD | Bundesliga: Mainz - Freiburg | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 14:55 | ipko.tv | Tring Sport 2 | INTER vs MONZA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Fredrikstad - Molde | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:00 | allente.no | V sport 3 HD | UEFA Europa League og Conference League: Brighton - Monaco | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:00 | tv3.lt | Go3 Sport 1 | Serie A. "Como" - "Bologna" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:05 | tv3.lt | Go3 Sport 2 | Ligue 1. PSG - "Paris" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:45 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Roma - Sporting | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:45 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Peja - Golden Eagle Ylli | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 15:50 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): Betis - Como | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 16:00 | ipko.tv | Tring Sport 1 | FENERBAHCE vs SLAVIA PRAGUE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 16:00 | trt.net.tr | Tabii Spor | UEFA AVRUPA LİGİ FUTBOL KARŞILAŞMASI MILAN - SUNDERLAND | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 16:45 | allente.no | V sport Premier League HD | Premier League: Liverpool - Leeds | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 16:46 | movistarplus.es | M+ Deportes | Next Gen ATP Finals (T2026): Landaluce - Blanch | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 16:50 | ipko.tv | Tring Sport 2 | BAYERN vs STUTTGART | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 16:55 | allente.no | V sport 2 HD | EFL Championship: Stoke - West Brom | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Lillestrøm - Tromsø | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:00 | allente.no | V sport 3 HD | 2. Bundesliga: Hertha Berlin - Darmstadt | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Levante - Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο | Superbet League 2 | Νίκη Βόλου – Μαρκό | 14η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:05 | tv3.lt | Go3 Sport 2 | Serie A. "Juventus" - "Monza" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:40 | ipko.tv | Tring Sport 3 | BOSTON vs ORLANDO | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 17:55 | ipko.tv | Tring Sport 1 | DORTMUND vs REAL BETIS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Betis - Como | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:00 | ipko.tv | Sport 2 | Basketboll: FIBA Europe Cup Bashkimi - Big Bank Kalev | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:00 | tv3.lt | Sport 1 | Vokietijos BBL krepšinio taurė. Würzburg Baskets - FC Bayern München | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:11 | tvpassport.com | OneSoccer | Canadian Championship: Forge FC vs. CF Montréal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:45 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. Tel Avivo „Maccabi“ - Kauno „Žalgiris“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:45 | tv3.lt | TV6 | Eurolygos rungtynės. Tel Avivo „Maccabi“ - Kauno „Žalgiris“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 18:50 | ipko.tv | Tring Sport 2 | MILAN vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Rosenborg - Kfum Oslo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:00 | allente.no | V sport + HD | Bundesliga: Hoffenheim - Bayern | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Villarreal - Rayo Vallecano | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:00 | ipko.tv | Sport 1 | Futboll: Serie A Napoli - Milan | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:00 | tv3.lt | Go3 Sport Open | NBA rungtynės. "76ers" - "Magic" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:09 | movistarplus.es | DAZN 1 | Premier League (T26/27): Hull City - Tottenham | лига есть в нескольких видах спорта, пары нет в эталоне ни одного из них | название лиги есть в видах B, F; эталон этой пары не знает ни в одном |
-| 2026-12-15 19:15 | trt.net.tr | Tabii Spor | UEFA AVRUPA LİGİ FUTBOL KARŞILAŞMASI ANDERLECHT - HOFFENHEIM | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:30 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο Σάλας | Α’ Εθνική | ΠΑΟΚ – Μινώταυρος | 12η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: SK Artis Brno-FC Baník Ostrava | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 19:55 | ipko.tv | Tring Sport 1 | BAYERN vs ARSENAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 20:00 | digisport.ro | Digi Sport 1 | Liga a 2-a: Concordia Chiajna-Steaua | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 15.12 19:00 |
-| 2026-12-15 20:00 | ipko.tv | Tring Sport 3 | DETROIT vs PHILADELPHIA ! | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 20:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Atlético de Madrid - Valencia CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 20:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve PSV Eindhoven - Atletico Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 20:15 | ipko.tv | Sport 2 | Basketboll: NBA Indiana - Miami | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 20:30 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. SL Benfica - SC Braga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 20:45 | ipko.tv | Tring Sport 2 | FIORENTINA vs JUVENTUS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 21:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Málaga - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 21:19 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Third Place: USA vs. Mexico | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 21:20 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI AEK - GALATASARAY | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 21:25 | dagenstv.com | Eurosport 2 | Basket: Orlando Magic – Philadelphia 76ers – Orlando Magic – Philadelphia 76ers | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 21:45 | skysports.com | Sky Sports+ | Barnsley vs Milton Keynes Dons | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 3 игр в 15.12 21:45 |
-| 2026-12-15 21:45 | skysports.com | Sky Sports+ | Colchester United vs Port Vale | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 3 игр в 15.12 21:45 |
-| 2026-12-15 21:45 | skysports.com | Sky Sports+ | Doncaster Rovers vs Oxford United | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 3 игр в 15.12 21:45 |
-| 2026-12-15 21:48 | movistarplus.es | Esport 3 | EuroCup (T26/27): Kids&Us Manresa  - Bahcesehir | угаданный эфир не на ровной минуте | эфир угадан, начало не на :00/:05/…/:55 и не заставка перед матчем — запись |
-| 2026-12-15 22:00 | allente.no | V sport ultra HD | Premier League: Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 22:00 | ipko.tv | Sport 1 | Futboll: Kupa e Italise Bologna - Palermo | поздний показ у сайта без флага | та же пара у этого сайта раньше: 15.12 21:50 |
-| 2026-12-15 22:00 | ipko.tv | TRT Spor | İtalya Kupası Son 16 Turu Futbol Karşılaşması Bologna - Palermo | поздний показ у сайта без флага | та же пара у этого сайта раньше: 15.12 21:50 |
-| 2026-12-15 22:30 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Liverpool - Porto | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 22:30 | tv3.lt | Sport 1 | Prancūzijos LNB krepšinio lyga. Cholet - Bourg-en-Bresse | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 22:40 | ipko.tv | Tring Sport 2 | ROMA vs SASSUOLO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Bodø/glimt - Sarpsborg 08 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:00 | digisport.ro | Digi Sport 1 | Cupa Spaniei: Real Zaragoza-Barcelona | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 15.12 22:00 |
-| 2026-12-15 23:00 | ipko.tv | Sport 2 | Basketboll: NBA Cleveland - Miami | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:11 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Final: Jamaica vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:30 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Real Madrid - CA Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:45 | oneplaysport.cz | Oneplay Sport 4 | CHL: FK Mladá Boleslav-FK Pardubice | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:45 | oneplaysport.cz | Oneplay Sport 4 | CHL: FC Zlín-FC Viktoria Plzeň | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:45 | oneplaysport.cz | Oneplay Sport 4 | CHL: FK Jablonec-Bohemians Praha 1905 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:45 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. Tel Avivo „Maccabi“ - Kauno „Žalgiris“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-15 23:57 | movistarplus.es | DAZN 1 | Copa de Italia (T26/27): Como - Cremonese | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 00:00 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Juventus - Monza | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 00:00 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Juventus - Monza | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 00:00 | tv3.lt | Go3 Sport 2 | Serie A. "Como" - "Bologna" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 00:10 | ipko.tv | Sport 1 | Futboll: Kupa e Italise Bologna - Palermo | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (15.12 22:00): 15.12 22:00 |
-| 2026-12-16 00:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Real Sociedad - Torreense | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 00:45 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Lens - Bodo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Málaga - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 01:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο | Superbet League 2 | Απόλλων Καλαμαριάς – ΑΕ Λάρισα | 15η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 01:00 | ipko.tv | TRT Spor | İtalya Kupası Son 16 Turu Futbol Karşılaşması Bologna - Palermo | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (15.12 22:00): 15.12 22:00 |
-| 2026-12-16 01:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Sigma Olomouc-1.FC Slovácko | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 01:00 | port.hu | Sport1 | Labdarúgás: Spanyol Kupa: Antequera - Villarreal, 3. forduló | поздний повтор: пара была раньше у другого сайта | та же пара раньше: 15.12 21:50 [M+ Liga de Campeones] |
+| 2026-12-16 00:55 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Málaga - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 01:00 | ipko.tv | TRT Spor | İtalya Kupası Son 16 Turu Futbol Karşılaşması Bologna - Palermo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 01:00 | port.hu | Sport1 | Labdarúgás: Spanyol Kupa: Antequera - Villarreal, 3. forduló | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 01:05 | ipko.tv | Tring Sport 1 | REAL MADRID vs LEIPZIG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 01:05 | ipko.tv | Tring Sport 3 | SACRAMENTO vs MILWAUKEE | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 01:07 | ipko.tv | Tring Sport 2 | ELVERSBERG vs LEVERKUSEN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 01:29 | movistarplus.es | Esport 3 | Copa del Rey Mapfre (T26/27): Zaragoza - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 01:30 | movistarplus.es | Teledeporte | Copa del Rey Mapfre (T26/27): Zaragoza - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 01:45 | ipko.tv | Sport 2 | Basketboll: NBA Brooklyn - Minnesota | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 02:00 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 02:00 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Lazio - Roma | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 02:45 | tv3.lt | Go3 Sport Open | Serie A. "Lazio" - "Roma" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 03:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Villarreal - Rayo Vallecano | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 02:55 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Villarreal - Rayo Vallecano | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 03:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve LASK - Fenerbahce | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 03:05 | ipko.tv | Tring Sport 2 | KOLN vs HOFFENHEIM | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 03:45 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 04:04 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: Canada vs. Guatemala | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 04:20 | ipko.tv | Tring Sport 1 | AEK vs LASK | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 04:30 | ipko.tv | Sport 2 | Basketboll: FIBA Europe Cup Bashkimi - Manchester Basketball | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 04:30 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Manchester City - Bradford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 04:30 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Manchester City - Bradford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 04:55 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Levante - Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 04:55 | tv3.lt | Go3 Sport 2 | Eurolygos rungtynės. "Real" - "Bayern" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Levante - Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:00 | ipko.tv | Tring Sport 2 | CAGLIARI vs PARMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:00 | tv3.lt | Go3 Sport Open | LaLiga. "Atlético" - "Valencia" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 05:12 | movistarplus.es | M+ Vamos | Premier League (T26/27): Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:15 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Orlando Magic - Philadelphia 76ers | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Feyenoord - Inter | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:30 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 05:30 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 05:40 | movistarplus.es | M+ Vamos | Premier League (T26/27): Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 05:40 | movistarplus.es | M+ Vamos | Premier League (T26/27): Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 05:45 | ipko.tv | Sport 1 | Futboll: La Liga Villarreal - Rayo Vallecano | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 06:05 | ipko.tv | Tring Sport 3 | ORLANDO vs HOUSTON | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 06:10 | ipko.tv | Tring Sport 1 | LILLE vs REAL BETIS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3070,30 +2858,29 @@
 | 2026-12-16 07:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 07:10 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Elche CF - Sevilla FC | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Youth League (T26/27): Arsenal - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 07:50 | movistarplus.es | Esport 3 | Copa del Rey Mapfre (T26/27): Zaragoza - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 07:32 | movistarplus.es | M+ Vamos | EuroCup (T26/27): Kids&Us Manresa  - Bahcesehir | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 07:46 | movistarplus.es | Esport 3 | Copa del Rey Mapfre (T26/27): Zaragoza - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 08:10 | ipko.tv | Tring Sport 1 | LIVERPOOL vs ATL.MADRID | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 08:18 | movistarplus.es | M+ Vamos | EuroCup (T26/27): Kids&Us Manresa  - Bahcesehir | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 08:55 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI VILLAREAL - SABAH | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 08:55 | tv3.lt | Go3 Sport Open | Serie A. "Napoli" - "Milan" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Espanyol - Celta | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:00 | ipko.tv | Sport 1 | Futboll: Albi Mall Superliga Ballkani - Llapi | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:00 | ipko.tv | Sport 3 | Futboll: Europa League Hapoel Beer Sheva - Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:00 | ipko.tv | Tring Sport 2 | BOLOGNA vs LAZIO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:00 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Golden Eagle Ylli - Vellaznimi | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 09:05 | tv3.lt | Go3 Sport Open | Serie A. "Napoli" - "Milan" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:10 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. SL Benfica - Famalicao | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 09:30 | tv3.lt | Go3 Sport 2 | Serie A. "Lazio" - "Roma" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 09:34 | tvpassport.com | OneSoccer | UEFA Conference League Soccer: Brighton & Hove Albion vs. AS Monaco | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 09:57 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Valencia Basket - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 10:00 | allente.no | V sport Premier League HD | Premier League: Coventry - Aston Villa | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 10:00 | oneplaysport.cz | Oneplay Sport 1 | EL: Anadolu Efes Istanbul-Partizan Bělehrad | очередь: матч уже сыгран | эталон: Anadolu Efes - Partizan Mozzart Bet 15.12 19:15 (fs_id lSSW6w9F) |
 | 2026-12-16 10:00 | oneplaysport.cz | Oneplay Sport 4 | EL: Paris Basketball-Olympiakos Pireus | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 10:00 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. "Fenerbahce" - "Hapoel" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 10:10 | ipko.tv | Tring Sport 1 | PORTO vs MAN.CITY | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 10:15 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Valencia Basket - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 10:25 | ipko.tv | Tring Sport 3 | CHICAGO vs ATLANTA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 10:30 | movistarplus.es | Teledeporte | Liga F (T26/27): Logroño United - Deportivo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 10:40 | tv3.lt | Go3 Sport Open | Bundesliga. "Hoffenheim" - "Bayern" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 11:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Viking - Hamkam | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 11:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο | Superbet League 2 | Απόλλων Καλαμαριάς – ΑΕ Λάρισα | 15η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 11:00 | ipko.tv | Tring Sport 2 | GENOA vs NAPOLI | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 11:05 | tv3.lt | Go3 Sport Open | Bundesliga. "Hoffenheim" - "Bayern" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 11:10 | ipko.tv | Sport 1 | Futboll: LA Liga Real Madrid - Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 11:15 | ipko.tv | Sport 3 | Futboll: Europa League Anderlecht - Hoffenheim | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 11:15 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Trepca - Bora | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3104,25 +2891,23 @@
 | 2026-12-16 12:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: FK Jablonec-Bohemians Praha 1905 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:00 | oneplaysport.cz | Oneplay Sport 4 | CHL: SK Slavia Praha-FC Slovan Liberec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:05 | ipko.tv | Tring Sport 1 | SHAKHTAR vs SPORTING | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 12:05 | raiplay.it | Rai Sport | Calcio: Mondiali U17 2026 - Finale: Spagna - Italia | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:05 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. "Valencia" - "Dubai" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:10 | movistarplus.es | Teledeporte | Copa del Rey Mapfre (T26/27): Zaragoza - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:15 | allente.no | V sport Premier League HD | Premier League: Crystal Palace - Manchester United | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 12:25 | movistarplus.es | M+ Deportes | EuroCup (T26/27): Kids&Us Manresa  - Bahcesehir | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 12:15 | movistarplus.es | M+ Deportes | EuroCup (T26/27): Kids&Us Manresa  - Bahcesehir | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 12:25 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI BARCELONA - MANCHESTER CITY | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:40 | sport5.co.il | ערוץ הספורט | מעקבדיה: פורטלנד - דנבר (מוקלט) | очередь: матч уже сыгран | эталон: Portland Trail Blazers - Denver Nuggets 16.12 06:00 (fs_id r3RawPoL) |
 | 2026-12-16 12:40 | sport5.co.il | ספורט מובייל | מעקבדיה: פורטלנד - דנבר (מוקלט) | очередь: матч уже сыгран | эталон: Portland Trail Blazers - Denver Nuggets 16.12 06:00 (fs_id r3RawPoL) |
+| 2026-12-16 12:50 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 12:55 | ipko.tv | Tring Sport 2 | BAYERN vs STUTTGART | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Sandefjord - Vålerenga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:00 | allente.no | V sport 3 HD | 2. Bundesliga: Hertha Berlin - Darmstadt | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 13:00 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:20 | ipko.tv | Sport 1 | Futboll: La Liga Atletico Madrid - Valencia | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:29 | tvpassport.com | OneSoccer | UEFA Europa League Soccer: Omonia Nicosia vs. Celtic | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:30 | ipko.tv | Sport 3 | Futboll: Europa League Leverkusen - Besiktas | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Bashkimi - Sigal Prishtina | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 13:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: FK Teplice-AC Sparta Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 14:00 | ipko.tv | Tring Sport 1 | GALATASARAY vs STUTTGART | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 14:00 | livesoccertv.com | Azam Sports 3 HD | Mathare United vs Mombasa United | мультикаст: канал сайта показывает несколько игр разом | «Azam Sports 3 HD» у livesoccertv.com: 2 игр в 16.12 14:00 |
-| 2026-12-16 14:00 | livesoccertv.com | Azam Sports 3 HD | Posta Rangers vs Migori | мультикаст: канал сайта показывает несколько игр разом | «Azam Sports 3 HD» у livesoccertv.com: 2 игр в 16.12 14:00 |
 | 2026-12-16 14:15 | ipko.tv | Tring Sport 3 | SAN ANTONIO vs OKLAHOMA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 14:30 | allente.no | V sport Premier League HD | Premier League: Brighton - Everton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 14:30 | ipko.tv | TRT Spor | EuroLeague. Maccabi Rapyd Tel Aviv - Real Madrid | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3135,7 +2920,7 @@
 | 2026-12-16 15:30 | ipko.tv | Sport 1 | Futboll: Superliga e Turqise Fenerbahce - Trabzonspor | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 15:30 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): Barcelona - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 15:31 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: Villarreal vs. Sabah | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 15:31 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: Villarreal vs. Sabah | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 15:40 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI VIKING - FEYENOORD | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 15:45 | ipko.tv | Sport 3 | Futboll: Conference League Brighton - Monaco | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 15:45 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Rahoveci - Peja | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 16:00 | ipko.tv | Tring Sport 1 | FEYENOORD vs PORTO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3143,37 +2928,39 @@
 | 2026-12-16 16:30 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 16:40 | tv3.lt | Go3 Sport 1 | NBA rungtynės. "76ers" - "Magic" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 16:45 | allente.no | V sport Premier League HD | Premier League: Sunderland - Nottingham Forest | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 16:50 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Valencia Basket - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 16:47 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Valencia Basket - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 16:55 | ipko.tv | Tring Sport 2 | JUVENTUS vs PARMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Brann - Aalesund | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:00 | allente.no | V sport 2 HD | EFL Championship: Stoke - West Brom | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:00 | allente.no | V sport 3 HD | Bundesliga: Köln - Leipzig | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Real Sociedad - Getafe | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 17:12 | movistarplus.es | DAZN 1 | Premier League (T26/27): Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:15 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. "Paris" - "Olympiacos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:32 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: Bayern Munich vs. Slavia Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 17:35 | movistarplus.es | DAZN 1 | Premier League (T26/27): Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 17:40 | ipko.tv | Sport 1 | Futboll: Ligue 1 Lyon - Marseille | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 17:40 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI ASTON VILLA - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:00 | ipko.tv | Sport 3 | Futboll: Conference League Trabzonspor - Jablonec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:00 | ipko.tv | Tring Sport 1 | REAL MADRID vs PSV | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:00 | ipko.tv | Sport 2 | Basketboll: NBA Dallas - Denver | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Real Madrid - CA Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:00 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "Spurs" - "Cavaliers" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 18:18 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 18:06 | movistarplus.es | M+ Vamos | Liga Saudí (T26/27): Al Fayha - Al Nasser | поздний показ у сайта без флага | та же пара у этого сайта раньше: 16.12 17:55 |
+| 2026-12-16 18:17 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:30 | allente.no | V sport + HD | Bundesliga: Hoffenheim - Bayern | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:30 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 18:50 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 18:35 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:55 | ipko.tv | Tring Sport 2 | ROMA vs SASSUOLO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 18:55 | ipko.tv | Tring Sport 3 | DALLAS vs CLEVELAND | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 19:00 | allente.no | V sport 3 HD | UEFA Europa League og Conference League: Brighton - Monaco | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 19:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Real Madrid - Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 19:25 | movistarplus.es | M+ Liga de Campeones 3 | Liga Saudí (T26/27): Al Fayha - Al Nasser | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (16.12 18:00): 16.12 17:55 |
 | 2026-12-16 19:27 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: PSV vs. Atlético Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 19:30 | allente.no | V sport ultra HD | Premier League: Manchester City - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 19:40 | tv3.lt | Sport 1 | Šiaurės Europos krepšinio lyga. Syntainics MBC - BC Hipocredit Jonava | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 19:50 | ipko.tv | Sport 1 | Futboll: Albi Mall Superliga Gjilani - Vushtrria | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 19:50 | trt.net.tr | Tabii Spor | İTALYA KUPASI SON 16 TURU FUTBOL KARŞILAŞMASI BOLOGNA - PALERMO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 19:55 | ipko.tv | Tring Sport 1 | ARSENAL vs DORTMUND | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 19:59 | movistarplus.es | DAZN 1 | Copa de Italia (T26/27): Bolonia - Palermo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 20:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Real Betis - R. Racing Club | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 20:10 | movistarplus.es | DAZN 1 | Copa de Italia (T26/27): Bolonia - Palermo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 20:15 | ipko.tv | Sport 3 | Futboll: Conference League Hajduk Split - Nordsjaelland | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 20:45 | ipko.tv | Sport 2 | Basketboll: NBA Minnesota - Oklahoma City | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 20:50 | ipko.tv | Tring Sport 2 | MILAN vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3186,15 +2973,15 @@
 | 2026-12-16 22:00 | oneplaysport.cz | Oneplay Sport 4 | CHL: FK Mladá Boleslav-FK Pardubice | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 22:30 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Barcelona - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 22:30 | tv3.lt | Go3 Sport 2 | Eurolygos rungtynės. "Fenerbahce" - "Hapoel" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-16 22:55 | movistarplus.es | Esport 3 | FIBA Europe Cup (T26/27): Bàsquet Girona - NHSZ Szolnoki | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 22:52 | movistarplus.es | Esport 3 | FIBA Europe Cup (T26/27): Bàsquet Girona - NHSZ Szolnoki | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 23:00 | digisport.ro | Digi Sport 1 | Cupa Ligii Angliei: Liverpool-Bournemouth | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 16.12 22:00 |
 | 2026-12-16 23:25 | ipko.tv | Sport 2 | Basketboll: NBA Orlando - Washington | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 23:30 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Atlético de Madrid - Valencia CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 23:35 | movistarplus.es | M+ Deportes | Euroliga femenina (T26/27): Valencia Basket - Emlak Konut | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 23:45 | tv3.lt | Go3 Sport 1 | Europos taurė. "Cedevita" - "Riga Zelli" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-16 23:45 | tv3.lt | Go3 Sport Open | Krepšinis: ACB league 2023/24. "Coruña" - "Baskonia" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-16 23:58 | movistarplus.es | DAZN 1 | Liga F (T26/27): Real Sociedad - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 00:00 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Getafe CF -  Inter Club D'Escaldes | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 00:10 | movistarplus.es | DAZN 1 | Liga F (T26/27): Real Sociedad - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 00:25 | tvpassport.com | OneSoccer | Canadian Championship: Forge FC vs. CF Montréal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 00:35 | tv3.lt | Go3 Sport 2 | Eurolygos rungtynės. "Valencia" - "Dubai" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 00:45 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Dortmund - Inter | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3208,28 +2995,29 @@
 | 2026-12-17 02:00 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Milan - Sunderland | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 02:00 | movistarplus.es | Teledeporte | Basketball Champions League (T26/27): Baskets Bonn - Joventut | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 02:05 | ipko.tv | Sport 2 | Basketboll: NBA Miami - Cleveland | повтор: матч сыгран несколько дней назад | память сборов: Miami Heat - Cleveland Cavaliers 11.12 02:30 (fs_id pz6rKBUb) |
+| 2026-12-17 02:45 | mediaklikk.hu | M4 Sport | M4 Csatorna ID-k, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 02:45 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Baskonia - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Real Sociedad - Getafe | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Betis - Como | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:00 | ipko.tv | Tring Sport 1 | ATL.MADRID vs VIKING | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 03:00 | movistarplus.es | M+ LALIGA | Copa del Rey Mapfre (T26/27): Zamora - Real Betis | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:00 | raiplay.it | Rai Sport | Basket: Serie A2 Old Wild West 2026-2027 - 15a giornata: Flats Service Fortitudo | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 03:30 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Baskonia - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 03:10 | movistarplus.es | M+ LALIGA | Copa del Rey Mapfre (T26/27): Zamora - Real Betis | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:35 | movistarplus.es | M+ Deportes | EuroCup (T26/27): Maxima Roma - La Laguna Tenerife | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 03:40 | movistarplus.es | Esport 3 | Liga de Campeones F (T26/27): Bayern Múnich - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 03:39 | movistarplus.es | Esport 3 | Liga de Campeones F (T26/27): Bayern Múnich - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:45 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Liverpool - Bournemouth | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 03:45 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Liverpool - Bournemouth | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 04:00 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Bayer Leverkusen - Besiktas | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 04:35 | movistarplus.es | M+ Vamos | Liga Argentina. Torneo Clausura (T2026): Rosario Central - River Plate | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 04:35 | movistarplus.es | M+ Vamos | Liga Argentina. Torneo Clausura (T2026): Rosario Central - River Plate | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 04:45 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Trepça - Bashkimi | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 04:55 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. "Paris" - "Olympiacos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Deportivo - Athletic | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:00 | port.hu | Sport1 | Labdarúgás: Spanyol Kupa: Sant Andreu - Valencia, 3. forduló | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:00 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. SL Benfica - Famalicao | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 05:05 | raiplay.it | Rai Sport | Calcio: Serie C 2026-2027 - 18a giornata: Latina - Livorno (REPLICA) | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Roma - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 05:15 | raiplay.it | Rai Sport | Calcio: Serie C 2026-2027 - 18a giornata: Latina - Livorno (REPLICA) | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 05:20 | movistarplus.es | M+ Vamos | Liga Argentina. Torneo Clausura (T2026): Rosario Central - River Plate | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 05:20 | movistarplus.es | M+ Vamos | Liga Argentina. Torneo Clausura (T2026): Rosario Central - River Plate | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:25 | ipko.tv | Tring Sport 3 | DENVER vs LA LAKERS | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 05:30 | ipko.tv | Tring Sport 1 | GALATASARAY vs ASTON VILLA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 06:15 | sports.kz | Телеканал «Qazsport» | Футбол. УЕФА Чемпиондар Лигасы. 6 тур. «Ливерпуль» (Англия) — «Порту» (Португали | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3239,9 +3027,9 @@
 | 2026-12-17 07:00 | tv3.lt | Go3 Sport 1 | NBA rungtynės. "Spurs" - "Cavaliers" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 07:00 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. Mykonos - Panathinaikos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 07:00 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: Canada vs. Guatemala | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 07:15 | movistarplus.es | M+ Vamos | EuroCup (T26/27): Jerusalem - Burgos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 07:30 | ipko.tv | Tring Sport 1 | SABAH vs BARCELONA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Youth League (T26/27): Barcelona - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 07:40 | movistarplus.es | M+ Vamos | EuroCup (T26/27): Jerusalem - Burgos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 08:00 | raiplay.it | Rai Sport | Pallacanestro. Serie A2 Old Wild West: Fortitudo - Pesaro -15a g.ta | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 08:05 | tv3.lt | Go3 Sport Open | Europos taurė. "Cluj-Napoca" - "Šiauliai" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 08:15 | ipko.tv | Tring Sport 3 | BOSTON vs CLEVELAND | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3250,7 +3038,7 @@
 | 2026-12-17 09:00 | ipko.tv | Sport 1 | Futboll: Ligue 1 Auxerre - Toulouse | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 09:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve LASK - Fenerbahce | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 09:00 | ipko.tv | Sport 2 | Basketboll: NBA New York - Miami | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 09:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Final: Jamaica vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 09:01 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Final: Jamaica vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 09:15 | tv3.lt | Go3 Sport 1 | Europos taurė. PAOK - "Lietkabelis" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 09:20 | movistarplus.es | Esport 3 | Liga de Campeones F (T26/27): Bayern Múnich - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 09:25 | ipko.tv | Tring Sport 1 | BAYERN vs BODO GLIMT | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3262,7 +3050,8 @@
 | 2026-12-17 10:40 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. FC Porto - Estrela | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 11:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Start - Kristiansund | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 11:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο | Superbet League 2 | Πανιώνιος – Ελλάς Σύρου | 15η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 11:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Manchester City vs. Austria Wien | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 11:03 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Manchester City vs. Austria Wien | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 11:03 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Manchester City vs. Austria Wien | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 11:10 | ipko.tv | Sport 1 | Futboll: Serie A Como - Bologna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 11:10 | tv3.lt | Go3 Sport 2 | Eurolygos rungtynės. "Baskonia" - "Barcelona" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 11:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Napoli - Club Brugge | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3275,22 +3064,21 @@
 | 2026-12-17 13:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Brann - Aalesund | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:00 | allente.no | V sport 3 HD | Carabao Cup: Manchester City - Bradford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Real Madrid - CA Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 13:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: OH Leuven vs. Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 13:02 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: OH Leuven vs. Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:15 | tv3.lt | Go3 Sport 2 | Europos taurė. "Cluj-Napoca" - "Šiauliai" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:20 | ipko.tv | Sport 1 | Futboll: ALBI Mall Superliga Malisheva - Drita | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:20 | ipko.tv | Tring Sport 1 | REAL BETIS vs COMO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:30 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Bayern Munich - Slavia Prague | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 13:30 | oneplaysport.cz | Oneplay Sport 4 | CHL: SK Artis Brno-FC Baník Ostrava | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 14:00 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Levante UD - Deportivo Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 14:10 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Baskonia - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 14:10 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. "Baskonia" - "Barcelona" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 14:25 | ipko.tv | Sport 2 | Basketboll: NBA Philadelphia - Orlando | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 14:30 | allente.no | V sport Premier League HD | Premier League: Ipswich - Newcastle | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Fredrikstad - Molde | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:00 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Olympique de Marsella - Celta | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:00 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Bayern Munich | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 15:00 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Baskonia - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Slavia Praha-FC Slovan Liberec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 15:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: OL Lyonnes vs. BK Häcken FF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: OL Lyonnes vs. BK Häcken FF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:15 | ipko.tv | Tring Sport 1 | PSV vs ATL.MADRID | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 15:15 | tv3.lt | Go3 Sport 2 | Europos taurė. "Cedevita" - "Riga Zelli" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3306,7 +3094,7 @@
 | 2026-12-17 17:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Levante - Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 17:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Basket | Elite League | Πρωτέας Βούλας – Ψυχικό | 12η Αγωνιστική | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 17:00 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Villarreal CF - Rayo Vallecano | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 17:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Paris Saint-Germain vs. Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 17:02 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Paris Saint-Germain vs. Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 17:05 | ipko.tv | Sport 2 | Basketboll: NBA San Antonio - Cleveland | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 17:15 | ipko.tv | Tring Sport 1 | MAN.UNITED vs LEIPZIG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 17:15 | tv3.lt | Go3 Sport 2 | Europos taurė. PAOK - "Lietkabelis" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3337,11 +3125,10 @@
 | 2026-12-17 20:45 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Orlando Magic - Philadelphia 76ers | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 20:50 | movistarplus.es | DAZN 1 | Premier League (T26/27): Liverpool - Leeds | лига есть в нескольких видах спорта, пары нет в эталоне ни одного из них | название лиги есть в видах B, F; эталон этой пары не знает ни в одном |
 | 2026-12-17 21:00 | ipko.tv | Tring Sport 1 | ARSENAL vs REAL MADRID | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (17.12 22:00): 17.12 22:00 |
-| 2026-12-17 21:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: AS Roma vs. Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 21:02 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: AS Roma vs. Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 21:10 | ipko.tv | Tring Sport 3 | MIAMI vs CLEVELAND | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 21:50 | sports.kz | Телеканал «Qazsport» | Футбол. УЕФА Конференция Лигасы. 6 тур. «Твенте» (Нидерланд) — «Қайрат» (Қазақст | мультикаст: канал сайта показывает несколько игр разом | «Телеканал «Qazsport»» у sports.kz: 2 игр в 17.12 21:50 |
 | 2026-12-17 21:50 | tv3.lt | Sport 1 | Šiaurės Europos krepšinio lyga. Brystol Flyers - BC Hipocredit Jonava | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-17 21:57 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Konferencia-liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 22:00 | allente.no | V sport ultra HD | Premier League: Brentford - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 22:00 | ipko.tv | Sport 4 | Futboll: Conference League Ylli i Kuq - Trabzonspor | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 22:00 | ipko.tv | SuperSport 6 | Europa Conference League - Golat Direkt | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3353,6 +3140,7 @@
 | 2026-12-17 23:00 | ipko.tv | Tring Sport 1 | DORTMUND vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 23:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: FC Bayern München vs. FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 23:05 | movistarplus.es | DAZN 1 | Premier League (T26/27): Arsenal - Bournemouth | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-17 23:05 | movistarplus.es | M+ Deportes | Next Gen ATP Finals (T2026): Landaluce - Blanch | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 23:30 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): RCD Espanyol de Barcelona - RC Celta | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-17 23:45 | rtl.de | NITRO | UEFA Conference League | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (17.12 22:00): 17.12 21:40 |
 | 2026-12-18 00:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Sigma Olomouc-1.FC Slovácko | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3361,16 +3149,16 @@
 | 2026-12-18 00:10 | ipko.tv | Sport 2 | Futboll: Conference League Atalanta - Mjallby | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (17.12 22:00): 17.12 22:00 |
 | 2026-12-18 00:10 | ipko.tv | Sport 3 | Futboll: Conference League Panathinaikos - Brighton | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (17.12 22:00): 17.12 22:00 |
 | 2026-12-18 00:30 | tv3.lt | Go3 Sport 1 | Europos taurė. "Bourg" - "Neptūnas" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-18 00:50 | movistarplus.es | M+ Deportes | Next Gen ATP Finals (T2026): Landaluce - Blanch | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Elche - Sevilla | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Elche - Sevilla | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:00 | ipko.tv | TRT Spor | UEFA Avrupa Konferans Ligi Futbol Karşılaşması Kızılyıldız - Trabzonspor | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:00 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Panathinaikos - Brighton | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (17.12 22:00): 17.12 21:55 |
 | 2026-12-18 01:00 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Liverpool - Bournemouth | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-18 01:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: HB Køge vs. Benfica | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-18 01:02 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: HB Køge vs. Benfica | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:05 | ipko.tv | Tring Sport 1 | PARIS SG vs ROMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:05 | ipko.tv | Tring Sport 3 | PHILADELPHIA vs NEW YORK | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 01:10 | ipko.tv | Sport 1 | Futboll: Conference League Ajax - Getafe | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-18 01:28 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Valencia Basket | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 02:20 | ipko.tv | Sport 3 | Futboll: Conference League Trabzonspor - Jablonec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 02:20 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Golden Eagle Ylli - Sigal Prishtina | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 02:45 | movistarplus.es | Teledeporte | Basketball Champions League (T26/27): Reggiana - Unicaja | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3378,13 +3166,12 @@
 | 2026-12-18 03:00 | ipko.tv | Tring Sport 1 | REAL MADRID vs PSV | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 03:00 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): U. Craiova - Copenhague | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 03:00 | tv3.lt | Go3 Sport Open | LaLiga. "Real" - "Osasuna" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-18 03:13 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Valencia Basket | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 03:15 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Portland Trail Blazers - Denver Nuggets | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-18 04:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Internazionale vs. Arsenal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-18 04:02 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Internazionale vs. Arsenal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 04:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Rahoveci - Bora | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 04:30 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Fleetwood - Everton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 04:30 | port.hu | Match4 | Labdarúgás: Angol Ligakupa: Negyeddöntő: Fleetwood - Everton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-18 04:32 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Konferencia-liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-18 04:31 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Konferencia-liga: Panathinaikos - Brighton & Hove Albion mérkőzés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 04:35 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Roma - Sporting | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 04:35 | ipko.tv | Tring Sport 3 | HOUSTON vs SAN ANTONIO | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 04:55 | ipko.tv | Tring Sport 1 | SLOVAN BRATISLAVA vs SHAKHTAR | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3454,7 +3241,6 @@
 | 2026-12-18 15:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Bodø/glimt - Sarpsborg 08 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 15:00 | allente.no | V sport 2 HD | Carabao Cup: Manchester City - Bradford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 15:00 | tv3.lt | Sport 1 | Vokietijos BBL krepšinio taurė. Würzburg Baskets - FC Bayern München | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-18 15:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Third Place: USA vs. Mexico | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 15:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Third Place: USA vs. Mexico | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 15:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-18 15:05 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "Hawks" - "Nuggets" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3541,7 +3327,7 @@
 | 2026-12-19 07:05 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): RC Deportivo - Athletic Club | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 07:05 | movistarplus.es | M+ Vamos | Liga Argentina. Torneo Clausura (T2026): Rosario Central - River Plate | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 07:50 | ipko.tv | Tring Sport 1 | SPORTING vs GALATASARAY | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2026-12-19 08:03 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Konferencia-liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-19 08:03 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Konferencia-liga: Panathinaikos - Brighton & Hove Albion mérkőzés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 08:25 | ipko.tv | Tring Sport 3 | MILWAUKEE vs BOSTON | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 09:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Start - Kristiansund | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 09:00 | ipko.tv | Sport 1 | Futboll: Serie A Parma - Fiorentina | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3563,6 +3349,7 @@
 | 2026-12-19 11:15 | ipko.tv | Sport 1 | Futboll: Kupa e Skocise Hibernian - Rangers | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 11:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 11:30 | allente.no | V sport Premier League HD | Premier League: Ipswich - Newcastle | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-19 11:30 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: FC Bayern München vs. FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 11:30 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: FC Bayern München vs. FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 11:35 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Hawks" - "Nuggets" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 11:40 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Orlando Magic - Philadelphia 76ers | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3621,13 +3408,13 @@
 | 2026-12-19 22:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: Manchester City vs. Austria Wien | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 22:12 | movistarplus.es | M+ Vamos 2 | Premier League (T26/27): Liverpool - Tottenham | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (19.12 19:30): 19.12 19:20 |
 | 2026-12-19 23:00 | digisport.ro | Digi Sport 1 | La Liga: Barcelona-Real Sociedad | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 19.12 22:00 |
+| 2026-12-19 23:00 | movistarplus.es | M+ Liga de Campeones | Supercopa de Arabia Saudí (T2026): Al Qadisiya - Al Ahli | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 23:00 | tv3.lt | Go3 Sport Open | Serie A. "Milan" - "Como" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 23:30 | port.hu | Match4 | Labdarúgás: Premier League: Bournemouth - Coventry | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-19 23:30 | port.hu | Match4 | Labdarúgás: Premier League: Bournemouth - Coventry | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 00:00 | tvpassport.com | OneSoccer | UEFA Women's Champions League Soccer: OH Leuven vs. Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 00:05 | movistarplus.es | M+ Deportes | LF Endesa (T26/27): Impulso 360 Estepona - Mirai Euskotren | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 00:10 | ipko.tv | Sport 3 | Futboll: La Liga Barcelona - Real Sociedad | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (19.12 22:00): 19.12 22:00 |
-| 2026-12-20 00:25 | movistarplus.es | M+ Vamos | Premier League (T26/27): Liverpool - Tottenham | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 00:30 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Sigma Olomouc-1.FC Slovácko | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Osasuna - Villarreal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 01:00 | ipko.tv | TRT Spor | Trendyol 1. Lig Futbol Karşılaşması 19. Hafta Metro Holding Kayserispor - Bolusp | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3658,6 +3445,7 @@
 | 2026-12-20 05:00 | tv3.lt | Go3 Sport 2 | LaLiga. "Barcelona" - "Real Sociedad" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 05:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Peja - Golden Eagle Ylli | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 05:30 | ipko.tv | TRT Spor | EuroLeague. Maccabi Rapyd Tel Aviv - Real Madrid | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-20 05:30 | movistarplus.es | M+ Liga de Campeones | Supercopa de Arabia Saudí (T2026): Al Qadisiya - Al Ahli | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 05:40 | ipko.tv | Tring Sport 1 | MAN.CITY vs AEK | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 05:50 | ipko.tv | Sport 1 | Futboll: Serie A Milan - Como | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 06:03 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3698,6 +3486,7 @@
 | 2026-12-20 11:25 | ipko.tv | Tring Sport 1 | LIVERPOOL vs PORTO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 12:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Artis Brno-FC Baník Ostrava | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 12:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Final: Jamaica vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-20 12:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Final: Jamaica vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 12:40 | movistarplus.es | M+ Vamos 3 | Euroliga de baloncesto (T26/27): FC Barcelona - Virtus | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 13:00 | allente.no | V sport 1 HD (N) | Bundesliga: Leipzig - Dortmund | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 13:00 | allente.no | V sport Premier League HD | Premier League: Brentford - Newcastle | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3707,7 +3496,6 @@
 | 2026-12-20 13:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: FC Hradec Králové-FC Zbrojovka Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 13:50 | ipko.tv | Tring Sport 3 | LA LAKERS vs UTAH | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 14:30 | digisport.ro | Digi Sport 1 | Serie A: Fiorentina-Bologna | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 20.12 13:30 |
-| 2026-12-20 14:30 | tvpassport.com | OneSoccer | Bundesliga Soccer: Bayern Munich vs. Werder Bremen | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 14:30 | tvpassport.com | OneSoccer | Bundesliga Soccer: Bayern Munich vs. Werder Bremen | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 15:00 | allente.no | TV 2 Sport 1 HD | Eliteserien: Bodø/glimt - Sarpsborg 08 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 15:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: FK Mladá Boleslav-FK Pardubice | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3747,15 +3535,139 @@
 | 2026-12-20 22:00 | oneplaysport.cz | Oneplay Sport 3 | CHL: FK Teplice-AC Sparta Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 22:00 | tv3.lt | Go3 Sport Open | Krepšinis: ACB league 2023/24. "Bilbao Basket" - "Barcelona" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 22:35 | ipko.tv | Tring Sport 3 | MIAMI vs CHARLOTTE ! | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-20 23:45 | allente.no | V sport Premier League HD | Premier League: Arsenal - Manchester United | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-20 23:45 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Fiorentina - Bologna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 23:45 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Fiorentina - Bologna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-20 23:45 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-20 23:45 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 00:00 | ipko.tv | Sport 3 | Futboll: Serie A Atalanta - Napoli | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (20.12 21:45): 20.12 21:45 |
+| 2026-12-21 00:00 | tv3.lt | Go3 Sport Open | Krepšinis: ACB league 2023/24. "Baskonia" - "Andorra" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 00:15 | ipko.tv | Sport 1 | Futboll: La Liga Deportivo A Coruna - Real Madrid | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (20.12 22:00): 20.12 22:00 |
 | 2026-12-21 00:30 | tvpassport.com | OneSoccer | Bundesliga Soccer: Bayer 04 Leverkusen vs. Eintracht Frankfurt | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 00:45 | movistarplus.es | M+ Vamos 2 | Supercopa de Arabia Saudí (T2026): Al Nasser - Al Kholood | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Alavés - Elche | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 01:06 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 01:15 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): CA Osasuna - Villarreal CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 01:45 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Torino - Cagliari | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 01:45 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Torino - Cagliari | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 01:45 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 02:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: FK Mladá Boleslav-FK Pardubice | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 02:15 | ipko.tv | Sport 3 | Futboll: Serie A Genoa - Udinese | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 02:25 | ipko.tv | Sport 1 | Futboll: La Liga Getafe - Levante | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 02:30 | tvpassport.com | OneSoccer | Bundesliga Soccer: 1. FSV Mainz 05 vs. 1. FC Köln | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 02:40 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Portland Trail Blazers - Denver Nuggets | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 03:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Celta - Atlético | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 03:20 | ipko.tv | Tring Sport 3 | PHILADELPHIA vs CHARLOTTE | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 03:45 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Atalanta - Napoli | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 03:45 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Atalanta - Napoli | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 03:45 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 03:50 | ipko.tv | Tring Sport 1 | STUTTGART vs VIKING | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 04:30 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο Σάλας | Α’ Εθνική | ΠΑΟΚ – Μινώταυρος | 12η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 04:30 | ipko.tv | Sport 3 | Futboll: Serie A Torino - Cagliari | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 04:30 | tvpassport.com | OneSoccer | Bundesliga Soccer: FC Augsburg vs. SC Paderborn | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 04:40 | ipko.tv | Sport 1 | Futboll: La Liga Celta Vigo - Atletico Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 04:45 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Rockets" - "Raptors" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Rayo Vallecano - Málaga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 05:00 | tv3.lt | Go3 Sport 2 | LaLiga. "Deportivo" - "Real" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 05:10 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): RC Celta - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 05:30 | movistarplus.es | M+ Liga de Campeones | Supercopa de Arabia Saudí (T2026): Al Nasser - Al Kholood | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 05:45 | ipko.tv | Tring Sport 1 | REAL MADRID vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 05:45 | ipko.tv | Tring Sport 3 | CLEVELAND vs DETROIT | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 06:09 | mediaklikk.hu | M4 Sport | Férfi kosárlabda NB I, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 06:45 | ipko.tv | Sport 3 | Futboll: Serie A Fiorentina - Bologna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 06:50 | ipko.tv | Sport 1 | Futboll: ALBI Mall Superliga Drita - Ballkani | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 07:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Deportivo - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 07:00 | tv3.lt | Go3 Sport Open | Serie A. "Milan" - "Como" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 07:00 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. FC Porto - Estrela | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 07:00 | tv3.lt | Go3 Sport 2 | Eurolygos rungtynės. "Olympiacos" - "Partizan" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 07:00 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Virgin Islands vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 07:40 | ipko.tv | Tring Sport 1 | FENERBAHCE vs ROMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 08:55 | tv3.lt | Go3 Sport 1 | Krepšinis: ACB league 2023/24. "Baskonia" - "Andorra" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 09:00 | tv3.lt | Go3 Sport 2 | Bundesliga. "Freiburg" - "Stuttgart" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 09:00 | tv3.lt | Go3 Sport Open | Bundesliga. "Leipzig" - "Dortmund" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 09:05 | ipko.tv | Tring Sport 3 | ORLANDO vs PHOENIX | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 09:08 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 09:20 | raiplay.it | Rai Sport | Pallacanestro Maschile: camp. Italiano Serie A2 Old Wild West 2026/27 16a giorna | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 09:35 | ipko.tv | Tring Sport 1 | DORTMUND vs VILLARREAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 10:00 | oneplaysport.cz | Oneplay Sport 4 | CHL: FK Teplice-AC Sparta Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 10:15 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Deportivo Alavés - Elche CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 10:15 | port.hu | Match4 | Labdarúgás: Bundesliga: Bayern München - Werder Bremen | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 10:23 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Baskonia - París | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 10:30 | tv3.lt | Sport 1 | Prancūzijos LNB krepšinio lyga. Lyon-Villeurbanne - Paris | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 10:55 | tv3.lt | Go3 Sport 1 | Serie A. "Milan" - "Como" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 11:00 | tv3.lt | Go3 Sport 2 | LaLiga. "Celta" - "Atletico" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 11:00 | tv3.lt | Go3 Sport Open | LaLiga. "Deportivo" - "Real" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 11:15 | mediaklikk.hu | M4 Sport | FIFA labdarúgó világbajnokság, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 11:35 | ipko.tv | Tring Sport 1 | BAYERN vs BODO GLIMT | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 12:15 | allente.no | V sport Premier League HD | Premier League: Brighton - Ipswich | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 12:30 | port.hu | Match4 | Labdarúgás: Premier League: Bournemouth - Coventry | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 12:55 | ipko.tv | Tring Sport 3 | LA CLIPPERS vs LA DALLAS | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 12:55 | tv3.lt | Go3 Sport 1 | Škotijos Premier lyga. "Aberdeen" - "Celtic" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Valencia - Espanyol | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | allente.no | V sport 1 HD (N) | Bundesliga: Freiburg - Stuttgart | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | allente.no | V sport 3 HD | 2. Bundesliga: St. Pauli - Hertha Berlin | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: FC Hradec Králové-FC Zbrojovka Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Bilbao Basket" - "Barcelona" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:00 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. "Anadolu Efes" - "Olimpia Milano" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:30 | ipko.tv | Tring Sport 1 | PORTO vs MAN.CITY | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 13:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: SK Artis Brno-FC Baník Ostrava | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 14:30 | allente.no | V sport Premier League HD | Premier League: Sunderland - Crystal Palace | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 14:30 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Milan - Como | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 14:40 | tv3.lt | Sport 1 | Prancūzijos futbolo taurė. Riviera FC - Monaco | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 14:50 | tv3.lt | Go3 Sport 1 | Bundesliga. "Freiburg" - "Stuttgart" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 15:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Sevilla - Racing | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 15:00 | allente.no | V sport 3 HD | EFL Championship: West Brom - Sheffield United | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 15:00 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Baskonia" - "Andorra" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2026-12-21 15:00 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Panama U20 vs. Canada U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 15:05 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. "Barcelona" - "Virtus" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 15:30 | ipko.tv | Tring Sport 1 | ROMA vs SLOVAN BRATISLAVA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 15:30 | oneplaysport.cz | Oneplay Sport 3 | EL: Real Madrid-Valencia Basket | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 16:30 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Roma - Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 16:40 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. AEK Athens - Olympiacos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 16:45 | allente.no | V sport Premier League HD | Premier League: Leeds - Fulham | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:00 | allente.no | V sport 3 HD | 2. Bundesliga: Nürnberg - Osnabrück | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:00 | tv3.lt | Go3 Sport 2 | Serie A. "Roma" - "Juventus" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:00 | tvpassport.com | OneSoccer | Fútbol Campeonato Concacaf Sub-20: Canada U20 vs. Honduras U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:20 | ipko.tv | Tring Sport 1 | PARIS SG vs BARECELONA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:40 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Blazers" - "Hornets" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:45 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Valencia CF - RCD Espanyol de Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 17:50 | ipko.tv | Tring Sport 3 | MIAMI vs CHARLOTTE ! | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 18:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Slavia Praha-FC Slovan Liberec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 18:00 | tvarenasport.com | Arena Sport 10 | SPD Radnički - Tamiš | повтор по flashscore: матч уже сыгран | эталон: Radnicki - Tamis 19.12 19:00 (fs_id bHWcQwHD) |
+| 2026-12-21 18:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: FK Pardubice-SK Slavia Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 18:30 | oneplaysport.cz | Oneplay Sport 4 | CHL: SK Sigma Olomouc-1.FC Slovácko | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 18:40 | tv3.lt | Sport 1 | Prancūzijos futbolo taurė. Lens - Reipertswiller | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:00 | allente.no | V sport + HD | Bundesliga: Schalke - Mönchengladbach | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:00 | allente.no | V sport Premier League HD | Premier League: Nottingham Forest - Everton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:00 | tv3.lt | Go3 Sport 2 | Serie A. "Torino" - "Cagliari" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:00 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Canada U20 vs. Jamaica U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:20 | ipko.tv | Tring Sport 1 | MAN.CITY vs NAPOLI | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:38 | movistarplus.es | M+ Deportes | NCAA (T26/27): Illinois - Missouri | угаданный эфир не на ровной минуте | эфир угадан, начало не на :00/:05/…/:55 и не заставка перед матчем — запись |
+| 2026-12-21 19:40 | tv3.lt | Go3 Sport 1 | NBA rungtynės. "Rockets" - "Raptors" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 19:50 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Kings" - "Heat" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 20:10 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): FC Barcelona - Real Sociedad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 20:20 | ipko.tv | Tring Sport 3 | MILWAUKEE vs PHILADELPHIA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 20:55 | ntvplus.tv | СТАРТ HD | Футбол. Чемпионат Нидерландов. Прямая трансляция. ПСВ - Зволле | повтор по flashscore: матч уже сыгран | эталон: PSV - Zwolle 20.12 21:00 (fs_id CYyX7vgD) |
 | 2026-12-21 21:00 | digisport.ro | Digi Sport 1 | Superliga: Universitatea Craiova-Otelul Galati | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 21.12 20:00 |
+| 2026-12-21 21:00 | tv3.lt | Go3 Sport 2 | Škotijos Premier lyga. "Aberdeen" - "Celtic" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 21:00 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Quarterfinal: Canada U20 vs. Jamaica U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 21:10 | ipko.tv | Tring Sport 1 | BAYERN vs SLAVIA PRAGUE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 21:50 | vsetv.com | Суспільне Спорт | Футбол. Лига чемпионов. Женщины. ПСЖ (Франция) - Ювентус (Италия). Прямая трансл | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 21:55 | allente.no | V sport ultra HD | FA WSL: Chelsea - Aston Villa | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 22:00 | tv3.lt | Go3 Sport Open | Serie A. "Torino" - "Cagliari" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 22:30 | allente.no | Eurosport Norge HD | Basketball: NBA: Toronto Raptors - Houston Rockets | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 23:00 | allente.no | V sport 1 HD (N) | Bundesliga: Leipzig - Dortmund | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 23:00 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Semifinal: Canada U20 vs. Mexico U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 23:20 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): CA Osasuna - Villarreal CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-21 23:42 | mediaklikk.hu | M4 Sport | OTP Bank Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 00:18 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Valencia Basket | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 01:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο | Superbet League 2 | Ολυμπιακός Β’ – ΠΑΟΚ Β’ | 16η Αγωνιστική | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 01:00 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Final: USA U20 vs. Mexico U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 02:15 | port.hu | Match4 | Labdarúgás: Premier League: Chelsea - Aston Villa | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 04:00 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: Canada vs. Guatemala | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 04:33 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): FC Barcelona - Virtus | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 07:00 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: Villarreal vs. Sabah | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 09:00 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: Bayern Munich vs. Slavia Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 11:00 | tvpassport.com | OneSoccer | UEFA Champions League Soccer: PSV vs. Atlético Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2026-12-22 23:45 | digisport.ro | Digi Sport 1 | Liga Portugal: Sporting-Estoril Praia | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 22.12 22:45 |
