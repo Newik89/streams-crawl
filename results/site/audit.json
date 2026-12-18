@@ -1,13 +1,16 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-17 04:07",
- "подозрений": 2,
+ "собрано": "2026-12-18 04:06",
+ "подозрений": 5,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
     "sportklub.hr: «Alanya» ≠ «Alanyaspor»? — 19.12 18:00 «Galatasaray — Alanya» ↔ эталон «Galatasaray — Alanyaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
-    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 19.12 12:00 «Korfez — Bursa» ↔ эталон «Korfez Basket — Bursaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
+    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 19.12 12:00 «Korfez — Bursa» ↔ эталон «Korfez Basket — Bursaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 20.12 19:30 «Erok — Besiktas» ↔ эталон «Esenler Erokspor — Besiktas» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Rize» ≠ «Rizespor»? — 20.12 18:00 «Besiktas — Rize» ↔ эталон «Besiktas — Rizespor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Rot-Weiss» ≠ «RW Essen»? — 20.12 20:30 «Fortuna Dusseldorf — Rot-Weiss» ↔ эталон «Dusseldorf — RW Essen» (GERMANY: 3. Liga; у сайта лига «3. Bundesliga»)"
    ]
   }
  ],
