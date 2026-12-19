@@ -27262,6 +27262,7 @@
         "12. Hafta Bandırma Spor",
         "14. Hafta Bandırma Spor",
         "BANDIRMA SPOR",
+        "BANDIRMASPOR",
         "Bandirmaspor",
         "Bandırmaspor",
         "Bandırmaspor",
@@ -80256,8 +80257,10 @@
         "Dorados",
         "Dorados",
         "Ντοράντος ντε Σιναλόα",
+        "Ντοράντος ντε Σιναλόα (Μεξ)",
         "Дорадос де Синалоа",
         "Дорадос де Синалоа",
+        "Дорадос де Синалоа (Мек)",
         "Дорадос де Сіналоа"
       ]
     },
@@ -111487,7 +111490,9 @@
       "country": null,
       "aliases": [
         "Γκρέμιο Προυντέντε",
+        "Γκρέμιο Προυντέντε (Bρα)",
         "Гремио Пруденте",
+        "Гремио Пруденте (Бра)",
         "Греміу Пруденте"
       ]
     },
@@ -135947,9 +135952,11 @@
         "FC Juárez",
         "Juárez",
         "Χουάρεθ",
+        "Χουάρεθ (Μεξ)",
         "Хуарес",
         "Хуарес",
-        "Хуарес"
+        "Хуарес",
+        "Хуарес (Мек)"
       ]
     },
     {
@@ -167535,6 +167542,7 @@
       "name": "Malatya",
       "country": null,
       "aliases": [
+        "Malatya",
         "Μαλατίγια",
         "Малатия",
         "Малатья",
@@ -170354,7 +170362,9 @@
       "country": null,
       "aliases": [
         "Μαρινγκά",
+        "Μαρινγκά (Bρα)",
         "Малинга",
+        "Малинга (Бра)",
         "Маринга ФК",
         "ФК Марінга"
       ]
@@ -177146,6 +177156,7 @@
         "Σεντ-Πιέρ Μιλιζάκ",
         "Милизак",
         "Мілізак",
+        "Сен-Пиер Милизак",
         "מיליזאק"
       ]
     },
@@ -185059,7 +185070,8 @@
       "country": null,
       "aliases": [
         "Нагаланд Юнайтед",
-        "Нагаланд Юнайтед"
+        "Нагаланд Юнайтед",
+        "Нагаленд Юнайтед"
       ]
     },
     {
@@ -198534,6 +198546,7 @@
       "name": "Osaka N.",
       "country": null,
       "aliases": [
+        "N. Osaka",
         "Naomi Osaka",
         "Osaka",
         "Osaka N.",
@@ -202651,6 +202664,7 @@
       "name": "Paolini J.",
       "country": null,
       "aliases": [
+        "J. Paolini",
         "Jasmine Paolini",
         "Paolini",
         "Παολίνι Τ. (Ιτα)",
@@ -228246,6 +228260,7 @@
       "name": "Sabalenka A.",
       "country": null,
       "aliases": [
+        "A. Sabalenka",
         "Aryna Sabalenka",
         "Sabalenka",
         "Σαμπαλένκα Α. (Κοσ)",
@@ -240498,6 +240513,7 @@
       "country": null,
       "aliases": [
         "Σιλίφκε",
+        "Силифке",
         "Силифке",
         "Сіліфке"
       ]
@@ -254274,6 +254290,7 @@
       "country": null,
       "aliases": [
         "MBC",
+        "SYNTAINICS MBC",
         "Syntainics MBC",
         "Σιντέινικς",
         "Σιντέινικς (Γερ)",
@@ -259946,7 +259963,9 @@
         "Tigres",
         "UANL Tigres",
         "Τιγκρές",
+        "Τιγκρές (Μεξ)",
         "Тигрес",
+        "Тигрес (Мек)",
         "Тигрес УАНЛ",
         "УАНЛ Тігрес"
       ]
@@ -268752,6 +268771,7 @@
         "Eminevim Ümraniye Spor",
         "Eminevim Ümraniyespor",
         "Uemraniyespor",
+        "Umraniye",
         "Ümraniyespor",
         "Ümraniyespor",
         "Ümraniyespor",
@@ -309162,6 +309182,17 @@
       ]
     },
     {
+      "name": "EXHIBITION - WOMEN: NAVER x Hyundai Card THE SIX (South Korea), hard (indoor)",
+      "slug": "exhibition-women-naver-x-hyundai-card-the-six-south-korea-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "BEMUTATÓ - NŐI: NAVER x Hyundai Card THE SIX (Dél-Korea), kemény (fedettpályás)",
+        "EΠΙΔΕΙΞΗ - ΓΥΝΑΙΚΕΣ: NAVER x Hyundai Card THE SIX (Νότιος Κορέα), σκληρή (κλειστό)",
+        "Turniej The Six"
+      ]
+    },
+    {
       "name": "EXHIBITION - WOMEN: Others matches (World)",
       "slug": "exhibition-women-others-matches-world",
       "sport": "T",
@@ -339330,6 +339361,7 @@
         "TURSKA: Kup - Kvalifikacije",
         "TYRKIET: Turkish Cup - Kvalifikation",
         "Tuerkiye Kupasi",
+        "Turski kup",
         "TÖRÖKORSZÁG: Török Kupa - Selejtező",
         "TÜRKEI: Pokal Türkei - Qualifikation",
         "TÜRKİYE: Türkiye Kupası - Elemeler",
@@ -353573,6 +353605,7 @@
     "Mainz": "F",
     "Mainz W": "F",
     "Majchrzak K.": "T",
+    "Malatya": "F",
     "Malawi": "F",
     "Maleckova J./Skoch M.": "T",
     "Maleyeit Kafr El Zayiat": "F",
@@ -353724,7 +353757,7 @@
     "MoraBanc Andorra": "B",
     "Moreirense": "F",
     "Moreirense U23": "F",
-    "Mornar Bar": "F",
+    "Mornar Bar": "B",
     "Morocco": "F",
     "Morocco U17": "F",
     "Morocco U17 W": "F",
@@ -354571,6 +354604,7 @@
     "Stoke": "F",
     "Stollar F./Wu F.": "T",
     "Strakhova V./Tikhonova A.": "T",
+    "Strasbourg": "B",
     "Stricker D.": "T",
     "Strommen": "F",
     "Stromsgodset": "F",
@@ -355063,6 +355097,18 @@
       "led_to": "Sparta Praha | Sparta Prague",
       "truth": "Sparta Prague",
       "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "AEK",
+      "lang": "bg bs el he hr lt ru sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "maxsport.live, ntvplus.tv, skai.gr",
+      "led_to": "AEK Athens | AEK Larnaca",
+      "truth": "AEK Athens",
+      "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -356424,6 +356470,18 @@
     },
     {
       "alias": "Cedevita",
+      "lang": "bs hr sl sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "tvarenasport.ba, tvarenasport.com, tvarenasport.hr",
+      "led_to": "Cedevita Olimpija | Cedevita Junior",
+      "truth": "Cedevita Olimpija",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Cedevita",
       "lang": "bs hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -357763,6 +357821,18 @@
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "cs",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "oneplaysport.cz",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -360480,6 +360550,18 @@
     },
     {
       "alias": "Valencia Basket",
+      "lang": "cs",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "oneplaysport.cz",
+      "led_to": "Palencia | Valencia",
+      "truth": "Valencia",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Valencia Basket",
       "lang": "de",
       "class": "двусмысленно",
       "team": null,
@@ -362705,8 +362787,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "kanal1sport.sk",
-      "led_to": "Fitness First Würzburg Baskets - FC Bayern München Basketball",
-      "truth": "Würzburg Baskets - FC Bayern München Basketball",
+      "led_to": "Fitness First Würzburg Baskets - SYNTAINICS MBC",
+      "truth": "Würzburg Baskets - SYNTAINICS MBC",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -362919,8 +363001,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "trt.net.tr",
-      "led_to": "MISIRLICOMTR FATİH KARAGÜMRÜK - BOLUSPOR",
-      "truth": "KARAGÜMRÜK - BOLUSPOR",
+      "led_to": "MISIRLICOMTR FATİH KARAGÜMRÜK - BODRUM FK",
+      "truth": "KARAGÜMRÜK - BODRUM FK",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -363455,8 +363537,8 @@
       "class": "лишнее после гостей",
       "team": null,
       "source_domain": "magentatv.de",
-      "led_to": "FC Bayern München - Panathinaikos AKTOR Athen",
-      "truth": "FC Bayern München - Panathinaikos",
+      "led_to": "Dubai Basketball - Panathinaikos AKTOR Athen",
+      "truth": "Dubai Basketball - Panathinaikos",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
