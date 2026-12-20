@@ -756,16 +756,26 @@ def league_label_countries(conn: sqlite3.Connection) -> dict[str, str]:
       1. берутся ВСЕ лиги, у которых подпись записана написанием;
       2. страна лиги — часть канона до двоеточия («SPAIN: ACB» → «SPAIN»);
       3. у всех лиг подписи страна одна — это страна подписи;
-      4. страны разные или у какой-то лиги страны нет — подписи в ответе нет.
+      4. страны разные или у какой-то лиги страны нет — подписи в ответе нет;
+      5. книга 220 (жалоба #14274): лига, у которой перед двоеточием стоит
+         не страна, а сам вид спорта («BASKETBALL: NBA» — запись первого
+         словаря), страну не называет и в счёт НЕ идёт: остальные лиги
+         подписи «NBA» все в USA — страна подписи USA. Слова вида спорта —
+         `leagues.SPORT_HEADS` (те же, что у правила К2 книги 112). Все лиги
+         подписи такие — подписи в ответе нет.
     Возвращает {подпись: страна}."""
+    from .leagues import SPORT_HEADS, _norm_key
+
     def build() -> dict[str, str]:
         owners: dict[str, set[str]] = {}
         for r in conn.execute(
                 "SELECT a.alias, l.canonical_name FROM league_aliases a "
                 "JOIN leagues l ON l.id = a.league_id"):
             head, colon, _ = (r["canonical_name"] or "").partition(":")
-            owners.setdefault(r["alias"], set()).add(
-                head.strip().upper() if colon else "")
+            found = owners.setdefault(r["alias"], set())
+            if colon and _norm_key(head) in SPORT_HEADS:
+                continue                                      # правило 5
+            found.add(head.strip().upper() if colon else "")
         return {alias: next(iter(found)) for alias, found in owners.items()
                 if len(found) == 1 and "" not in found}
     return _cached(conn, "league_aliases", build, extra="страна подписи")
