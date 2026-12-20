@@ -36,6 +36,23 @@
     `unconfirmed_removed`, и строка больше не показывается, даже если
     следующий сбор принесёт её снова (`remove`, `shown`). Ключи прошедших
     игр из списка удалённых вычищаются (`merge`).
+
+Постоянный номер красной строки (книга 222, слово владельца 20.12.2026:
+«почему у игры нет id, чтоб была возможность просто написать id, как у всех
+игр»; «да, номер у красных строк делай»). Правила (`number_rows`):
+
+Н1. Красная строка получает номер, когда впервые попадает в список; счётчик
+    только растёт — один номер двум строкам не выдаётся никогда. На витрине
+    номер стоит как у игр, с буквой: «#К12» (клик копирует). Буква отличает
+    его от номера игры базы.
+Н2. Номер привязан к ключу строки (время и пара) и хранится в настройке
+    `unconfirmed_numbers`: следующий сбор, уход строки и её возвращение
+    номер не меняют. Память держится `NUMBER_KEEP_DAYS` суток после начала
+    игры — по номеру можно узнать строку и после того, как она ушла.
+Н3. Сайт сдвинул время в пределах того же дня (пара та же, прежней строки
+    в списке больше нет) — номер переезжает на новую строку.
+Н4. Строка, записанная в список до появления номеров, получает номер при
+    первом показе владельцу.
 """
 
 from __future__ import annotations
@@ -48,6 +65,12 @@ ROWS_KEY = "unconfirmed_rows"
 REMOVED_KEY = "unconfirmed_removed"
 #: К4г: сколько часов после начала красная строка ещё стоит на витрине
 KEEP_HOURS = 3
+#: Н2: настройка с номерами красных строк — {"next": N, "keys": {ключ: номер}}
+NUMBERS_KEY = "unconfirmed_numbers"
+#: Н2: сколько суток после начала игры помнить её номер
+NUMBER_KEEP_DAYS = 30
+#: Н1: буква перед номером красной строки на витрине («#К12»)
+NUMBER_LETTER = "К"
 #: подсказка на витрине
 HINT = ("Вид спорта не подтверждён эталоном: название лиги есть у нескольких "
         "видов спорта, а flashscore этой пары не знает ни в одном. Сайт "
@@ -162,6 +185,57 @@ def _save(conn, name: str, value: list) -> None:
     conn.commit()
 
 
+def _load_numbers(conn) -> dict:
+    """Память номеров (Н2): {"next": следующий номер, "keys": {ключ: номер}}.
+    Настройки нет или она испорчена — пустая память, счёт с единицы."""
+    row = conn.execute("SELECT value FROM settings WHERE key = ?",
+                       (NUMBERS_KEY,)).fetchone()
+    try:
+        got = json.loads(row["value"]) if row and row["value"] else {}
+    except (ValueError, TypeError):
+        got = {}
+    keys = got.get("keys") if isinstance(got, dict) else None
+    keys = {k: n for k, n in (keys or {}).items()
+            if isinstance(k, str) and isinstance(n, int)} \
+        if isinstance(keys, dict) else {}
+    start = got.get("next") if isinstance(got, dict) else None
+    start = start if isinstance(start, int) and start >= 1 else 1
+    return {"next": max([start] + [n + 1 for n in keys.values()]), "keys": keys}
+
+
+def number_rows(conn, rows: list[dict], now: datetime | None = None) -> dict[str, int]:
+    """Н1–Н3: раздать номера красным строкам списка. Возвращает
+    {ключ строки: номер} — для всех строк `rows` и для ушедших, которых
+    память ещё держит."""
+    now = now or datetime.now()
+    memory = _load_numbers(conn)
+    keys = memory["keys"]
+    current = {r.get("key") for r in rows if isinstance(r, dict) and r.get("key")}
+    changed = False
+    for k in sorted(current):
+        if k in keys:                                        # Н2
+            continue
+        # Н3: та же пара в тот же день, прежней строки в списке уже нет
+        twin = next((old for old in sorted(keys) if old not in current
+                     and old[:10] == k[:10] and old[16:] == k[16:]), None)
+        if twin is not None:
+            keys[k] = keys.pop(twin)
+        else:
+            keys[k] = memory["next"]                         # Н1
+            memory["next"] += 1
+        changed = True
+    edge = (now - timedelta(days=NUMBER_KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M")
+    for k in [k for k in keys if k[:16] < edge and k not in current]:
+        del keys[k]                                          # Н2: срок памяти
+        changed = True
+    if changed:
+        conn.execute("INSERT INTO settings (key, value) VALUES (?, ?) "
+                     "ON CONFLICT (key) DO UPDATE SET value = excluded.value",
+                     (NUMBERS_KEY, json.dumps(memory, ensure_ascii=False)))
+        conn.commit()
+    return keys
+
+
 def after_import(conn, data: dict, now: datetime | None = None) -> int:
     """Полная заливка сбора: обновить список красных строк (К4) и вычистить
     ключи удалённых, чьё время прошло (К5). Возвращает число строк в списке.
@@ -172,6 +246,7 @@ def after_import(conn, data: dict, now: datetime | None = None) -> int:
     rows = merge(_load(conn, ROWS_KEY), group(data.get("без_эталона") or []),
                  covered_days(data), parsed_sites(data), now)
     _save(conn, ROWS_KEY, rows)
+    number_rows(conn, rows, now)                             # Н1–Н3
     edge = (now - timedelta(hours=KEEP_HOURS)).strftime("%Y-%m-%dT%H:%M")
     removed = [k for k in _load(conn, REMOVED_KEY)
                if isinstance(k, str) and k[:16] >= edge]
@@ -199,13 +274,17 @@ def shown(conn, now: datetime | None = None) -> list[dict]:
     now = now or datetime.now()
     edge = now - timedelta(hours=KEEP_HOURS)
     removed = set(_load(conn, REMOVED_KEY))
+    rows = [r for r in _load(conn, ROWS_KEY) if isinstance(r, dict)]
+    numbers = number_rows(conn, rows, now)                   # Н4
     out = []
-    for n, r in enumerate(_load(conn, ROWS_KEY), 1):
-        start = _when(r) if isinstance(r, dict) else None
+    for r in rows:
+        start = _when(r)
         if start is None or start < edge or r.get("key") in removed:
             continue
+        n = numbers[r["key"]]
         out.append({
-            "id": f"u{n}", "unconfirmed": r["key"], "hint": HINT,
+            "id": f"u{n}", "number": f"{NUMBER_LETTER}{n}",
+            "unconfirmed": r["key"], "hint": HINT,
             "pending": 0, "title": False, "sport": "",
             "league": r.get("league") or "", "league_auto": "",
             "home": r.get("home") or "", "away": r.get("away") or "",
