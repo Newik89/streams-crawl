@@ -1,21 +1,21 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-19 04:07",
+ "собрано": "2026-12-20 04:06",
  "подозрений": 5,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Alanya» ≠ «Alanyaspor»? — 19.12 18:00 «Galatasaray — Alanya» ↔ эталон «Galatasaray — Alanyaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
-    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 19.12 12:00 «Korfez — Bursa» ↔ эталон «Korfez Basket — Bursaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 22.12 17:30 «Basaksehir — Bursa» ↔ эталон «Basaksehir — Bursaspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
     "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 20.12 19:30 «Erok — Besiktas» ↔ эталон «Esenler Erokspor — Besiktas» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
+    "sportklub.hr: «Ikogea» ≠ «Igokea»? — 22.12 21:00 «Bilbao — Ikogea» ↔ эталон «Bilbao — Igokea» (EUROPE: Champions League; у сайта лига «Liga prvaka»)",
     "sportklub.hr: «Rize» ≠ «Rizespor»? — 20.12 18:00 «Besiktas — Rize» ↔ эталон «Besiktas — Rizespor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
     "sportklub.hr: «Rot-Weiss» ≠ «RW Essen»? — 20.12 20:30 «Fortuna Dusseldorf — Rot-Weiss» ↔ эталон «Dusseldorf — RW Essen» (GERMANY: 3. Liga; у сайта лига «3. Bundesliga»)"
    ]
   }
  ],
  "справка": [
-  "sportklub.hr: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)"
+  "sportklub.hr: «Trabzon» ≠ «Trabzonspor» — проверено, в словарь не кладём: есть и «1461 Trabzon» — одно слово сводило бы оба клуба (06.10)"
  ],
  "показано_нет": []
 }
