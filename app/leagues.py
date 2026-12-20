@@ -782,6 +782,38 @@ def is_contested(names: tuple, table: dict[str, set[str]]) -> bool:
     return any(_norm_key(name or "") in table for name in names)
 
 
+def canon_map(path=None) -> dict[str, str]:
+    """Книга 221: подпись лиги → её лига по файлу словаря
+    (`data/dictionaries.json` едет в git — есть и у обхода на GitHub, где
+    базы нет). Правила:
+      1. ключи — канон лиги и все её написания, в нижнем регистре со
+         схлопнутыми пробелами (`_norm_key`);
+      2. подпись, записанная у лиг с РАЗНОЙ основой, лигу не называет и в
+         ответ не идёт; стадии одного турнира («… - Play Offs») спором не
+         считаются — то же правило, что у базы (`dictionary.league_alias_map`);
+      3. вид спорта лиги не важен: берутся и лиги без буквы вида.
+    Файла нет — пустой словарь."""
+    import json
+    from pathlib import Path
+    file = Path(path) if path else Path(__file__).resolve().parent.parent \
+        / "data" / "dictionaries.json"
+    try:
+        data = json.loads(file.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    owners: dict[str, list[str]] = {}
+    for league in data.get("leagues") or []:
+        canon_name = (league.get("name") or "").strip()
+        if not canon_name:
+            continue
+        for name in [canon_name] + list(league.get("aliases") or []):
+            key = _norm_key(name)
+            if key:
+                owners.setdefault(key, []).append(canon_name)          # 1
+    return {key: canons[-1] for key, canons in owners.items()
+            if len({c.split(" - ")[0] for c in canons}) == 1}          # 2
+
+
 #: К2: слова вида спорта, которые словарь лиг ставит перед «:» вместо страны
 SPORT_HEADS = frozenset({"basketball", "football", "soccer", "tennis",
                          "futsal", "баскетбол", "футбол", "теннис"})

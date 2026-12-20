@@ -1389,10 +1389,62 @@ def _looks_repeat(earlier, later) -> bool:
     return max(direct, swapped) >= names.SIMILAR_ENOUGH
 
 
-def ref_sport_of(r, reference_full: list, floor: int | None = None) -> str:
+def row_league_canon(r, лиги: dict | None) -> str:
+    """Лига строки по словарю лиг (`leagues.canon_map` и переводы базы):
+    лига строки, потом сырая лига сайта, каждая — как есть и без хвостов
+    тура и сезона (`leagues.clean`). Пусто — словарь подписи не знает."""
+    if not лиги:
+        return ""
+    program = getattr(r, "program", None)
+    for name in (getattr(r, "league", ""), getattr(program, "league_raw", "")):
+        for form in (name or "", leagues.clean(name or "")):
+            found = лиги.get(leagues._norm_key(form))
+            if found:
+                return found
+    return ""
+
+
+def ref_pair_score(r, ref: dict, лиги: dict | None = None) -> int:
+    """Похожесть пары строки с записью эталона — для поиска вида спорта.
+
+    Книга 221 (жалоба владельца 20.12, «Сельта Фортуна — Эльденсе»; его
+    слово: «так это вторая лига SEGUNDA» — какой это состав, говорит лига
+    строки). Правила по порядку:
+      1. пара сверяется без лиги, как раньше (`canon._pair_score`): сошлась
+         (≥ SIMILAR_ENOUGH) — это ответ, вторая попытка не нужна;
+      2. не сошлась, а категории пары и записи эталона расходятся ТОЛЬКО
+         меткой состава («B», «C» — `canon.SQUAD_MARKS`) — пара сверяется
+         ещё раз, вместе с лигой строки по словарю (`row_league_canon`).
+         Тогда работает правило Д1 книги 195 (`canon._reserve_same`): метка
+         только у эталона, а лига строки — тот же турнир, что у записи
+         эталона, — значит, сайт метку просто не написал или зовёт дубль
+         собственным именем. ntvplus.tv «Сельта Фортуна — Эльденсе»,
+         «Сегунда» = SPAIN: LaLiga2, эталон «Celta Vigo B — Eldense»;
+      3. словарь лигу строки не знает или турнир другой — стена «основной
+         состав ≠ дубль» стоит, ответ прежний.
+    Раньше строка без вида спорта сверялась с эталоном без своей лиги, и
+    правило Д1 для неё не работало: стороны сходились на 100, а строка ехала
+    на витрину красной, без перевода."""
+    пара = {"home": r.home, "away": r.away}
+    score = canon._pair_score(пара, ref)                              # 1
+    if score >= names.SIMILAR_ENOUGH:
+        return score
+    моя = set(names.pair_category(r.home, r.away).split())
+    его = set(names.pair_category(ref.get("home"), ref.get("away")).split())
+    if not (моя ^ его) or not (моя ^ его) <= set(canon.SQUAD_MARKS):
+        return score
+    лига = row_league_canon(r, лиги)
+    if not лига:
+        return score                                                  # 3
+    return max(score, canon._pair_score(dict(пара, league_canon=лига), ref))  # 2
+
+
+def ref_sport_of(r, reference_full: list, floor: int | None = None,
+                 лиги: dict | None = None) -> str:
     """Вид спорта по эталону flashscore для строки: пара сошлась (с местными
     написаниями, ≥ `floor`, по умолчанию SIMILAR_ENOUGH) в ±3 ч. Пусто —
-    эталон пару не знает."""
+    эталон пару не знает. `лиги` — словарь лиг для правила книги 221
+    (`ref_pair_score`)."""
     floor = names.SIMILAR_ENOUGH if floor is None else floor
     ours = r.start_kyiv.replace(tzinfo=None)
     for ref in reference_full:
@@ -1404,7 +1456,7 @@ def ref_sport_of(r, reference_full: list, floor: int | None = None) -> str:
             continue
         if abs((ours - ref_start).total_seconds()) > 3 * 3600:
             continue
-        if canon._pair_score({"home": r.home, "away": r.away}, ref) >= floor:
+        if ref_pair_score(r, ref, лиги) >= floor:
             return ref.get("sport", "F")
     return ""
 
@@ -1457,6 +1509,10 @@ def main() -> int:
             conn.close()
     except sqlite3.Error as e:
         print(f"словарь имён из базы не подключён ({e}) — работаем по aliases.json")
+    # книга 221: лига строки по словарю — файл словаря (есть и на GitHub),
+    # поверх него переводы базы, если она под рукой
+    лиги_словаря = leagues.canon_map()
+    лиги_словаря.update({leagues._norm_key(k): v for k, v in league_canon.items()})
     report_data = json.loads(report.read_text(encoding="utf-8"))
     rows = report_data["строки"]
     # дозабор (схема сбоев, шаг 5; app/redo.py, Д7): разбираем все страницы
@@ -1838,7 +1894,8 @@ def main() -> int:
                     # эталона), а flashscore знает товарищеский матч сборных —
                     # ивритская строка sport5 уезжала в баскет (регресс
                     # 02.10). Эталон знает пару — его слово главнее донора
-                    ref_sport = ref_sport_of(r, reference_full)
+                    ref_sport = ref_sport_of(r, reference_full,
+                                             лиги=лиги_словаря)
                     if ref_sport and ref_sport != other.sport:
                         r.sport = ref_sport
                         r.sport_word = ("по эталону flashscore "
@@ -1875,8 +1932,9 @@ def main() -> int:
                 # и с местными написаниями эталона (6е, A2): «Брюж» дотягивается
                 # до болгарского «Клуб Брюж», а до английского
                 # «Club Brugge» — нет (#669, #676, MAX Sport)
-                if canon._pair_score({"home": r.home, "away": r.away},
-                                     ref) >= names.SIMILAR_ENOUGH:
+                # книга 221: вместе с лигой строки, если мешает только метка
+                # состава (`ref_pair_score`)
+                if ref_pair_score(r, ref, лиги_словаря) >= names.SIMILAR_ENOUGH:
                     r.sport = ref.get("sport", "F")
                     r.sport_word = "по эталону flashscore"
                     r.ok, r.needs_review = True, False
