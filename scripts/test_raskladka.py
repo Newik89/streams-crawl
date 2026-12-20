@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import sys
 import tempfile
 from pathlib import Path
@@ -298,6 +299,29 @@ def сквозная() -> None:
     кусок = next(p for p in итог["куски"] if p["кусок"] == "Liga e Kampioneve Liverpoool")
     проверка("имя не берём, кусок не трогаем, в показ — чьё имя",
              (кусок["чистое"], кусок["снять"], кусок.get("чужое_имя")), ("", False, ["Liverpoool", ["Liverpool Montevideo"]]))
+    conn.close()
+
+    print("Турнир победил по играм копии базы, а в этой базе такой лиги нет")
+    conn = база("kopiya")
+    уверенные = {k: v for k, v in raskladka.plan(conn)["лиги"].items()
+                 if v["вердикт"] == "уверенно" and v["счёт"]}
+    проверка("в заготовке есть лига, решённая голосованием", bool(уверенные), True)
+    ключ, было = next(iter(уверенные.items()))
+    conn.close()
+    копии = TMP / "kopii"
+    копии.mkdir(exist_ok=True)
+    shutil.copy(TMP / "kopiya.db", копии / "staraya.db")
+    conn = db.connect()
+    conn.execute("DELETE FROM events")
+    conn.execute("UPDATE leagues SET sport = 'X'")      # турниры копии здесь уже не найти
+    conn.commit()
+    стало = raskladka.plan(conn, str(копии))["лиги"][ключ]
+    проверка("показ не падает, текст — спорно, писать некуда",
+             (стало["вердикт"], стало["id"], "в этой базе нет" in стало["лига"]), ("спорно", None, True))
+    до_записи = написания(conn, "league_aliases")
+    raskladka.apply(conn, raskladka.plan(conn, str(копии)))
+    проверка("запись такой текст в словарь лиг не кладёт",
+             было["текст"] in написания(conn, "league_aliases") - до_записи, False)
     conn.close()
 
     print("Книга знаний с классом «кусок» едет файлом словаря туда и обратно")
