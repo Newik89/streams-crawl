@@ -318,6 +318,10 @@ HOW_TENNIS = "программа: теннис — игрок узнан, мат
 #: книга 192: одна сторона узнана твёрдо, матч в окне эфира у неё один, вид
 #: спорта и страна лиги те же — подпись лиги при этом может не сойтись
 HOW_MINUTE = "программа: одна сторона твёрдо, та же минута и страна лиги"
+#: книга 223: лиги у строки сайта нет вовсе — вместо страны лиги твёрдая
+#: сторона обязана совпасть с именем эталона дословно, а начало — минута в
+#: минуту (`_firm_side_minute`, правило М11)
+HOW_NO_LEAGUE = "программа: лиги у сайта нет — одна сторона дословно, начало минута в минуту"
 #: книга 193: сайт назвал соперником клуб с ПОХОЖИМ именем («Celta Vigo»
 #: вместо Celtic) — игра та же, что у эталона; словарь такое имя НЕ учит
 HOW_MIXUP = "программа: сайт спутал соперника с похожим по имени клубом"
@@ -491,6 +495,29 @@ def _side_scores(game: dict, ref: dict) -> tuple[int, int]:
             max((names.similarity(game["away"], x) for x in aways if x), default=0))
 
 
+def _no_league(game: dict, league_names: dict[str, str] | None,
+               label_countries: dict[str, str] | None = None) -> bool:
+    """Книга 223, М11: лиги у игры нет вовсе — поле лиги пустое, и страну
+    по нему взять неоткуда. Подпись, которой словарь не знает, сюда не
+    относится."""
+    if (game.get("league") or "").strip():
+        return False
+    return not _league_country(_game_league(game, league_names))
+
+
+def _exact_side(game: dict, ref: dict, key: str) -> bool:
+    """Книга 223, М11: сторона игры `key` («home» или «away») записана теми
+    же буквами, что имя этой стороны у эталона — английское или любое
+    местное (`local_pairs`). Регистр и лишние пробелы не в счёт; похожесть
+    не годится."""
+    def flat(text: str) -> str:
+        return " ".join((text or "").casefold().split())
+    i = 1 if key == "home" else 2
+    theirs = {flat(ref.get(key) or "")} | {flat(p[i]) for p in local_pairs(ref)}
+    mine = flat(game.get(key) or "")
+    return bool(mine) and mine in theirs
+
+
 def _firm_side_minute(game: dict, near: list, start: datetime,
                       league_names: dict[str, str] | None,
                       label_countries: dict[str, str] | None = None) -> dict | None:
@@ -510,7 +537,7 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
           нескольких лиг и перевода у неё нет («Španjolska liga» — и футбол,
           и баскетбол) — по стране подписи (`label_countries`, её отдаёт
           `dictionary.league_label_countries`: все лиги подписи одной
-          страны); страна не известна — правило молчит;
+          страны); страна не известна — правило молчит, кроме случая М11;
       М3. у матча эталона (того же вида спорта — `near` уже по виду) одна
           сторона ПО МЕСТАМ узнана твёрдо (`FIRM_SIDE`, английское и местные
           написания), и матч начинается в окне эфира показа: от
@@ -525,10 +552,23 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
       М9. словарь не спорит (`dictionary_disputes`): слабую сторону он
           твёрдо знает ДРУГОЙ командой — пара не наша;
       М10. слабая сторона игры не узнана твёрдо в ДРУГОМ матче эталона того
-          же окна (±`WINDOW`): сайт показывает тот матч, а не этот.
+          же окна (±`WINDOW`): сайт показывает тот матч, а не этот;
+      М11. книга 223 (жалоба владельца 21.12, #14366 и #14367: cosmotetv.gr
+          подписал матч «Μπάσκετ: Μπελεντίγιεσι - Αναντολού Εφές» — лиги нет,
+          только слово вида спорта, и строка стояла второй игрой рядом с
+          «Cayirova — Anadolu Efes»). Лиги у игры НЕТ ВОВСЕ (поле пустое) —
+          страну взять неоткуда, и вместо М2 и М7 требуется строже: твёрдая
+          сторона совпала с именем эталона ДОСЛОВНО (`_exact_side`: те же
+          буквы, а не похожесть — замер 21.12 на 40 сборах: по похожести
+          передача «УЕФА Лига Европа / … - обзори» сошлась с клубом «CE
+          Europa»), и матч
+          эталона начинается минута в минуту с показом. Прочие условия те
+          же. Подпись лиги, которой словарь не знает, — НЕ этот случай:
+          там правило молчит, как раньше.
 
     Возвращает матч эталона или None. Решение — программы: пометка
-    `HOW_MINUTE`, слабую сторону `apply` учит через очередь «Названия» с
+    `HOW_MINUTE` (по М11 — `HOW_NO_LEAGUE`, её ставит `_minute_pass` по
+    `_no_league`), слабую сторону `apply` учит через очередь «Названия» с
     ответом «ответила программа»; подпись лиги сайта при этом НЕ учится."""
     home, away = game.get("home") or "", game.get("away") or ""
     if not home or not away or names.is_placeholder(home) \
@@ -536,7 +576,7 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
         return None                                           # М1
     country = _league_country(_game_league(game, league_names)) \
         or (label_countries or {}).get((game.get("league") or "").strip(), "")
-    if not country:
+    if not country and not _no_league(game, league_names, label_countries):
         return None                                           # М2
     firm = []
     for r, s in near:
@@ -546,13 +586,17 @@ def _firm_side_minute(game: dict, near: list, start: datetime,
             continue
         h, a = _side_scores(game, r)
         if max(h, a) >= FIRM_SIDE:
-            firm.append((r, h, a))                            # М3
+            firm.append((r, h, a, s))                         # М3
     if len(firm) != 1:
         return None                                           # М4
-    pick, h, a = firm[0]
+    pick, h, a, pick_start = firm[0]
     if _players(game, pick) or not _same_category(game, pick):
         return None                                           # М5, М6
-    if _league_country(pick.get("league") or "") != country:
+    if not country:
+        if pick_start != start or not _exact_side(game, pick,
+                                                  "home" if h >= a else "away"):
+            return None                                       # М11
+    elif _league_country(pick.get("league") or "") != country:
         return None                                           # М7
     firm_key, weak_key = ("home", "away") if h >= a else ("away", "home")
     if _SECOND_TEAM_RE.search(pick.get(firm_key) or "") \
@@ -750,7 +794,8 @@ def _minute_pass(out: dict, by_sport: dict[str, list],
                     if start is not None and abs(start - s) <= WINDOW]
             pick = _firm_side_minute(game, near, start, league_names,
                                      label_countries) if near else None
-            how = HOW_MINUTE
+            how = HOW_NO_LEAGUE if _no_league(game, league_names,
+                                              label_countries) else HOW_MINUTE
             if pick is None and near:
                 pick, how = _rival_mixup(game, near, start, league_names), HOW_MIXUP
             if pick is None and near:
