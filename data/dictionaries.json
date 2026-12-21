@@ -15748,6 +15748,7 @@
       "aliases": [
         "ANTALYASPOR",
         "ANTALYASPOR A.Ş",
+        "Antalya",
         "Antalyaspor",
         "Antalyaspor A.Ş",
         "Αντάλιασπορ",
@@ -30683,6 +30684,13 @@
       ]
     },
     {
+      "name": "Bauskas BJSS",
+      "country": null,
+      "aliases": [
+        "Μπάουσκας BJSS"
+      ]
+    },
+    {
       "name": "Bautzen",
       "country": null,
       "aliases": [
@@ -31898,6 +31906,7 @@
         "Бейтар Йерусалим",
         "בית\"ר ירושלים",
         "בית''ר ירושלים",
+        "בית״ר י-ם",
         "בית״ר ירושלים"
       ]
     },
@@ -43774,6 +43783,7 @@
         "Брентфорд",
         "Брентфорд",
         "Брентфорд",
+        "Брентфоррд",
         "ברנטפורד"
       ]
     },
@@ -45091,6 +45101,7 @@
       "name": "Brooklyn Nets",
       "country": null,
       "aliases": [
+        "BROOKLYN NETS",
         "Brooklyn",
         "Brooklyn Nets",
         "Μπρούκλιν Νετς",
@@ -55177,7 +55188,8 @@
         "Çayırova",
         "Καϊρόβα",
         "Καϊρόβα (Tου)",
-        "Чайырова"
+        "Чайырова",
+        "בלדייספור"
       ]
     },
     {
@@ -75542,7 +75554,9 @@
         "Fenerbahce",
         "Merkezefendi",
         "Yukatel Denizli Basket",
-        "Денизли"
+        "Ντενιζλί",
+        "Денизли",
+        "מרקזפנדי"
       ]
     },
     {
@@ -86383,6 +86397,7 @@
         "Ελντένσε",
         "Елденсе",
         "Ельденсе",
+        "Эльденсе",
         "Эльденсе"
       ]
     },
@@ -99832,6 +99847,7 @@
       "country": null,
       "aliases": [
         "Frankfurt",
+        "Frankfurt Skyliners",
         "Frankfurt Skyliners",
         "SKYLINERS",
         "SKYLINERS FRANKFURT",
@@ -125365,6 +125381,16 @@
       ]
     },
     {
+      "name": "IAPE",
+      "country": null,
+      "aliases": [
+        "Iape",
+        "Iape",
+        "Ιάπε",
+        "ИАПЕ"
+      ]
+    },
+    {
       "name": "IB 1975 Ljubljana",
       "country": null,
       "aliases": [
@@ -139192,6 +139218,7 @@
       "aliases": [
         "F. Karagümrük",
         "KARAGÜMRÜK",
+        "Karagumruk",
         "Karagümrük",
         "Karagümrük",
         "Karagümrük",
@@ -143323,7 +143350,8 @@
         "Килмарнок",
         "Килмарнок",
         "Килмарнък",
-        "Кілмарнок"
+        "Кілмарнок",
+        "קילמרנוק"
       ]
     },
     {
@@ -157571,6 +157599,7 @@
         "Κορούνια",
         "Λέιμα Κορούνια",
         "Λέιμα Κορούνια (Ισπ)",
+        "Коруна",
         "Коруня",
         "Лейма",
         "Лейма Коруна",
@@ -163295,6 +163324,7 @@
       "country": null,
       "aliases": [
         "Ludwigsburg",
+        "Ludwigsburg Baskets",
         "MHP Riesen Ludwigsburg",
         "Riesen Ludwigsburg",
         "Λούντβιγκσμπουργκ",
@@ -183711,6 +183741,7 @@
       "country": null,
       "aliases": [
         "1984 Mușspor",
+        "Mus",
         "Musspor",
         "Muş Spor Kulübü",
         "Muşspor",
@@ -183924,6 +183955,7 @@
         "Mykonos (Грц)",
         "Μύκονος",
         "Μύκονος (Ελλ)",
+        "Миконос",
         "Миконос",
         "Миконос",
         "Миконос Бетсон",
@@ -188488,6 +188520,7 @@
       "name": "New Orleans Pelicans",
       "country": null,
       "aliases": [
+        "NEW ORLEANS PELICANS",
         "New Orleans",
         "Νιού Όρλεανς Πέλικανς",
         "Нью-Орлеан Пеликанс",
@@ -206957,6 +206990,7 @@
         "Peterborough United",
         "Peterborough United FC",
         "Πήτερμπορο",
+        "Πιτέρμπορο",
         "Петерборо Юнайтед",
         "Питърбро",
         "Пітерборо"
@@ -241346,6 +241380,7 @@
       "aliases": [
         "EKENLER BETON SİVASSPOR",
         "Ekenler Beton Sivasspor",
+        "Sivas",
         "Sivasspor",
         "Σίβασπορ",
         "Сиваспор",
@@ -245131,6 +245166,7 @@
         "Саут Ист Мельбурн",
         "Саут Ист Мельбурн (Авс)",
         "מלבורן",
+        "מלבורן פיניקס",
         "סאות' איסט מלבורן פיניקס",
         "סאות׳ איסט מלבורן פיניקס"
       ]
@@ -253295,6 +253331,7 @@
       "country": null,
       "aliases": [
         "Swans Gmunden",
+        "Swans Gmunden aus Wels",
         "Σουάνς Γκμούντεν",
         "Сванс Гмунден"
       ]
@@ -257446,6 +257483,7 @@
       "country": null,
       "aliases": [
         "Tauragė",
+        "Tauragės Tauragė",
         "Τόρατζ",
         "Таураге"
       ]
@@ -276583,6 +276621,7 @@
       "country": null,
       "aliases": [
         "VIRTUS ZAGREB",
+        "VIRTUS ZG",
         "Virtus Zagreb"
       ]
     },
@@ -283735,6 +283774,7 @@
         "Wycombe Wanderers",
         "Wycombe Wanderers",
         "Wycombe Wanderers FC",
+        "Γουίκομ",
         "Γουίκομπ",
         "Віком",
         "Уикомб Уондерерз",
@@ -289894,6 +289934,19 @@
         "АЛБАНИЯ: Kategoria e Parë",
         "АЛБАНИЯ: Первая категория",
         "АЛБАНИЯ: Първа дивизия"
+      ]
+    },
+    {
+      "name": "ALBANIA: Super Cup",
+      "slug": "albania-super-cup",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "ALBANIJA: Super Cup",
+        "ALBÁNIA: Szuperkupa",
+        "Supercup",
+        "ΑΛΒΑΝΙΑ: Σούπερ Καπ",
+        "АЛБАНИЯ: Суперкупа"
       ]
     },
     {
@@ -298314,6 +298367,17 @@
         "БРАЗИЛІЯ: Сул-Матогросенсе (Жінки) - Плей-оф",
         "БРАЗИЛИЯ: Sul-Matogrossense Women - Плей-офф",
         "БРАЗИЛИЯ: Сул-Матогросензе - жени - Плейофи"
+      ]
+    },
+    {
+      "name": "BRAZIL: Supercopa Maranhense",
+      "slug": "brazil-supercopa-maranhense",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "BRAZÍLIA: Supercopa Maranhense",
+        "ΒΡΑΖΙΛΙΑ: Σουπερκόπα Μαρανένσε",
+        "БРАЗИЛИЯ: Supercopa Maranhense"
       ]
     },
     {
@@ -309009,6 +309073,16 @@
       ]
     },
     {
+      "name": "EXHIBITION - MEN: Six Kings Slam (Saudi Arabia), hard (indoor)",
+      "slug": "exhibition-men-six-kings-slam-saudi-arabia-hard-indoor",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "BEMUTATÓ - FÉRFI: Six Kings Slam (Szaúd-Arábia), kemény (fedettpályás)",
+        "EΠΙΔΕΙΞΗ - ΑΝΔΡΕΣ: Σιξ Κινγκς Σλαμ (Σαουδική Αραβία), σκληρή (κλειστό)"
+      ]
+    },
+    {
       "name": "EXHIBITION - MEN: UTS Championship (World), clay",
       "slug": "exhibition-men-uts-championship-world-clay",
       "sport": "T",
@@ -311371,6 +311445,7 @@
         "Grčka liga",
         "YUNANİSTAN: Basket League",
         "ΕΛΛΑΔΑ: Stoiximan GBL",
+        "Баскет лига - Гърция",
         "ГРЕЦИЯ: Лига",
         "Чемпионат Греции",
         "Чемпионат Греции Прямая трансляция",
@@ -313610,6 +313685,7 @@
         "ІЗРАЇЛЬ: Кубок Ізраїля",
         "ИЗРАЕЛ: Държавна Купа",
         "ИЗРАИЛЬ: Кубок Израиля",
+        "גביע המדינה",
         "גביע המדינה בכדורגל"
       ]
     },
@@ -314616,6 +314692,16 @@
         "ИТАЛИЯ: Суперкупа",
         "Супер Купа Италия",
         "Суперкубок Италии"
+      ]
+    },
+    {
+      "name": "ITALY: Super Cup Women",
+      "slug": "italy-super-cup-women",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "ITALIJA: Super Cup Women",
+        "ΙΤΑΛΙΑ: Σούπερ Καπ Γυναίκες"
       ]
     },
     {
@@ -340176,6 +340262,16 @@
       ]
     },
     {
+      "name": "USA: NBA G League",
+      "slug": "usa-nba-g-league",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "SAD: NBA G League",
+        "ΗΠΑ: ΝΒΑ G Λιγκ"
+      ]
+    },
+    {
       "name": "USA: NBA G League - Additional match",
       "slug": "usa-nba-g-league-additional-match",
       "sport": "B",
@@ -352216,7 +352312,7 @@
     "Borac Banja Luka": "B",
     "Borac Mozzart": "B",
     "Borac Zemun": "B",
-    "Bordo Bandirma": "B",
+    "Bordo Bandirma": "F",
     "Borg L.": "T",
     "Borges N.": "T",
     "Borges N./Doumbia S.": "T",
@@ -355479,6 +355575,18 @@
       "seen_with": []
     },
     {
+      "alias": "Al Ahli",
+      "lang": "sq",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ipko.tv",
+      "led_to": "Al Ahli SC | Al Ahli Doha",
+      "truth": "Al Ahli SC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Al-Ahli",
       "lang": "ar",
       "class": "двусмысленно",
@@ -355570,6 +355678,18 @@
       "source_domain": "sporttv.pt, start.sportdigital.de",
       "led_to": "Al Ahli SC | Al Ahli Doha | Al Hilal Benghazi",
       "truth": "Al Ahli SC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Al-Nassr",
+      "lang": null,
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": null,
+      "led_to": "Al Nassr | Al Nasr",
+      "truth": "Al Nassr",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -355796,6 +355916,18 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "sportklub.hr",
+      "led_to": "Atletico Atlanta | Atlanta Hawks",
+      "truth": "Atlanta Hawks",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Atlanta",
+      "lang": "cs de hu sk sq tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ipko.tv, magentatv.de, oneplay.cz",
       "led_to": "Atletico Atlanta | Atlanta Hawks",
       "truth": "Atlanta Hawks",
       "note": "вид спорта B",
@@ -358936,6 +359068,18 @@
     },
     {
       "alias": "Minnesota",
+      "lang": "bs es he hr hu lt pt sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ipko.tv, movistarplus.es, port.hu",
+      "led_to": "Minnesota United | Minnesota Timberwolves",
+      "truth": "Minnesota Timberwolves",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Minnesota",
       "lang": "bs es hr sr tr",
       "class": "двусмысленно",
       "team": null,
@@ -360664,6 +360808,18 @@
     },
     {
       "alias": "Valencia Basket",
+      "lang": "bs cs de el he hr lt sr tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, oneplay.cz",
+      "led_to": "Palencia | Valencia",
+      "truth": "Valencia",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Valencia Basket",
       "lang": "bs el hr sr",
       "class": "двусмысленно",
       "team": null,
@@ -361599,6 +361755,18 @@
       "seen_with": []
     },
     {
+      "alias": "Ал Насър",
+      "lang": "bg",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "diemaxtra.nova.bg",
+      "led_to": "Al Nasr | Al Nassr",
+      "truth": "Al Nassr",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Ал Раян",
       "lang": "bg",
       "class": "двусмысленно",
@@ -361791,6 +361959,18 @@
       "seen_with": []
     },
     {
+      "alias": "Гамбург",
+      "lang": "ru",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "poverkhnost.tv",
+      "led_to": "Hamburger SV | Hamburg",
+      "truth": "Hamburg",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Депортиво",
       "lang": null,
       "class": "двусмысленно",
@@ -361869,7 +362049,7 @@
       "team": null,
       "source_domain": "ntvplus.tv",
       "led_to": "Dynamo Moscow | Dynamo Makhachkala | Dynamo Brest | Dyn. Kyiv | Ufa",
-      "truth": "Dyn. Kyiv",
+      "truth": "Dynamo Vladivostok",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -369337,8 +369517,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "teleman.pl",
-      "led_to": "AMW Arka Gdynia - Enea Łaciate Astoria Bydgoszcz",
-      "truth": "Gdynia - Enea Łaciate Astoria Bydgoszcz",
+      "led_to": "AMW Arka Gdynia - MKS Dąbrowa Górnicza",
+      "truth": "Gdynia - MKS Dąbrowa Górnicza",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -369817,8 +369997,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "La Liga Celta Vigo - Atletico Madrid",
-      "truth": "Celta Vigo - Atletico Madrid",
+      "led_to": "La Liga Athletic Bilbao - Betis",
+      "truth": "Athletic Bilbao - Betis",
       "note": "сбор 15.11",
       "answered_by": "владелец 15.11",
       "seen_with": [
@@ -369987,8 +370167,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "teleman.pl",
-      "led_to": "PGE Start Lublin - Zastal Zielona Góra",
-      "truth": "Lublin - Zastal Zielona Góra",
+      "led_to": "PGE Start Lublin - Górnik Zamek Książ Wałbrzych",
+      "truth": "Lublin - Górnik Zamek Książ Wałbrzych",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -370001,14 +370181,15 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ipko.tv",
-      "led_to": "Premierliga e Skocise Aberdeen - Celtic",
-      "truth": "Aberdeen - Celtic",
+      "led_to": "Premierliga e Skocise Kilmarnock - Rangers",
+      "truth": "Kilmarnock - Rangers",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
         "aberdeen",
         "hearts",
         "hibernian",
+        "kilmarnock",
         "rangers"
       ]
     },
