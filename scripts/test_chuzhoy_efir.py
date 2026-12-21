@@ -160,6 +160,9 @@ store.save_games(conn, второй)
 проверка("с промежутком — «M4 Sport» погашен, канал другого сайта цел",
          отметки(conn), [("mediaklikk.hu", "M4 Sport", store.MISS_LIMIT), ("sport1tv.hu", "Sport1", 0)])
 проверка("в итоге заливки — сколько отозвано", итог.other_sport_gone, 1)
+проверка("в итоге заливки — какая отметка: игра, канал сайта, сайт (для журнала)",
+         итог.other_sport_rows,
+         [f"#{conn.execute('SELECT id FROM events').fetchone()[0]} «M4 Sport» (mediaklikk.hu)"])
 
 conn = база(2)
 store.save_games(conn, первый)

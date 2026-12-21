@@ -409,6 +409,7 @@ def main() -> int:
                  if stats.not_match_gone else "")
               + (f", на канале в минуту игры сайт показывает другой вид спорта "
                  f"(книга 217) — отметок погашено: {stats.other_sport_gone}"
+                 f" [{'; '.join(stats.other_sport_rows)}]"
                  if stats.other_sport_gone else "")
               + (f", каналов со старой сеткой у перенесённых игр оставлено "
                  f"(«время?»): {stats.moved_kept}"
