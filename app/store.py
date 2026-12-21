@@ -25,7 +25,7 @@ import json
 from pathlib import Path
 import re
 import sqlite3
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
 from . import broadcast, channel_owner, channel_page, league_words, merge, miss, names, redo
@@ -187,6 +187,9 @@ class SaveStats:
     #: книга 217: отметки, отозванные потому, что у того же сайта на том же
     #: канале в минуту игры идёт не матч (другой вид спорта, запись, заставка)
     other_sport_gone: int = 0
+    #: книга 217, для журнала заливки: какие отметки погашены —
+    #: «#номер игры «канал сайта» (сайт)», по одной на отметку
+    other_sport_rows: list = field(default_factory=list)
     #: строки сайта со старой датой, севшие к перенесённой эталоном игре
     #: (`_moved_event`), и тени таких игр, влитые в игру эталона
     moved: int = 0
@@ -858,7 +861,7 @@ def other_sport_slots(data: dict) -> set[tuple[str, str, str, str, str]]:
 
 def _retract_other_sport(conn: sqlite3.Connection,
                          slots: set[tuple[str, str, str, str, str]],
-                         подтверждены: set[tuple[int, int, int]]) -> int:
+                         подтверждены: set[tuple[int, int, int]]) -> list[str]:
     """Книга 217: погасить отметки канала, у которого сайт в минуту игры
     показывает не матч (`other_sport_slots`). Правила:
       Ч4. Отметка — того же сайта и того же канала сайта (как О1 книги 213:
@@ -872,8 +875,10 @@ def _retract_other_sport(conn: sqlite3.Connection,
     сайта остался без игр — правило 6 `app/miss.py` пропуск не считает, и
     канал висит до времени игры (#13545, 14.12.2026: Ferencvaros — Puskas
     Academy стоял на «M4 Sport», где в это время шёл женский гандбол; матч
-    показывал «Duna World»)."""
-    gone = 0
+    показывал «Duna World»).
+    Отдаёт погашенные отметки строками для журнала заливки: «#номер игры
+    «канал сайта» (сайт)» — чтобы потом было видно, что именно снято."""
+    gone = []
     for домен, канал, с, по, заголовок in slots:
         for r in conn.execute(
                 "SELECT ec.id, ec.event_id, ec.channel_id, ec.source_id "
@@ -893,7 +898,7 @@ def _retract_other_sport(conn: sqlite3.Connection,
                 continue                                                    # Ч6
             conn.execute("UPDATE event_channels SET miss_count = ? WHERE id = ?",
                          (MISS_LIMIT, r["id"]))
-            gone += 1
+            gone.append(f"#{r['event_id']} «{канал}» ({домен})")
     return gone
 
 
@@ -1613,11 +1618,12 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
     # книга 217: на канале в минуту игры сайт показывает другой вид спорта —
     # тоже слово сайта в этом же сборе (`other_sport_slots`)
     if punish and not add_only and other_sport:
-        stats.other_sport_gone = _retract_other_sport(
+        stats.other_sport_rows = _retract_other_sport(
             conn, other_sport,
             {(event_id, channel_id, source_id)
              for (source_id, _день), пары in гашение.дал.items()
              for event_id, channel_id in пары})
+        stats.other_sport_gone = len(stats.other_sport_rows)
     # строки старой сетки у перенесённой игры — ПОСЛЕ гашения и сирот: иначе
     # их отметки тут же погасли бы как не подтверждённые этим сбором
     if not add_only and moved_rows:
