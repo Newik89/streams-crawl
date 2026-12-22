@@ -1,7 +1,7 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-21 19:57",
- "подозрений": 64,
+ "собрано": "2026-12-22 07:45",
+ "подозрений": 65,
  "разделы": [
   {
    "название": "3. Расписание есть, а игр нет (или резко меньше)",
@@ -13,13 +13,14 @@
   {
    "название": "5. Передачи легли не на свой день",
    "строки": [
-    "tvmatsit.com: 1 стр. легли не на свой день — tvmatsit.com__api_fixtures_bydate_day=2026-12-22_dayBreakHour=5_tz=Europe_2FHelsinki.html: страница 22.12, а 11 из 21 передач — 23.12"
+    "tvmatsit.com: 1 стр. легли не на свой день — tvmatsit.com__api_fixtures_bydate_day=2026-12-22_dayBreakHour=5_tz=Europe_2FHelsinki.html: страница 22.12, а 12 из 22 передач — 23.12"
    ]
   },
   {
    "название": "6. Помеченный эфир прошёл отсев и пропал",
    "строки": [
-    "primaplay.ro: 1 строк(и) с пометкой эфира прошли отсев и пропали — 21.12 12:00 Prima Sport 4 «TENIS ATP — tournament»"
+    "primaplay.ro: 2 строк(и) с пометкой эфира прошли отсев и пропали — 22.12 08:30 Prima Sport 2 «Bundesliga — Rezumatele Etapei»; 22.12 07:00 Prima Sport 4 «TENIS ATP — tournament»",
+    "tvarenasport.com: 1 строк(и) с пометкой эфира сняты «повтор по flashscore: матч уже сыгран», а время эталона — заглушка тура (≥5 матчей лиги в одну минуту): сайт, скорее всего, прав — 27.12 20:00 Arena Premium 4 «Zlatibor — Vojvodina» (эталон SERBIA: First League: 8 матчей в 19:00 26.12)"
    ]
   },
   {
@@ -29,6 +30,7 @@
     "sportklub.hr: «Balikesir» ≠ «Balikesirspor»? — 24.12 12:00 «Gaziantep — Balikesir» ↔ эталон «Gaziantep — Balikesirspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
     "sportklub.hr: «Bandirma» ≠ «Bandirmaspor»? — 23.12 12:00 «Bandirma — Genclerbirligi» ↔ эталон «Bandirmaspor — Genclerbirligi» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
     "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 22.12 17:30 «Basaksehir — Bursa» ↔ эталон «Basaksehir — Bursaspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
+    "sportklub.hr: «Eskisehir» ≠ «Eskisehirspor»? — 24.12 19:30 «Besiktas — Eskisehir» ↔ эталон «Besiktas — Eskisehirspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
     "sportklub.hr: «Ikogea» ≠ «Igokea»? — 22.12 21:00 «Bilbao — Ikogea» ↔ эталон «Bilbao — Igokea» (EUROPE: Champions League; у сайта лига «Liga prvaka»)",
     "sportklub.hr: «Kocaeli» ≠ «Kocaelispor»? — 24.12 14:00 «Ankara Keciorengucu — Kocaeli» ↔ эталон «Keciorengucu — Kocaelispor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
     "sportklub.hr: «Mus» ≠ «Musspor»? — 23.12 19:30 «Galatasaray — Mus» ↔ эталон «Galatasaray — Musspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
@@ -44,20 +46,19 @@
   {
    "название": "10. Одна страница на разные дни или каналы",
    "строки": [
-    "movistarplus.es: 5 запрос(ов) впустую — 6 одинаковых (дни 2026-12-21…2026-12-26) — www.movistarplus.es__programacion-tv_multi6_2026-12-21.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
-    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2026-12-21…2026-12-26) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-21.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
+    "movistarplus.es: 4 запрос(ов) впустую — 3 одинаковых (дни 2026-12-22…2026-12-26) — www.movistarplus.es__programacion-tv_multi6_2026-12-22.html; 3 одинаковых (дни 2026-12-23…2026-12-27) — www.movistarplus.es__programacion-tv_multi6_2026-12-23.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
+    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2026-12-22…2026-12-27) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-22.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
    ]
   },
   {
    "название": "13. Сайт показал матч эталона в эфир, а канала у игры на витрине нет",
    "строки": [
     "allente.no: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: вид спорта: другой вид спорта ×1 — 22.12 02:05 V sport 1 HD (N) «NHL: Florida Panthers - St. Louis Blues» = эталон Florida — Florida A&M 02:00 (GUS15XcB) [вид спорта: другой вид спорта: NHL]",
+    "port.hu: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: не видно пары команд ×1 — 27.12 20:50 Spíler1 TV «Labdarúgás: Premier League: Crystal Palace_ Arsenal» = эталон Crystal Palace — Arsenal 21:00 (GEQx986L) [отсев: не видно пары команд]",
     "skysports.com: 4 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «мультикаст: канал сайта показывает несколько игр разом» ×4 — 22.12 21:00 Sky Sports+ «Barnet vs Leicester City» = эталон Barnet — Leicester 21:00 (KOQULbVj) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 4 игр в 22.12 21:00]; 22.12 21:00 Sky Sports+ «Luton Town vs Crystal Palace U21» = эталон Luton — Crystal Palace U21 21:00 (ABrk9Loo) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 4 игр в 22.12 21:00]; 22.12 21:00 Sky Sports+ «Notts County vs Blackpool» = эталон Notts County — Blackpool 21:00 (xIzyXOwh) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 4 игр в 22.12 21:00]; 22.12 21:00 Sky Sports+ «Wycombe Wanderers vs Arsenal U21» = эталон Wycombe — Arsenal U21 21:00 (OhuaRK7T) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 4 игр в 22.12 21:00]",
     "start.sportdigital.de: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 26.12 11:00 scooore «Fenerbahce - Erzincanspor» = эталон Denizli Basket — Fenerbahce 12:00 (ncs5ezhB) [отсев: нет маркера прямого эфира]",
     "tvarenasport.com: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 22.12 01:30 Arena Sport 8 «Carolina Hurricanes - Florida Panthers» = эталон Florida — Florida A&M 02:00 (GUS15XcB) [отсев: нет маркера прямого эфира]",
-    "tvmatchen.nu: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: вид спорта: другой вид спорта ×1 — 22.12 02:00 V Sport Vinter «Florida Panthers - St. Louis Blues» = эталон Florida — Florida A&M 02:00 (GUS15XcB) [вид спорта: другой вид спорта: Florida Panthers]",
-    "tvmatsit.com: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: вид спорта: другой вид спорта ×1 — 22.12 02:00 V Sport Vinter FI «Florida Panthers - St. Louis Blues» = эталон Florida — Florida A&M 02:00 (GUS15XcB) [вид спорта: другой вид спорта: Florida Panthers]",
-    "tvsporten.dk: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: вид спорта: другой вид спорта ×1 — 22.12 02:00 TV3 Sport «Florida Panthers - St. Louis Blues» = эталон Florida — Florida A&M 02:00 (GUS15XcB) [вид спорта: другой вид спорта: Florida Panthers]"
+    "tvarenasport.si: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: вид спорта: другой вид спорта ×1 — 22.12 02:00 Arena Sport 8 «Florida Panthers - St. Louis Blues» = эталон Florida — Florida A&M 02:00 (GUS15XcB) [вид спорта: другой вид спорта: Florida Panthers]"
    ]
   },
   {
@@ -89,13 +90,13 @@
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Julija Putincewa» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 11:00 «Coco Gauff — Julija Putincewa»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Jérôme Kym» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 13:00 «Hubert Hurkacz — Jérôme Kym»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Linda Noskova» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 08:30 «Linda Noskova — Maria Sakkari»; 02.01 08:30 «Linda Noskova — Maria Sakkari»; 04.01 03:30 «Linda Noskova — Anna Bondar»; 04.01 03:30 «Linda Noskova — Anna Bondar»",
-    "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Maja Chwalińska» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 11:00 «Maja Chwalińska — Belinda Bencic»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»",
+    "teleman.pl: 10 строк(и) турнира «United Cup» со стороной «Maja Chwalińska» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 11:00 «Maja Chwalińska — Belinda Bencic»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Maria Sakkari» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 08:30 «Linda Noskova — Maria Sakkari»; 02.01 08:30 «Linda Noskova — Maria Sakkari»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Rinky Hijikata» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 10:30 «Rinky Hijikata — Arthur Fery»; 03.01 10:30 «Rinky Hijikata — Arthur Fery»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Solana Sierra» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 03:30 «Elise Mertens — Solana Sierra»; 03.01 03:30 «Elise Mertens — Solana Sierra»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Stefanos Tsitsipas» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 10:30 «Jiri Lehecka — Stefanos Tsitsipas»; 02.01 10:30 «Jiri Lehecka — Stefanos Tsitsipas»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Talia Gibson» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 08:30 «Talia Gibson — Emma Raducanu»; 03.01 08:30 «Talia Gibson — Emma Raducanu»",
-    "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Tamara Korpatsch» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 06:00 «Tamara Korpatsch — Belinda Bencic»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»",
+    "teleman.pl: 10 строк(и) турнира «United Cup» со стороной «Tamara Korpatsch» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 06:00 «Tamara Korpatsch — Belinda Bencic»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»; 04.01 06:00 «Maja Chwalińska — Tamara Korpatsch»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Tomas Martin Etcheverry» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 01:30 «Alexander Blockx — Tomas Martin Etcheverry»; 03.01 01:30 «Alexander Blockx — Tomas Martin Etcheverry»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Victoria Mboko» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 11:00 «Victoria Mboko — Elisabetta Cocciaretto»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Yannick Hanfmann» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 04:00 «Jerome Kym — Yannick Hanfmann»; 04.01 04:00 «Hubert Hurkacz — Yannick Hanfmann»",
@@ -104,30 +105,29 @@
   }
  ],
  "справка": [
-  "kanal1sport.sk class:live ×75 — проверено: «Vysielame» у всех строк подряд (kanal1sport_sk.py, 01.09)",
-  "mediaklikk.hu class:elo ×596 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
+  "kanal1sport.sk class:live ×79 — проверено: «Vysielame» у всех строк подряд (kanal1sport_sk.py, 01.09)",
+  "mediaklikk.hu class:elo ×562 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
   "mediaklikk.hu class:live ×6 — проверено: плеер прямого эфира канала, не передача (06.10)",
   "skai.gr class:live-img ×95 — проверено: LIVE — эфир канала в этот час, не матч (skai_gr.py)",
   "skai.gr class:live ×6 — проверено: пункт меню «Live» сайта (06.10)",
   "unian.tv class:tv-item__now ×1 — проверено: «Зараз в ефірі» — идёт сейчас (unian_tv.py)",
-  "allente.no: угаданных эфиров снято 69 (повтор / нет в эталоне)",
-  "dagenstv.com: угаданных эфиров снято 5 (повтор / нет в эталоне)",
+  "allente.no: угаданных эфиров снято 75 (повтор / нет в эталоне)",
+  "dagenstv.com: угаданных эфиров снято 7 (повтор / нет в эталоне)",
   "digisport.ro: угаданных эфиров снято 3 (повтор / нет в эталоне)",
   "ert.gr: угаданных эфиров снято 4 (повтор / нет в эталоне)",
-  "ipko.tv: угаданных эфиров снято 204 (повтор / нет в эталоне)",
-  "mediaklikk.hu: угаданных эфиров снято 4 (повтор / нет в эталоне)",
-  "movistarplus.es: угаданных эфиров снято 71 (повтор / нет в эталоне)",
-  "oneplaysport.cz: угаданных эфиров снято 26 (повтор / нет в эталоне)",
-  "port.hu: угаданных эфиров снято 17 (повтор / нет в эталоне)",
-  "raiplay.it: угаданных эфиров снято 1 (повтор / нет в эталоне)",
+  "ipko.tv: угаданных эфиров снято 188 (повтор / нет в эталоне)",
+  "mediaklikk.hu: угаданных эфиров снято 5 (повтор / нет в эталоне)",
+  "movistarplus.es: угаданных эфиров снято 68 (повтор / нет в эталоне)",
+  "oneplaysport.cz: угаданных эфиров снято 32 (повтор / нет в эталоне)",
+  "port.hu: угаданных эфиров снято 18 (повтор / нет в эталоне)",
   "skysports.com: помеченных эфиром снято фильтром «мультикаст: канал сайта показывает несколько игр разом» — 4",
   "sports.kz: угаданных эфиров снято 15 (повтор / нет в эталоне)",
-  "ssport.tv: помеченных эфиром снято фильтром «повтор: матч сыгран несколько дней назад» — 1",
-  "trt.net.tr: угаданных эфиров снято 3 (повтор / нет в эталоне)",
+  "trt.net.tr: угаданных эфиров снято 5 (повтор / нет в эталоне)",
   "tv.orf.at: угаданных эфиров снято 1 (повтор / нет в эталоне)",
+  "tv2.no: угаданных эфиров снято 1 (повтор / нет в эталоне)",
   "tv3.lt: угаданных эфиров снято 96 (повтор / нет в эталоне)",
   "tvarenasport.ba: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 1",
-  "tvpassport.com: угаданных эфиров снято 33 (повтор / нет в эталоне)",
+  "tvpassport.com: угаданных эфиров снято 29 (повтор / нет в эталоне)",
   "webtv.sk: угаданных эфиров снято 1 (повтор / нет в эталоне)",
   "sportklub.hr: «Trabzon» ≠ «Trabzonspor» — проверено, в словарь не кладём: есть и «1461 Trabzon» — одно слово сводило бы оба клуба (06.10)",
   "oneplay.cz: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
@@ -144,6 +144,16 @@
    "эталон": "Florida — Florida A&M",
    "начало": "2026-12-22T02:00",
    "шаг": "вид спорта: другой вид спорта: NHL"
+  },
+  {
+   "сайт": "port.hu",
+   "канал": "Spíler1 TV",
+   "показ": "2026-12-27T20:50",
+   "подпись": "Labdarúgás: Premier League: Crystal Palace_ Arsenal",
+   "fs_id": "GEQx986L",
+   "эталон": "Crystal Palace — Arsenal",
+   "начало": "2026-12-27T21:00",
+   "шаг": "отсев: не видно пары команд"
   },
   {
    "сайт": "skysports.com",
@@ -206,28 +216,8 @@
    "шаг": "отсев: нет маркера прямого эфира"
   },
   {
-   "сайт": "tvmatchen.nu",
-   "канал": "V Sport Vinter",
-   "показ": "2026-12-22T02:00",
-   "подпись": "Florida Panthers - St. Louis Blues",
-   "fs_id": "GUS15XcB",
-   "эталон": "Florida — Florida A&M",
-   "начало": "2026-12-22T02:00",
-   "шаг": "вид спорта: другой вид спорта: Florida Panthers"
-  },
-  {
-   "сайт": "tvmatsit.com",
-   "канал": "V Sport Vinter FI",
-   "показ": "2026-12-22T02:00",
-   "подпись": "Florida Panthers - St. Louis Blues",
-   "fs_id": "GUS15XcB",
-   "эталон": "Florida — Florida A&M",
-   "начало": "2026-12-22T02:00",
-   "шаг": "вид спорта: другой вид спорта: Florida Panthers"
-  },
-  {
-   "сайт": "tvsporten.dk",
-   "канал": "TV3 Sport",
+   "сайт": "tvarenasport.si",
+   "канал": "Arena Sport 8",
    "показ": "2026-12-22T02:00",
    "подпись": "Florida Panthers - St. Louis Blues",
    "fs_id": "GUS15XcB",
