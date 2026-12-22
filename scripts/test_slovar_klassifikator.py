@@ -17,6 +17,9 @@ r"""Классификатор словаря команд (шаг 4 карто�
   Ф6 нет на flashscore (Al Taawoun, Arenal, Fukushima) — книга «возможный
      дубль» + список «на поиск»; решение поиска «один клуб» (Gornik) — сливать;
   К2 переезд написаний и событий, merged_into, книга «слито» с причиной;
+  К2а (книга 225) слияние по поиску: главным остаётся имя flashscore
+     («William & Mary», а не «William &amp; Mary»); при равенстве — имя без
+     примет кривой записи (заглавные «GIANGRASSO», строчное «pumar s.»);
   П1 «Βράμπλε - Ζβόλεν» у Zvolen — обрывок пары; П2 Genoa - Milan, «Ла Дюшер -
      Ним» — пара, карантин; П3 «Banik Most - Sous», «Фльори – Мерожи» — команды;
      П4 «Лион - Ла Дюшер», неизвестная пара — поиск, решение поиска «пара» — карантин;
@@ -90,6 +93,7 @@ for g in [
     {"sport": "F", "home": "Den Haag", "away": "Ajax", "league": "NETHERLANDS: Eredivisie",
      "names": {"de": ["ADO Den Haag", "Ajax Amsterdam"]}},
     {"sport": "B", "home": "Oldenburg", "away": "Bamberg", "league": "GERMANY: BBL"},
+    {"sport": "B", "home": "William & Mary", "away": "Richmond", "league": "USA: NCAA"},
     {"sport": "F", "home": "VfB Oldenburg", "away": "Meppen", "league": "GERMANY: Regionalliga"},
     {"sport": "F", "home": "Gornik Zabrze", "away": "Legia", "league": "POLAND: Ekstraklasa"},
     {"sport": "F", "home": "Al Taawon", "away": "Al Hilal", "league": "SAUDI ARABIA: Saudi Pro League"},
@@ -253,6 +257,10 @@ for extra in ("Gornik Z.", "Górnik", "GKS Gornik"):
     R(conn, extra, "Gornik")
 event(team("Gornik"), filler, "F", flags="fs:abc")
 event(team("Gornik Zabrze"), filler, "F", flags="fs:abc")
+R(conn, "William & Mary", "William & Mary")        # К2а: имя flashscore против «&amp;»
+R(conn, "William &amp; Mary", "William &amp; Mary")
+for extra, lg in (("William & Mary", "tr"), ("William & Mary", "hr"), ("William & Mary", "de")):
+    R(conn, extra, "William &amp; Mary", lang=lg)
 R(conn, "Al Taawon", "Al Taawon")                  # Ф6 без решения поиска
 R(conn, "Al Taawon", "Al Taawoun")
 for extra in ("Al-Taawon", "Taawon", "Al Ta'awon"):
@@ -286,6 +294,8 @@ conn.commit()
 poisk = K.poisk_index([
     {"вид": "слияние", "имена": ["Gornik Zabrze", "Gornik"], "решение": "один клуб",
      "источник": "https://example.org/gornik", "почему": "тест"},
+    {"вид": "слияние", "имена": ["William &amp; Mary", "William & Mary"], "решение": "один клуб",
+     "источник": "знание", "почему": "тест"},
     {"вид": "пара", "имена": ["Qux - Zed"], "решение": "пара", "источник": "https://example.org/qux",
      "почему": "тест"},
 ])
@@ -323,6 +333,21 @@ check("Ф6 + поиск «один клуб»: Gornik / Gornik Zabrze слиты
       {merged("Gornik"), merged("Gornik Zabrze")} - {None}
       and "сливать: поиск" in {verdicts.get(("Gornik", "Gornik Zabrze")),
                                 verdicts.get(("Gornik Zabrze", "Gornik"))}, verdicts)
+check("К2а.1 «William &amp; Mary» слит в имя flashscore «William & Mary» (хотя написаний у него меньше)",
+      merged("William &amp; Mary") == team("William & Mary") and merged("William & Mary") is None, verdicts)
+check("К2а.1 имя flashscore главнее", K.better_name(kat, "William &amp; Mary", "William & Mary") == "William & Mary")
+check("К2а.2 код страницы «&amp;» — кривая запись",
+      K.better_name(kat, "Alabama A&amp;M", "Alabama A&M") == "Alabama A&M")
+check("К2а.2 одни заглавные — кривая запись",
+      K.better_name(kat, "GIANGRASSO T.", "Giangrasso T.") == "Giangrasso T.")
+check("К2а.2 строчная вместо заглавной — кривая запись",
+      K.better_name(kat, "Luna L./pumar s.", "Luna L./Pumar S.") == "Luna L./Pumar S.")
+check("К2а.2 «de», «e» у обоих — не примета; короткое «WO» — не примета",
+      K.krivizna("Silva e Costa L.", "Silva e Costa L. WO") == 0
+      and K.krivizna("Oki Y./Taka Y. WO", "Oki Y./Taka Y.") == 0
+      and K.krivizna("Real de Madrid", "Real De Madrid") == 1)
+check("К2а.3 оба чистые и оба не у flashscore — решает прежнее К2",
+      K.better_name(kat, "El-Entag El-Harby", "El Entag El Harby") is None)
 check("Ф6 Al Taawon / Al Taawoun без решения поиска — не слиты, в списке «на поиск»",
       merged("Al Taawon") is None and merged("Al Taawoun") is None
       and any(k == "слияние" and set(v) == {"Al Taawon", "Al Taawoun"} for k, v in asked), asked)

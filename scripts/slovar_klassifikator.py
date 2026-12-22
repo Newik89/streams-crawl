@@ -48,7 +48,16 @@ git (имя, вид, страна, переводы на зеркалах flashs
       «возможный дубль» с пометкой «ждёт проверки поиском», в список «на поиск».
   К2. Выживший — команда с именем flashscore (Ф2, Ф4); иначе у кого больше
       написаний с языком, событий, написаний, короче имя (`_выживший`
-      отчёта). Каждое слияние — строка книги «слито» с причиной и источником.
+      отчёта).
+  К2а. (книга 225) Слияние без имени-подсказки flashscore (поиск, Ф0, Ф5):
+      выживший — по порядку, первое различие решает (`better_name`):
+      1) точное написание есть у flashscore, а другого нет («William & Mary»
+         против «William &amp; Mary»);
+      2) имя чище — меньше примет кривой записи (`krivizna`): код страницы
+         «&amp;», слово из одних заглавных от трёх букв («GIANGRASSO T.»),
+         слово со строчной буквы там, где у другого имени заглавная
+         («Luna L./pumar s.»);
+      3) иначе — прежнее правило К2 (`_выживший`). Каждое слияние — строка книги «слито» с причиной и источником.
       Написания проигравшего переезжают к выжившему; такое же написание
       (alias, lang) у выжившего уже есть — запись проигравшего остаётся и
       идёт в книгу «слито». События — на выжившего. У проигравшего
@@ -211,6 +220,37 @@ def fs_verdict(kat: fs_katalog.Katalog, a: str, b: str, sa: set, sb: set,
     return ПОИСК, "Ф6: обоих имён нет на flashscore", None
 
 
+_ENTITY_RE = re.compile(r"&(?:[a-z]+|#\d+);", re.IGNORECASE)
+_WORD_RE = re.compile(r"[^\W\d_]+")
+
+
+def krivizna(name: str, other: str = "") -> int:
+    """К2а.2: сколько в имени примет кривой записи. `other` — второе имя пары:
+    слово со строчной буквы считается кривым, только если у другого имени то
+    же слово с заглавной («pumar» / «Pumar»; «de» у обоих — не примета)."""
+    bad = len(_ENTITY_RE.findall(name))
+    clean = _ENTITY_RE.sub(" ", name)
+    capital = {w.lower() for w in _WORD_RE.findall(_ENTITY_RE.sub(" ", other)) if w[:1].isupper()}
+    for w in _WORD_RE.findall(clean):
+        if len(w) >= 3 and w.isupper():
+            bad += 1
+        elif w[:1].islower() and w.lower() in capital:
+            bad += 1
+    return bad
+
+
+def better_name(kat: fs_katalog.Katalog, a: str, b: str) -> str | None:
+    """К2а: какое из двух имён оставить главным → a | b | None (решает К2)."""
+    fa = a in kat.names.get(norm(a), set())
+    fb = b in kat.names.get(norm(b), set())
+    if fa != fb:                                           # К2а.1
+        return a if fa else b
+    ka, kb = krivizna(a, b), krivizna(b, a)
+    if ka != kb:                                           # К2а.2
+        return a if ka < kb else b
+    return None                                            # К2а.3
+
+
 def _where(kat: fs_katalog.Katalog, name: str) -> str:
     """«F POLAND; B BELARUS» — виды и страны имени у flashscore."""
     parts = []
@@ -334,6 +374,10 @@ def merge_round(conn: sqlite3.Connection, kat: fs_katalog.Katalog, poisk: dict,
                         and teams[other]["canonical_name"] not in spelled):
                     win, lose = cand, other
                     break
+        else:                                 # К2а: без подсказки flashscore
+            best = better_name(kat, nx, ny)
+            if best is not None and nx != ny:
+                win, lose = (x, y) if best == nx else (y, x)
         got.update(_merge(conn, win, lose, f"{label}: {fs_why}", perenos))
         got[label] += 1
         gone.add(lose)
