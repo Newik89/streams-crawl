@@ -1,13 +1,19 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-21 04:06",
- "подозрений": 2,
+ "собрано": "2026-12-22 04:06",
+ "подозрений": 8,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
+    "sportklub.hr: «Balikesir» ≠ «Balikesirspor»? — 24.12 12:00 «Gaziantep — Balikesir» ↔ эталон «Gaziantep — Balikesirspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
+    "sportklub.hr: «Bandirma» ≠ «Bandirmaspor»? — 23.12 12:00 «Bandirma — Genclerbirligi» ↔ эталон «Bandirmaspor — Genclerbirligi» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
     "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 22.12 17:30 «Basaksehir — Bursa» ↔ эталон «Basaksehir — Bursaspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
-    "sportklub.hr: «Ikogea» ≠ «Igokea»? — 22.12 21:00 «Bilbao — Ikogea» ↔ эталон «Bilbao — Igokea» (EUROPE: Champions League; у сайта лига «Liga prvaka»)"
+    "sportklub.hr: «Eskisehir» ≠ «Eskisehirspor»? — 24.12 19:30 «Besiktas — Eskisehir» ↔ эталон «Besiktas — Eskisehirspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
+    "sportklub.hr: «Ikogea» ≠ «Igokea»? — 22.12 21:00 «Bilbao — Ikogea» ↔ эталон «Bilbao — Igokea» (EUROPE: Champions League; у сайта лига «Liga prvaka»)",
+    "sportklub.hr: «Kocaeli» ≠ «Kocaelispor»? — 24.12 14:00 «Ankara Keciorengucu — Kocaeli» ↔ эталон «Keciorengucu — Kocaelispor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
+    "sportklub.hr: «Mus» ≠ «Musspor»? — 23.12 19:30 «Galatasaray — Mus» ↔ эталон «Galatasaray — Musspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
+    "sportklub.hr: «Rize» ≠ «Rizespor»? — 23.12 16:00 «Karagumruk — Rize» ↔ эталон «Karagumruk — Rizespor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)"
    ]
   }
  ],
