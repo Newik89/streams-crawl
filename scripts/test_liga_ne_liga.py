@@ -79,6 +79,9 @@ print("Л3. Одни слова стадии, тура, пометки эфир�
          [leagues.clean(x) for x in ("1. Division", "2. Bundesliga", "Liga 3", "Liga F", "ABA 2", "Serie A",
                                      "Premier League", "Ligue 1 Journée 5")],
          ["1. Division", "2. Bundesliga", "Liga 3", "Liga F", "ABA 2", "Serie A", "Premier League", "Ligue 1"])
+проверка("книга 224: «плей-ин» — стадия на английском и иврите, внутри названия лиги не мешает",
+         [leagues.stage_only(x) for x in ("Play-In", "play in", "פליי-אין", "פליי אין", "NBA Play-In", "Play-In Tournament")],
+         [True, True, True, True, False, False])
 проверка("`stage_only`: пустое и число — не стадия; название — не стадия",
          [leagues.stage_only(x) for x in ("", "2026", "Finale", "Serie A", "1/8 финала")],
          [False, False, True, False, True])
