@@ -38,6 +38,7 @@ from pathlib import Path
 
 from rapidfuzz import fuzz
 
+from . import tennis_pair
 from .translit import hebrew_name_readings, to_english
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -236,13 +237,58 @@ _VOWELS_RE = re.compile(r"[AEIOUY]")
 # отдельно от словаря слов: те правит ассистент, эти — владелец, и они
 # сильнее — если имя подтверждено, гадать по буквам уже не нужно.
 _OVERRIDES: dict[str, str] = {}
+#: книга 226: теннисные пары, которые словарь уже знает целиком, — их порядок
+#: игроков главнее порядка сайта (`tennis_pair.compose`, правило П5)
+_KNOWN_PAIRS: frozenset = frozenset()
+#: книга 226, П5: фамилии игроков словаря (`tennis_pair.surname_index`);
+#: None — ещё не считали (считается при первой паре, а не на каждую смену словаря)
+_PLAYER_SURNAMES: tuple | None = None
 
 
 def set_overrides(mapping: dict[str, str] | None) -> None:
     """Задать подтверждённые имена (`app.dictionary.team_overrides`)."""
-    global _OVERRIDES
+    global _OVERRIDES, _KNOWN_PAIRS, _PLAYER_SURNAMES
     _OVERRIDES = dict(mapping or {})
+    _KNOWN_PAIRS = frozenset()
+    _PLAYER_SURNAMES = None
     readings.cache_clear()
+
+
+def _pair_book() -> tuple:
+    """Книга 226: словарь фамилий игроков (П5б) и список известных пар —
+    считаются один раз на словарь, при первой встреченной паре."""
+    global _KNOWN_PAIRS, _PLAYER_SURNAMES
+    if _PLAYER_SURNAMES is None:
+        canonicals = set(_OVERRIDES.values())
+        _PLAYER_SURNAMES = tennis_pair.surname_index(canonicals)
+        _KNOWN_PAIRS = frozenset(c for c in canonicals if tennis_pair.split_pair(c))
+    return _PLAYER_SURNAMES
+
+
+def pair_player(part: str, by_surname: bool = True) -> str:
+    """Книга 226, П5а–П5б: игрок словаря, которого называет кусок теннисной
+    пары, или пустая строка (`tennis_pair.player_of`). `by_surname=False` —
+    только твёрдое знание: кусок — написание словаря (П5а)."""
+    return tennis_pair.player_of(part, _OVERRIDES.get, _pair_book(), by_surname)
+
+
+def _pair_player_firm(part: str) -> str:
+    return pair_player(part, by_surname=False)
+
+
+def pair_of_players(name: str, firm: bool = False) -> str:
+    """Книга 226, П5: сторона — теннисная пара, и ОБА её игрока словарь знает
+    по одному («Κρίστιαν Χάρισον / Νιλ Σκούπσκι» → «Harrison C./Skupski N.»).
+    Каноническое имя пары или пустая строка. Спрашивают после того, как
+    словарь не узнал сторону целиком. `firm` — только твёрдое знание (оба
+    куска — написания словаря, П5а), без узнавания по одной фамилии (П5б).
+    Правила — `app/tennis_pair.py`."""
+    name = (name or "").strip()
+    if not tennis_pair.split_pair(name):
+        return ""
+    _pair_book()
+    return tennis_pair.compose(name, _pair_player_firm if firm else pair_player,
+                               _KNOWN_PAIRS)
 
 
 @lru_cache(maxsize=1)
@@ -1038,6 +1084,8 @@ def readings(name: str) -> tuple[str, ...]:
         bare = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", name)).split())
         if bare != name.strip():
             confirmed = _OVERRIDES.get(bare)
+    if not confirmed:
+        confirmed = pair_of_players(name)            # книга 226, П5
     if confirmed:
         variants.append(to_english(confirmed) or confirmed)
     # чтения по буквам — общие со справочником стран (`_letter_readings`)
@@ -1442,6 +1490,8 @@ def known_team(name: str) -> str:
     if not confirmed:
         bare = " ".join(_AGE_RE.sub(" ", _WOMEN_RE.sub(" ", name)).split())
         confirmed = _OVERRIDES.get(bare) if bare != name else None
+    if not confirmed:
+        confirmed = pair_of_players(name, firm=True)   # книга 226, П5а
     if confirmed:
         return to_english(confirmed) or confirmed
     # Г3 (книга 154): греческое сокращение, раскрытие которого подтверждено

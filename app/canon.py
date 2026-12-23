@@ -21,7 +21,7 @@ from datetime import datetime, timedelta
 
 from rapidfuzz import fuzz
 
-from . import dictionary, etalon_live, names, site_lang
+from . import dictionary, etalon_live, names, site_lang, tennis_pair
 
 #: с этого сходства пишем в библиотеку молча (порог склейки проекта)
 SURE = names.SIMILAR_ENOUGH
@@ -1330,6 +1330,8 @@ def learn_by_id(conn: sqlite3.Connection, reference: list[dict]) -> tuple[int, i
                 if _other_country(local, en):
                     continue
                 dictionary.remember_team(conn, local, en, lang=lang)
+                # книга 226: из пары эталона — ещё и игроки по одному
+                dictionary.remember_players(conn, local, en, lang=lang, trusted=True)
                 known_teams.add((local, lang))
                 teams += 1
         for lang, league in (r.get("leagues") or {}).items():
@@ -2548,6 +2550,9 @@ def _learn_side(conn: sqlite3.Connection, mine: str, canon: str,
         return False
     if how == HOW_MIXUP and names.similarity(mine, canon) < SURE:
         return False
+    # книга 226: сторона — теннисная пара: игроки учатся ещё и по одному
+    # (только узнанные буквами или исключением — `dictionary.remember_players`)
+    dictionary.remember_players(conn, mine, canon)
     if how and names.similarity(mine, canon) < SURE:
         return _program_learns(conn, mine, canon, how)
     dictionary.remember_team(conn, mine, canon)
@@ -2611,6 +2616,7 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
                                           suggestion=ref[side].strip()):
                 queued += 1
     note_disputed(conn, aligned)
+    note_pair_separators(conn, aligned)
     conn.commit()
     return fixed, queued
 
@@ -2622,6 +2628,38 @@ def book_lang(langs: frozenset[str] | None) -> str | None:
         return None
     own = sorted(x for x in langs if x != "en")
     return " ".join(own) if own else "en"
+
+
+def note_pair_separators(conn: sqlite3.Connection, aligned: dict) -> int:
+    """Книга 226, П6 (`app/tennis_pair.py`): в стороне теннисного матча два
+    игрока словаря стоят через знак, которого нет в списке разделителей пары
+    («Harrison C. & Skupski N.»), — строка в книгу знаний классом
+    «разделитель пары»: сторона (`alias`), сайт, сам знак (`note`), пара
+    игроков (`truth`). Пару из такой стороны НЕ собираем: знак вносят в
+    список (`data/markers.json` → `pair_separators`) после просмотра.
+    Возвращает, сколько строк книги новых."""
+    if not conn.execute("SELECT 1 FROM sqlite_master "
+                        "WHERE name = 'dictionary_errors'").fetchone():
+        return 0                  # база старше карточки, init_db ещё не было
+    new = 0
+    games = [g for g, _ref, _ in aligned.get("sure", [])] \
+        + [g for g, _ref, _ in aligned.get("ask", [])] + list(aligned.get("missed", []))
+    for game in games:
+        if (game.get("sport") or "") != "T":
+            continue
+        for side in (game.get("home") or "", game.get("away") or ""):
+            found = tennis_pair.unknown_separator(side, names.pair_player)
+            if not found:
+                continue
+            sites = sorted({(e.get("source") or "").strip().lower()
+                            for e in game.get("entries") or []} - {""})
+            if dictionary.note_error(
+                    conn, side.strip(), dictionary.PAIR_SEPARATOR,
+                    lang=book_lang(site_lang.of_game(game)),
+                    source_domain=", ".join(sites[:3]) or None,
+                    truth=found[1], note=found[0]):
+                new += 1
+    return new
 
 
 def note_disputed(conn: sqlite3.Connection, aligned: dict) -> int:

@@ -104,7 +104,15 @@ ERROR_CLASSES = ("пара", "коллизия", "двусмысленно", "с
                  # книга 136: лишние слова, срезанные у пары (`note_trims`)
                  "лишнее перед хозяевами", "лишнее после гостей",
                  # книга 219: раскладка куска словаря команд (`scripts/raskladka.py`)
-                 "кусок")
+                 "кусок",
+                 # книга 226: незнакомый разделитель теннисной пары
+                 "разделитель пары")
+#: книга 226 (`app/tennis_pair.py`, П6): в стороне теннисного матча два игрока
+#: словаря стоят через знак, которого нет в списке разделителей пары. `alias`
+#: — сторона целиком, `note` — сам знак, `truth` — пара игроков. Словарь такую
+#: строку не читает: знак вносят в список (`data/markers.json` →
+#: `pair_separators`) после просмотра
+PAIR_SEPARATOR = "разделитель пары"
 #: книга 219: кусок заголовка, снятый из словаря команд и разложенный по
 #: полкам: `alias` — сам кусок, `truth` — имя команды, `led_to` — лига,
 #: `note` — текст лиги и служебные слова (JSON). Словарь такую строку не
@@ -866,6 +874,96 @@ def remember_team(conn: sqlite3.Connection, raw: str, canonical: str,
                             "карантин снят словом владельца")
     conn.commit()
     return team_id
+
+
+# ── теннисисты по одному (книга 226) ────────────────────────────────────────
+# Слово владельца 23.12.2026: «тебе нужно просто заучить имена теннисистов, так
+# как пары могут миксоваться, а фамилии и имена остаются». Из пары «написание
+# → каноническое имя» вынимаются два игрока и учатся каждый отдельно; пару
+# потом собирает `tennis_pair.compose` (правила П1–П6 — `app/tennis_pair.py`).
+#   И1. Обе стороны записи — пары: написание и каноническое имя делятся
+#       разделителем из списка ровно на два куска, оба куска канона — игроки
+#       (`tennis_pair.is_player`). Иначе не учим ничего.
+#   И2. Запись эталона на языке локали (`trusted`): порядок игроков у
+#       flashscore один на всех языках (замер 23.12 на живом словаре: из
+#       11 645 написаний пар с языком ни одного настоящего «наоборот») — куски
+#       учатся строго по месту. Буквы тут НЕ спрашиваем: сравнение двух имён
+#       вида «Фамилия И.» врёт — инициал одного закрывает фамилию другого
+#       («Montague A.» против «Oueslati M. A.» — 100).
+#   И3. Написание САЙТА (без языка): кто чей — по месту; наоборот — только
+#       когда по месту твёрдо (`PLAYER_FIRM`) не сошёлся ни один кусок, а
+#       крест-накрест похожесть в сумме больше и хотя бы один кусок сошёлся
+#       твёрдо («Vavassori/Bolelli» при «Bolelli S./Vavassori A.»). Кусок
+#       учится, только если буквы узнали его твёрдо или твёрдо узнан его
+#       напарник — «кто второй» решает исключение. При исключении кусок
+#       латиницей не должен спорить с игроком (`PLAYER_WEAK`: «TBD» — не
+#       игрок); кусок другой письменности буквам не подсуден («Κρίστιαν
+#       Χάρισον» против «Harrison C.» — 40), ему хватает твёрдого напарника.
+#   И4. Кусок уже лежит написанием ДРУГОЙ команды — не трогаем: второе
+#       владение сделало бы написание спорным, и словарь замолчал бы там, где
+#       сейчас отвечает (как Э4 у сборных).
+#   И5. Кусок, который сам читается парой матча («A - B») или пустой, — мимо.
+#   И6. Кусок САЙТА из одного слова (одна фамилия: «Venus», «Park», «Luz»,
+#       «Paris») в общий словарь не кладём — такие слова ещё и клубы, а общий
+#       словарь спрашивают и футбол, и баскетбол. Фамилию внутри пары узнаёт
+#       `tennis_pair.player_of` (П5б) по каноническим именам игроков. С сайта
+#       учится кусок от двух слов: «Marc Polmans», «Νιλ Σκούπσκι», «J. Cash».
+# Запись — обычным `remember_team`: игрока нет в словаре — заводится.
+
+#: И3: с такой похожести кусок написания сайта узнан буквами твёрдо
+PLAYER_FIRM = 90
+#: И3: ниже — кусок латиницей спорит с игроком канона, исключением не учится
+PLAYER_WEAK = 60
+
+
+def player_pairs(raw: str, canonical: str, trusted: bool) -> list[tuple[str, str]]:
+    """И1–И3 и И5: [(кусок написания, игрок канона)] — что можно учить из
+    записи пары. Базу не трогает."""
+    from . import names, tennis_pair
+    mine, theirs = tennis_pair.split_pair(raw), tennis_pair.split_pair(canonical)
+    if not mine or not theirs or not all(tennis_pair.is_player(p) for p in theirs):
+        return []                                                        # И1
+    if trusted:                                                          # И2
+        return [(part, player) for part, player in zip(mine, theirs)
+                if part and not is_pair_name(part)]
+    like = [[names.similarity(m, t) for t in theirs] for m in mine]
+    straight, cross = like[0][0] + like[1][1], like[0][1] + like[1][0]
+    if max(like[0][0], like[1][1]) < PLAYER_FIRM and cross > straight \
+            and max(like[0][1], like[1][0]) >= PLAYER_FIRM:               # И3
+        theirs = (theirs[1], theirs[0])
+        like = [[row[1], row[0]] for row in like]
+    out = []
+    for i, (part, player) in enumerate(zip(mine, theirs)):
+        if not part or is_pair_name(part):                               # И5
+            continue
+        if len(part.split()) < 2 and part != player:                     # И6
+            continue
+        own, partner = like[i][i], like[1 - i][1 - i]
+        latin = not any(c.isalpha() and ord(c) > 0x24F for c in part)
+        if own >= PLAYER_FIRM or (partner >= PLAYER_FIRM
+                                  and (own >= PLAYER_WEAK or not latin)):
+            out.append((part, player))
+    return out
+
+
+def remember_players(conn: sqlite3.Connection, raw: str, canonical: str,
+                     lang: str | None = None, trusted: bool = False) -> int:
+    """Книга 226: из записи пары («Мухаммад Э./Пегула Дж.» → «Muhammad A./
+    Pegula J.») выучить игроков по одному. Возвращает, сколько написаний
+    игроков легло в словарь впервые. Правила И1–И5 — выше."""
+    learned = 0
+    for part, player in player_pairs(raw, canonical, trusted):
+        owners = {alive_team(conn, r[0]) for r in conn.execute(
+            "SELECT team_id FROM team_aliases WHERE alias = ?", (part,))}
+        mine = team_id_by_name(conn, player)
+        if owners - {mine}:                                              # И4
+            continue
+        if conn.execute("SELECT 1 FROM team_aliases WHERE alias = ? AND lang IS ? "
+                        "AND team_id = ?", (part, lang, mine)).fetchone():
+            continue
+        if remember_team(conn, part, player, lang=lang):
+            learned += 1
+    return learned
 
 
 # ── сборные по справочнику стран (книга 102) ─────────────────────────────────
