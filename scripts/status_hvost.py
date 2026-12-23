@@ -23,8 +23,11 @@ B. WO» — зеркало flashscore приписало к имени поме�
       (`slovar_klassifikator._merge`): написания и игры переезжают, у записи
       ставится `merged_into`, в книгу знаний — строка «слито», каждая
       перемена — в журнал переноса (`--perenos`), по нему слияние откатывается.
-  Р5. Без `--apply` — только отчёт: всё считается в одной транзакции и
-      откатывается. Повторный запуск после записи ничего не находит.
+  Р5. Без `--apply` — только отчёт: живая база открыта для чтения, счёт идёт
+      на её копии в памяти (`copy_in_memory`) — словарь при учёбе сам
+      закрепляет запись, откатом её не вернуть. Повторный запуск после
+      записи ничего не находит.
+  Р6. Пометок может быть две подряд («… (Ita) RETIRED WO») — снимаются все.
 
 Запуск (на сервере; сначала копия базы):
     venv/bin/python scripts/status_hvost.py                         # отчёт
@@ -50,8 +53,24 @@ import slovar_klassifikator  # noqa: E402
 
 def clean_name(name: str) -> tuple[str, str]:
     """Р1: (чистое имя, пометка итога или «»)."""
-    bare, status = etalon_status.split(name)
-    return (_COUNTRY_TAG.sub("", bare).strip() if status else bare), status
+    bare, first = etalon_status.split(name)
+    status = first
+    while status:                                                       # Р6
+        bare = _COUNTRY_TAG.sub("", bare).strip()
+        bare, status = etalon_status.split(bare)
+    return bare, first
+
+
+def copy_in_memory(path: str) -> sqlite3.Connection:
+    """Р5: копия базы в памяти — отчёт считается на ней, файл не меняется."""
+    src = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+    conn = sqlite3.connect(":memory:")
+    try:
+        src.backup(conn)
+    finally:
+        src.close()
+    conn.row_factory = sqlite3.Row
+    return conn
 
 
 def run(conn: sqlite3.Connection, perenos: list | None = None) -> Counter:
@@ -97,8 +116,11 @@ def main() -> int:
     ap.add_argument("--apply", action="store_true", help="записать в словарь")
     ap.add_argument("--perenos", type=Path, help="файл журнала переноса (для отката)")
     args = ap.parse_args()
-    conn = db.connect()
-    conn.row_factory = sqlite3.Row
+    if args.apply:
+        conn = db.connect()
+        conn.row_factory = sqlite3.Row
+    else:
+        conn = copy_in_memory(str(db.db_path()))                        # Р5
     try:
         perenos: list = []
         got = run(conn, perenos)
@@ -107,7 +129,6 @@ def main() -> int:
         if not got:
             print("записей с пометкой итога: 0")
         if not args.apply:
-            conn.rollback()                                             # Р5
             print("ТОЛЬКО ОТЧЁТ — база не менялась (запись: --apply)")
             return 0
         if args.perenos:

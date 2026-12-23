@@ -156,11 +156,25 @@ conn.execute("INSERT INTO events (sport, team_home_id, team_away_id, start_utc, 
 conn.commit()
 было_написаний = conn.execute("SELECT count(*) FROM team_aliases").fetchone()[0]
 было_команд = conn.execute("SELECT count(*) FROM teams").fetchone()[0]
+dictionary.remember_team(conn, "Янкович М. (Сер) ОТКАЗ", "Jankovic M. (Srb) RETIRED WO", lang="ru")
+dictionary.remember_team(conn, "Янкович М. (Сер)", "Jankovic M.", lang="ru")
+conn.commit()
+было_написаний = conn.execute("SELECT count(*) FROM team_aliases").fetchone()[0]
+было_команд = conn.execute("SELECT count(*) FROM teams").fetchone()[0]
+копия = status_hvost.copy_in_memory(os.environ["STREAMS_DB"])
+отчёт = status_hvost.run(копия, [])
+копия.close()
+проверка("отчёт (копия в памяти) насчитал три слияния", отчёт["слияний"], 3)
+проверка("отчёт живую базу не меняет: слитых нет, написаний столько же",
+         (conn.execute("SELECT count(*) FROM teams WHERE merged_into IS NOT NULL").fetchone()[0],
+          conn.execute("SELECT count(*) FROM team_aliases").fetchone()[0]), (0, было_написаний))
 журнал: list = []
 итог = status_hvost.run(conn, журнал)
 conn.commit()
-проверка("записей с пометкой найдено три", итог["записей с пометкой итога"], 3)
-проверка("слияний два (одиночник и пара)", итог["слияний"], 2)
+проверка("записей с пометкой найдено четыре", итог["записей с пометкой итога"], 4)
+проверка("слияний три (одиночник, пара, две пометки подряд)", итог["слияний"], 3)
+проверка("две пометки подряд — сразу в чистую запись",
+         команда(conn, "Jankovic M. (Srb) RETIRED WO")["merged_into"], команда(conn, "Jankovic M.")["id"])
 проверка("«Noce G. M. (Ita) RETIRED» без чистой записи не тронута",
          (итог["нет чистой записи — не тронуто"], команда(conn, "Noce G. M. (Ita) RETIRED")["merged_into"]),
          (1, None))
