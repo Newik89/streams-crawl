@@ -84725,6 +84725,7 @@
       "name": "Donski A.",
       "country": null,
       "aliases": [
+        "Alexander Donski",
         "Donski A.",
         "Donski A.",
         "Ντόνσκι Α.",
@@ -84748,7 +84749,6 @@
       "name": "Donski A./Nesterov P.",
       "country": null,
       "aliases": [
-        "Alexander Donski",
         "Alexander Donski/Pyotr Nesterov"
       ]
     },
@@ -129006,7 +129006,6 @@
       "country": null,
       "aliases": [
         "August Holmgren/Johannes Ingildsen",
-        "Johannes Ingildsen",
         "Χόλμγκρεν Ο./Ίνγκιλντσεν Γ.",
         "Холмгрен А./Інгільдсен Й.",
         "Хольмгрен А./Ингильдсен Й."
@@ -135911,6 +135910,7 @@
       "country": null,
       "aliases": [
         "Ingildsen J.",
+        "Johannes Ingildsen",
         "Ίνγκιλντσεν Γ.",
         "Ίνγκιλντσεν Γ. (Δαν)",
         "Інгільдсен Й.",
@@ -186069,8 +186069,7 @@
         "Melo/Zverev",
         "Μέλο M/Ζβέρεφ Α.",
         "Мело М./Зверев А.",
-        "Мело М./Звєрєв А.",
-        "זברב"
+        "Мело М./Звєрєв А."
       ]
     },
     {
@@ -229459,6 +229458,8 @@
       "country": null,
       "aliases": [
         "Pumar S.",
+        "pumar s. (Βεν)",
+        "pumar s. (Вен)",
         "Пумар С.",
         "Пумар С."
       ]
@@ -309714,7 +309715,8 @@
         "Зверев А.",
         "Зверев А. (Гер)",
         "Звєрєв А.",
-        "אלכס זברב"
+        "אלכס זברב",
+        "זברב"
       ]
     },
     {
@@ -310014,14 +310016,6 @@
       "aliases": [
         "li a. (Κιν)",
         "li a. (Кит)"
-      ]
-    },
-    {
-      "name": "pumar s.",
-      "country": null,
-      "aliases": [
-        "pumar s. (Βεν)",
-        "pumar s. (Вен)"
       ]
     },
     {
@@ -383979,6 +383973,18 @@
       "seen_with": []
     },
     {
+      "alias": "Alexandrova",
+      "lang": null,
+      "class": "коллизия",
+      "team": "Drzewiecki K./Kalender A.",
+      "source_domain": null,
+      "led_to": "Drzewiecki K./Kalender A.",
+      "truth": "Alexandrova E.",
+      "note": "окно 79: одно имя под записью пары, игрок в пару не входит; то же написание лежит у своего игрока",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Alpak FC",
       "lang": "da",
       "class": "коллизия",
@@ -385791,6 +385797,18 @@
       "seen_with": []
     },
     {
+      "alias": "Jovic",
+      "lang": null,
+      "class": "коллизия",
+      "team": "Guo H./Mladenovic K.",
+      "source_domain": null,
+      "led_to": "Guo H./Mladenovic K.",
+      "truth": "Jovic I.",
+      "note": "окно 79: одно имя под записью пары, игрок в пару не входит; то же написание лежит у своего игрока",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "KK Nis",
       "lang": "el",
       "class": "коллизия",
@@ -385835,6 +385853,18 @@
       "led_to": "Absheron Lions",
       "truth": "Landau Lions",
       "note": "ошибочный синоним: эталон знает Landau Lions отдельной командой Кубка Европы ФИБА (слово владельца 06.12)",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "M. Andreeva",
+      "lang": null,
+      "class": "коллизия",
+      "team": "Karol M./Paulson A.",
+      "source_domain": null,
+      "led_to": "Karol M./Paulson A.",
+      "truth": "Andreeva M.",
+      "note": "окно 79: одно имя под записью пары, игрок в пару не входит; то же написание лежит у своего игрока",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -386075,6 +386105,18 @@
       "led_to": "KK Triglav Kranj",
       "truth": "Podgorica",
       "note": "написание = имя другой команды, сходство 37; Кл3: у flashscore две команды одного вида (KK Triglav Kranj: B SLOVENIA; Podgorica: B MONTENEGRO)",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Pohankova",
+      "lang": null,
+      "class": "коллизия",
+      "team": "Lumsden M./Panova A.",
+      "source_domain": null,
+      "led_to": "Lumsden M./Panova A.",
+      "truth": "Pohankova M.",
+      "note": "окно 79: одно имя под записью пары, игрок в пару не входит; то же написание лежит у своего игрока",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -409617,6 +409659,18 @@
       "led_to": "apoel Jerusalem",
       "truth": "Hapoel Jerusalem",
       "note": "слияние: двойник словаря без игр: то же имя с диакритикой или полное официальное (слово владельца 06.12)",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "pumar s.",
+      "lang": null,
+      "class": "слито",
+      "team": "pumar s.",
+      "source_domain": null,
+      "led_to": "pumar s.",
+      "truth": "Pumar S.",
+      "note": "слияние: один игрок: Стефани Пумар (Венесуэла), ITF Лима 04.12 и 17.12.2026 — история эталона (fs_id dGnpiJcJ, l4z9yv56) и coretennis.net; окно 79",
       "answered_by": "программа",
       "seen_with": []
     },
