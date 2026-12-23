@@ -9359,6 +9359,9 @@
       "name": "Alabama A&M",
       "country": null,
       "aliases": [
+        "Alabama A&M",
+        "Alabama A&M",
+        "Alabama A&M",
         "Αλαμπάμα A&M",
         "Алабама A&M"
       ]
@@ -9372,15 +9375,6 @@
         "Alabama A&M Ž",
         "Αλαμπάμα A&M Γ",
         "Алабама A&M (Ж)"
-      ]
-    },
-    {
-      "name": "Alabama A&amp;M",
-      "country": null,
-      "aliases": [
-        "Alabama A&M",
-        "Alabama A&M",
-        "Alabama A&M"
       ]
     },
     {
@@ -86192,13 +86186,6 @@
       ]
     },
     {
-      "name": "El Entag El Harby",
-      "country": null,
-      "aliases": [
-        "الانتاج الحربي"
-      ]
-    },
-    {
       "name": "El Espinar Sant Rafel",
       "country": null,
       "aliases": [
@@ -86545,7 +86532,8 @@
         "Ελ-Εντάγκ Ελ-Χαρμπί",
         "Ел-Ентаг Ел-Харби",
         "Ель-Ентаг Ель-Харбі",
-        "Эль-Энтаг Эль-Харби"
+        "Эль-Энтаг Эль-Харби",
+        "الانتاج الحربي"
       ]
     },
     {
@@ -102287,14 +102275,6 @@
       ]
     },
     {
-      "name": "GIANGRASSO T.",
-      "country": null,
-      "aliases": [
-        "GIANGRASSO T. (Αργ)",
-        "GIANGRASSO T. (Арг)"
-      ]
-    },
-    {
       "name": "GKK Sibenka",
       "country": null,
       "aliases": [
@@ -107183,6 +107163,8 @@
       "name": "Giangrasso T.",
       "country": null,
       "aliases": [
+        "GIANGRASSO T. (Αργ)",
+        "GIANGRASSO T. (Арг)",
         "Giangrasso T. (Αργ)",
         "Giangrasso T. (Арг)",
         "Джанграссо Т.",
@@ -164364,15 +164346,9 @@
       "name": "Luna L./Pumar S.",
       "country": null,
       "aliases": [
-        "Луна Л./Пумар С."
-      ]
-    },
-    {
-      "name": "Luna L./pumar s.",
-      "country": null,
-      "aliases": [
         "Luna L./Пумар С.",
         "Луна Л./pumar s.",
+        "Луна Л./Пумар С.",
         "Луна Л./Пумар С."
       ]
     },
@@ -283200,6 +283176,9 @@
       "name": "William & Mary",
       "country": null,
       "aliases": [
+        "William & Mary",
+        "William & Mary",
+        "William & Mary",
         "Γουίλιαμ & Μαίρη",
         "Уильям энд Мэри"
       ]
@@ -283213,15 +283192,6 @@
         "William & Mary Ž",
         "Γουίλιαμ & Μαίρη Γ",
         "Уильям энд Мэри (Ж)"
-      ]
-    },
-    {
-      "name": "William &amp; Mary",
-      "country": null,
-      "aliases": [
-        "William & Mary",
-        "William & Mary",
-        "William & Mary"
       ]
     },
     {
@@ -364229,6 +364199,18 @@
       "seen_with": []
     },
     {
+      "alias": "Austria",
+      "lang": null,
+      "class": "коллизия",
+      "team": "A. Lustenau",
+      "source_domain": null,
+      "led_to": "A. Lustenau",
+      "truth": "Austria",
+      "note": "написание = имя другой команды, сходство 53; поиск: SC Austria Lustenau — клуб; «Austria» без уточнения — сборная Австрии (у flashscore в турнирах F, B, T). Написание «Austria» у A. Lustenau — чужое: игра сборной ушла бы клубу. — https://en.wikipedia.org/wiki/SC_Austria_Lustenau",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Balzan",
       "lang": "cs",
       "class": "коллизия",
@@ -366674,6 +366656,18 @@
       "truth": "Bonn",
       "note": "{\"слова\": [[\"Telekom Baskets Bonn\", \"немецкий баскетбольный клуб из Бонна\"]], \"было_привязано\": \"Joventut Badalona\", \"решение\": \"привязка неверная, снята словом владельца 22.12.2026; верная команда — Bonn\"}",
       "answered_by": "владелец",
+      "seen_with": []
+    },
+    {
+      "alias": "Texas",
+      "lang": null,
+      "class": "коллизия",
+      "team": "UT Arlington",
+      "source_domain": null,
+      "led_to": "UT Arlington",
+      "truth": "Texas",
+      "note": "написание = имя другой команды, сходство 28; поиск: UT Arlington Mavericks (Арлингтон) и Texas Longhorns (Остин) — разные университетские команды; «Texas» без уточнения — это Texas Longhorns, у flashscore обе есть отдельно (B USA). Написание «Texas» у UT Arlington — чужое. — https://en.wikipedia.org/wiki/UT_Arlington_Mavericks",
+      "answered_by": "программа",
       "seen_with": []
     },
     {
@@ -378973,6 +378967,18 @@
       "seen_with": []
     },
     {
+      "alias": "Alabama A&amp;M",
+      "lang": null,
+      "class": "слито",
+      "team": "Alabama A&amp;M",
+      "source_domain": null,
+      "led_to": "Alabama A&amp;M",
+      "truth": "Alabama A&M",
+      "note": "слияние: сливать: поиск: поиск: «&amp;» — это знак «&», записанный кодом страницы; Alabama A&M (баскетбол, США) — та же команда. — знание",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "Atletico Madrid",
       "lang": null,
       "class": "слито",
@@ -379101,6 +379107,18 @@
       "led_to": "Estrela da Amadora",
       "truth": "Estrela",
       "note": "такое же написание уже у выжившего; сливать: flashscore: Ф4: «Estrela da Amadora» — перевод «Estrela» на зеркале flashscore (F PORTUGAL)",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "El Entag El Harby",
+      "lang": null,
+      "class": "слито",
+      "team": "El Entag El Harby",
+      "source_domain": null,
+      "led_to": "El Entag El Harby",
+      "truth": "El-Entag El-Harby",
+      "note": "слияние: сливать: поиск: поиск: El Entag El Harby SC (Каир, Египет, футбол; «Military Production») — один клуб, с дефисами и без — два написания одного имени; второго клуба с таким именем нет. — https://en.wikipedia.org/wiki/El_Entag_El_Harby_SC",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -379269,6 +379287,18 @@
       "led_to": "Estoril Praia",
       "truth": "Estoril",
       "note": "такое же написание уже у выжившего; сливать: поиск: поиск: GD Estoril Praia — футбол, Португалия (Liga Portugal Betclic); обе записи содержат «ESTORIL PRAIA»/«GD Estoril Praia». — https://www.sofascore.com/team/football/estoril-praia/4500",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "GIANGRASSO T.",
+      "lang": null,
+      "class": "слито",
+      "team": "GIANGRASSO T.",
+      "source_domain": null,
+      "led_to": "GIANGRASSO T.",
+      "truth": "Giangrasso T.",
+      "note": "слияние: сливать: поиск: поиск: Оба — мужчина из Аргентины в мужских одиночных ITF: «GIANGRASSO T. (Арг)» — M15 Roldan 11.11.2026 (fs_id UiytGNw2), «Giangrasso T. (Арг)» — M25 Lima 16.12.2026 (fs_id G0ZFRLhe). Один игрок, разный регистр у flashscore. — история эталона flashscore (results/games.json в git движка)",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -379473,6 +379503,18 @@
       "led_to": "Li Y./Zhang Y. WO",
       "truth": "Li Y./Zhang Y.",
       "note": "слияние: сливать: flashscore: Ф0: теннисная пара, хвост WO/RETIRED",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Luna L./pumar s.",
+      "lang": null,
+      "class": "слито",
+      "team": "Luna L./pumar s.",
+      "source_domain": null,
+      "led_to": "Luna L./pumar s.",
+      "truth": "Luna L./Pumar S.",
+      "note": "слияние: сливать: поиск: поиск: Одна женская пара на одном турнире W35 Lima (Перу): 16.12.2026 записана «Luna L./pumar s.» (fs_id bPpfJn4K), 17.12.2026 — «Luna L./Pumar S.» (fs_id l4z9yv56). Разный регистр у flashscore. — история эталона flashscore (results/games.json в git движка)",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -379941,6 +379983,18 @@
       "led_to": "Wieczysta Kraków",
       "truth": "Wieczysta Krakow",
       "note": "слияние: двойник словаря без игр: то же имя с диакритикой или полное официальное (слово владельца 06.12)",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "William &amp; Mary",
+      "lang": null,
+      "class": "слито",
+      "team": "William &amp; Mary",
+      "source_domain": null,
+      "led_to": "William &amp; Mary",
+      "truth": "William & Mary",
+      "note": "слияние: сливать: поиск: поиск: «&amp;» — это знак «&», записанный кодом страницы; William & Mary (баскетбол, США) — та же команда. — знание",
       "answered_by": "программа",
       "seen_with": []
     },
