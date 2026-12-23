@@ -76,7 +76,7 @@ from datetime import date as _date, datetime, timezone
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from .. import daytime
+from .. import daytime, etalon_status
 from . import Program, register
 
 DOMAIN = "flashscore.mobi"
@@ -261,8 +261,10 @@ def _block(league: str, rows: list, day: _date, sport: str, url: str,
             begin = datetime.now(tz=ZoneInfo(zone))
         elif begin is None:
             continue
-        home = _COUNTRY_TAG.sub("", home.strip())
-        away = _COUNTRY_TAG.sub("", away.strip())
+        # книга 227: пометка итога («WO», «RETIRED», «ОТКАЗ») — не часть имени;
+        # сперва она, потом код страны (`app/etalon_status.py`, С1–С3)
+        home = _COUNTRY_TAG.sub("", etalon_status.strip(home))
+        away = _COUNTRY_TAG.sub("", etalon_status.strip(away))
         out.append(Program(
             channel_raw="flashscore", title=pair,
             start=begin,
