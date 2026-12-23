@@ -21,7 +21,7 @@ from datetime import datetime, timedelta
 
 from rapidfuzz import fuzz
 
-from . import dictionary, etalon_live, names, site_lang, tennis_pair
+from . import dictionary, etalon_live, etalon_status, names, site_lang, tennis_pair
 
 #: с этого сходства пишем в библиотеку молча (порог склейки проекта)
 SURE = names.SIMILAR_ENOUGH
@@ -1319,6 +1319,15 @@ def learn_by_id(conn: sqlite3.Connection, reference: list[dict]) -> tuple[int, i
                 continue
             for local, en in ((str(pair[0]).strip(), en_home),
                               (str(pair[1]).strip(), en_away)):
+                # книга 227: незнакомая пометка итога за кодом страны («…
+                # (Esp) ABANDONED») — не угадываем и не учим: строка в книгу
+                # знаний (`app/etalon_status.py`, С4)
+                tail = local and en and (etalon_status.unknown_tail(local)
+                                         or etalon_status.unknown_tail(en))
+                if tail:
+                    dictionary.note_error(conn, local, dictionary.ETALON_STATUS,
+                                          lang=lang, truth=en, note=tail)
+                    continue
                 if not local or not en or local == en \
                         or (local, lang) in known_teams:
                     continue
