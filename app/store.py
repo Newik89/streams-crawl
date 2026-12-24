@@ -624,6 +624,39 @@ def _team_id(overrides_ids: dict[str, int], raw: str) -> int | None:
     return overrides_ids.get((raw or "").strip())
 
 
+def pair_book(team_names: dict[str, str]) -> tuple:
+    """Книга 229: что словарь знает об игроках — для показа пары, которую он
+    целиком не знает. (фамилии игроков — `tennis_pair.surname_index`; пары,
+    известные словарю целиком). `team_names` — `dictionary.team_overrides`."""
+    from . import tennis_pair
+    canonicals = set(team_names.values())
+    return (tennis_pair.surname_index(canonicals),
+            frozenset(c for c in canonicals if tennis_pair.split_pair(c)))
+
+
+def pair_shown(team_names: dict[str, str], raw: str | None, book: tuple) -> str:
+    """Книга 229: имя теннисной пары для ВИТРИНЫ, собранное из игроков.
+
+    Правила:
+      В1. Спрашивают, только когда словарь не знает сторону целиком (у игры
+          нет `team_*_id` и написания нет в `team_names`).
+      В2. Сторона — пара (`tennis_pair.split_pair`, П1–П3), и ОБА игрока
+          словарь знает ТВЁРДО: кусок — написание словаря, хозяин — игрок
+          (П5а). По одной фамилии (П5б) имя не собираем: ничего не угадываем.
+      В3. Словарь знает ту же пару в другом порядке — берётся его порядок (П5).
+      В4. Меняется только показ. `team_home_auto` / `team_away_auto` в базе
+          остаются текстом сайта: по ним `save_games` узнаёт ту же игру на
+          следующем сборе, и трогать их — плодить двойников.
+    Пара не собралась — пустая строка, витрина показывает как раньше."""
+    from . import tennis_pair
+    raw = (raw or "").strip()
+    if not raw or not tennis_pair.split_pair(raw):
+        return ""
+    return tennis_pair.compose(
+        raw, lambda part: tennis_pair.player_of(part, team_names.get, book[0],
+                                                by_surname=False), book[1])
+
+
 def _team_ids(conn: sqlite3.Connection) -> dict[str, int]:
     # только бесспорные написания: «Dinamo» трёх клубов id не ставит (14.09)
     from . import dictionary
@@ -1765,6 +1798,9 @@ def schedule(conn: sqlite3.Connection, now: datetime | None = None) -> list[dict
     #: книга 160: что известно о турнирах без эталона (словарь и выученные
     #: города) — для стадии показа; считается при первой сведённой строке
     known_titles = None
+    #: книга 229: игроки словаря для показа пары — считаются при первой
+    #: теннисной стороне-паре, которую словарь целиком не знает
+    players: list[tuple] = []
     for row in conn.execute(
             "SELECT e.id, e.sport, e.league_auto, e.team_home_auto, "
             "e.team_away_auto, e.start_kyiv, e.grace_minutes, e.first_seen, "
@@ -1784,15 +1820,26 @@ def schedule(conn: sqlite3.Connection, now: datetime | None = None) -> list[dict
         if ends < now:
             continue
 
+        def pair(raw: str | None) -> str:
+            """Книга 229: пара из двух твёрдо известных игроков (`pair_shown`)."""
+            from . import tennis_pair
+            if row["sport"] != "T" or not tennis_pair.split_pair(raw or ""):
+                return ""
+            if not players:
+                players.append(pair_book(team_names))
+            return pair_shown(team_names, raw, players[0])
+
         def show(canon: str | None, raw: str | None) -> str:
             raw = (raw or "").strip()
-            return canon or team_names.get(raw) or names.suggest_canonical(raw)
+            return (canon or team_names.get(raw) or pair(raw)        # книга 229
+                    or names.suggest_canonical(raw))
 
         def named(canon: str | None, raw: str | None) -> bool:
             """Есть ли у имени закреплённый канон (команда в базе или алиас).
             Нет — транслит-догадка: такие игры владелец смотрит фильтром
             «Names to fix» и правит кнопкой ✎."""
-            return bool(canon or team_names.get((raw or "").strip()))
+            return bool(canon or team_names.get((raw or "").strip())
+                        or pair(raw))                                 # книга 229
 
         channels = []
         # канал, докапавший счётчик пропаж: не прячем, а показываем на
