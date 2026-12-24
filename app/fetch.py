@@ -134,6 +134,21 @@ WARMKEY_PATTERNS = {
 
 WARMKEY_MARK = "{WARMKEY}"
 
+#: Книга 230: разогрев, который должен принести ключ (хост есть в
+#: `WARMKEY_PATTERNS`), а ключа не дал. Правила (`Fetcher._warm_up`):
+#:   Р1. Ключа нет после первой попытки (сеть, код не 200, в ответе нет
+#:       ключа) — ОДНА повторная попытка, новой сессией, после обычной паузы.
+#:   Р2. Ключа нет и после повторной — причина запоминается по хосту, и
+#:       запросы этого хоста с меткой `{WARMKEY}` на сайт НЕ уходят: без
+#:       ключа сайт ответит отказом (tv.dir.bg — «HTTP 419» на все 42 запроса,
+#:       и по отчёту не видно, что сломан разогрев). Вместо этого — понятная
+#:       ошибка: `WARMUP_FAILED` + причина. Разогрев до конца обхода больше не
+#:       повторяется — сайт лишними запросами не грузим.
+#:   Р3. Хост без шаблона ключа (разогрев только ради кук) и запрос без
+#:       метки идут как раньше.
+WARMUP_FAILED = "разогрев не удался: ключ не найден"
+WARMUP_TRIES = 2
+
 
 def fill_warmkey(url: str, post: dict | None, key: str) -> tuple[str, dict | None]:
     """Метка `{WARMKEY}` в адресе и в полях формы → ключ. Без ключа или без
@@ -473,6 +488,39 @@ class Fetcher:
         # До 18.10 метка заменялась только в первом запросе к хосту, и второй
         # уходил с буквальным `{WARMKEY}` — у tv.dir.bg это был бы отказ
         self._warmkeys: dict[str, str] = {}
+        # книга 230: хост, чей разогрев ключа не дал, → причина (Р2)
+        self._warm_failed: dict[str, str] = {}
+
+    def _warm_up(self, host: str, warmup: str, agent: str, verify: bool) -> None:
+        """Разогрев хоста: обычная страница сайта той же сессией — куки и,
+        если хосту положен ключ (`WARMKEY_PATTERNS`), сам ключ. Правила
+        Р1–Р3 — у `WARMUP_FAILED`. Итог — в `_session`, `_warmkeys`,
+        `_warm_failed`."""
+        import requests  # локально: без сети модуль не нужен
+
+        pattern = WARMKEY_PATTERNS.get(host.removeprefix("www."))
+        why = ""
+        for attempt in range(1, (WARMUP_TRIES if pattern else 1) + 1):
+            keeper = requests.Session()
+            self._session[host] = keeper
+            try:
+                warm = keeper.get(warmup, timeout=TIMEOUT, verify=verify,
+                                  headers=headers(agent))
+                # одноразовый ключ из warmup-страницы — метка {WARMKEY}:
+                # запоминаем по хосту, он нужен и всем следующим запросам
+                found = re.search(pattern, warm.text) if pattern else None
+                if found:
+                    self._warmkeys[host] = found.group(1)
+                elif getattr(warm, "status_code", 200) != 200:
+                    why = f"страница разогрева ответила HTTP {warm.status_code}"
+                else:
+                    why = "в ответе страницы разогрева ключа нет"
+            except Exception as exc:    # разогрев не удался — сеть, таймаут
+                why = f"страница разогрева не открылась, {type(exc).__name__}"
+            self._wait(host)
+            if not pattern or host in self._warmkeys:
+                return
+        self._warm_failed[host] = f"{why}; попыток {WARMUP_TRIES}"       # Р2
 
     def _token_headers(self, host: str, agent: str, verify: bool) -> dict[str, str]:
         """Заголовки ручки с гостевым ключом (`TOKEN_HOSTS`); прочим — пусто.
@@ -580,21 +628,13 @@ class Fetcher:
         # получить куки, и только потом просим данные
         keeper = self._session.get(host)
         if warmup and keeper is None:
-            keeper = requests.Session()
-            self._session[host] = keeper
-            try:
-                warm = keeper.get(warmup, timeout=TIMEOUT, verify=verify,
-                                  headers=headers(agent))
-                # одноразовый ключ из warmup-страницы — метка {WARMKEY}:
-                # запоминаем по хосту, он нужен и всем следующим запросам
-                pattern = WARMKEY_PATTERNS.get(host.removeprefix("www."))
-                if pattern:
-                    found = re.search(pattern, warm.text)
-                    if found:
-                        self._warmkeys[host] = found.group(1)
-            except Exception:           # разогрев не удался — идём как есть
-                pass
-            self._wait(host)
+            self._warm_up(host, warmup, agent, verify)       # книга 230, Р1
+            keeper = self._session.get(host)
+        # книга 230, Р2: ключа нет, а запрос его требует — на сайт не идём
+        if host in self._warm_failed and WARMKEY_MARK in url + "".join(
+                str(v) for v in (post or {}).values()):
+            return Page(url, "", False,
+                        f"{WARMUP_FAILED} ({self._warm_failed[host]})")
         # метка {WARMKEY} → ключ хоста: в первом запросе и в каждом следующем
         url, post = fill_warmkey(url, post, self._warmkeys.get(host, ""))
         caller = keeper if keeper is not None else requests
