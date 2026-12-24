@@ -387237,6 +387237,30 @@
       "seen_with": []
     },
     {
+      "alias": "А. Калсынов",
+      "lang": null,
+      "class": "коллизия",
+      "team": "Beckley A./McCarthy C.",
+      "source_domain": null,
+      "led_to": "Beckley A./McCarthy C.",
+      "truth": null,
+      "note": "окно 79: боксёр, не теннисист — ntvplus.tv «БОКС ТВ» 24.11.2026, «6-раундовый бой в полулегком весе. До 57,2 кг. А. Калсынов (Россия) - А. Шодиев (Узбекистан)»; бой был принят за теннис",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "А. Шодиев",
+      "lang": null,
+      "class": "коллизия",
+      "team": "Ivanov S./Kunitsyn A.",
+      "source_domain": null,
+      "led_to": "Ivanov S./Kunitsyn A.",
+      "truth": null,
+      "note": "окно 79: боксёр, не теннисист — ntvplus.tv «БОКС ТВ» 24.11.2026, «6-раундовый бой в полулегком весе. До 57,2 кг. А. Калсынов (Россия) - А. Шодиев (Узбекистан)»; бой был принят за теннис",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
       "alias": "1. SpVg. Solingen-Wald",
       "lang": "de",
       "class": "кусок",
