@@ -1,6 +1,6 @@
 # Итог обхода
 
-Режим: полный обход, окно 6 суток. Запросов: 1660. Заняло 6113 с.
+Режим: полный обход, окно 6 суток. Запросов: 1660. Заняло 4962 с.
 
 | Сайт | Результат |
 |---|---|
@@ -10,7 +10,7 @@
 | atv.com.tr | расписание есть — 6 |
 | azamtvmax.com | расписание есть — 2 |
 | bbc.co.uk | расписание есть — 66 |
-| bnt.bg | не открылась — 1 |
+| bnt.bg | расписание есть — 1 |
 | canal11.pt | расписание есть — 1 |
 | canpl.ca | пусто — 1 |
 | ceskatelevize.cz | расписание есть — 6 |
@@ -25,7 +25,7 @@
 | football-tv.ru | расписание есть — 1 |
 | ipko.tv | расписание есть — 174 |
 | jupiter.err.ee | расписание есть — 18 |
-| kanal1sport.sk | не открылась — 1 |
+| kanal1sport.sk | расписание есть — 1 |
 | livesoccertv.com | расписание есть — 30 |
 | m.eredmenyek.com | расписание есть — 10, пусто — 4 |
 | m.flashscore.bg | расписание есть — 7 |
@@ -40,17 +40,17 @@
 | m.flashscore.pl | расписание есть — 9, пусто — 3 |
 | m.flashscore.pt | расписание есть — 6 |
 | m.flashscore.ro | расписание есть — 9, пусто — 3 |
-| m.flashscore.ru | расписание есть — 15, пусто — 3 |
+| m.flashscore.ru | расписание есть — 16, пусто — 2 |
 | m.flashscore.se | расписание есть — 6 |
 | m.flashscore.sk | расписание есть — 9, пусто — 3 |
 | m.flashscore.ua | расписание есть — 9, пусто — 3 |
 | m.livesport.cz | расписание есть — 9, пусто — 3 |
 | m.rezultati.com | расписание есть — 14 |
 | magentatv.de | расписание есть — 49 |
-| maxsport.live | не открылась — 1 |
+| maxsport.live | расписание есть — 1 |
 | mediaklikk.hu | расписание есть — 6 |
 | movistarplus.es | расписание есть — 210 |
-| news.by | не открылась — 1 |
+| news.by | расписание есть — 1 |
 | nova.bg | расписание есть — 24 |
 | novasports.gr | расписание есть — 6 |
 | npo.nl | расписание есть — 18 |
@@ -58,7 +58,7 @@
 | oneplay.cz | расписание есть — 6 |
 | oneplaysport.cz | расписание есть — 6 |
 | port.hu | расписание есть — 54 |
-| poverkhnost.tv | не открылась — 5 |
+| poverkhnost.tv | расписание есть — 5 |
 | primaplay.ro | расписание есть — 1 |
 | programetv.ro | пусто — 11 |
 | programme-tv.net | расписание есть — 48 |
@@ -72,7 +72,7 @@
 | rts.rs | расписание есть — 3 |
 | skai.gr | расписание есть — 6 |
 | skysports.com | расписание есть — 1 |
-| sport1.maariv.co.il | пусто — 5, расписание есть — 1 |
+| sport1.maariv.co.il | пусто — 4, расписание есть — 2 |
 | sport1tv.cz | расписание есть — 1 |
 | sport1tv.hu | расписание есть — 1 |
 | sport5.co.il | расписание есть — 6 |
@@ -95,7 +95,7 @@
 | tv2.no | расписание есть — 6 |
 | tv24.co.uk | расписание есть — 24 |
 | tv3.lt | расписание есть — 90, пусто — 6 |
-| tv8.com.tr | расписание есть — 4, пусто — 2 |
+| tv8.com.tr | расписание есть — 3, пусто — 3 |
 | tvarenasport.ba | расписание есть — 1 |
 | tvarenasport.com | расписание есть — 1 |
 | tvarenasport.hr | расписание есть — 1 |
@@ -113,24 +113,10 @@
 | yallakora.com | расписание есть — 2 |
 | ziggosport.nl | расписание есть — 6 |
 
-## Не открылись — 9
+## Третий заход — читалки
 
-| Сайт | Канал | Что ответил | Ссылка |
-|---|---|---|---|
-| bnt.bg | сетка | ConnectTimeout: HTTPSConnectionPool(host='bnt.bg', port=443): Max retries exceeded with url: /program/bnt3 (Caused by ConnectTimeoutError(<HTTPSConnection(host= | https://bnt.bg/program/bnt3 |
-| maxsport.live | сетка | ConnectTimeout: HTTPSConnectionPool(host='maxsport.live', port=443): Max retries exceeded with url: /tv-guide/ (Caused by ConnectTimeoutError(<HTTPSConnection(h | https://maxsport.live/tv-guide/ |
-| poverkhnost.tv | Sport 1 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=135 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=135 |
-| poverkhnost.tv | Sport 2 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=121 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=121 |
-| poverkhnost.tv | Sport 3 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=161 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=161 |
-| poverkhnost.tv | Sport 4 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=124 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=124 |
-| poverkhnost.tv | Sport 5 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=168 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=168 |
-| kanal1sport.sk | сетка | браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.kanal1sport.sk/tv-program/", waiting until "domcontentloade | https://www.kanal1sport.sk/tv-program/ |
-| news.by | сетка | браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://news.by/programma-tv/belarus-5", waiting until "domcontentloade | https://news.by/programma-tv/belarus-5 |
+- football-tv.ru: GitHub не пустили, взято через читалку api.microlink.io — 1 из 1 страниц
 
 ## Оценка
 
-- ✅ обход в норме: не открылись 9 из 1660 страниц (1%), сайтов без удачи 5 из 108 (5%)
+- ✅ обход в норме: не открылись 0 из 1660 страниц (0%), сайтов без удачи 0 из 108 (0%)
