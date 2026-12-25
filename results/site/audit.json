@@ -1,14 +1,12 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-24 04:06",
- "подозрений": 3,
+ "собрано": "2026-12-25 04:06",
+ "подозрений": 1,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Balikesir» ≠ «Balikesirspor»? — 24.12 12:00 «Gaziantep — Balikesir» ↔ эталон «Gaziantep — Balikesirspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
-    "sportklub.hr: «Eskisehir» ≠ «Eskisehirspor»? — 24.12 19:30 «Besiktas — Eskisehir» ↔ эталон «Besiktas — Eskisehirspor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)",
-    "sportklub.hr: «Kocaeli» ≠ «Kocaelispor»? — 24.12 14:00 «Ankara Keciorengucu — Kocaeli» ↔ эталон «Keciorengucu — Kocaelispor» (TURKEY: Turkish Cup - Qualification; у сайта лига «Turski kup»)"
+    "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 27.12 17:00 «Bandirma — Erok» ↔ эталон «Bordo Bandirma — Esenler Erokspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
    ]
   }
  ],
