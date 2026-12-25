@@ -12024,6 +12024,7 @@
       "aliases": [
         "Allegheny Gators (Ж)",
         "Allegheny Gators F",
+        "Allegheny Gators K",
         "Allegheny Gators Ž",
         "Άλεγκενι Γκέιτορς Γ"
       ]
@@ -12145,6 +12146,8 @@
       "country": null,
       "aliases": [
         "Allen University (Ж)",
+        "Allen University F",
+        "Allen University K",
         "Allen University Ž",
         "Άλεν Γιουνιβέρσιτι Γ"
       ]
@@ -18708,6 +18711,8 @@
       "name": "Arkansas Tech W",
       "country": null,
       "aliases": [
+        "Arkansas Tech F",
+        "Arkansas Tech K",
         "Arkansas Tech Ž",
         "Αρκάνσας Τεκ Γ",
         "Арканзас Тек (Ж)"
@@ -19365,6 +19370,7 @@
         "Арсенал (Англия)",
         "ארסנל",
         "ארסנל",
+        "ארסנל (פריצות)",
         "„Arsenal FC“"
       ]
     },
@@ -24730,6 +24736,13 @@
         "Αγιουκάβα Μ./Ουέμπλεϊ-Σμιθ Ε.",
         "Аюкава М./Веблі-Сміт Е.",
         "Аюкава М./Уэбли-Смит Э."
+      ]
+    },
+    {
+      "name": "Ayutthaya PK",
+      "country": null,
+      "aliases": [
+        "Аюттхая ПК"
       ]
     },
     {
@@ -43972,6 +43985,13 @@
       ]
     },
     {
+      "name": "Bowie",
+      "country": null,
+      "aliases": [
+        "Μπόουι"
+      ]
+    },
+    {
       "name": "Bowling Green",
       "country": null,
       "aliases": [
@@ -47295,6 +47315,13 @@
       ]
     },
     {
+      "name": "Bronxville",
+      "country": null,
+      "aliases": [
+        "Μπρόνξβιλ"
+      ]
+    },
+    {
       "name": "Bronzetti A.",
       "country": null,
       "aliases": [
@@ -49047,6 +49074,14 @@
       "country": null,
       "aliases": [
         "Μπουένα Βίστα"
+      ]
+    },
+    {
+      "name": "Buena Vista W",
+      "country": null,
+      "aliases": [
+        "Buena Vista Ž",
+        "Μπουένα Βίστα Γ"
       ]
     },
     {
@@ -53663,6 +53698,14 @@
         "Cal State Bakersfield Roadrunners K",
         "Cal State Bakersfield Roadrunners Ž",
         "Καλ Στέιτ Μπέικερσφιλντ Ροουντράνερς Γ"
+      ]
+    },
+    {
+      "name": "Cal State LA W",
+      "country": null,
+      "aliases": [
+        "Cal State LA Ž",
+        "Καλ Στέιτ ΛΑ Γ"
       ]
     },
     {
@@ -69692,6 +69735,13 @@
       ]
     },
     {
+      "name": "Concordia College",
+      "country": null,
+      "aliases": [
+        "Κονκόρντια Κόλετζ (ΝΕ)"
+      ]
+    },
+    {
       "name": "Concordia Illinois",
       "country": null,
       "aliases": [
@@ -71302,6 +71352,7 @@
       "aliases": [
         "Correcaminos U.A.T.",
         "Κορεκαμίνος",
+        "Κορεκαμίνος (Μεξ)",
         "Корекаминос",
         "Коррекаминос",
         "Коррекамінос"
@@ -74083,6 +74134,7 @@
       "country": null,
       "aliases": [
         "Culver-Stockton (Ж)",
+        "Culver-Stockton F",
         "Culver-Stockton K",
         "Culver-Stockton Ž",
         "Κάλβερ-Στόκτον Γ"
@@ -77236,6 +77288,7 @@
       "aliases": [
         "Davenport Univ. (Ж)",
         "Davenport Univ. F",
+        "Davenport Univ. K",
         "Davenport Univ. Ž",
         "Ντάβενπορτ Γιουνιβ. Γ"
       ]
@@ -82741,6 +82794,7 @@
       "name": "Dillard W",
       "country": null,
       "aliases": [
+        "Dillard F",
         "Dillard K",
         "Dillard Ž",
         "Ντιλάρντ Γ",
@@ -85281,7 +85335,9 @@
       "name": "Dordt W",
       "country": null,
       "aliases": [
-        "Dordt Ž"
+        "Dordt F",
+        "Dordt Ž",
+        "Ντορτ Γ"
       ]
     },
     {
@@ -87189,12 +87245,15 @@
         "Dundee United",
         "Dundee United",
         "Dundee United",
+        "Dundee United",
         "Dundee United FC",
+        "Νταντί Γιουνάιτεντ",
         "Νταντί Γιουνάιτεντ",
         "Данди Юнайтед",
         "Данди Юнайтед",
         "Данді Юнайтед",
-        "Дънди Юн"
+        "Дънди Юн",
+        "דנדי יונייטד"
       ]
     },
     {
@@ -113858,6 +113917,13 @@
       ]
     },
     {
+      "name": "Gilbert Buccaneers",
+      "country": null,
+      "aliases": [
+        "Γκίλμπερτ Μπουκανίερς"
+      ]
+    },
+    {
       "name": "Gilbert Buccaneers W",
       "country": null,
       "aliases": [
@@ -120081,7 +120147,8 @@
       "country": null,
       "aliases": [
         "Γκουαρανί ΣΕ (Bρα)",
-        "Гуарани СЕ"
+        "Гуарани СЕ",
+        "Гуарані СЕ"
       ]
     },
     {
@@ -148385,6 +148452,7 @@
       "country": null,
       "aliases": [
         "KVGY Kaposvári KK",
+        "Kometa-KVGY Kaposvári KK",
         "Καποσβάρι",
         "Капошвари"
       ]
@@ -169671,6 +169739,13 @@
       ]
     },
     {
+      "name": "Life Pacific",
+      "country": null,
+      "aliases": [
+        "Λάιφ Πασίφικ"
+      ]
+    },
+    {
       "name": "Life Pacific W",
       "country": null,
       "aliases": [
@@ -173695,6 +173770,7 @@
       "aliases": [
         "LA LAKERS",
         "LA Lakers",
+        "Lakers",
         "Los Angeles Lakers",
         "Λος Άντζελες Λέικερς",
         "Λος Άντζελες Λέικερς",
@@ -181576,6 +181652,7 @@
       "country": null,
       "aliases": [
         "Μαρανχάο (Bρα)",
+        "Мараньян",
         "Мараньян (Бра)",
         "Мараняо"
       ]
@@ -183703,7 +183780,9 @@
       "name": "Marywood Pacers W",
       "country": null,
       "aliases": [
-        "Marywood Pacers Ž"
+        "Marywood Pacers F",
+        "Marywood Pacers Ž",
+        "Μέριγουντ Πέισερς Γ"
       ]
     },
     {
@@ -190582,6 +190661,13 @@
       ]
     },
     {
+      "name": "Minnesota-Morris",
+      "country": null,
+      "aliases": [
+        "Μινεσότα Μόρις"
+      ]
+    },
+    {
       "name": "Minor G.",
       "country": null,
       "aliases": [
@@ -195749,6 +195835,14 @@
       "country": null,
       "aliases": [
         "Μάουντ Μάρτι"
+      ]
+    },
+    {
+      "name": "Mount Marty W",
+      "country": null,
+      "aliases": [
+        "Mount Marty Ž",
+        "Μάουντ Μάρτι Γ"
       ]
     },
     {
@@ -202481,6 +202575,8 @@
       "country": null,
       "aliases": [
         "New Paltz (Ж)",
+        "New Paltz F",
+        "New Paltz K",
         "New Paltz Ž",
         "Νιού Παλτζ Γ"
       ]
@@ -210105,6 +210201,14 @@
       ]
     },
     {
+      "name": "Oklahoma Wesleyan W",
+      "country": null,
+      "aliases": [
+        "Oklahoma Wesleyan Ž",
+        "Οκλαχόμα Ουεσλεγιάν Γ"
+      ]
+    },
+    {
       "name": "Okonkwo A.",
       "country": null,
       "aliases": [
@@ -216639,6 +216743,7 @@
       "country": null,
       "aliases": [
         "Παλμέιρα ντα Ούνα",
+        "Παλμέιρα ντα Ούνα (Bρα)",
         "Палмейра да Уна",
         "Палмейра да Уна",
         "Пальмейра да Уна"
@@ -225792,6 +225897,8 @@
       "name": "Point Loma W",
       "country": null,
       "aliases": [
+        "Point Loma F",
+        "Point Loma K",
         "Point Loma Ž",
         "Πόιντ Λόμα Γ",
         "Поинт Лома (Ж)"
@@ -245821,6 +245928,8 @@
       "country": null,
       "aliases": [
         "Saginaw Valley (Ж)",
+        "Saginaw Valley F",
+        "Saginaw Valley K",
         "Saginaw Valley Ž",
         "Σαγκινάου Γ"
       ]
@@ -246166,7 +246275,9 @@
       "name": "Saint Mary W",
       "country": null,
       "aliases": [
-        "Saint Mary Ž"
+        "Saint Mary F",
+        "Saint Mary Ž",
+        "Σεντ Μέρι Γ"
       ]
     },
     {
@@ -247633,6 +247744,7 @@
       "aliases": [
         "Σαμπάιο Κορρέα (Bρα)",
         "Сампайо Кореа",
+        "Сампайо Корреа",
         "Сампайо Корреа (Бра)"
       ]
     },
@@ -249646,6 +249758,7 @@
       "aliases": [
         "Σάντα Κρουζ ντε Νατάλ (Bρα)",
         "Санта Круз де Натал",
+        "Санта-Круз де Натал",
         "Санта-Круз-де-Натал (Бра)"
       ]
     },
@@ -260624,6 +260737,22 @@
       ]
     },
     {
+      "name": "Slavia Prague 35+",
+      "country": null,
+      "aliases": [
+        "Σλάβια Πράγας 35+ (Τσε)",
+        "Славия Прага 35+"
+      ]
+    },
+    {
+      "name": "Slavia Prague 45+",
+      "country": null,
+      "aliases": [
+        "Σλάβια Πράγας 45+ (Τσε)",
+        "Славия Прага 45+"
+      ]
+    },
+    {
       "name": "Slavia Prague B",
       "country": null,
       "aliases": [
@@ -264003,6 +264132,8 @@
       "name": "South Dakota Mines W",
       "country": null,
       "aliases": [
+        "South Dakota Mines F",
+        "South Dakota Mines K",
         "South Dakota Mines Ž",
         "Σάουθ Ντακότα Μάινς Γ"
       ]
@@ -265494,6 +265625,22 @@
         "Спарта Прага",
         "Спарта Прага",
         "Спарта Прага (Чех)"
+      ]
+    },
+    {
+      "name": "Sparta Prague 35+",
+      "country": null,
+      "aliases": [
+        "Σπάρτα Πράγας 35+ (Τσε)",
+        "Спарта Прага 35+"
+      ]
+    },
+    {
+      "name": "Sparta Prague 45+",
+      "country": null,
+      "aliases": [
+        "Σπάρτα Πράγας 45+ (Τσε)",
+        "Спарта Прага 45+"
       ]
     },
     {
@@ -273888,6 +274035,7 @@
       "name": "Szedeak",
       "country": null,
       "aliases": [
+        "Délút SZTE-Szedeák",
         "Σζεντεάκ",
         "Седеак"
       ]
@@ -275924,6 +276072,13 @@
       "country": null,
       "aliases": [
         "Talla K."
+      ]
+    },
+    {
+      "name": "Talladega",
+      "country": null,
+      "aliases": [
+        "Ταλαντέγκα"
       ]
     },
     {
@@ -279221,6 +279376,13 @@
         "Τόμας Φ.",
         "Τόμας Φ. (Ελβ)",
         "Томас Ф."
+      ]
+    },
+    {
+      "name": "Thomas Univ.",
+      "country": null,
+      "aliases": [
+        "Τόμας (Γκα.) Univ."
       ]
     },
     {
@@ -283339,6 +283501,7 @@
         "Treze",
         "Treze",
         "Τρέτζε",
+        "Τρέτζε (Bρα)",
         "Трезе",
         "Трезе ПБ",
         "Трезе ПБ"
@@ -289248,7 +289411,8 @@
       "aliases": [
         "Ουνιάο Μπαρμπαρένσε (Bρα)",
         "Униао Барбарензе",
-        "Униао Барбаренсе (Бра)"
+        "Униао Барбаренсе (Бра)",
+        "Уніао Барбаренсе"
       ]
     },
     {
@@ -307509,7 +307673,8 @@
       "country": null,
       "aliases": [
         "Υπιράνγκα (Bρα)",
-        "Ипиранга ФК"
+        "Ипиранга ФК",
+        "ФК Іпіранга"
       ]
     },
     {
@@ -377597,6 +377762,7 @@
     "Syria": "F",
     "Syria U17": "F",
     "Szczecin": "B",
+    "Szedeak": "B",
     "Szeged": "F",
     "Szekszard W": "B",
     "Szolnoki Olaj": "B",
@@ -379645,6 +379811,18 @@
     },
     {
       "alias": "Cluj",
+      "lang": "bs de hr ro sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "magentatv.de, primaplay.ro, tvarenasport.com",
+      "led_to": "Cluj-Napoca | CFR Cluj",
+      "truth": "Cluj-Napoca",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Cluj",
       "lang": "bs hr lt ro sr",
       "class": "двусмысленно",
       "team": null,
@@ -379805,7 +379983,7 @@
       "class": "двусмысленно",
       "team": null,
       "source_domain": "start.sportdigital.de",
-      "led_to": "Dundee Utd | Dundee FC",
+      "led_to": "Dundee FC | Dundee Utd",
       "truth": "Dundee FC",
       "note": "вид спорта F",
       "answered_by": "программа",
@@ -380432,6 +380610,18 @@
       "led_to": "Barcelona | Baskonia",
       "truth": "Barcelona",
       "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bg bs cs de el es he hr lt sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, magentatv.de, maxsport.live",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -384740,6 +384930,18 @@
       "led_to": "Bayer Leverkusen | Bayern Munich",
       "truth": "Bayer Leverkusen",
       "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Μπανταλόνα",
+      "lang": "el",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "cosmotetv.gr",
+      "led_to": "CF Badalona | Joventut Badalona",
+      "truth": "Joventut Badalona",
+      "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
     },
@@ -396846,8 +397048,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "ceskatelevize.cz",
-      "led_to": "BK ARMEX ENERGY Děčín - BK Opava",
-      "truth": "Děčín - BK Opava",
+      "led_to": "BK ARMEX ENERGY Děčín - SK Slavia Praha ERA NBK",
+      "truth": "Děčín - SK Slavia Praha ERA NBK",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
