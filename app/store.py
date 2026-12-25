@@ -1529,7 +1529,8 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
                         (event_id, channel_id, source["id"])).rowcount
                 continue
             seen_channel_ids.add(channel_id)
-            гашение.учесть(source["id"], start_kyiv[:10], event_id, channel_id)
+            гашение.учесть(source["id"], start_kyiv[:10], event_id, channel_id,
+                           адрес=entry.get("url") or "", start=start_kyiv)
             time_off = _time_off(entry, game, ref_start, moved_off)
             stats.time_off += time_off
             if add_only:
