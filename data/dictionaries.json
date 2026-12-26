@@ -3703,7 +3703,8 @@
         "Άκρινγκτον",
         "Аккрингтон",
         "Аккрингтон",
-        "Акрингтън"
+        "Акрингтън",
+        "Акрингтън Станли"
       ]
     },
     {
@@ -41514,6 +41515,7 @@
       "country": null,
       "aliases": [
         "BOLTON",
+        "BOLTON WANDERERS",
         "Bolton",
         "Bolton Wanderers",
         "Bolton Wanderers",
@@ -43992,7 +43994,8 @@
       "name": "Bowie",
       "country": null,
       "aliases": [
-        "Μπόουι"
+        "Μπόουι",
+        "Боуи"
       ]
     },
     {
@@ -49085,6 +49088,8 @@
       "country": null,
       "aliases": [
         "Buena Vista (Ж)",
+        "Buena Vista F",
+        "Buena Vista K",
         "Buena Vista Ž",
         "Μπουένα Βίστα Γ"
       ]
@@ -50260,6 +50265,7 @@
         "Burnley",
         "Burnley FC",
         "EFL Championship: Burnley",
+        "FC Burnley",
         "FC Burnley",
         "Labdarúgás: Angol másodosztály: Burnley",
         "Μπέρνλι",
@@ -53709,6 +53715,8 @@
       "name": "Cal State LA W",
       "country": null,
       "aliases": [
+        "Cal State LA F",
+        "Cal State LA K",
         "Cal State LA Ž",
         "Καλ Στέιτ ΛΑ Γ",
         "Кал Стейт ЛА (Ж)"
@@ -85345,6 +85353,7 @@
       "aliases": [
         "Dordt (Ж)",
         "Dordt F",
+        "Dordt K",
         "Dordt Ž",
         "Ντορτ Γ"
       ]
@@ -112408,6 +112417,7 @@
       "name": "Georgia Tech",
       "country": null,
       "aliases": [
+        "Georgia Tech",
         "Τζιόρτζια Τεκ",
         "Джорджия Тек"
       ]
@@ -150468,6 +150478,7 @@
         "Cazaquistão",
         "KAZAKHSTAN",
         "Kasachstan",
+        "Kasachstan",
         "Kasakhstan",
         "Kasakhstan",
         "Kazachstan",
@@ -174835,6 +174846,7 @@
       "aliases": [
         "Ludwigsburg",
         "Ludwigsburg Baskets",
+        "MHP RIESEN Ludwigsburg",
         "MHP Riesen Ludwigsburg",
         "Riesen Ludwigsburg",
         "Λούντβιγκσμπουργκ",
@@ -183805,6 +183817,7 @@
       "aliases": [
         "Marywood Pacers (Ж)",
         "Marywood Pacers F",
+        "Marywood Pacers K",
         "Marywood Pacers Ž",
         "Μέριγουντ Πέισερς Γ"
       ]
@@ -190268,6 +190281,7 @@
         "Carabao Cup: Millwall",
         "EFL Championship: Millwall",
         "FC Millwall",
+        "FC Millwall",
         "MILLWALL",
         "MILWALL",
         "Millwall",
@@ -195867,6 +195881,8 @@
       "country": null,
       "aliases": [
         "Mount Marty (Ж)",
+        "Mount Marty F",
+        "Mount Marty K",
         "Mount Marty Ž",
         "Μάουντ Μάρτι Γ"
       ]
@@ -210232,6 +210248,8 @@
       "country": null,
       "aliases": [
         "Oklahoma Wesleyan (Ж)",
+        "Oklahoma Wesleyan F",
+        "Oklahoma Wesleyan K",
         "Oklahoma Wesleyan Ž",
         "Οκλαχόμα Ουεσλεγιάν Γ"
       ]
@@ -229870,6 +229888,7 @@
       "name": "Prizmic D.",
       "country": null,
       "aliases": [
+        "Dino Prižmić",
         "Prižmič D.",
         "Πρίζμιτς Ν.",
         "Πρίζμιτς Ν. (Κρο)",
@@ -243579,6 +243598,7 @@
       "name": "Rybakina E.",
       "country": null,
       "aliases": [
+        "E. Rybakina",
         "Elena Rybakina",
         "Rybakina",
         "Ριμπακίνα Ε.",
@@ -244273,6 +244293,7 @@
         "CSM Politehnica Timisoara",
         "CSM Politehnica Timisoara Liga Nationala Masculin",
         "SCM Politehnica Timisoara",
+        "Timișoara",
         "Τιμισοάρα",
         "СКМ Тимишоара"
       ]
@@ -246309,6 +246330,7 @@
       "aliases": [
         "Saint Mary (Ж)",
         "Saint Mary F",
+        "Saint Mary K",
         "Saint Mary Ž",
         "Σεντ Μέρι Γ"
       ]
@@ -257430,6 +257452,7 @@
       "name": "Shevchenko A.",
       "country": null,
       "aliases": [
+        "Aleksandr Szewczenko",
         "Shevchenko",
         "Szewczenko A.",
         "Σεβτσένκο Α.",
@@ -258246,7 +258269,8 @@
         "Σριούσμπερι",
         "Шросбъри",
         "Шрусбери Таун",
-        "Шрусбері"
+        "Шрусбері",
+        "Шрюсбъри Таун"
       ]
     },
     {
@@ -260776,17 +260800,22 @@
       "country": null,
       "aliases": [
         "Slavia Prague 35+ (Чех)",
+        "Slavia Praha 35+",
         "Σλάβια Πράγας 35+ (Τσε)",
-        "Славия Прага 35+"
+        "Славия Прага 35+",
+        "Славія Прага 35+"
       ]
     },
     {
       "name": "Slavia Prague 45+",
       "country": null,
       "aliases": [
+        "SK Slavia Praha",
         "Slavia Prague 45+ (Чех)",
+        "Slavia Praha 45+",
         "Σλάβια Πράγας 45+ (Τσε)",
-        "Славия Прага 45+"
+        "Славия Прага 45+",
+        "Славія Прага 45+"
       ]
     },
     {
@@ -265672,7 +265701,9 @@
       "country": null,
       "aliases": [
         "Sparta Prague 35+ (Чех)",
+        "Sparta Praha 35+",
         "Σπάρτα Πράγας 35+ (Τσε)",
+        "Спарта Прага 35+",
         "Спарта Прага 35+"
       ]
     },
@@ -265680,8 +265711,11 @@
       "name": "Sparta Prague 45+",
       "country": null,
       "aliases": [
+        "AC Sparta Praha",
         "Sparta Prague 45+ (Чех)",
+        "Sparta Praha 45+",
         "Σπάρτα Πράγας 45+ (Τσε)",
+        "Спарта Прага 45+",
         "Спарта Прага 45+"
       ]
     },
@@ -273478,6 +273512,7 @@
         "Elveția",
         "SUÍÇA",
         "SWITZERLAND",
+        "Schweiz",
         "Schweiz",
         "Schweiz",
         "Schweiz",
@@ -305211,6 +305246,7 @@
       "name": "Wrexham",
       "country": null,
       "aliases": [
+        "AFC Wrexham",
         "Angol másodosztály: Wrexham",
         "EFL Championship: Wrexham",
         "Labdarúgás: Angol másodosztály: Wrexham",
@@ -315212,6 +315248,18 @@
       "country": null,
       "aliases": [
         "US Open"
+      ]
+    },
+    {
+      "name": "ATP - SINGLES: United Cup (Australia), hard",
+      "slug": "atp-singles-united-cup-australia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ATP - EGYÉNI: United Cup (Ausztrália), kemény",
+        "ATP - ΜΟΝΑ: Γιουνάιτεντ Καπ (Αυστραλία), σκληρή",
+        "United Cup: Chorwacja - Kazachstan",
+        "United Cup: Polska - Szwajcaria"
       ]
     },
     {
@@ -329141,6 +329189,8 @@
         "INGLATERRA: Championship",
         "Labdarúgás: Angol másodosztály",
         "Sky Bet EFL Championship",
+        "digisport Anglia Championship",
+        "digisport Championship",
         "futbolli",
         "İNGİLTERE: Şampiyona",
         "ΑΓΓΛΙΑ: Τσάμπιονσιπ",
@@ -355823,6 +355873,18 @@
       ]
     },
     {
+      "name": "QATAR: Emir Cup",
+      "slug": "qatar-emir-cup",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "KATAR: Amir Cup",
+        "KATAR: Emir Cup",
+        "ΚΑΤΑΡ: Εμίρ Καπ",
+        "КАТАР: Купа на Емира"
+      ]
+    },
+    {
       "name": "QATAR: QBL",
       "slug": "qatar-qbl",
       "sport": "B",
@@ -357499,6 +357561,7 @@
         "Scottish Premiership (9. Spieltag)",
         "Scottish Premiership (9. Spieltag): FC Dundee - Glasgow Rangers",
         "William Hill Scottish Premier",
+        "digisport Scotia Premiership",
         "İSKOÇYA: Premiership",
         "ŠKOTSKA LIGA",
         "ŠKOTSKA: Premiership",
@@ -361813,6 +361876,16 @@
       ]
     },
     {
+      "name": "TEAMS - MIX: United Cup (Australia), hard",
+      "slug": "teams-mix-united-cup-australia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "CSAPAT - VEGYES: United Cup (Ausztrália), kemény",
+        "OΜΑΔΕΣ - ΜΙΚΤΑ: Γιουνάιτεντ Καπ (Αυστραλία), σκληρή"
+      ]
+    },
+    {
       "name": "TEAMS - MIX: World Tennis League (World) - Play Offs, hard (indoor)",
       "slug": "teams-mix-world-tennis-league-world-play-offs-hard-indoor",
       "sport": "T",
@@ -364305,6 +364378,7 @@
         "SVET: Prípravné zápasy",
         "SVIJET: Klupske prijateljske",
         "SVĚT: Přátelské zápasy klubů",
+        "Silvestrovské derby",
         "TSYD ANKARA KUPASI",
         "VERDEN: Venskabskampe Klubber",
         "VILÁG: Felkészülési mérkőzés",
@@ -365864,6 +365938,16 @@
       "country": null,
       "aliases": [
         "US Open"
+      ]
+    },
+    {
+      "name": "WTA - SINGLES: United Cup (Australia), hard",
+      "slug": "wta-singles-united-cup-australia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "WTA - EGYÉNI: United Cup (Ausztrália), kemény",
+        "WTA - ΜΟΝΑ: Γιουνάιτεντ Καπ (Αυστραλία), σκληρή"
       ]
     },
     {
@@ -375633,7 +375717,7 @@
     "Cray Wanderers": "F",
     "Cremonese": "F",
     "Crewe": "F",
-    "Croatia": "B",
+    "Croatia": "T",
     "Croatia U17": "F",
     "Croatia U18": "F",
     "Croatia U19": "F",
@@ -376048,6 +376132,7 @@
     "Genoa": "F",
     "Gent": "F",
     "Georgia": "B",
+    "Georgia Tech": "B",
     "Georgia U21": "F",
     "Germany": "F",
     "Germany 3x3": "B",
@@ -376458,7 +376543,7 @@
     "Kawa K.": "T",
     "Kaya FC W": "F",
     "Kayserispor": "F",
-    "Kazakhstan": "F",
+    "Kazakhstan": "T",
     "Kazakhstan 3x3 U23": "B",
     "Kazakhstan W": "F",
     "Kazincbarcika": "F",
@@ -377273,7 +377358,7 @@
     "Pogon Szczecin W": "F",
     "Pohang": "F",
     "Pohankova M.": "T",
-    "Poland": "B",
+    "Poland": "T",
     "Poland 3x3 W": "B",
     "Poland U17 W": "F",
     "Poland U20": "F",
@@ -377319,6 +377404,7 @@
     "Primorje": "B",
     "Prishtina": "F",
     "Prishtina e Re": "F",
+    "Prizmic D.": "T",
     "Progresul Spartac": "F",
     "Proleter 023": "F",
     "Promitheas": "B",
@@ -377652,6 +377738,7 @@
     "Slaven Belupo": "F",
     "Slavia Mozyr": "F",
     "Slavia Prague": "F",
+    "Slavia Prague 45+": "F",
     "Slavia Prague ERA NBK": "B",
     "Slavia Prague U19": "F",
     "Slavia Prague W": "F",
@@ -377709,6 +377796,7 @@
     "Spain U21": "F",
     "Spain W": "F",
     "Sparta Prague": "F",
+    "Sparta Prague 45+": "F",
     "Sparta Prague W": "F",
     "Sparta Rotterdam": "F",
     "Spartak Moscow": "F",
@@ -377805,7 +377893,7 @@
     "Sweden W": "F",
     "Swiatek I.": "T",
     "Swindon": "F",
-    "Switzerland": "B",
+    "Switzerland": "T",
     "Switzerland 3x3": "B",
     "Switzerland W": "F",
     "Sydney": "B",
@@ -380038,6 +380126,18 @@
       "source_domain": "start.sportdigital.de",
       "led_to": "Dundee FC | Dundee Utd",
       "truth": "Dundee FC",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Dundee United",
+      "lang": "ro",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "digisport.ro",
+      "led_to": "Dundee FC | Dundee Utd",
+      "truth": "Dundee Utd",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -382372,6 +382472,18 @@
     },
     {
       "alias": "Minnesota",
+      "lang": "bs hr hu lt pt sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "ipko.tv, port.hu, sport1tv.hu",
+      "led_to": "Minnesota United | Minnesota Timberwolves",
+      "truth": "Minnesota Timberwolves",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Minnesota",
       "lang": "bs hr pt sr",
       "class": "двусмысленно",
       "team": null,
@@ -383769,7 +383881,7 @@
       "team": null,
       "source_domain": "primaplay.ro",
       "led_to": "Sporting CP | Gijon",
-      "truth": "Gijon",
+      "truth": "Sporting CP",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -398913,6 +399025,21 @@
       ]
     },
     {
+      "alias": "mecz gry pojedynczej",
+      "lang": "pl",
+      "class": "лишнее после гостей",
+      "team": null,
+      "source_domain": "teleman.pl",
+      "led_to": "Chorwacja - Kazachstan - mecz gry pojedynczej",
+      "truth": "Chorwacja - Kazachstan",
+      "note": "срезано у пары, раз за сбор: 2",
+      "answered_by": "программа",
+      "seen_with": [
+        "kazachstan",
+        "szwajcaria"
+      ]
+    },
+    {
       "alias": "negyeddöntő mérkőzés - Bologna",
       "lang": "hu",
       "class": "лишнее после гостей",
@@ -412983,6 +413110,16 @@
       ],
       "words": [
         "trnava"
+      ]
+    },
+    "United Cup": {
+      "tours": [
+        "ATP",
+        "WTA"
+      ],
+      "words": [
+        "united cup",
+        "γιουνάιτεντ καπ"
       ]
     },
     "Valencia": {
