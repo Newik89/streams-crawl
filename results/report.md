@@ -1,6 +1,6 @@
 # Итог обхода
 
-Режим: полный обход, окно 6 суток. Запросов: 1660. Заняло 4951 с.
+Режим: полный обход, окно 6 суток. Запросов: 1660. Заняло 6699 с.
 
 | Сайт | Результат |
 |---|---|
@@ -10,14 +10,14 @@
 | atv.com.tr | расписание есть — 6 |
 | azamtvmax.com | расписание есть — 2 |
 | bbc.co.uk | расписание есть — 66 |
-| bnt.bg | расписание есть — 1 |
+| bnt.bg | не открылась — 1 |
 | canal11.pt | расписание есть — 1 |
 | canpl.ca | пусто — 1 |
 | ceskatelevize.cz | расписание есть — 6 |
 | cosmotetv.gr | расписание есть — 6 |
 | dagenstv.com | расписание есть — 6 |
 | diemaxtra.nova.bg | расписание есть — 3 |
-| digisport.ro | расписание есть — 4 |
+| digisport.ro | не открылась — 4 |
 | dr.dk | расписание есть — 6 |
 | epg.cyta.com.cy | расписание есть — 1 |
 | ert.gr | расписание есть — 6 |
@@ -25,11 +25,11 @@
 | football-tv.ru | расписание есть — 1 |
 | ipko.tv | расписание есть — 174 |
 | jupiter.err.ee | расписание есть — 18 |
-| kanal1sport.sk | расписание есть — 1 |
+| kanal1sport.sk | не открылась — 1 |
 | livesoccertv.com | расписание есть — 30 |
 | m.eredmenyek.com | расписание есть — 10, пусто — 4 |
 | m.flashscore.bg | расписание есть — 7 |
-| m.flashscore.com.tr | расписание есть — 15, пусто — 3 |
+| m.flashscore.com.tr | расписание есть — 14, пусто — 4 |
 | m.flashscore.de | расписание есть — 12 |
 | m.flashscore.dk | расписание есть — 6 |
 | m.flashscore.es | расписание есть — 6 |
@@ -37,14 +37,14 @@
 | m.flashscore.gr | расписание есть — 17, пусто — 4 |
 | m.flashscore.it | расписание есть — 6 |
 | m.flashscore.nl | расписание есть — 6 |
-| m.flashscore.pl | расписание есть — 9, пусто — 3 |
+| m.flashscore.pl | расписание есть — 8, пусто — 4 |
 | m.flashscore.pt | расписание есть — 6 |
-| m.flashscore.ro | расписание есть — 9, пусто — 3 |
+| m.flashscore.ro | расписание есть — 8, пусто — 4 |
 | m.flashscore.ru | расписание есть — 15, пусто — 3 |
 | m.flashscore.se | расписание есть — 6 |
-| m.flashscore.sk | расписание есть — 9, пусто — 3 |
-| m.flashscore.ua | расписание есть — 9, пусто — 3 |
-| m.livesport.cz | расписание есть — 9, пусто — 3 |
+| m.flashscore.sk | расписание есть — 8, пусто — 4 |
+| m.flashscore.ua | расписание есть — 8, пусто — 4 |
+| m.livesport.cz | расписание есть — 8, пусто — 4 |
 | m.rezultati.com | расписание есть — 14 |
 | magentatv.de | расписание есть — 49 |
 | maxsport.live | расписание есть — 1 |
@@ -58,13 +58,13 @@
 | oneplay.cz | расписание есть — 6 |
 | oneplaysport.cz | расписание есть — 6 |
 | port.hu | расписание есть — 54 |
-| poverkhnost.tv | расписание есть — 5 |
+| poverkhnost.tv | не открылась — 5 |
 | primaplay.ro | расписание есть — 1 |
 | programetv.ro | пусто — 11 |
 | programme-tv.net | расписание есть — 48 |
 | raiplay.it | расписание есть — 24 |
 | raspored.hrt.hr | расписание есть — 18 |
-| rtcg.me | расписание есть — 24 |
+| rtcg.me | расписание есть — 21, пусто — 3 |
 | rte.ie | расписание есть — 17 |
 | rtl.de | расписание есть — 48 |
 | rtp.pt | пусто — 33 |
@@ -95,7 +95,7 @@
 | tv2.no | расписание есть — 6 |
 | tv24.co.uk | расписание есть — 24 |
 | tv3.lt | расписание есть — 90, пусто — 6 |
-| tv8.com.tr | расписание есть — 3, пусто — 3 |
+| tv8.com.tr | расписание есть — 2, пусто — 4 |
 | tvarenasport.ba | расписание есть — 1 |
 | tvarenasport.com | расписание есть — 1 |
 | tvarenasport.hr | расписание есть — 1 |
@@ -113,6 +113,28 @@
 | yallakora.com | расписание есть — 2 |
 | ziggosport.nl | расписание есть — 6 |
 
+## Не открылись — 11
+
+| Сайт | Канал | Что ответил | Ссылка |
+|---|---|---|---|
+| bnt.bg | сетка | ConnectTimeout: HTTPSConnectionPool(host='bnt.bg', port=443): Max retries exceeded with url: /program/bnt3 (Caused by ConnectTimeoutError(<HTTPSConnection(host= | https://bnt.bg/program/bnt3 |
+| digisport.ro | Digi Sport 1 | ConnectTimeout: HTTPSConnectionPool(host='www.digisport.ro', port=443): Max retries exceeded with url: /program-tv/digisport-1 (Caused by ConnectTimeoutError(<H | https://www.digisport.ro/program-tv/digisport-1 |
+| digisport.ro | Digi Sport 2 | ConnectTimeout: HTTPSConnectionPool(host='www.digisport.ro', port=443): Max retries exceeded with url: /program-tv/digisport-2 (Caused by ConnectTimeoutError(<H | https://www.digisport.ro/program-tv/digisport-2 |
+| digisport.ro | Digi Sport 3 | ConnectTimeout: HTTPSConnectionPool(host='www.digisport.ro', port=443): Max retries exceeded with url: /program-tv/digisport-3 (Caused by ConnectTimeoutError(<H | https://www.digisport.ro/program-tv/digisport-3 |
+| digisport.ro | Digi Sport 4 | ConnectTimeout: HTTPSConnectionPool(host='www.digisport.ro', port=443): Max retries exceeded with url: /program-tv/digisport-4 (Caused by ConnectTimeoutError(<H | https://www.digisport.ro/program-tv/digisport-4 |
+| poverkhnost.tv | Sport 1 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=135 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=135 |
+| poverkhnost.tv | Sport 2 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=121 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=121 |
+| poverkhnost.tv | Sport 3 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=161 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=161 |
+| poverkhnost.tv | Sport 4 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=124 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=124 |
+| poverkhnost.tv | Sport 5 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=168 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=168 |
+| kanal1sport.sk | сетка | браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.kanal1sport.sk/tv-program/", waiting until "domcontentloade | https://www.kanal1sport.sk/tv-program/ |
+
+## Третий заход — читалки
+
+- yallakora.com: GitHub не пустили, взято через читалку api.microlink.io — 2 из 2 страниц
+
 ## Оценка
 
-- ✅ обход в норме: не открылись 0 из 1660 страниц (0%), сайтов без удачи 0 из 108 (0%)
+- ✅ обход в норме: не открылись 11 из 1660 страниц (1%), сайтов без удачи 4 из 108 (4%)
