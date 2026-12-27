@@ -720,6 +720,16 @@ def team_overrides(conn: sqlite3.Connection, lang=None,
             in team_alias_map(conn, lang, sport).items()}
 
 
+def player_readings(conn: sqlite3.Connection) -> tuple:
+    """Книга 234: указатель фамилий игроков (`tennis_pair.reading_index`) по
+    бесспорным написаниям словаря. Считается 0,4 с (замер 27.12), а витрина
+    спрашивает его на каждый заход — держим готовый, пока словарь не менялся."""
+    from . import tennis_pair
+    return _cached(conn, "team_aliases",
+                   lambda: tennis_pair.reading_index(team_overrides(conn)),
+                   extra=("player_readings", _errors_stamp(conn), _merge_stamp(conn)))
+
+
 #: словари «написание → владелец» считаются заметно (у спорных имён —
 #: сходство попарно), а витрина спрашивает их на каждый заход: 0,2–0,4 с на
 #: заход (замер 14.09). Держим готовый, пока таблица не изменилась
