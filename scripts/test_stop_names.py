@@ -52,6 +52,9 @@ JUNK = {
     # книга 205 (07.12.2026): передача novasports.gr за полчаса до матча,
     # выученная словарём как название турнира (сайт ставит её в рубрику)
     "Λίγο Πριν τη Σέντρα", "Λίγο Πριν τη Σέντρα (Ζ)",
+    # книга 235 (27.12.2026): превью sporttv.pt, названное в поле события и
+    # выученное словарём как написание лиги Португалии
+    "LIGA PORTUGAL BETCLIC - ANTEVISÃO - O AQUECIMENTO",
 }
 #: книга 140: настоящее короткое написание клуба Post Wien («Post», немецкие и
 #: словацкие сайты), равное стоп-слову ЧУЖОГО языка: «post» — передача после
@@ -127,6 +130,17 @@ for title in ("Studio: Conference League", "Conference League studio",
     проверка(f"«{title}» — снята", bool(stopped(p)), "прошла отсев")
 проверка("слово «studio» в паре рядом с клубом — снята",
          bool(stopped(строка("Studio Zagreb - Dinamo studio", pair="Studio Zagreb - Dinamo studio"))))
+
+print("2а. книга 235: превью, названное в поле события, — не матч")
+p = строка("SPORTING CP X SANTA CLARA - O AQUECIMENTO", live_raw="DIRETO",
+           league="LIGA PORTUGAL BETCLIC - ANTEVISÃO - O AQUECIMENTO",
+           pair="SPORTING CP X SANTA CLARA - O AQUECIMENTO")
+проверка("sporttv.pt 27.12: событие «… - ANTEVISÃO - O AQUECIMENTO» — снята",
+         "antevis" in stopped(p).casefold(), stopped(p) or "прошла отсев")
+p = строка("SPORTING CP X SANTA CLARA", live_raw="DIRETO",
+           league="LIGA PORTUGAL BETCLIC - FUTEBOL", pair="SPORTING CP X SANTA CLARA")
+проверка("сам матч того же события «LIGA PORTUGAL BETCLIC - FUTEBOL» — эфир",
+         live.check(p, M).ok, stopped(p))
 
 print("3. детектор: названия словаря и стоп-слова")
 d = json.loads((ROOT / "data" / "dictionaries.json").read_text(encoding="utf-8"))
