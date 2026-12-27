@@ -191,6 +191,105 @@ def compose(text: str, player, known_pairs=()) -> str:
     return straight
 
 
+# ── книга 234: игрок по фамилии в ОДИНОЧНОМ матче ───────────────────────────
+# Слово владельца 27.12.2026: «делай правило чтения одной фамилии». Сайты пишут
+# сторону одной фамилией («Γκοφ», «Olivetti»), инициалом с фамилией («A. Féry»),
+# половиной двойной фамилии («Melichar» — «Melichar-Martinez N.»). В общий
+# словарь такие куски не кладём (И6: «Venus», «Paris» — ещё и клубы); читаем их
+# только на теннисной стороне, по игрокам словаря:
+#   Ф1. Указатель (`reading_index`): фамилия → игроки. Фамилия берётся из
+#       канонического имени игрока И из каждого его написания вида «Фамилия И.»
+#       (так flashscore пишет на всех языках: «Γκοφ K.», «Рублёв А.») — вместе
+#       с первым инициалом ЭТОГО написания (у «Gauff C.» греческий инициал «Κ»).
+#       Написание с хвостом («… (Γερ)», «… RETIRED») инициалом не кончается —
+#       в указатель не идёт.
+#   Ф2. Кусок — написание словаря, хозяин — игрок: это он (твёрдо, как П5а).
+#       Но кусок-фамилия без инициала, которую носят двое и больше, не узнан,
+#       даже если лежит написанием одного из них («Wu» — за «Wu Y.», П5а).
+#   Ф3. Кусок — одна фамилия: игрок, если фамилию в словаре носит РОВНО ОДИН.
+#       Двое и больше («Cerundolo», «Wang») — не читаем.
+#   Ф4. Кусок — инициал и фамилия в любом порядке («A. Féry», «Féry A.»):
+#       игрок, если среди носящих фамилию РОВНО ОДИН с таким первым инициалом
+#       (сравнение с инициалом написания той же письменности). Так читается и
+#       фамилия двоих: «F. Cerundolo» — «Cerundolo F.».
+#   Ф5. Кусок — одно слово, целой фамилией его не носит никто, но это ЧАСТЬ
+#       составной фамилии (через пробел или дефис, от четырёх букв) ровно
+#       одного игрока: «Melichar», «Zandschulp», «Vasselin». Слово в фамилиях
+#       двоих («Martinez») — не читаем. Части берутся только из КАНОНИЧЕСКИХ
+#       имён: они есть у каждого игрока, а местные написания — не у всех
+#       (замер 27.12: «Μπρονζέτι» читался «Sanchez Bronzetti E.», потому что у
+#       «Bronzetti L.» греческого написания без хвоста в словаре нет).
+#   Ф6. Имя с фамилией («Kevin Krawietz») здесь не читается: полное имя сайта
+#       учится написанием словаря, как раньше.
+
+#: Ф5: часть составной фамилии короче — служебное слово («van», «de», «da»)
+SURNAME_PART_MIN = 4
+_INITIAL_TOKEN_RE = re.compile(r"^" + _INITIAL + r"$")
+
+
+def _first_initial(text: str) -> str:
+    """Первая буква первого инициала в конце имени игрока: «Wong T. F.» → «t»."""
+    found = _INITIALS_RE.search((text or "").strip())
+    return fold(found.group(0))[:1] if found else ""
+
+
+def reading_index(names: dict) -> tuple[dict, dict]:
+    """Ф1: (фамилия → {(игрок, инициал написания)}, часть составной фамилии →
+    {игроки}). `names` — «написание → каноническое имя» словаря."""
+    owners: dict[str, set[tuple[str, str]]] = {}
+    players: dict[str, bool] = {}
+    for alias, canon in names.items():
+        if canon not in players:
+            players[canon] = is_player(canon)
+            if players[canon]:
+                owners.setdefault(surname(canon), set()).add((canon, _first_initial(canon)))
+        if players[canon] and alias != canon and is_player(alias):
+            owners.setdefault(surname(alias), set()).add((canon, _first_initial(alias)))
+    owners.pop("", None)
+    parts: dict[str, set[str]] = {}
+    for canon, is_one in players.items():
+        words = re.split(r"[\s\-]+", surname(canon)) if is_one else []
+        if len(words) > 1:
+            for word in words:
+                if len(word) >= SURNAME_PART_MIN:
+                    parts.setdefault(word, set()).add(canon)
+    return owners, parts
+
+
+def side_player(part: str, lookup, index) -> str:
+    """Ф2–Ф6: игрок словаря, которого называет сторона одиночного матча, или
+    пустая строка. `lookup(кусок)` — каноническое имя хозяина написания или
+    None; `index` — `reading_index` словаря."""
+    part = (part or "").strip()
+    if not part or split_pair(part):
+        return ""
+    owners, parts = index
+    tokens = part.split()
+    marks = [bool(_INITIAL_TOKEN_RE.match(t)) for t in tokens]
+    count = sum(marks)
+    rest = [t for t, mark in zip(tokens, marks) if not mark]
+    key = fold(" ".join(rest))
+    found = owners.get(key)
+    if not count and found and len({canon for canon, _ in found}) > 1:
+        return ""                                   # Ф2: фамилия двух игроков
+    owner = lookup(part) or ""
+    if is_player(owner):                                                # Ф2
+        return owner
+    if not rest or (count and not (all(marks[:count]) or all(marks[-count:]))):
+        return ""                                   # инициал посреди имени
+    if found:
+        if count:                                                       # Ф4
+            letter = fold(next(t for t, mark in zip(tokens, marks) if mark))[:1]
+            who = {canon for canon, initial in found if initial == letter}
+        else:                                                           # Ф3
+            who = {canon for canon, _ in found}
+        return next(iter(who)) if len(who) == 1 else ""
+    if not count and len(rest) == 1:                                    # Ф5
+        who = parts.get(key) or ()
+        return next(iter(who)) if len(who) == 1 else ""
+    return ""
+
+
 def unknown_separator(text: str, player) -> tuple[str, str] | None:
     """П6: (незнакомый разделитель, «Игрок/Игрок») или None. Сторона со
     знакомым разделителем сюда не относится — её читает `compose`.

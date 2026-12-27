@@ -639,7 +639,7 @@ _PAIR_WOMEN_TAIL = " W"
 
 
 def pair_shown(team_names: dict[str, str], raw: str | None, book: tuple,
-               soft: bool = False) -> str:
+               soft: bool = False, index: tuple | None = None) -> str:
     """Книга 229: имя теннисной пары для ВИТРИНЫ, собранное из игроков.
 
     Правила:
@@ -663,6 +663,12 @@ def pair_shown(team_names: dict[str, str], raw: str | None, book: tuple,
           («Cash») не читаем. Витрина ПОКАЗЫВАЕТ мягкое имя, но «названной»
           игру считает только при твёрдом (`soft=False`): мягкая остаётся в
           «Names to fix» — владелец видит её и может поправить.
+    Книга 234 (слово владельца 27.12.2026: «делай правило чтения одной фамилии»):
+      В7. При мягком чтении кусок, не узнанный по В6, читается правилами
+          одиночной стороны (`tennis_pair.side_player`, Ф3–Ф5; `index` —
+          `tennis_pair.reading_index`): фамилия из местного написания
+          («Μπάμπος»), инициал с фамилией («J. Cash»), часть составной фамилии
+          («Bucsa/Melichar» → «Bucsa C./Melichar-Martinez N.»).
     Пара не собралась — пустая строка, витрина показывает как раньше."""
     from . import tennis_pair
     raw = (raw or "").strip()
@@ -672,9 +678,37 @@ def pair_shown(team_names: dict[str, str], raw: str | None, book: tuple,
     if not raw or not tennis_pair.split_pair(raw):
         return ""
     whole = team_names.get(raw) if tail else ""                         # В5
-    shown = whole or tennis_pair.compose(
-        raw, lambda part: tennis_pair.player_of(part, team_names.get, book[0],
-                                                by_surname=soft), book[1])
+    def player(part: str) -> str:
+        found = tennis_pair.player_of(part, team_names.get, book[0], by_surname=soft)
+        if not found and soft and index:                                # В7
+            found = tennis_pair.side_player(part, team_names.get, index)
+        return found
+
+    shown = whole or tennis_pair.compose(raw, player, book[1])
+    return shown + tail if shown else ""
+
+
+def single_shown(team_names: dict[str, str], raw: str | None, index: tuple) -> str:
+    """Книга 234 (слово владельца 27.12.2026: «делай правило чтения одной
+    фамилии»): имя стороны ОДИНОЧНОГО теннисного матча для ВИТРИНЫ.
+
+    Правила:
+      О1. Спрашивают, только когда словарь не знает сторону целиком и сторона
+          не пара (пары — `pair_shown`).
+      О2. Сторона читается по игрокам словаря (`tennis_pair.side_player`,
+          Ф2–Ф5): одна фамилия, инициал с фамилией, часть составной фамилии.
+      О3. Хвост « W» снимается перед чтением и ВОЗВРАЩАЕТСЯ к имени (как В5).
+      О4. Показывает витрина имя, только когда игроками прочитаны ОБЕ стороны
+          матча (`schedule.single`): «Paris — Lyon» в теннисе — не игроки.
+      О5. Меняется только показ: в базе остаётся текст сайта (В4), «названной»
+          игра не считается — остаётся в «Names to fix».
+    Не прочиталось — пустая строка."""
+    from . import tennis_pair
+    raw = (raw or "").strip()
+    tail = ""
+    if raw.endswith(_PAIR_WOMEN_TAIL):                                  # О3
+        raw, tail = raw[:-len(_PAIR_WOMEN_TAIL)].strip(), _PAIR_WOMEN_TAIL
+    shown = tennis_pair.side_player(raw, team_names.get, index)
     return shown + tail if shown else ""
 
 
@@ -1823,6 +1857,9 @@ def schedule(conn: sqlite3.Connection, now: datetime | None = None) -> list[dict
     #: книга 229: игроки словаря для показа пары — считаются при первой
     #: теннисной стороне-паре, которую словарь целиком не знает
     players: list[tuple] = []
+    #: книга 234: указатель фамилий игроков для одиночного матча — считается
+    #: при первой теннисной стороне, которую словарь целиком не знает
+    singles: list[tuple] = []
     for row in conn.execute(
             "SELECT e.id, e.sport, e.league_auto, e.team_home_auto, "
             "e.team_away_auto, e.start_kyiv, e.grace_minutes, e.first_seen, "
@@ -1850,12 +1887,40 @@ def schedule(conn: sqlite3.Connection, now: datetime | None = None) -> list[dict
                 return ""
             if not players:
                 players.append(pair_book(team_names))
-            return pair_shown(team_names, raw, players[0], soft)
+            if soft and not singles:                                    # книга 234, В7
+                singles.append(dictionary.player_readings(conn))
+            return pair_shown(team_names, raw, players[0], soft,
+                              singles[0] if soft else None)
+
+        def player(canon: str | None, raw: str | None) -> str:
+            """Книга 234, О1–О3: сторона одиночного теннисного матча, прочитанная
+            игроком словаря (с хвостом « W», если он был), или пустая строка."""
+            from . import tennis_pair
+            raw = (raw or "").strip()
+            if row["sport"] != "T" or not raw or tennis_pair.split_pair(raw):
+                return ""
+            known = canon or team_names.get(raw) or ""
+            if known:
+                return known if tennis_pair.is_player(known) else ""
+            if not singles:
+                singles.append(dictionary.player_readings(conn))
+            return single_shown(team_names, raw, singles[0])
+
+        def single(canon: str | None, raw: str | None) -> str:
+            """Книга 234, О4: имя показываем, только когда игроками прочитаны
+            обе стороны матча."""
+            if canon or row["sport"] != "T":
+                return ""
+            if not (player(row["home_canon"], row["team_home_auto"])
+                    and player(row["away_canon"], row["team_away_auto"])):
+                return ""
+            return player(canon, raw)
 
         def show(canon: str | None, raw: str | None) -> str:
             raw = (raw or "").strip()
             return (canon or team_names.get(raw)
                     or pair(raw, soft=True)                # книги 229, 231
+                    or single(canon, raw)                  # книга 234
                     or names.suggest_canonical(raw))
 
         def named(canon: str | None, raw: str | None) -> bool:
