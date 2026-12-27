@@ -367070,6 +367070,13 @@
       "source": "diemaxtra.nova.bg"
     },
     {
+      "name": "BG MAX Sport 1",
+      "country": "BG",
+      "language": null,
+      "alias": "MAX Sport 1",
+      "source": "maxsport.live"
+    },
+    {
       "name": "BG MAX Sport 2",
       "country": "BG",
       "language": null,
@@ -367152,13 +367159,6 @@
       "language": null,
       "alias": "Diema Xtra",
       "source": "diemaxtra.nova.bg"
-    },
-    {
-      "name": "MAX Sport 1",
-      "country": "BG",
-      "language": null,
-      "alias": "MAX Sport 1",
-      "source": "maxsport.live"
     },
     {
       "name": "bTV",
