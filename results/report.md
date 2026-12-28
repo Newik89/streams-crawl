@@ -1,6 +1,6 @@
 # Итог обхода
 
-Режим: полный обход, окно 6 суток. Запросов: 1660. Заняло 5905 с.
+Режим: полный обход, окно 6 суток. Запросов: 1660. Заняло 6090 с.
 
 | Сайт | Результат |
 |---|---|
@@ -25,7 +25,7 @@
 | football-tv.ru | расписание есть — 1 |
 | ipko.tv | расписание есть — 174 |
 | jupiter.err.ee | расписание есть — 18 |
-| kanal1sport.sk | расписание есть — 1 |
+| kanal1sport.sk | не открылась — 1 |
 | livesoccertv.com | расписание есть — 30 |
 | m.eredmenyek.com | расписание есть — 11, пусто — 3 |
 | m.flashscore.bg | расписание есть — 7 |
@@ -40,7 +40,7 @@
 | m.flashscore.pl | расписание есть — 9, пусто — 3 |
 | m.flashscore.pt | расписание есть — 6 |
 | m.flashscore.ro | расписание есть — 9, пусто — 3 |
-| m.flashscore.ru | расписание есть — 15, пусто — 3 |
+| m.flashscore.ru | расписание есть — 16, пусто — 2 |
 | m.flashscore.se | расписание есть — 6 |
 | m.flashscore.sk | расписание есть — 9, пусто — 3 |
 | m.flashscore.ua | расписание есть — 9, пусто — 3 |
@@ -64,15 +64,15 @@
 | programme-tv.net | расписание есть — 48 |
 | raiplay.it | расписание есть — 24 |
 | raspored.hrt.hr | расписание есть — 18 |
-| rtcg.me | расписание есть — 18, пусто — 6 |
+| rtcg.me | расписание есть — 14, пусто — 10 |
 | rte.ie | расписание есть — 17 |
-| rtl.de | расписание есть — 46, пусто — 2 |
+| rtl.de | расписание есть — 48 |
 | rtp.pt | пусто — 33 |
 | rtrs.tv | расписание есть — 1 |
 | rts.rs | расписание есть — 3 |
 | skai.gr | расписание есть — 6 |
 | skysports.com | расписание есть — 1 |
-| sport1.maariv.co.il | пусто — 4, расписание есть — 2 |
+| sport1.maariv.co.il | пусто — 3, расписание есть — 3 |
 | sport1tv.cz | расписание есть — 1 |
 | sport1tv.hu | расписание есть — 1 |
 | sport5.co.il | расписание есть — 6 |
@@ -84,7 +84,7 @@
 | ssport.tv | расписание есть — 1 |
 | start.sportdigital.de | расписание есть — 6 |
 | teleman.pl | расписание есть — 30 |
-| tring.al | расписание есть — 1 |
+| tring.al | пусто — 1 |
 | trt.net.tr | расписание есть — 1 |
 | trtavaz.com.tr | расписание есть — 6 |
 | trtspor.com.tr | расписание есть — 1 |
@@ -94,8 +94,8 @@
 | tv.sport1.de | расписание есть — 1 |
 | tv2.no | расписание есть — 6 |
 | tv24.co.uk | расписание есть — 24 |
-| tv3.lt | расписание есть — 90, пусто — 6 |
-| tv8.com.tr | расписание есть — 1, пусто — 5 |
+| tv3.lt | расписание есть — 89, пусто — 7 |
+| tv8.com.tr | пусто — 6 |
 | tvarenasport.ba | расписание есть — 1 |
 | tvarenasport.com | расписание есть — 1 |
 | tvarenasport.hr | расписание есть — 1 |
@@ -113,7 +113,7 @@
 | yallakora.com | расписание есть — 2 |
 | ziggosport.nl | расписание есть — 6 |
 
-## Не открылись — 6
+## Не открылись — 7
 
 | Сайт | Канал | Что ответил | Ссылка |
 |---|---|---|---|
@@ -123,6 +123,9 @@
 | poverkhnost.tv | Sport 3 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=161 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=161 |
 | poverkhnost.tv | Sport 4 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=124 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=124 |
 | poverkhnost.tv | Sport 5 | ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=168 (Caused by ConnectTimeoutEr | https://www.poverkhnost.tv/pages/index.php?c=10&s=168 |
+| kanal1sport.sk | сетка | браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.kanal1sport.sk/tv-program/", waiting until "domcontentloade | https://www.kanal1sport.sk/tv-program/ |
 
 ## Третий заход — читалки
 
@@ -130,4 +133,4 @@
 
 ## Оценка
 
-- ✅ обход в норме: не открылись 6 из 1660 страниц (0%), сайтов без удачи 2 из 108 (2%)
+- ✅ обход в норме: не открылись 7 из 1660 страниц (0%), сайтов без удачи 3 из 108 (3%)
