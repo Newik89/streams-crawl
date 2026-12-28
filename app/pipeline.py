@@ -574,8 +574,19 @@ def trim_over_pair(program: Program, verdict: live.Verdict,
          матч (О1б, О4);
       3. эталон пару не узнал вовсе — срез по книге знаний (`trim_by_book`):
          строка пойдёт дальше с чистыми именами, а урезанную пару ещё раз
-         спросят у эталона обычным порядком. Строку, которую эталон узнал
-         «одной стороной», книга не режет: эталон главнее.
+         спросят у эталона обычным порядком;
+      4. книга 237 (жалоба владельца 28.12, #14747 и #14695: ipko.tv,
+         «Basketboll: NBA Cleveland - Charlotte» стояла отдельной игрой «NBA
+         Cleveland — Charlotte» рядом с «Charlotte Hornets — Cleveland
+         Cavaliers»): эталон узнал строку лишь «одной стороной», срез по
+         эталону молчит (одно слово он не режет — О8), а слово в книге
+         знаний есть («NBA» перед хозяевами у ipko.tv). Эталон главнее
+         книги, поэтому срез по книге берётся, только если ВСЁ сразу
+         (`_book_same_match`):
+           Г1. урезанную пару эталон подтверждает на это время ЦЕЛИКОМ —
+               «пара» или «метки из эталона»;
+           Г2. это ТОТ ЖЕ матч, что эталон узнал одной стороной.
+         Стороны — в порядке эталона. Иначе строка остаётся как была.
     Возвращает новый вердикт или None."""
     if not verdict.ok or not verdict.home or not verdict.away:
         return None
@@ -599,7 +610,39 @@ def trim_over_pair(program: Program, verdict: live.Verdict,
             program.extra[TRIMMED] = mark
             return live.Verdict(True, "", live_marker=verdict.live_marker,
                                 home=home, away=away)
+    elif got.how not in ("пара", MARKS_HOW):                                  # 4
+        same = _book_same_match(verdict.home, verdict.away, got, reference,
+                                start_kyiv, league_category, langs,
+                                known_trims() if known is None else known)
+        if same is not None:
+            home, away, mark = same
+            program.extra[TRIMMED] = mark
+            return live.Verdict(True, "", live_marker=verdict.live_marker,
+                                home=home, away=away)
     return None
+
+
+def _book_same_match(home: str, away: str, agree: Confirmed, reference: Reference,
+                     start_kyiv: datetime, league_category: str,
+                     langs: frozenset | None, known: dict | None):
+    """Книга 237, правила Г1–Г2 (`trim_over_pair`, шаг 4): срез по книге
+    знаний (`trim_by_book`) для строки, которую эталон узнал одной стороной
+    (`agree`). Возвращает (хозяева, гости, пометка `TRIMMED`) в порядке
+    сторон эталона или None."""
+    cut = trim_by_book(home, away, known, langs)
+    if cut is None:
+        return None
+    new_home, new_away, mark = cut
+    got = reference.confirm(leagues.with_category(new_home, league_category),
+                            leagues.with_category(new_away, league_category),
+                            start_kyiv)
+    if got is None or got.how not in ("пара", MARKS_HOW):                     # Г1
+        return None
+    if _entry_id(agree) != _entry_id(got):                                    # Г2
+        return None
+    if got.swapped:
+        new_home, new_away = new_away, new_home
+    return new_home, new_away, mark
 
 
 # ── книга 157: в стороне пары — не имя ───────────────────────────────────────
