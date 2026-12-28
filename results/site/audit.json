@@ -1,13 +1,12 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-27 04:06",
- "подозрений": 2,
+ "собрано": "2026-12-28 04:06",
+ "подозрений": 1,
  "разделы": [
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 28.12 18:00 «Bursa — Petkim» ↔ эталон «Bursaspor — Petkim Spor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
-    "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 27.12 17:00 «Bandirma — Erok» ↔ эталон «Bordo Bandirma — Esenler Erokspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
+    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 28.12 18:00 «Bursa — Petkim» ↔ эталон «Bursaspor — Petkim Spor» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
    ]
   }
  ],
