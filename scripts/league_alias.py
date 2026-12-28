@@ -97,7 +97,36 @@ def печать_разбора(разбор: dict) -> None:
             print(f"      … и ещё {len(ярлыки) - 8}")
 
 
-def main() -> int:
+def к_снятию(conn, разбор: dict, clean: bool, drop: str) -> tuple[list, list[str]]:
+    """Что снимаем и у каких ярлыков отвязываем игры (книга 236). Правила:
+
+    Л1. `--clean` — записи кучек «мусор», «конфликт», «дубли»; игры
+        отвязываются у ярлыков «мусора» и «конфликта» (дубль привязку
+        оставляет — его игры не трогаем).
+    Л2. `--drop ярлык` — все записи этого ярлыка; игры отвязываются ТОЛЬКО у
+        него. Кучки разбора здесь ни при чём: до книги 236 снятие одного
+        ярлыка отвязывало игры ещё и всех «мусорных» и «спорных» ярлыков
+        базы (28.12: снята одна запись — лига пропала у 66 игр).
+    Л3. `--drop` вместе с `--clean` — снимается только названный ярлык (как
+        и раньше: `--drop` главнее).
+    """
+    if drop:                                                        # Л2, Л3
+        return rows(conn, "WHERE a.alias = ?", (drop,)), [drop]
+    if clean:                                                       # Л1
+        return (разбор["мусор"] + разбор["конфликт"] + разбор["дубли"],
+                sorted({r["alias"] for r in разбор["мусор"] + разбор["конфликт"]}))
+    return [], []
+
+
+def игр_у_ярлыков(conn, ярлыки: list[str]) -> int:
+    """Л4. Сколько игр потеряет лигу — то же условие, что у самой отвязки;
+    показ без `--apply` обязан назвать это число."""
+    return sum(conn.execute(
+        "SELECT COUNT(*) FROM events WHERE league_auto = ? "
+        "AND league_id IS NOT NULL", (ярлык,)).fetchone()[0] for ярлык in ярлыки)
+
+
+def main(argv: list[str] | None = None) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--find", default="", help="показать алиасы с этим текстом")
@@ -108,7 +137,7 @@ def main() -> int:
     ap.add_argument("--drop", default="", help="снять эту привязку целиком")
     ap.add_argument("--apply", action="store_true",
                     help="без него — только показ")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     conn = db.connect()
     try:
@@ -122,18 +151,16 @@ def main() -> int:
         разбор = review(conn)
         if args.check or args.clean:
             печать_разбора(разбор)
-        лишние = []
-        if args.clean:
-            лишние = разбор["мусор"] + разбор["конфликт"] + разбор["дубли"]
+        лишние, ярлыки = к_снятию(conn, разбор, args.clean, args.drop)
         if args.drop:
-            лишние = rows(conn, "WHERE a.alias = ?", (args.drop,))
             for r in лишние:
                 print(f"   #{r['id']:>5}  {r['alias']}  →  {r['league']}")
         if not лишние:
             print("снимать нечего")
             return 0
-        if not args.apply:
-            print(f"будет снято записей: {len(лишние)} — добавьте --apply")
+        if not args.apply:                                              # Л4
+            print(f"будет снято записей: {len(лишние)}; игр будет отвязано: "
+                  f"{игр_у_ярлыков(conn, ярлыки)} — добавьте --apply")
             return 0
         conn.executemany("DELETE FROM league_aliases WHERE id = ?",
                          [(r["id"],) for r in лишние])
@@ -141,8 +168,7 @@ def main() -> int:
         # league_id той лиги. Обнуляем — сырой ярлык остаётся, и канон
         # поставит настоящую лигу по эталону при ближайшей сверке
         забыто = 0
-        for ярлык in sorted({r["alias"] for r in разбор["мусор"] + разбор["конфликт"]}
-                            | ({args.drop} if args.drop else set())):
+        for ярлык in ярлыки:
             забыто += conn.execute(
                 "UPDATE events SET league_id = NULL WHERE league_auto = ? "
                 "AND league_id IS NOT NULL", (ярлык,)).rowcount
