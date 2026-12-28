@@ -7,7 +7,10 @@ r"""Книга 237 (жалоба владельца 28.12.2026, #14747 и #14695
 «Charlotte Hornets — Cleveland Cavaliers».
 
 Проверяет шаг 4 `pipeline.trim_over_pair` и его правила Г1–Г2
-(`pipeline._book_same_match`). В сеть не ходит, базы не трогает.
+(`pipeline._book_same_match`), а также правило 5 `parse_live.late_show`:
+как только имена пары стали чистыми, второй канал того же сайта (эфир
+начат на пять минут позже) снимался как «поздний показ».
+В сеть не ходит, базы не трогает.
 
 Запуск: python scripts/test_kniga_odna_storona.py
 """
@@ -16,15 +19,18 @@ from __future__ import annotations
 import sys
 from datetime import datetime
 from pathlib import Path
+from types import SimpleNamespace
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from app import live, pipeline, site_lang  # noqa: E402
 from app.parsers import Program  # noqa: E402
 from app.reference import Reference  # noqa: E402
+import parse_live  # noqa: E402
 
 KYIV = ZoneInfo("Europe/Kyiv")
 зелёных = красных = 0
@@ -87,6 +93,33 @@ print("Г2: срез обязан дать ТОТ ЖЕ матч, что этал
 проверка("тот же матч — срез берётся",
          (pipeline._book_same_match("NBA Cleveland", "Charlotte", одной, эталон, КОГДА, "",
                                     site_lang.of("ipko.tv"), книга) or ())[:2], ("Charlotte", "Cleveland"))
+
+print("`late_show`, правило 5: одновременный эфир на двух каналах сайта — не поздний показ")
+
+
+def показ(время: str, канал: str, честный: bool = False):
+    """Строка ipko.tv с парой Cleveland — Charlotte, как её видит `late_show`."""
+    extra = {"site_flag": "live"} if честный else {"live_guess": True}
+    return ("ipko.tv", SimpleNamespace(
+        start_kyiv=datetime.fromisoformat(время).replace(tzinfo=KYIV), home="Charlotte", away="Cleveland",
+        sport="B", program=SimpleNamespace(channel_raw=канал, title="Cleveland - Charlotte", extra=extra)))
+
+
+def поздние(показы: list) -> list[str]:
+    firsts = parse_live.first_shows(показы)
+    return [f"{r.start_kyiv:%H:%M} {r.program.channel_raw}" for d, r in показы
+            if parse_live.late_show(d, r, firsts) is not None]
+
+
+проверка("Tring Sport 2 в 19:55 и Sport 3 в 20:00 — оба эфир",
+         поздние([показ("2027-01-02T19:55", "Tring Sport 2"), показ("2027-01-02T20:00", "Sport 3")]), [])
+проверка("граница — `SAME_SHOW` (15 минут): ровно через 15 минут ещё эфир, через 16 — поздний показ",
+         (parse_live.SAME_SHOW.total_seconds() / 60,
+          поздние([показ("2027-01-02T19:55", "Tring Sport 2"), показ("2027-01-02T20:10", "Sport 3")]),
+          поздние([показ("2027-01-02T19:55", "Tring Sport 2"), показ("2027-01-02T20:11", "Sport 3")])),
+         (15.0, [], ["20:11 Sport 3"]))
+проверка("повтор той же пары ночью — поздний показ, как раньше",
+         поздние([показ("2027-01-02T20:00", "Sport 3"), показ("2027-01-03T02:00", "Sport 3")]), ["02:00 Sport 3"])
 
 print(f"\nпроверок: {зелёных + красных}, зелёных: {зелёных}, красных: {красных}")
 sys.exit(1 if красных else 0)

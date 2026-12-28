@@ -1349,11 +1349,18 @@ def late_show(domain: str, r, firsts: dict[tuple, datetime],
          по эталону (`kickoff_of`), а первый показ пары у сайта начался
          раньше этого матча больше чем на `MATCH_APART` — тот показ был
          показом другого матча этой пары (чемпионат 30.11 перед кубком
-         03.12) или записью, этому матчу он не «первый»."""
+         03.12) или записью, этому матчу он не «первый»;
+      5. (книга 237) показ, начавшийся не позже чем через `SAME_SHOW` после
+         первого: два канала одного вещателя ведут один эфир и начинают его
+         с разницей в минуты (ipko.tv 02.01: Tring Sport 2 в 19:55 и Sport 3
+         в 20:00, матч NBA в 20:00) — как правило 3 у `nearest_shows`.
+         Запись через считаные минуты после начала первого показа не
+         начинается. До книги 237 такой показ выживал, только пока сайт
+         писал пару на двух каналах по-разному."""
     if not guessed(domain, r) or _extra(r).get("same_show"):             # 1, 3
         return None
     first = firsts[show_key(domain, r)]
-    if r.start_kyiv <= first:                                            # 2
+    if r.start_kyiv <= first + SAME_SHOW:                                # 2, 5
         return None
     kick = kickoff_of(r) if kickoff_of is not None else None
     if kick is not None and kick - first > MATCH_APART:                  # 4
