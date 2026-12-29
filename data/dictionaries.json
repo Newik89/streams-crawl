@@ -740,7 +740,8 @@
       "name": "ACO Basket",
       "country": null,
       "aliases": [
-        "ΑΚΟ Μπάσκετ"
+        "ΑΚΟ Μπάσκετ",
+        "АКО Баскет"
       ]
     },
     {
@@ -12604,6 +12605,14 @@
       ]
     },
     {
+      "name": "Alshati A./El-Qurneh M.",
+      "country": null,
+      "aliases": [
+        "Альшати А./Эль-Курне М.",
+        "Альшаті А./Ель-Курне М."
+      ]
+    },
+    {
       "name": "Alshati A./Mohammed Y.",
       "country": null,
       "aliases": [
@@ -14050,6 +14059,7 @@
       "country": null,
       "aliases": [
         "Αμέρικα RJ U20",
+        "Америка РЖ U20",
         "Америка РЖ U20"
       ]
     },
@@ -14075,6 +14085,16 @@
         "Америка Натал U20",
         "Америка Натал U20",
         "Америка РН U20"
+      ]
+    },
+    {
+      "name": "America SE",
+      "country": null,
+      "aliases": [
+        "Αμέρικα ΣΕ (Bρα)",
+        "Америка СЕ",
+        "Америка СЕ (Бра)",
+        "Амеріка СЕ"
       ]
     },
     {
@@ -20005,6 +20025,15 @@
       ]
     },
     {
+      "name": "Asaba A./Ryan Ziegann S.",
+      "country": null,
+      "aliases": [
+        "Αζάμπα Α./Ράιαν Ζίεγκαν Σ.",
+        "Асаба А./Райан Зиганн С.",
+        "Асаба А./Раян Зіганн С."
+      ]
+    },
+    {
       "name": "Asaba A./Tumbas Kajgo K.",
       "country": null,
       "aliases": [
@@ -24077,6 +24106,7 @@
       "country": null,
       "aliases": [
         "Αβάι U20",
+        "Аваи U20",
         "Авай U20"
       ]
     },
@@ -29419,6 +29449,7 @@
       "aliases": [
         "Τέρκο",
         "Τέρκο (Πορ)",
+        "Барселуш",
         "Терсо",
         "Терсо (Пор)"
       ]
@@ -29432,6 +29463,7 @@
         "Barcelos Ž",
         "Τέρκο Γ",
         "Τέρκο Γ (Πορ)",
+        "Барселуш (Ж)",
         "Терсо (Ж)",
         "Терсо (Ж) (Пор)"
       ]
@@ -29730,7 +29762,8 @@
         "Barra FC Sub-20",
         "Μπάρα U20",
         "Бара ФК U20",
-        "Барра ФК U20"
+        "Барра ФК U20",
+        "ФК Барра U20"
       ]
     },
     {
@@ -30824,6 +30857,15 @@
         "Μπαρτόν Κ./Πόποβιτς Κ.",
         "Бартоне К./Попович К.",
         "Бартоне К./Попович К."
+      ]
+    },
+    {
+      "name": "Bartone K./Sziedat F.",
+      "country": null,
+      "aliases": [
+        "Μπαρτόν Κ./Σζιεντάτ Φ.",
+        "Бартоне К./Сідат Ф.",
+        "Бартоне К./Цидат Ф."
       ]
     },
     {
@@ -32688,6 +32730,15 @@
         "Beamish N. (Нзл)",
         "Бимиш Н.",
         "Біміш Н."
+      ]
+    },
+    {
+      "name": "Beamish N./Mehrotra A.",
+      "country": null,
+      "aliases": [
+        "Beamish N./Μεχρότα Α.",
+        "Бимиш Н./Мехротра А.",
+        "Біміш Н./Мехротра А."
       ]
     },
     {
@@ -34822,6 +34873,22 @@
       "aliases": [
         "Бен М. А./Gannouni M. S.",
         "Бен Мохамед А./Ганнуні М. С."
+      ]
+    },
+    {
+      "name": "Ben Mahmoud A./Ben Youssef A.",
+      "country": null,
+      "aliases": [
+        "Бен М. А./Бен Юссеф А.",
+        "Бен Мохамед А./Бен Юссеф А."
+      ]
+    },
+    {
+      "name": "Ben Youssef A.",
+      "country": null,
+      "aliases": [
+        "Бен Юссеф А.",
+        "Бен Юссеф А."
       ]
     },
     {
@@ -37346,6 +37413,7 @@
         "Bhatia K.",
         "Bhatia K. (Iνδ)",
         "Bhatia K. (Инд)",
+        "Бхатия К. (Инд)",
         "Бхатія К."
       ]
     },
@@ -37365,6 +37433,7 @@
       "aliases": [
         "Μπατία Ρ./Γιαμαλαπάλι Σ.",
         "Бхатия Р./Ямалапалли",
+        "Бхатия Р./Ямалапалли С.",
         "Бхатія Р./Ямалапаллі С."
       ]
     },
@@ -39824,7 +39893,8 @@
         "Onclin G.",
         "Μπλοκξ Α.",
         "Μπλοκξ Α. (Bελ)",
-        "Блокс А."
+        "Блокс А.",
+        "Блокс А. (Блг)"
       ]
     },
     {
@@ -48066,6 +48136,14 @@
       ]
     },
     {
+      "name": "Brun T. G./Mintz Z.",
+      "country": null,
+      "aliases": [
+        "Μπρουν Τ. Τ./Μιντζ Ζ.",
+        "Брун Т. Дж./Мінц З."
+      ]
+    },
+    {
       "name": "Bruna N.",
       "country": null,
       "aliases": [
@@ -52380,9 +52458,11 @@
       "name": "CSA",
       "country": null,
       "aliases": [
+        "CSA (Bρα)",
         "КСА",
         "КСА",
-        "ЦСА"
+        "ЦСА",
+        "ЦСА (Бра)"
       ]
     },
     {
@@ -54147,7 +54227,8 @@
       "country": null,
       "aliases": [
         "Καμακαριένσε U20",
-        "Камакариензе U20"
+        "Камакариензе U20",
+        "Камасариэнсе U20"
       ]
     },
     {
@@ -54765,8 +54846,10 @@
       "country": null,
       "aliases": [
         "Καμπινένσε",
+        "Καμπινένσε (Bρα)",
         "Кампинензе",
         "Кампиненсе",
+        "Кампиненсе (Бра)",
         "Кампіненсе"
       ]
     },
@@ -54912,7 +54995,8 @@
       "country": null,
       "aliases": [
         "Καναά U20",
-        "Канаа U20"
+        "Канаа U20",
+        "Канаан U20"
       ]
     },
     {
@@ -59734,7 +59818,8 @@
       "country": null,
       "aliases": [
         "Τσεράντο U20",
-        "Серадо ЕК U20"
+        "Серадо ЕК U20",
+        "Серрадо U20"
       ]
     },
     {
@@ -61100,6 +61185,7 @@
       "aliases": [
         "Σάντα Α./Νάκλο Θ.",
         "Чанта А./Naklo T.",
+        "Чанта А./Накло Т.",
         "Чанта А./Накло Т."
       ]
     },
@@ -61634,7 +61720,8 @@
         "Chartres K",
         "Chartres Ž",
         "Αβενίρ Σάρτρ Γ",
-        "Авенир Шартрез (Ж)"
+        "Авенир Шартрез (Ж)",
+        "Шартр (Ж)"
       ]
     },
     {
@@ -62799,7 +62886,18 @@
         "Чен Ти (Твн) ОТКАЗ",
         "Чень Т.",
         "Чень Т. (Tpe)",
-        "Чень Т. (Tpe) ВІДМОВА"
+        "Чень Т. (Tpe) ВІДМОВА",
+        "Чэнь Т.",
+        "Чэнь Т. (Твн)"
+      ]
+    },
+    {
+      "name": "Chen T./Koay H. S.",
+      "country": null,
+      "aliases": [
+        "Τσεν Τ./Κοάι Χ. Σ.",
+        "Чень Т./Коай Х. Ш.",
+        "Чэнь Т./Коай Х."
       ]
     },
     {
@@ -66340,7 +66438,17 @@
         "Ciocca G. (Ита)",
         "Τσιόκα Τ.",
         "Τσιόκα Τ. (Ιτα)",
+        "Чокка Дж.",
         "Чокка Дж."
+      ]
+    },
+    {
+      "name": "Ciocca G./Dorokhov I.",
+      "country": null,
+      "aliases": [
+        "Τσιόκα Τ./Dorokhov I.",
+        "Чокка Дж./Дорохов І.",
+        "Чокка Дж./Дорохов И."
       ]
     },
     {
@@ -68600,6 +68708,15 @@
       ]
     },
     {
+      "name": "Collignon K./Reilly F.",
+      "country": null,
+      "aliases": [
+        "Κολινιόν Κ./Ρέιλι Φ.",
+        "Коллиньон К./Райли Ф.",
+        "Колліньйон К./Райллі Ф."
+      ]
+    },
+    {
       "name": "Collignon K./Ulrich N.",
       "country": null,
       "aliases": [
@@ -69414,6 +69531,7 @@
       "name": "Comercial FC",
       "country": null,
       "aliases": [
+        "Комерсиал Тиете U20",
         "Комерсиал ФК"
       ]
     },
@@ -71168,6 +71286,7 @@
       "country": null,
       "aliases": [
         "Κοριτίμπα U20",
+        "Коритиба U20",
         "Коритиба U20"
       ]
     },
@@ -75731,7 +75850,8 @@
         "Da Costa R. (Ινσ)",
         "Da Costa R. (Инз)",
         "Да Коста Р.",
-        "Да Кошта Р."
+        "Да Кошта Р.",
+        "Да Кошта Р. (Инз)"
       ]
     },
     {
@@ -88596,6 +88716,15 @@
       ]
     },
     {
+      "name": "Dzhavakian Y./Funk A.",
+      "country": null,
+      "aliases": [
+        "Ντζαβακιάν Γ./Funk A.",
+        "Джавакян Ю./Фанк Е.",
+        "Джавакян Ю./Функ А."
+      ]
+    },
+    {
       "name": "Dzhavakian Y./Kirci K.",
       "country": null,
       "aliases": [
@@ -88791,6 +88920,7 @@
       "country": null,
       "aliases": [
         "Σάο Ζοσέ/Γιούνιμεντ/Βινάκ U20",
+        "Сан Жозе/Юнимед/Винак U20",
         "Сао Жозе U20"
       ]
     },
@@ -101444,6 +101574,13 @@
       ]
     },
     {
+      "name": "Fernando D./Shroff S.",
+      "country": null,
+      "aliases": [
+        "Фернандо Д./Шрофф С."
+      ]
+    },
+    {
       "name": "Fernando de la Mora",
       "country": null,
       "aliases": [
@@ -105636,6 +105773,7 @@
       "country": null,
       "aliases": [
         "Φρανκάνα U20",
+        "Франкана U20",
         "Франкана U20"
       ]
     },
@@ -108910,7 +109048,17 @@
         "Gadoiu A. C.",
         "Gadoiu A. C.",
         "Γκαντόιου Α. Κ.",
-        "Гадою А. К."
+        "Гадою А. К.",
+        "Гэдою А. К."
+      ]
+    },
+    {
+      "name": "Gadoiu A. C./Ionel N. D.",
+      "country": null,
+      "aliases": [
+        "Γκαντόιου Α. Κ./Ιονέλ Ν. Ν.",
+        "Гадою А. К./Йонел Н. Д.",
+        "Гэдою А. К./Ионел Н. Д."
       ]
     },
     {
@@ -109464,7 +109612,8 @@
       "aliases": [
         "Galitos Barreiro (Пор)",
         "Γκαλίτος Μπαρέιρο",
-        "Γκαλίτος Μπαρέιρο (Πορ)"
+        "Γκαλίτος Μπαρέιρο (Πορ)",
+        "Галитуш Баррейру"
       ]
     },
     {
@@ -116095,6 +116244,8 @@
         "Golovina M.",
         "Golovina M. (Κοσ)",
         "Golovina M. (Мир)",
+        "Головина М.",
+        "Головина М. (Мир)",
         "Головіна М."
       ]
     },
@@ -116103,6 +116254,15 @@
       "country": null,
       "aliases": [
         "Головіна М./Мілованова В."
+      ]
+    },
+    {
+      "name": "Golovina M./Nepliy E.",
+      "country": null,
+      "aliases": [
+        "Golovina M./Νέπλιγι Ε.",
+        "Головина М./Неплий Э.",
+        "Головіна М./Неплій Е."
       ]
     },
     {
@@ -117386,6 +117546,14 @@
       ]
     },
     {
+      "name": "Goto R./Yamazaki I.",
+      "country": null,
+      "aliases": [
+        "Гото Р./Ямадзаки И.",
+        "Гото Р./Ямадзакі І."
+      ]
+    },
+    {
       "name": "Goto R./Zhiyenbayeva S.",
       "country": null,
       "aliases": [
@@ -117749,7 +117917,8 @@
         "Grambling St. F",
         "Grambling St. K",
         "Grambling St. Ž",
-        "Γκράμπλινγκ Στ. Γ"
+        "Γκράμπλινγκ Στ. Γ",
+        "Грамблинг Стэйт (Ж)"
       ]
     },
     {
@@ -127130,7 +127299,8 @@
       "country": null,
       "aliases": [
         "Χέλσινγκιν ΝΜΚΓ",
-        "Хельсинки НМКВ"
+        "Хельсинки НМКВ",
+        "Хельсинки НМКЮ"
       ]
     },
     {
@@ -136849,6 +137019,7 @@
       "aliases": [
         "Ingale P./Λούικαμ Τ.",
         "Ingale P./Луйхам Дж.",
+        "Ингале П./Луйхам Дж.",
         "Пуджа І./Лукхам Дж."
       ]
     },
@@ -137935,6 +138106,8 @@
       "aliases": [
         "Ιονέλ Ν. Ν.",
         "Ιονέλ Ν. Ν. (Ρου)",
+        "Ионел Н. Д.",
+        "Ионел Н. Д. (Рум)",
         "Ионел Н.-Д.",
         "Ионел Н.-Д. (Рум)",
         "Йонел Н. Д."
@@ -139443,7 +139616,8 @@
       "aliases": [
         "İstanbul BB",
         "Ιστανμπούλ BB",
-        "Истанбул ББ"
+        "Истанбул ББ",
+        "Стамбул ББ"
       ]
     },
     {
@@ -141224,7 +141398,8 @@
         "Jacksonville St. F",
         "Jacksonville St. K",
         "Jacksonville St. Ž",
-        "Τζάκσονβιλ Στ. Γ"
+        "Τζάκσονβιλ Στ. Γ",
+        "Джэксонвилл Стэйт (Ж)"
       ]
     },
     {
@@ -141407,6 +141582,7 @@
         "Jadhav A. (Iνδ)",
         "Jadhav A. (Инд)",
         "Джадхав А.",
+        "Джадхав А.",
         "Джадхав А. (Инд)"
       ]
     },
@@ -141415,6 +141591,14 @@
       "country": null,
       "aliases": [
         "Джадхав А./Нагарадж Х. Н."
+      ]
+    },
+    {
+      "name": "Jadhav A./Narayan Sonkusare A.",
+      "country": null,
+      "aliases": [
+        "Джадхав А./Narayan Sonkusare A.",
+        "Джадхав А./Нараян Сонкусаре А."
       ]
     },
     {
@@ -145126,7 +145310,8 @@
       "country": null,
       "aliases": [
         "Χοσέ Μπονιφάτσιο U20",
-        "Жозе Бонифасио ЕК U20"
+        "Жозе Бонифасио ЕК U20",
+        "Жозе Бонифасиу U20"
       ]
     },
     {
@@ -146131,7 +146316,8 @@
         "Jyvaskyla BA F",
         "Jyvaskyla BA K",
         "Jyvaskyla BA Ž",
-        "Γιβάσκιλα Γ"
+        "Γιβάσκιλα Γ",
+        "Йювяскюля БА (Ж)"
       ]
     },
     {
@@ -157882,7 +158068,8 @@
         "Kouvot F",
         "Kouvot K",
         "Kouvot Ž",
-        "Kouvot Γ"
+        "Kouvot Γ",
+        "Коувот (Ж)"
       ]
     },
     {
@@ -160138,6 +160325,14 @@
       ]
     },
     {
+      "name": "Kuharenko P./Reguer A.",
+      "country": null,
+      "aliases": [
+        "Кухаренко П./Реге А.",
+        "Кухаренко П./Регер А."
+      ]
+    },
+    {
       "name": "Kuhl C.",
       "country": null,
       "aliases": [
@@ -160463,7 +160658,8 @@
         "Kumasaka T. (Япо)",
         "Κουμασάκα Τ.",
         "Κουμασάκα Τ. (Ιαπ)",
-        "Кумасака Т."
+        "Кумасака Т.",
+        "Кумасака Т. (Япо)"
       ]
     },
     {
@@ -163207,6 +163403,14 @@
         "Lai C. K./Сарксян Д.",
         "Лай Ц. К./Сарксян Д.",
         "Лай Ч. К./Сарксян Д."
+      ]
+    },
+    {
+      "name": "Lai C. K./Vishenchuk Vishenko D.",
+      "country": null,
+      "aliases": [
+        "Лай Ц. К./Вишенчук-Вишенько Д.",
+        "Лай Ч. К./Вишенчук-Вишенько Д."
       ]
     },
     {
@@ -167961,7 +168165,16 @@
         "Leong S. L. X.",
         "Leong S. L. X. (Μλσ)",
         "Leong S. L. X. (Млз)",
-        "Леон Ш. Л. С."
+        "Леон Ш. Л. С.",
+        "Леонг С. Л."
+      ]
+    },
+    {
+      "name": "Leong S. L. X./Rachapudi P.",
+      "country": null,
+      "aliases": [
+        "Леон Ш. Л. С./Рачапуді П.",
+        "Леонг С. Л./Рачапуди П."
       ]
     },
     {
@@ -172407,7 +172620,8 @@
       "name": "Lliria",
       "country": null,
       "aliases": [
-        "Λιρία"
+        "Λιρία",
+        "Льирия"
       ]
     },
     {
@@ -178716,6 +178930,7 @@
       "country": null,
       "aliases": [
         "Μαγκουάρι",
+        "Магуари",
         "Магуари",
         "Магуарі"
       ]
@@ -185122,6 +185337,14 @@
       ]
     },
     {
+      "name": "Maurice H./Ngijol C. P.",
+      "country": null,
+      "aliases": [
+        "Морис У./Нгижоль К. П.",
+        "Хейс М./Нгіжоль К. П."
+      ]
+    },
+    {
       "name": "Maurice H./Raynel A.",
       "country": null,
       "aliases": [
@@ -185799,7 +186022,8 @@
       "country": null,
       "aliases": [
         "Victoria Mboko",
-        "Μποκό Β. (Καν)"
+        "Μποκό Β. (Καν)",
+        "Мбоко В. (Кан)"
       ]
     },
     {
@@ -186980,6 +187204,7 @@
       "country": null,
       "aliases": [
         "Μέια Νοϊτέ U20",
+        "Мейя Нойте U20",
         "Мея Нойте U20"
       ]
     },
@@ -189462,6 +189687,7 @@
       "name": "Mid-America Christian W",
       "country": null,
       "aliases": [
+        "Mid-America Christian (Ж)",
         "Mid-America Christian F",
         "Mid-America Christian K",
         "Mid-America Christian Ž",
@@ -190194,7 +190420,8 @@
         "Milano Basket Stars F",
         "Milano Basket Stars K",
         "Milano Basket Stars Ž",
-        "Μιλάνο Μπάσκετ Σταρς Γ"
+        "Μιλάνο Μπάσκετ Σταρς Γ",
+        "Милано Баскет Старс (Ж)"
       ]
     },
     {
@@ -193078,7 +193305,8 @@
       "name": "Molina Basket",
       "country": null,
       "aliases": [
-        "Μολίνα"
+        "Μολίνα",
+        "Молина Баскет"
       ]
     },
     {
@@ -194057,7 +194285,8 @@
       "aliases": [
         "Μόντε Ροράιμα U20",
         "Монте Рораима U20",
-        "Монте Рорайма U20"
+        "Монте Рорайма U20",
+        "Монте-Рорайма U20"
       ]
     },
     {
@@ -196819,6 +197048,15 @@
         "Μιούλερ Κ./Σεν Ν.",
         "Мюллер К./Senn N.",
         "Мюллер К./Зенн Н."
+      ]
+    },
+    {
+      "name": "Mueller C./Sharma A.",
+      "country": null,
+      "aliases": [
+        "Μιούλερ Κ./Σάρμα Α.",
+        "Мюллер К./Шарма А.",
+        "Мюллер К./Шарма А."
       ]
     },
     {
@@ -199799,6 +200037,7 @@
         "Νάκλο Θ.",
         "Νάκλο Θ. (Ταϊ)",
         "Накло Т.",
+        "Накло Т.",
         "Накло Т. (Таи)"
       ]
     },
@@ -200511,6 +200750,14 @@
         "Ναρατιβάτ",
         "Наратиуат",
         "Наратхіват"
+      ]
+    },
+    {
+      "name": "Narayan Sonkusare A.",
+      "country": null,
+      "aliases": [
+        "Narayan Sonkusare A.",
+        "Нараян Сонкусаре А."
       ]
     },
     {
@@ -205092,6 +205339,7 @@
         "Νιτούρ Α. Ν.",
         "Νιτούρ Α. Ν. (Iνδ)",
         "Ниттуре А. Д.",
+        "Ниттуре А. Д. (Инд)",
         "Ніттуре А. Д."
       ]
     },
@@ -205915,6 +206163,7 @@
       "country": null,
       "aliases": [
         "Νοροέστε U20",
+        "Нороесте U20",
         "Нороесте U20"
       ]
     },
@@ -211273,6 +211522,7 @@
       "country": null,
       "aliases": [
         "Ολίμπικο U20",
+        "Олимпико U20",
         "Олимпико ЕК U20"
       ]
     },
@@ -212129,6 +212379,7 @@
       "name": "Omarkhanov A./Rahmani K.",
       "country": null,
       "aliases": [
+        "Омарханов А./Рахмани К.",
         "Омарханов А./Рахмані К."
       ]
     },
@@ -217114,7 +217365,8 @@
         "Pallacanestro Torino F",
         "Pallacanestro Torino K",
         "Pallacanestro Torino Ž",
-        "Παλακανέστρο Τορίνο Γ"
+        "Παλακανέστρο Τορίνο Γ",
+        "Паллаканестро Торино (Ж)"
       ]
     },
     {
@@ -218093,7 +218345,8 @@
       "name": "Pantterit",
       "country": null,
       "aliases": [
-        "Πάντεριτ"
+        "Πάντεριτ",
+        "Панттерит"
       ]
     },
     {
@@ -219768,6 +220021,7 @@
       "country": null,
       "aliases": [
         "Патил С./Tamhankar B.",
+        "Патил С./Тамханкар Б.",
         "Патіл С./Тамханкар Б."
       ]
     },
@@ -220014,6 +220268,7 @@
         "Paulinense Sub-20",
         "Παουλινένσε U20",
         "Паулинензе U20",
+        "Паулиненсе U20",
         "Пауліненсе U20"
       ]
     },
@@ -220040,7 +220295,8 @@
       "country": null,
       "aliases": [
         "Παουλιστάνο U20",
-        "Паулистано ФК U20"
+        "Паулистано ФК U20",
+        "ФК Паулистано U20"
       ]
     },
     {
@@ -220574,7 +220830,8 @@
         "PeKa II F",
         "PeKa II K",
         "PeKa II Ž",
-        "Κότκα Πέλι Καρούτ II Γ"
+        "Κότκα Πέλι Καρούτ II Γ",
+        "ПеКа II (Ж)"
       ]
     },
     {
@@ -231716,7 +231973,8 @@
       "name": "Pyrinto Akatemia",
       "country": null,
       "aliases": [
-        "Πυρίντο Ακατέμια"
+        "Πυρίντο Ακατέμια",
+        "Пиринто Акатемия"
       ]
     },
     {
@@ -233745,6 +234003,7 @@
         "Rachapudi P.",
         "Rachapudi P. (Iνδ)",
         "Rachapudi P. (Инд)",
+        "Рачапуди П.",
         "Рачапуді П."
       ]
     },
@@ -234669,7 +234928,8 @@
       "name": "Raholan Pyrkiva",
       "country": null,
       "aliases": [
-        "Ραχολάν Πιρκίβα"
+        "Ραχολάν Πιρκίβα",
+        "Рахолан Пюркивя"
       ]
     },
     {
@@ -236036,8 +236296,10 @@
       "country": null,
       "aliases": [
         "Ράγιο Καντάμπρια",
+        "Ράγιο Καντάμπρια (Ισπ)",
         "Райо Кантабрия",
         "Райо Кантабрия",
+        "Райо Кантабрия (Исп)",
         "Райо Кантабрія"
       ]
     },
@@ -236747,6 +237009,7 @@
       "country": null,
       "aliases": [
         "Ρεάλ Σόκερ U20",
+        "Реал Соккер U20",
         "Реал Сокър U20"
       ]
     },
@@ -237520,6 +237783,7 @@
       "country": null,
       "aliases": [
         "Ρεφερέντσια U20",
+        "Референсия U20",
         "Референсия U20",
         "Референсія U20"
       ]
@@ -247993,6 +248257,7 @@
       "aliases": [
         "Σαμαλεσβάρι",
         "Самалесвари СК",
+        "Самалесвари СК",
         "Самалесварі"
       ]
     },
@@ -249955,7 +250220,8 @@
         "Αλιάντσα Σανγκάλος",
         "Αλιάντσα Σανγκάλος (Πορ)",
         "Сагналуш",
-        "Сагналуш (Пор)"
+        "Сагналуш (Пор)",
+        "Сангалюш"
       ]
     },
     {
@@ -251033,6 +251299,7 @@
       "aliases": [
         "Σάο Γιοσίνσε",
         "Сан-Жозеенсе",
+        "Сан-Жозеэнсе",
         "Сао Жозеенсе"
       ]
     },
@@ -261114,6 +261381,7 @@
       "country": null,
       "aliases": [
         "SLASK",
+        "SLASK WROCLAW",
         "Slask",
         "Slask",
         "Slask",
@@ -265361,7 +265629,8 @@
         "Southern Jaguars F",
         "Southern Jaguars K",
         "Southern Jaguars Ž",
-        "Σάουδερν Γ"
+        "Σάουδερν Γ",
+        "Саутерн Джагуарс (Ж)"
       ]
     },
     {
@@ -266860,7 +267129,8 @@
         "Spirou Basket F",
         "Spirou Basket K",
         "Spirou Basket Ž",
-        "Σπίρου Μπάσκετ Γ"
+        "Σπίρου Μπάσκετ Γ",
+        "Спиру Баскет (Ж)"
       ]
     },
     {
@@ -267606,6 +267876,7 @@
       "country": null,
       "aliases": [
         "Σπόρτι",
+        "Спорти",
         "Спорти",
         "Спорті"
       ]
@@ -276145,7 +276416,8 @@
       "name": "Tainan TSG GhostHawks",
       "country": null,
       "aliases": [
-        "Ταϊνάν Γκόστχοκς"
+        "Ταϊνάν Γκόστχοκς",
+        "Тайнань Ти-Эс-Джи Гоустхокс"
       ]
     },
     {
@@ -276475,7 +276747,8 @@
       "country": null,
       "aliases": [
         "Такахата Р./Танге С.",
-        "Такахата Р./Танге С. WO"
+        "Такахата Р./Танге С. WO",
+        "Такахата Р./Тангэ С."
       ]
     },
     {
@@ -276805,6 +277078,7 @@
       "aliases": [
         "Tamhankar B.",
         "Tamhankar B.",
+        "Тамханкар Б.",
         "Тамханкар Б."
       ]
     },
@@ -277233,7 +277507,8 @@
         "Tange S. (Ιαπ)",
         "Tange S. (Япо)",
         "Танге С.",
-        "Танге С. WO"
+        "Танге С. WO",
+        "Тангэ С."
       ]
     },
     {
@@ -280588,7 +280863,8 @@
         "TikS F",
         "TikS K",
         "TikS Ž",
-        "TikS Γ"
+        "TikS Γ",
+        "ТикС (Ж)"
       ]
     },
     {
@@ -280929,7 +281205,8 @@
       "country": null,
       "aliases": [
         "Τιρόλ U20",
-        "Тирол U20"
+        "Тирол U20",
+        "Тироль U20"
       ]
     },
     {
@@ -284402,6 +284679,7 @@
         "Trismuwantara G. (Инз)",
         "Trismuwantara G. (Инз) ОТКАЗ",
         "Трисмувантара Г.",
+        "Трисмувантара Г. (Инз)",
         "Трісмувантара Г.",
         "Трісмувантара Г. (Ina)",
         "Трісмувантара Г. (Ina) ВІДМОВА"
@@ -284759,9 +285037,11 @@
       "aliases": [
         "Tropezón",
         "Τροπεζόν",
+        "Τροπεζόν (Ισπ)",
         "Тропесон",
         "Тропесон",
-        "Тропесон"
+        "Тропесон",
+        "Тропесон (Исп)"
       ]
     },
     {
@@ -287601,7 +287881,8 @@
         "UMass F",
         "UMass K",
         "UMass Ž",
-        "Μίνουτμεν Μασαχουσέτης Γ"
+        "Μίνουτμεν Μασαχουσέτης Γ",
+        "ЮМасс (Ж)"
       ]
     },
     {
@@ -290034,6 +290315,7 @@
         "Uniao Carmolandense Sub-20",
         "Ουνιάο Καρμολαντένσε U20",
         "Униао Кармоландензе U20",
+        "Униао Кармоланденсе U20",
         "Уніау Кармоланденсе U20"
       ]
     },
@@ -290098,6 +290380,7 @@
       "country": null,
       "aliases": [
         "Ουνιάο Μόγκι U20",
+        "Униао Моги U20",
         "Униао Моги U20"
       ]
     },
@@ -298346,7 +298629,8 @@
         "Virtus Cagliari F",
         "Virtus Cagliari K",
         "Virtus Cagliari Ž",
-        "Βίρτους Κάλιαρι Γ"
+        "Βίρτους Κάλιαρι Γ",
+        "Виртус Кальяри (Ж)"
       ]
     },
     {
@@ -298958,6 +299242,7 @@
       "country": null,
       "aliases": [
         "Βιτόρια U20",
+        "Витория U20",
         "Витория U20"
       ]
     },
@@ -299921,7 +300206,8 @@
       "country": null,
       "aliases": [
         "Βοτουπορανγκουένσε U20",
-        "Вотупорангенсе U20"
+        "Вотупорангенсе U20",
+        "Вотупорангуэнсе U20"
       ]
     },
     {
@@ -307386,6 +307672,16 @@
       ]
     },
     {
+      "name": "Yashina E./Zaytseva K.",
+      "country": null,
+      "aliases": [
+        "Jaszyna J./Zaytseva K.",
+        "Γιασίνα Ε./Ζαΐτσεβα Ξ.",
+        "Яшина Є./Зайцева К.",
+        "Яшина Е./Зайцева К."
+      ]
+    },
+    {
       "name": "Yastremska D.",
       "country": null,
       "aliases": [
@@ -310089,6 +310385,7 @@
       "name": "Zaytseva K.",
       "country": null,
       "aliases": [
+        "Zaytseva K.",
         "Zaytseva K.",
         "Ζαΐτσεβα Ξ.",
         "Ζαΐτσεβα Ξ. (Κοσ)",
@@ -320730,7 +321027,8 @@
       "aliases": [
         "BRAZÍLIA: Paranaense",
         "ΒΡΑΖΙΛΙΑ: Παραναένσε",
-        "БРАЗИЛИЯ: Паранаензе"
+        "БРАЗИЛИЯ: Паранаензе",
+        "БРАЗИЛИЯ: Паранаенсе"
       ]
     },
     {
@@ -339439,6 +339737,23 @@
       ]
     },
     {
+      "name": "ITF MEN - DOUBLES: M15 Monastir 54 (Tunisia), hard",
+      "slug": "itf-men-doubles-m15-monastir-54-tunisia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M15 Monastir 54 (Tunus), sert",
+        "ITF FÉRFI - PÁROS: M15 Monastir 54 (Tunézia), kemény",
+        "ITF MASCULIN - DUBLU: M15 Monastir 54 (Tunisia), suprafață dură",
+        "ITF MUŽI - ČTYŘHRY: M15 Monastir 54 (Tunisko), tvrdý povrch",
+        "ITF MUŽI - ŠTVORHRY: M15 Monastir 54 (Tunisko), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - DEBEL: M15 Monastir 54 (Tunezja), twarda",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M15 Monastir 54 (Τυνησία), σκληρή",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M15 Monastir 54 (Тунис), хард",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M15 Monastir 54 (Туніс), хард"
+      ]
+    },
+    {
       "name": "ITF MEN - DOUBLES: M15 Naples, FL 4 (USA), clay",
       "slug": "itf-men-doubles-m15-naples-fl-4-usa-clay",
       "sport": "T",
@@ -340359,6 +340674,23 @@
         "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Austin, TX (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Austin, TX (США), хард",
         "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Austin, TX (США), хард"
+      ]
+    },
+    {
+      "name": "ITF MEN - DOUBLES: M25 Bali (Indonesia), hard",
+      "slug": "itf-men-doubles-m25-bali-indonesia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - ÇİFT: M25 Bali (Endonezya), sert",
+        "ITF FÉRFI - PÁROS: M25 Bali (Indonézia), kemény",
+        "ITF MASCULIN - DUBLU: M25 Bali (Indonesia), suprafață dură",
+        "ITF MUŽI - ČTYŘHRY: M25 Bali (Indonésie), tvrdý povrch",
+        "ITF MUŽI - ŠTVORHRY: M25 Bali (Indonézia), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - DEBEL: M25 Bali (Indonezja), twarda",
+        "ITF ΑΝΔΡΕΣ - ΔΙΠΛΑ: M25 Bali (Ινδονησία), σκληρή",
+        "ITF МУЖЧИНЫ - ПАРНЫЙ РАЗРЯД: M25 Bali (Индонезия), хард",
+        "ITF ЧОЛОВІКИ - ПАРНИЙ РОЗРЯД: M25 Bali (Індонезія), хард"
       ]
     },
     {
@@ -343476,6 +343808,23 @@
         "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Austin, TX (ΗΠΑ), σκληρή",
         "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Austin, TX (США), хард",
         "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Austin, TX (США), хард"
+      ]
+    },
+    {
+      "name": "ITF MEN - SINGLES: M25 Bali (Indonesia), hard",
+      "slug": "itf-men-singles-m25-bali-indonesia-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF ERKEKLER - TEK: M25 Bali (Endonezya), sert",
+        "ITF FÉRFI - EGYÉNI: M25 Bali (Indonézia), kemény",
+        "ITF MASCULIN - SIMPLU: M25 Bali (Indonesia), suprafață dură",
+        "ITF MUŽI - DVOJHRY: M25 Bali (Indonézia), tvrdý povrch",
+        "ITF MUŽI - DVOUHRY: M25 Bali (Indonésie), tvrdý povrch",
+        "ITF MĘŻCZYŹNI - SINGIEL: M25 Bali (Indonezja), twarda",
+        "ITF ΑΝΔΡΕΣ - ΜΟΝΑ: M25 Bali (Ινδονησία), σκληρή",
+        "ITF МУЖЧИНЫ - ОДИНОЧНЫЙ РАЗРЯД: M25 Bali (Индонезия), хард",
+        "ITF ЧОЛОВІКИ - ОДИНОЧНИЙ РОЗРЯД: M25 Bali (Індонезія), хард"
       ]
     },
     {
@@ -346640,6 +346989,23 @@
         "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W35 Pune (Індія), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W35 Pune (Индия), хард",
         "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W35 Пуна (Индия), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - DOUBLES: W35 Pune 2 (India), hard",
+      "slug": "itf-women-doubles-w35-pune-2-india-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - ÇİFT: W35 Pune 2 (Hindistan), sert",
+        "ITF FEMININ - DUBLU: W35 Pune 2 (India), suprafață dură",
+        "ITF KOBIETY - DEBEL: W35 Pune 2 (Indie), twarda",
+        "ITF NŐI - PÁROS: W35 Pune 2 (India), kemény",
+        "ITF ŽENY - ČTYŘHRY: W35 Pune 2 (Indie), tvrdý povrch",
+        "ITF ŽENY - ŠTVORHRY: W35 Pune 2 (India), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΔΙΠΛΑ: W35 Pune 2 (Ινδία), σκληρή",
+        "ITF ЖІНКИ - ПАРНИЙ РОЗРЯД: W35 Pune 2 (Індія), хард",
+        "ITF ЖЕНЩИНЫ - ПАРНЫЙ РАЗРЯД: W35 Pune 2 (Индия), хард"
       ]
     },
     {
@@ -349897,6 +350263,23 @@
         "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W35 Pune (Індія), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W35 Pune (Индия), хард",
         "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W35 Пуна (Индия), хард"
+      ]
+    },
+    {
+      "name": "ITF WOMEN - SINGLES: W35 Pune 2 (India), hard",
+      "slug": "itf-women-singles-w35-pune-2-india-hard",
+      "sport": "T",
+      "country": null,
+      "aliases": [
+        "ITF BAYANLAR - TEK: W35 Pune 2 (Hindistan), sert",
+        "ITF FEMININ - SIMPLU: W35 Pune 2 (India), suprafață dură",
+        "ITF KOBIETY - SINGIEL: W35 Pune 2 (Indie), twarda",
+        "ITF NŐI - EGYÉNI: W35 Pune 2 (India), kemény",
+        "ITF ŽENY - DVOJHRY: W35 Pune 2 (India), tvrdý povrch",
+        "ITF ŽENY - DVOUHRY: W35 Pune 2 (Indie), tvrdý povrch",
+        "ITF ΓΥΝΑΙΚΕΣ - ΜΟΝΑ: W35 Pune 2 (Ινδία), σκληρή",
+        "ITF ЖІНКИ - ОДИНОЧНИЙ РОЗРЯД: W35 Pune 2 (Індія), хард",
+        "ITF ЖЕНЩИНЫ - ОДИНОЧНЫЙ РАЗРЯД: W35 Pune 2 (Индия), хард"
       ]
     },
     {
@@ -378801,7 +379184,6 @@
     "Telstar": "F",
     "Temp Sumz Revda": "B",
     "Temple": "B",
-    "Tenerife": "B",
     "Tennessee": "B",
     "Tennessee Volunteers W": "B",
     "Teplice": "F",
@@ -381427,6 +381809,18 @@
     },
     {
       "alias": "FC Barcelona",
+      "lang": "be bg bs cs da el es fi he hr hu lt nl no ro ru sq sr sv tr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "allente.no, cosmotetv.gr, digisport.ro",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта F",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
       "lang": "be bg bs cs da el es fi he hr lt nl no ro ru sq sr sv tr",
       "class": "двусмысленно",
       "team": null,
@@ -381668,6 +382062,18 @@
     {
       "alias": "FC Barcelona",
       "lang": "bg bs cs de el es he hr lt sq sr",
+      "class": "двусмысленно",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy, ipko.tv, magentatv.de",
+      "led_to": "Barcelona | Baskonia",
+      "truth": "Barcelona",
+      "note": "вид спорта B",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "FC Barcelona",
+      "lang": "bg bs cs de el es he hr lt sq sr tr",
       "class": "двусмысленно",
       "team": null,
       "source_domain": "epg.cyta.com.cy, ipko.tv, magentatv.de",
@@ -398132,8 +398538,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "teleman.pl",
-      "led_to": "Arriva LOTTO Twarde Pierniki Toruń - Anwil Włocławek",
-      "truth": "Toruń - Anwil Włocławek",
+      "led_to": "Arriva LOTTO Twarde Pierniki Toruń - Dziki Warszawa",
+      "truth": "Toruń - Dziki Warszawa",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -398824,8 +399230,8 @@
       "class": "лишнее перед хозяевами",
       "team": null,
       "source_domain": "teleman.pl",
-      "led_to": "ORLEN Zastal Zielona Góra - King Szczecin",
-      "truth": "Zielona Góra - King Szczecin",
+      "led_to": "ORLEN Zastal Zielona Góra - MKS Dąbrowa Górnicza",
+      "truth": "Zielona Góra - MKS Dąbrowa Górnicza",
       "note": "срезано у пары, раз за сбор: 1",
       "answered_by": "программа",
       "seen_with": [
@@ -400013,7 +400419,8 @@
       "seen_with": [
         "dania",
         "kazachstan",
-        "szwajcaria"
+        "szwajcaria",
+        "włochy"
       ]
     },
     {
@@ -400965,6 +401372,18 @@
     {
       "alias": "Tiete U20 - Macapa U20",
       "lang": "el",
+      "class": "пара",
+      "team": null,
+      "source_domain": null,
+      "led_to": "Tiete U20 - Macapa U20",
+      "truth": null,
+      "note": "каноническое имя — пара матча, команда не заведена",
+      "answered_by": "программа",
+      "seen_with": []
+    },
+    {
+      "alias": "Tiete U20 - Macapa U20",
+      "lang": "ru",
       "class": "пара",
       "team": null,
       "source_domain": null,
