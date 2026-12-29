@@ -73,6 +73,11 @@ _WOMEN_BY_LANG: tuple = (
     # общие: английское, «(w)» и «(F)»/«(FEM)» — так пишут movistar, ipko,
     # allente, sporttv («Denmark - Germany (F)», книга 086)
     (None, r"\bwomen'?s?\b|\(w\)|\(f\)|\(fem\)"),
+    # мексиканское «femenil» — имя собственное лиги («Liga MX Femenil»,
+    # «América Femenil»): так её пишут сайты на любом языке, поэтому слово
+    # общее; в других языках такого слова нет (книга 239, владелец 29.12:
+    # «должно давать»)
+    (None, r"\bfemenil(?:es)?\b"),
     (("pl",), r"\bkobiet\w*\b"),
     # испанский, португальский, румынский, французский, итальянский:
     # femenino/feminino/feminin; французское пишется со значком — «féminin»,

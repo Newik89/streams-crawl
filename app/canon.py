@@ -2509,8 +2509,85 @@ def queue_decision(conn: sqlite3.Connection, game: dict, ref: dict,
     return True, ""
 
 
+def alias_lang(source: str, text: str) -> str | None:
+    """Книга 240 (слово владельца 29.12.2026: «почему язык не указан, если мы
+    ведём словарь?» — «да, писать»): язык написания, которое программа
+    запоминает с сайта сама. Правила по порядку:
+      Я1. сайт без языка в `site_lang.SITE_LANGS` (или сайт неизвестен) —
+          языка нет (None);
+      Я2. написание не латиницей: язык — тот ЕДИНСТВЕННЫЙ язык сайта, что
+          пишется этой письменностью («Τσέλσι» у ert.gr → el); у сайта таких
+          нет, а письменность знает один язык (иврит, греческий, арабский) —
+          он; иначе языка нет (русская строка на литовском tv3.lt: кириллица —
+          семь языков, какой из них — неизвестно);
+      Я3. написание латиницей, у сайта ровно один язык, и он латинский —
+          этот язык («Bayern Monachium» у teleman.pl → pl);
+      Я4. иначе языка нет: у сайта несколько языков (сербохорватские,
+          sports.kz) или сайт пишет не латиницей, а имя латинское (sport5:
+          «Real Madrid» — не иврит).
+    Язык здесь — «на сайте какого языка так пишут»: по нему словарь выбирает
+    хозяина спорного написания (`dictionary.TeamNames`, правило С1)."""
+    own = site_lang.SITE_LANGS.get(site_lang._bare(source))
+    if not own:                                                          # Я1
+        return None
+    script = [langs for letters, langs in site_lang._SCRIPTS
+              if letters.search(text or "")]
+    if script:                                                           # Я2
+        if len(script) > 1:
+            return None
+        hit = [x for x in own if x in script[0]]
+        if len(hit) == 1:
+            return hit[0]
+        return script[0][0] if not hit and len(script[0]) == 1 else None
+    if len(own) == 1 and not any(own[0] in langs                        # Я3
+                                 for _letters, langs in site_lang._SCRIPTS):
+        return own[0]
+    return None                                                          # Я4
+
+
+def game_lang(game: dict, text: str) -> str | None:
+    """Книга 240, Я5: язык написания ИГРЫ (склеенное имя, подпись лиги) —
+    когда ВСЕ сайты игры дают один и тот же язык (`alias_lang`). Хоть один
+    сайт без языка или языки разные — языка нет: чьё это написание,
+    неизвестно. Записей нет — языка нет."""
+    found = {alias_lang(e.get("source") or "", text)
+             for e in (game or {}).get("entries") or []}
+    return next(iter(found)) if len(found) == 1 else None
+
+
+#: ответ `_fresh_lang`: написание с этим языком у хозяина уже лежит
+KNOWN = "уже лежит"
+
+
+def _fresh_lang(conn: sqlite3.Connection, table: str, owners: str, key: str,
+                alias: str, canon: str, lang: str | None) -> str | None:
+    """Книга 240, Я6: язык пишется только НОВОМУ написанию. По порядку:
+      а) языка нет — None: учим без языка, как раньше;
+      б) написание С ЭТИМ языком у этого хозяина уже лежит — `KNOWN`: учить
+         нечего (иначе каждая следующая заливка дописывала бы рядом копию
+         без языка);
+      в) написание у этого хозяина лежит иначе (без языка или с другим
+         языком) — None: как раньше. Прежние записи не трогаем; написание,
+         встреченное на сайтах двух языков, получает запись без языка —
+         «на любом языке»;
+      г) написание с этим языком держит ДРУГОЙ хозяин — None: иначе база
+         молча отбросила бы запись (`UNIQUE(alias, lang)`), и спорное имя не
+         выучилось бы;
+      д) иначе — язык."""
+    if not lang:                                                          # а
+        return None
+    rows = conn.execute(
+        f"SELECT a.lang, o.canonical_name FROM {table} a "
+        f"JOIN {owners} o ON o.id = a.{key} WHERE a.alias = ?", (alias,)).fetchall()
+    if any(r[0] == lang and r[1] == canon for r in rows):                 # б
+        return KNOWN
+    if any(r[1] == canon or r[0] == lang for r in rows):                  # в, г
+        return None
+    return lang                                                           # д
+
+
 def _program_learns(conn: sqlite3.Connection, mine: str, canon: str,
-                    why: str) -> bool:
+                    why: str, lang: str | None = None) -> bool:
     """Закрепить алиас mine → canon как ОТВЕТ ПРОГРАММЫ, а не молча: строка
     в очереди «Названия» сразу закрывается с пометкой
     «ответила программа: <why>» — владелец видит её во вкладке «Ответила
@@ -2541,12 +2618,13 @@ def _program_learns(conn: sqlite3.Connection, mine: str, canon: str,
         return False
     причина = why.removeprefix("программа: ").strip() or why
     dictionary.resolve(conn, row[0], canon,
-                       answered_by=f"{dictionary.PROGRAM_MARK}: {причина}")
+                       answered_by=f"{dictionary.PROGRAM_MARK}: {причина}",
+                       lang=lang)                                 # книга 240
     return True
 
 
 def _learn_side(conn: sqlite3.Connection, mine: str, canon: str,
-                how: str) -> bool:
+                how: str, lang: str | None = None) -> bool:
     """Одна сторона уверенной пары → словарь. Сторона, узнанная буквами
     (≥ `SURE`), или пара, решённая буквами (`how` пусто), — молча, как
     раньше. Слабая сторона пары, которую решила программа (`how` —
@@ -2562,9 +2640,13 @@ def _learn_side(conn: sqlite3.Connection, mine: str, canon: str,
     # книга 226: сторона — теннисная пара: игроки учатся ещё и по одному
     # (только узнанные буквами или исключением — `dictionary.remember_players`)
     dictionary.remember_players(conn, mine, canon)
+    # книга 240: язык сайта — только новому написанию (`_fresh_lang`, Я6)
+    lang = _fresh_lang(conn, "team_aliases", "teams", "team_id", mine, canon, lang)
+    if lang == KNOWN:
+        return True
     if how and names.similarity(mine, canon) < SURE:
-        return _program_learns(conn, mine, canon, how)
-    dictionary.remember_team(conn, mine, canon)
+        return _program_learns(conn, mine, canon, how, lang)
+    dictionary.remember_team(conn, mine, canon, lang=lang)
     return True
 
 
@@ -2584,7 +2666,7 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
         for mine, canon in ((mine_home, ref["home"]),
                             (mine_away, ref["away"])):
             mine, canon = (mine or "").strip(), (canon or "").strip()
-            if _learn_side(conn, mine, canon, how):
+            if _learn_side(conn, mine, canon, how, game_lang(game, mine)):   # Я5
                 fixed += 1
         for source, h, a in _entry_pairs(game):
             # книга 197: из стороны заголовка берётся только имя, без кусков
@@ -2592,10 +2674,10 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
             # заголовка, прилипших к имени без делителя (К7–К9, `learn_sides`)
             h, a = learn_sides(h, a, ref, game, source, know)
             if h and h != game["home"] and _learnable(h, ref["home"]):
-                if _learn_side(conn, h, ref["home"], how):
+                if _learn_side(conn, h, ref["home"], how, alias_lang(source, h)):
                     fixed += 1
             if a and a != game["away"] and _learnable(a, ref["away"]):
-                if _learn_side(conn, a, ref["away"], how):
+                if _learn_side(conn, a, ref["away"], how, alias_lang(source, a)):
                     fixed += 1
         league, canon_league = (game.get("league") or "").strip(), \
             (ref.get("league") or "").strip()
@@ -2614,7 +2696,11 @@ def apply(conn: sqlite3.Connection, aligned: dict) -> tuple[int, int]:
             # ярлык, сам являющийся каноном другой лиги, к чужой не вяжем:
             # «BRAZIL: Serie A Betano» успел стать алиасом LaLiga, Португалии
             # и Сербии разом (кейс #688, 04.09)
-            dictionary.remember_league(conn, league, canon_league)
+            # книга 240: язык сайта — новой подписи лиги
+            lang = _fresh_lang(conn, "league_aliases", "leagues", "league_id",
+                               league, canon_league, game_lang(game, league))
+            if lang != KNOWN:
+                dictionary.remember_league(conn, league, canon_league, lang=lang)
     # пары «с сомнением» — владельцу, но только настоящие вопросы:
     # решает `queue_decision`, правила — там
     sure_times = _sure_times(aligned["sure"])
