@@ -291,7 +291,7 @@ def main() -> int:
     check("перенос на сутки — в списке", a in todo and todo[a][1] == SAT, todo.get(a))
     check("поправка на 1 ч — не перенос", b not in todo)
     check("вернули назад (ближе 3 ч) — не перенос", c not in todo)
-    check("прошедшая игра не трогается", not mb.plan(conn, first, datetime(2027, 1, 1)))
+    check("прошедшая игра не трогается", not mb.plan(conn, first, datetime(2100, 1, 1)))
     conn.close()
 
     print(f"\nПроверок: {passed + len(failed)}, провалов: {len(failed)}")
