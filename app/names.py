@@ -122,6 +122,8 @@ _MARK_TAIL = (r"(?=(?:\s+(?:\([^()]*\)|WO|RETIRED|U\s?-?\d{2}|B|II|III|2)"
 #: «(F)», «(FEM)» — пометка пола у movistar, ipko, allente, sporttv (086)
 _WOMEN_RE = re.compile(r"(?<![\w&])(?<!&\s)W" + _MARK_TAIL
                        + r"|\bwomen\b|\bfem[ei]nin"
+                       # мексиканское «femenil»: «América Femenil» (книга 239)
+                       r"|\bfemenil(?:es)?\b"
                        r"|\bженщин\w*\b|\bženy\b|\bžen\b|\bmoter\w*\b"
                        # иврит: «נשים», у sport5 с артиклем — «הנשים» (14.09),
                        # с предлогом — «לנשים» (очередь #2074, 06.10)
