@@ -524,6 +524,44 @@ def covered(start: datetime | None, known: dict) -> bool:
     return last is not None and start <= last
 
 
+def pair_show_off(title: str, league: str, pair: str, start: datetime | None,
+                  known: dict, firm: bool = False) -> str:
+    """Книга 241: показ теннисного матча С ПАРОЙ, а турнир строки сейчас не
+    идёт. Возвращает город турнира, если показ — запись; иначе пусто.
+
+    Зачем: Sky Sport Tennis (magentatv.de) 29.12.2026 крутил записи итогового
+    турнира WTA и на четырёх оставил слово «Live» — строки встали играми
+    (#14479, #14482, #14499, #14527); movistarplus.es эфир не помечает, а
+    фильтр «угаданный эфир без эталона» в межсезонье молчал (тенниса в эталоне
+    меньше `RICH`) — играми встали записи ATP Finals, Токио, Парижа и Next Gen
+    (#14637, #14708, #14715, #14662). Для трансляции турнира БЕЗ пары то же
+    правило — Т4 `pipeline.tournament_whole` (книга 146). Правила:
+      П1. Турнир ищется в заголовке БЕЗ имён сторон и в лиге строки: имя
+          игрока городом не считается («Sofia Kenin» — не турнир в Софии).
+      П2. Город турнира узнан (`city`: словарь, выученные города, эталон).
+          Не узнан — не судим.
+      П3. Показ лежит в днях, на которые у эталона уже есть теннисная сетка
+          (`covered`), а матчей турнира этого города в эталоне нет вовсе
+          (`city_played`) — турнир не идёт.
+      П4. `firm` — сайт сам пометил строку прямым эфиром: слову сайта перечим,
+          только когда эталон богат теннисом (`RICH`), как в Т4. Эфир угадан
+          программой — хватает П1–П3: угадывать «эфир» у турнира, которого
+          эталон в этих днях не знает, не с чего.
+    Пару, которую эталон подтвердил, сюда не носят (`parse_live`)."""
+    text = title or ""
+    for side in re.split(r"\s+[-–—]\s+", pair or ""):                         # П1
+        side = side.strip()
+        if len(side) > 1:
+            text = re.sub(re.escape(side), " ", text, flags=re.I)
+    text = " ".join(x for x in (text, league or "") if x)
+    where = city(text, known)                                                 # П2
+    if not where or city_played(where, known) or not covered(start, known):   # П3
+        return ""
+    if firm and known.get("matches", 0) < RICH:                               # П4
+        return ""
+    return where
+
+
 def _tour_in(text: str) -> str | None:
     """Тур, названный в тексте: «Challenger», «WTA» или «ATP»; "" — не
     назван; None — названы и ATP, и WTA сразу (сводить нельзя)."""
