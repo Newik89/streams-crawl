@@ -778,6 +778,10 @@ def unique_rows(found: list) -> tuple[list, int]:
 СНЯТО_ЧУЖАЯ_СЕТКА = "полная программа канала у другого сайта: в это время там другое"
 СНЯТО_НЕТ_В_ЭТАЛОНЕ_БТ = "угаданный эфир без эталона (баскет/теннис)"
 СНЯТО_ГРЯЗНЫЕ_МИНУТЫ = "угаданный эфир не на ровной минуте"
+#: книга 241: показ матча с парой, а турнира строки в эталоне этих дней нет.
+#: Начало имени — как у `store.СНЯТО_ЗАПИСЬ`: по нему заливка гасит отметку,
+#: заведённую из этой строки раньше
+СНЯТО_ТУРНИР_НЕ_ИДЁТ = "запись: турнир строки сейчас не идёт"
 #: заставка перед матчем: эфирный блок начинается за столько минут до
 #: начала по эталону — и «нечётная» минута тогда не признак записи
 #: (сбор #249: movistarplus ставит ЛЧ на 19:38/21:53 при начале 19:45/22:00,
@@ -2255,6 +2259,29 @@ def main() -> int:
     if before - len(found):
         print("повторы без эталона (баскет/теннис): "
               f"убрано {before - len(found)}")
+
+    # книга 241: показ теннисного матча С ПАРОЙ, а турнир строки сейчас не
+    # идёт — запись, даже если сайт написал «Live» (`broadcast.pair_show_off`)
+    известные_турниры = broadcast.tournaments(reference_full)
+
+    def _турнир_не_идёт(domain, r) -> bool:
+        if r.sport != "T" or broadcast.is_title("T", r.home, r.away):
+            return False
+        extra = r.program.extra or {}
+        if pipeline.TOURNAMENT in extra or SAME_TIE in extra:
+            return False                      # трансляция турнира, встреча сборных
+        if _за_краем(r.start_kyiv.date()) or _in_reference_bt(r):
+            return False
+        return bool(broadcast.pair_show_off(
+            r.program.title, r.program.league_raw, r.program.match_raw,
+            r.start_kyiv, известные_турниры, firm=not guessed(domain, r)))
+
+    before = len(found)
+    found = sift(found, lambda domain, r: not _турнир_не_идёт(domain, r),
+                 снято, СНЯТО_ТУРНИР_НЕ_ИДЁТ,
+                 "турнир строки узнан, а в эталоне этих дней его матчей нет — запись")
+    if before - len(found):
+        print(f"теннис, турнир не идёт: убрано {before - len(found)}")
 
     # Ближайший к матчу показ — эфир, остальные показы пары у сайта рядом с
     # матчем — записи (`nearest_shows`, 13.10: запись первого матча 17:25

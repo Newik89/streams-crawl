@@ -221,6 +221,9 @@ def main() -> int:
                                  collected=store.kyiv_from_utc(stamp),
                                  # строки, удержанные разбором, — не сироты
                                  withheld=store.withheld_rows(data),
+                                 # книга 241: строка-запись игру без метки
+                                 # эталона не бережёт
+                                 replays=store.replay_rows(data),
                                  add_only=add_only,
                                  # мультикаст сайт назвал сам — отметки отзываются
                                  multicast=store.multicast_rows(data),

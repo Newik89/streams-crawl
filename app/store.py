@@ -762,6 +762,45 @@ def withheld_rows(data: dict) -> set[tuple[str, str]]:
     return out
 
 
+#: книга 241: начало фильтров «снято», которые значат «это запись, эфира
+#: нет»: турнир строки не идёт (`parse_live.СНЯТО_ТУРНИР_НЕ_ИДЁТ`) и
+#: `СНЯТО_НЕ_МАТЧ` — эфир угадан, а пары в эталоне нет
+СНЯТО_ЗАПИСЬ = "запись"
+
+
+def replay_rows(data: dict) -> set[tuple[str, str]]:
+    """Книга 241: строки сбора, снятые как ЗАПИСЬ (фильтр начинается с
+    `СНЯТО_ЗАПИСЬ` или `СНЯТО_НЕ_МАТЧ`): (сайт, «ГГГГ-ММ-ДД ЧЧ:ММ» по Киеву).
+    Игру БЕЗ метки эталона такая строка не бережёт от правила сирот
+    (`save_games`): её завели из этой же строки, пока фильтр молчал (в
+    межсезонье тенниса в эталоне мало), и она стояла живой до своего времени
+    (#14637, #14662, #14708, #14715 — записи ATP Finals, Токио, Парижа и Next
+    Gen у movistarplus.es, 27–29.12.2026). Правила:
+      З1. Минута сайта, где кроме записи удержана ещё и другая строка (любой
+          другой фильтр, «на_разбор», «без_эталона»), сюда не входит: которая
+          из двух строк завела игру, не знаем.
+      З2. Игру с меткой эталона (`fs:`) строка-запись бережёт, как раньше:
+          эталон игру знал, время сверяем по нему (владелец 04.09)."""
+    записи: set[tuple[str, str]] = set()
+    прочие: set[tuple[str, str]] = set()
+    for key in ("снято", "на_разбор", "без_эталона"):
+        for r in (data.get(key) or []):
+            if not isinstance(r, dict):
+                continue
+            фильтр = r.get("фильтр") or ""
+            if key == "снято" and фильтр.startswith(ПОВТОР):
+                continue
+            домен = _bare(r.get("домен") or "")
+            когда = (r.get("start_kyiv") or "").replace("T", " ")[:16]
+            if not (домен and когда):
+                continue
+            if key == "снято" and фильтр.startswith((СНЯТО_ЗАПИСЬ, СНЯТО_НЕ_МАТЧ)):
+                записи.add((домен, когда))
+            else:
+                прочие.add((домен, когда))                                  # З1
+    return записи - прочие
+
+
 #: начало фильтра мультикаста в «снято» (`parse_live.СНЯТО_МУЛЬТИКАСТ`)
 МУЛЬТИКАСТ = "мультикаст"
 #: окно «то же время» для отзыва (`parse_live.МУЛЬТИКАСТ_ОКНО`)
@@ -1310,7 +1349,8 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
                multicast: set[tuple[str, str, str]] | None = None,
                not_match: set[tuple[str, str, str, str]] | None = None,
                other_sport: set[tuple[str, str, str, str, str]] | None = None,
-               moved_rows: list[tuple[str, str, str, str]] | None = None) -> SaveStats:
+               moved_rows: list[tuple[str, str, str, str]] | None = None,
+               replays: set[tuple[str, str]] | None = None) -> SaveStats:
     """Вливает игры из `games.json`. Формат: список словарей с полями
     sport / league / home / away / start_kyiv / start_utc / entries,
     где entries — строки по сайтам: source / channel / url / raw_title.
@@ -1677,8 +1717,9 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
     # файле только то, что сбор уже влил, плюс докачанное (`miss`, правило 0)
     if punish and not add_only and coverage is not None and collected:
         удержано = withheld or set()
+        записи = replays or set()                                  # книга 241
         for r in conn.execute(
-                "SELECT DISTINCT e.id, e.start_kyiv FROM events e "
+                "SELECT DISTINCT e.id, e.start_kyiv, e.flags FROM events e "
                 "JOIN event_channels ec ON ec.event_id = e.id "
                 "WHERE e.start_kyiv > ? AND ec.miss_count < ?",
                 (collected, MISS_LIMIT)).fetchall():
@@ -1690,7 +1731,8 @@ def save_games(conn: sqlite3.Connection, games: list[dict],
                 "FROM event_channels WHERE event_id = ? AND miss_count < ?",
                 (r["id"], MISS_LIMIT)).fetchall()
                 if (_bare(гашение.домен_по_id.get(m["source_id"], "")), когда)
-                not in удержано]
+                not in (удержано if "fs:" in (r["flags"] or "")            # З2
+                        else удержано - записи)]
             stats.orphans_gone += погасить(marks, r["start_kyiv"], True)
     # мультикаст — слово сайта в этом же сборе: отметки отзываются сразу
     # (`multicast_rows`); переналивка и дозабор старого файла — не отзывают
