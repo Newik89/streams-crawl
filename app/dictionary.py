@@ -1318,7 +1318,8 @@ def counts(conn: sqlite3.Connection) -> dict[str, int]:
 
 
 def resolve(conn: sqlite3.Connection, item_id: int, canonical: str,
-            country: str = "", answered_by: str = "") -> None:
+            country: str = "", answered_by: str = "",
+            lang: str | None = None) -> None:
     """Владелец подтвердил имя: закрепляем навсегда и закрываем строку.
 
     `answered_by` — кто ответил, если не владелец: «ответила программа:
@@ -1356,7 +1357,9 @@ def resolve(conn: sqlite3.Connection, item_id: int, canonical: str,
         if item["kind"] == "team":
             # С11: ответил сам владелец (пометки программы нет) — его слово
             # снимает карантин с этого написания у этой команды
-            remember_team(conn, item["raw_value"], canonical,
+            # `lang` — язык сайта у ответа программы (книга 240,
+            # `canon.alias_lang`); у ответа владельца его нет
+            remember_team(conn, item["raw_value"], canonical, lang=lang,
                           owner_word=not answered_by)
         else:
             remember(conn, item["raw_value"], canonical)
