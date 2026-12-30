@@ -15,12 +15,13 @@
   </p>
 </div>
 
-<form class="row" method="get" style="margin-bottom:14px">
-  <input type="search" name="q" value="{{ q }}" placeholder="Имя, страна или сайт…">
-  <button class="btn">Искать</button>
-  {% if q %}<a class="btn" href="{{ url_for('channels_list') }}">Сбросить</a>{% endif %}
-  <span class="muted" style="margin-left:auto">каналов: {{ rows | length }}</span>
-</form>
+{# поиск по мере ввода — правила в _poisk.html #}
+<div class="row" style="margin-bottom:14px; align-items:center">
+  <input type="text" data-poisk="tr.kanal" value="{{ q }}" autocomplete="off"
+         placeholder="Поиск: имя, страна, сайт… — список сужается по мере ввода"
+         aria-label="Поиск по каналам" style="flex:0 1 420px; width:auto">
+  <span class="muted" style="margin-left:auto" data-poisk-count>каналов: {{ rows | length }}</span>
+</div>
 
 {% if not rows %}
   <div class="card"><b>Ничего не нашлось.</b></div>
@@ -34,7 +35,7 @@
     <th style="width:8%">В обходе</th>
   </tr>
   {% for r in rows %}
-  <tr>
+  <tr class="kanal">
     <td>
       <form method="post" id="ch{{ r.id }}"
             action="{{ url_for('channel_rename', channel_id=r.id) }}"
@@ -72,6 +73,8 @@
     <td>{% if r.included %}✅{% else %}<span class="muted">нет</span>{% endif %}</td>
   </tr>
   {% endfor %}
+  <tr data-poisk-empty style="display:none"><td colspan="5" class="muted">Ничего не нашлось.</td></tr>
 </table>
 {% endif %}
+{% include "_poisk.html" %}
 {% endblock %}

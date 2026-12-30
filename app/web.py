@@ -578,8 +578,15 @@ def create_app() -> Flask:
         try:
             f = {k: request.args.get(k, "") for k in
                  ("q", "role", "status", "access", "level", "enabled", "protection")}
-            rows = sources.list_sources(conn, **f)
-            return render_template("sources.html", rows=rows, f=f,
+            # Слова поиска (`q`) сервер больше не применяет: список сужает
+            # браузер по мере ввода (`_poisk.html`, владелец 30.12.2026).
+            # Чтобы поиск по ссылке не пропал, ссылки сайта едут в строку.
+            rows = sources.list_sources(conn, **dict(f, q=""))
+            urls: dict[int, str] = {}
+            for u in conn.execute("SELECT source_id, url FROM source_urls"):
+                urls[u["source_id"]] = (urls.get(u["source_id"], "")
+                                        + " " + u["url"])
+            return render_template("sources.html", rows=rows, f=f, urls=urls,
                                    c=sources.counts(conn))
         finally:
             conn.close()
@@ -1976,7 +1983,9 @@ def create_app() -> Flask:
     @app.route("/channels")
     def channels_list():
         """Каналы словаря: имя+страна, их сайты и алиасы (этап 6)."""
-        q = (request.args.get("q") or "").strip().lower()
+        # `q` только подставляется в поле: список сужает браузер по мере
+        # ввода (`_poisk.html`, владелец 30.12.2026), сервер отдаёт все каналы
+        q = (request.args.get("q") or "").strip()
         conn = db.connect()
         try:
             rows = [dict(r) for r in conn.execute(
@@ -2000,11 +2009,6 @@ def create_app() -> Flask:
                 "FROM channels c ORDER BY c.canonical_name COLLATE NOCASE")]
         finally:
             conn.close()
-        if q:
-            rows = [r for r in rows if q in (r["name"] or "").lower()
-                    or q in (r["country"] or "").lower()
-                    or q in (r["sources"] or "").lower()
-                    or q in (r["aliases"] or "").lower()]
         return render_template("channels.html", rows=rows, q=q)
 
     @app.route("/channels/<int:channel_id>/rename", methods=["POST"])
@@ -2090,8 +2094,22 @@ def create_app() -> Flask:
                                              later=отложенные)
                 note = (names_page.LATER_NOTE if отложенные
                         else names_page.tab_note(kind))
+            # Поиск по мере ввода (`_poisk.html`) видит только то, что на
+            # странице; вкладка показывает не всё (лимит выборки) — говорим
+            # об этом прямо: `cut` = сколько вопросов на самом деле.
+            счёт = dictionary.counts(conn)
+            if отсеянные:
+                всего = dictionary.skipped_count(conn, kind)
+            elif сама:
+                всего = 0
+            elif отложенные:
+                всего = dictionary.later_count(conn)
+            else:
+                всего = счёт.get(kind, 0) if kind else sum(счёт.values())
             return render_template("moderation.html",
                                    rows=names_page.describe(conn, rows),
+                                   q=(request.args.get("q") or "").strip(),
+                                   cut=всего if всего > len(rows) else 0,
                                    later=отложенные, rejected=отсеянные,
                                    auto=сама, note=note,
                                    tabs=names_page.TABS,
