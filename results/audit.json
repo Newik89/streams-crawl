@@ -1,39 +1,45 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-29 20:14",
- "подозрений": 96,
+ "собрано": "2026-12-30 07:43",
+ "подозрений": 94,
  "разделы": [
+  {
+   "название": "1/9. Признак эфира или повтора есть, а разбор его не читает",
+   "строки": [
+    "vsetv.com: в данных class:onair ×4 (~0.3 на страницу — похоже на «идёт сейчас»), честного эфира 0 — проверить и внести в KNOWN_NOT_FLAGS"
+   ]
+  },
   {
    "название": "3. Расписание есть, а игр нет (или резко меньше)",
    "строки": [
     "dr.dk: расписание есть (6 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?",
     "tv-program.aktuality.sk: расписание есть (1 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?",
-    "tv8.com.tr: расписание есть (6 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?"
+    "tv8.com.tr: расписание есть (5 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?",
+    "yallakora.com: расписание есть (2 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?"
    ]
   },
   {
    "название": "6. Помеченный эфир прошёл отсев и пропал",
    "строки": [
-    "primaplay.ro: 1 строк(и) с пометкой эфира прошли отсев и пропали — 29.12 12:00 Prima Sport 4 «TENIS ATP — tournament»",
+    "primaplay.ro: 1 строк(и) с пометкой эфира прошли отсев и пропали — 30.12 07:00 Prima Sport 4 «TENIS ATP — tournament»",
     "sporttv.pt: 3 строк(и) с пометкой эфира прошли отсев и пропали — 03.01 05:59 SPORT.TV1 «BRISBANE 2027 — tournament»; 04.01 02:59 SPORT.TV3 «BRISBANE 2027 — tournament»; 04.01 07:29 SPORT.TV1 «HONG KONG 2027 — tournament»",
     "teleman.pl: 2 строк(и) с пометкой эфира прошли отсев и пропали — 03.01 03:00 Eleven Sports 3 «Tenis: Turniej WTA w Brisbane — tournament»; 03.01 03:00 Eleven Sports 4 «Tenis: Turniej WTA w Brisbane — tournament»",
-    "ziggosport.nl: 4 строк(и) с пометкой эфира прошли отсев и пропали — 03.01 06:00 Ziggo Sport 4 «ATP 250: Brisbane International presented by ANZ — tournament»; 04.01 07:30 Ziggo Sport 1 «ATP 250: Bank of China Hong Kong Tennis Open — tournament»; 04.01 07:30 Ziggo Sport 4 «ATP 250: Bank of China Hong Kong Tennis Open — tournament»; 04.01 07:30 Ziggo Sport Kanaal 14 «ATP 250: Bank of China Hong Kong Tennis Open — tournament»"
+    "ziggosport.nl: 6 строк(и) с пометкой эфира прошли отсев и пропали — 03.01 06:00 Ziggo Sport 4 «ATP 250: Brisbane International presented by ANZ — tournament»; 04.01 07:30 Ziggo Sport 1 «ATP 250: Bank of China Hong Kong Tennis Open — tournament»; 04.01 07:30 Ziggo Sport 4 «ATP 250: Bank of China Hong Kong Tennis Open — tournament»; 04.01 07:30 Ziggo Sport Kanaal 14 «ATP 250: Bank of China Hong Kong Tennis Open — tournament»"
    ]
   },
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
-    "ipko.tv: «Bahçeşehir Koleji» ≠ «Bahcesehir Kol.»? — 29.12 20:30 «PAOK — Bahçeşehir Koleji» ↔ эталон «PAOK — Bahcesehir Kol.» (EUROPE: Eurocup; у сайта лига «basketboll») — канон узнаёт пару через местное имя flashscore, а сверка разбора (английские имена) — нет — эфир угадан: сверка с эталоном СНИМЕТ строку",
     "port.hu: «Real Racing Club» ≠ «Racing Santander»? — 03.01 19:25 «Real Racing Club — Athletic Club» ↔ эталон «Racing Santander — Ath Bilbao» (SPAIN: LaLiga; у сайта лига «Labdarúgás: La Liga»)",
-    "trtspor.com.tr: «BAHÇEŞEHİR KOLEJİ» ≠ «Bahcesehir Kol.»? — 29.12 20:30 «PAOK — BAHÇEŞEHİR KOLEJİ» ↔ эталон «PAOK — Bahcesehir Kol.» (EUROPE: Eurocup; у сайта лига «BKT EUROCUP BASKETBOL») — канон узнаёт пару через местное имя flashscore, а сверка разбора (английские имена) — нет — эфир угадан: сверка с эталоном СНИМЕТ строку",
+    "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 02.01 12:00 «Erok — Denizli» ↔ эталон «Esenler Erokspor — Denizli Basket» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
     "tv3.lt: «Jonavos Hipocredit» ≠ «Jonava»? — 02.01 19:00 «Jonavos Hipocredit — Gargždų Gargždai» ↔ эталон «Jonava — Gargzdai» (LITHUANIA: King Mindaugas Cup - Play Offs; у сайта лига «Citadelė KMT») — эфир угадан: сверка с эталоном СНИМЕТ строку"
    ]
   },
   {
    "название": "10. Одна страница на разные дни или каналы",
    "строки": [
-    "movistarplus.es: 4 запрос(ов) впустую — 4 одинаковых (дни 2026-12-29…2027-01-02) — www.movistarplus.es__programacion-tv_multi6_2026-12-29.html; 2 одинаковых (дни 2026-12-30…2027-01-03) — www.movistarplus.es__programacion-tv_multi6_2026-12-30.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
-    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2026-12-29…2027-01-03) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-29.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
+    "movistarplus.es: 4 запрос(ов) впустую — 3 одинаковых (дни 2026-12-30…2027-01-03) — www.movistarplus.es__programacion-tv_multi6_2026-12-30.html; 3 одинаковых (дни 2026-12-31…2027-01-04) — www.movistarplus.es__programacion-tv_multi6_2026-12-31.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
+    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2026-12-30…2027-01-04) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-30.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
    ]
   },
   {
@@ -43,8 +49,6 @@
     "ntvplus.tv: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 30.12 19:45 МАТЧ! Футбол 3 (HD) «Чемпионат Португалии. \"Бенфика\" - \"Спортинг\"» = эталон Benfica B — Sporting CP B 20:00 (8hoUYNTF) [отсев: нет маркера прямого эфира]",
     "primaplay.ro: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 03.01 13:00 Prima Sport 3 «Baschet M - ABA: Mega Belgrad - UBT Cluj» = эталон Mega Basket — Cluj-Napoca 13:00 (M1ntkyNq) [отсев: нет маркера прямого эфира]",
     "programetv.ro: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 30.12 20:00 Digi Sport 2 «Liga Portugal: Benfica-Sporting» = эталон Benfica B — Sporting CP B 20:00 (8hoUYNTF) [отсев: нет маркера прямого эфира]",
-    "skysports.com: 7 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «мультикаст: канал сайта показывает несколько игр разом» ×7 — 29.12 21:30 Sky Sports+ «Hull City vs Leeds United» = эталон Hull — Leeds 21:30 (hMlqPKdJ) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:30]; 29.12 21:45 Sky Sports+ «Accrington Stanley vs Rotherham United» = эталон Accrington — Rotherham 21:45 (S8vcQA2k) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45]; 29.12 21:45 Sky Sports+ «Burnley vs Lincoln City» = эталон Burnley — Lincoln 21:45 (4C8fwXsg) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45]; 29.12 21:45 Sky Sports+ «Gillingham vs Barnet» = эталон Gillingham — Barnet 21:45 (EqTbpWgL) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45]",
-    "sporttv.pt: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: вид спорта: другой вид спорта ×1 — 29.12 22:14 SPORT.TV + «SL BENFICA X SPORTING CP» = эталон Benfica — Sporting CP 22:45 (Ig5PpyyA) [вид спорта: другой вид спорта: INFORMAÇÃO]",
     "tv3.lt: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «угаданный эфир без эталона» ×1 — 30.12 19:30 Sport 1 «Portugalijos \"Primeira\" futbolo lyga. SL Benfica - Sporting » = эталон Benfica B — Sporting CP B 20:00 (8hoUYNTF) [снято фильтром «угаданный эфир без эталона»: эфир угадан, а пары нет в эталоне в ±3 ч — запись]",
     "tvarenasport.com: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 30.12 19:00 Arena Sport 2 «Benfica - Sporting» = эталон Benfica B — Sporting CP B 20:00 (8hoUYNTF) [отсев: нет маркера прямого эфира]"
    ]
@@ -124,35 +128,34 @@
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Victoria Mboko» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 11:00 «Victoria Mboko — Elisabetta Cocciaretto»; 05.01 11:00 «Victoria Mboko — Clara Tauson»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Yannick Hanfmann» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 04:00 «Jerome Kym — Yannick Hanfmann»; 04.01 04:00 «Hubert Hurkacz — Yannick Hanfmann»",
     "tv.orf.at: 1 строк(и) турнира «Davis Cup» со стороной «Tennis Herren Davis Cup 2025 Qualifikation Österreich» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 30.12 07:24 «Tennis Herren Davis Cup 2025 Qualifikation Österreich — Finnland»",
-    "tv.orf.at: 1 строк(и) турнира «Davis Cup» со стороной «Tennis Herren Einzel Davis Cup 2025 Qualifikation Österreich» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 29.12 08:34 «Tennis Herren Einzel Davis Cup 2025 Qualifikation Österreich — Finnland»",
     "tvsporten.dk: 1 строк(и) турнира «United Cup» со стороной «Flavio Cobolli» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 06:00 «Holger Rune — Flavio Cobolli»",
     "tvsporten.dk: 1 строк(и) турнира «United Cup» со стороной «Holger Rune» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 06:00 «Holger Rune — Flavio Cobolli»"
    ]
   }
  ],
  "справка": [
-  "mediaklikk.hu class:elo ×520 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
+  "mediaklikk.hu class:elo ×500 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
   "mediaklikk.hu class:live ×6 — проверено: плеер прямого эфира канала, не передача (06.10)",
   "skai.gr class:live-img ×94 — проверено: LIVE — эфир канала в этот час, не матч (skai_gr.py)",
   "skai.gr class:live ×6 — проверено: пункт меню «Live» сайта (06.10)",
   "unian.tv class:tv-item__now ×1 — проверено: «Зараз в ефірі» — идёт сейчас (unian_tv.py)",
   "allente.no: угаданных эфиров снято 78 (повтор / нет в эталоне)",
-  "dagenstv.com: угаданных эфиров снято 8 (повтор / нет в эталоне)",
-  "ert.gr: угаданных эфиров снято 3 (повтор / нет в эталоне)",
-  "ipko.tv: угаданных эфиров снято 232 (повтор / нет в эталоне)",
-  "mediaklikk.hu: угаданных эфиров снято 9 (повтор / нет в эталоне)",
-  "movistarplus.es: угаданных эфиров снято 102 (повтор / нет в эталоне)",
-  "oneplaysport.cz: угаданных эфиров снято 22 (повтор / нет в эталоне)",
-  "port.hu: угаданных эфиров снято 9 (повтор / нет в эталоне)",
+  "dagenstv.com: угаданных эфиров снято 7 (повтор / нет в эталоне)",
+  "digisport.ro: угаданных эфиров снято 1 (повтор / нет в эталоне)",
+  "ert.gr: угаданных эфиров снято 2 (повтор / нет в эталоне)",
+  "ipko.tv: угаданных эфиров снято 221 (повтор / нет в эталоне)",
+  "mediaklikk.hu: угаданных эфиров снято 8 (повтор / нет в эталоне)",
+  "movistarplus.es: угаданных эфиров снято 100 (повтор / нет в эталоне)",
+  "oneplaysport.cz: угаданных эфиров снято 28 (повтор / нет в эталоне)",
+  "port.hu: угаданных эфиров снято 8 (повтор / нет в эталоне)",
   "programme-tv.net: помеченных эфиром снято фильтром «вторая строка того же канала у той же игры» — 1",
-  "skysports.com: помеченных эфиром снято фильтром «мультикаст: канал сайта показывает несколько игр разом» — 7",
+  "raiplay.it: угаданных эфиров снято 1 (повтор / нет в эталоне)",
   "sports.kz: угаданных эфиров снято 11 (повтор / нет в эталоне)",
-  "ssport.tv: помеченных эфиром снято фильтром «повтор: матч сыгран несколько дней назад» — 1",
   "trt.net.tr: угаданных эфиров снято 5 (повтор / нет в эталоне)",
   "trtspor.com.tr: угаданных эфиров снято 3 (повтор / нет в эталоне)",
-  "tv.orf.at: угаданных эфиров снято 2 (повтор / нет в эталоне)",
-  "tv3.lt: угаданных эфиров снято 87 (повтор / нет в эталоне)",
-  "tvpassport.com: угаданных эфиров снято 32 (повтор / нет в эталоне)",
+  "tv.orf.at: угаданных эфиров снято 1 (повтор / нет в эталоне)",
+  "tv3.lt: угаданных эфиров снято 99 (повтор / нет в эталоне)",
+  "tvpassport.com: угаданных эфиров снято 25 (повтор / нет в эталоне)",
   "webtv.sk: угаданных эфиров снято 1 (повтор / нет в эталоне)",
   "epg.cyta.com.cy: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
   "magentatv.de: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
@@ -200,86 +203,6 @@
    "эталон": "Benfica B — Sporting CP B",
    "начало": "2026-12-30T20:00",
    "шаг": "отсев: нет маркера прямого эфира"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:30",
-   "подпись": "Hull City vs Leeds United",
-   "fs_id": "hMlqPKdJ",
-   "эталон": "Hull — Leeds",
-   "начало": "2026-12-29T21:30",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:30"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:45",
-   "подпись": "Accrington Stanley vs Rotherham United",
-   "fs_id": "S8vcQA2k",
-   "эталон": "Accrington — Rotherham",
-   "начало": "2026-12-29T21:45",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:45",
-   "подпись": "Burnley vs Lincoln City",
-   "fs_id": "4C8fwXsg",
-   "эталон": "Burnley — Lincoln",
-   "начало": "2026-12-29T21:45",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:45",
-   "подпись": "Gillingham vs Barnet",
-   "fs_id": "EqTbpWgL",
-   "эталон": "Gillingham — Barnet",
-   "начало": "2026-12-29T21:45",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:45",
-   "подпись": "Leyton Orient vs Leicester City",
-   "fs_id": "SOCLzMy1",
-   "эталон": "Leyton Orient — Leicester",
-   "начало": "2026-12-29T21:45",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:45",
-   "подпись": "Millwall vs Portsmouth",
-   "fs_id": "hGDIXSBU",
-   "эталон": "Millwall — Portsmouth",
-   "начало": "2026-12-29T21:45",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45"
-  },
-  {
-   "сайт": "skysports.com",
-   "канал": "Sky Sports+",
-   "показ": "2026-12-29T21:45",
-   "подпись": "Wycombe Wanderers vs Stevenage",
-   "fs_id": "xxe1maL6",
-   "эталон": "Wycombe — Stevenage",
-   "начало": "2026-12-29T21:45",
-   "шаг": "снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 7 игр в 29.12 21:45"
-  },
-  {
-   "сайт": "sporttv.pt",
-   "канал": "SPORT.TV +",
-   "показ": "2026-12-29T22:14",
-   "подпись": "SL BENFICA X SPORTING CP",
-   "fs_id": "Ig5PpyyA",
-   "эталон": "Benfica — Sporting CP",
-   "начало": "2026-12-29T22:45",
-   "шаг": "вид спорта: другой вид спорта: INFORMAÇÃO"
   },
   {
    "сайт": "tv3.lt",
