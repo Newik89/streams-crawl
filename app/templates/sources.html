@@ -1,12 +1,14 @@
 {% extends "base.html" %}
 {% block title %}Источники — Streams Schedule{% endblock %}
 {% block body %}
-<h1>Источники <span class="muted">({{ rows|length }} из {{ c.total }})</span></h1>
+<h1>Источники <span class="muted" data-poisk-count>({{ rows|length }} из {{ c.total }})</span></h1>
 
 <form class="card row" method="get">
   <div style="flex:2 1 260px">
-    <label>Поиск по домену, названию или ссылке</label>
-    <input type="text" name="q" value="{{ f.q }}" placeholder="nova.bg или https://...">
+    <label>Поиск по домену, названию или ссылке — список сужается по мере ввода</label>
+    {# правила — в _poisk.html; списки справа по-прежнему применяет «Показать» #}
+    <input type="text" name="q" value="{{ f.q }}" placeholder="nova.bg или https://..."
+           data-poisk="tr.istochnik" autocomplete="off">
   </div>
   <div>
     <label>Роль</label>
@@ -63,7 +65,8 @@
     <th>Разбор</th><th>Доступ</th><th>Состояние</th><th></th>
   </tr>
   {% for s in rows %}
-  <tr>
+  {# полное название и ссылки сайта в строке не видны — ищем и по ним #}
+  <tr class="istochnik" data-poisk-text="{{ s.name }} {{ urls.get(s.id, '') }}">
     <td>
       <a href="{{ url_for('source_edit', source_id=s.id) }}"><b>{{ s.domain }}</b></a>
       {% if s.urls_count > 1 %}<span class="tag">{{ s.urls_count }} ссылки</span>{% endif %}
@@ -112,5 +115,7 @@
   {% else %}
   <tr><td colspan="8" class="muted">Ничего не найдено.</td></tr>
   {% endfor %}
+  <tr data-poisk-empty style="display:none"><td colspan="8" class="muted">Ничего не найдено.</td></tr>
 </table>
+{% include "_poisk.html" %}
 {% endblock %}

@@ -106,6 +106,14 @@
     </p>
   </div>
 {% else %}
+{# поиск по мере ввода внутри открытой вкладки — правила в _poisk.html #}
+<div class="row" style="margin:0 0 12px; align-items:center">
+  <input type="text" data-poisk="div.q" value="{{ q }}" autocomplete="off"
+         placeholder="Поиск по вопросам этой вкладки — список сужается по мере ввода"
+         aria-label="Поиск по вопросам" style="flex:0 1 460px; width:auto">
+  <span class="muted" data-poisk-count>{% if cut %}показаны первые {{ rows|length }} из {{ cut }} — поиск идёт только по ним{% else %}вопросов: {{ rows|length }}{% endif %}</span>
+</div>
+<div class="card" data-poisk-empty style="display:none"><b>Ничего не нашлось.</b></div>
 {% for r in rows %}
 <div class="q{% if focus and focus == r.id %} focus{% endif %}" id="item-{{ r.id }}">
   <div class="q-head">
@@ -252,4 +260,5 @@
     });
   });
 </script>
+{% include "_poisk.html" %}
 {% endblock %}

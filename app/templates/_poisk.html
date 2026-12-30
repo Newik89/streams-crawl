@@ -1,0 +1,110 @@
+{# Поиск по мере ввода — общий для страниц «Каналы», «Источники», «Названия»
+   (владелец 30.12.2026: «три страницы», по образцу Sport Streams).
+
+   Как подключить на странице:
+     <input type="text" data-poisk="СЕЛЕКТОР СТРОК" value="{{ q }}">  — поле;
+     data-poisk-count  — элемент со счётчиком (при поиске: «найдено N из M»);
+     data-poisk-empty  — элемент «ничего не нашлось» (изначально скрыт);
+     data-poisk-text="…" у строки — невидимый текст, по которому тоже ищем;
+     data-poisk-skip   — кусок строки, по которому искать не надо.
+
+   Правила:
+     П1. Ищем в тексте строки и в её полях ввода (имя канала и страна лежат
+         в полях). Надписи кнопок и списков в поиск не идут — иначе слово
+         «выключить» находило бы все включённые сайты.
+     П2. Слова запроса через пробел — строка должна содержать каждое
+         («real w» находит «Real Madrid W»).
+     П3. Регистр и значки над буквами не важны («lodz» = «Łódź»).
+     П4. Запрос живёт в адресе (?q=…): после кнопки в строке («Обойти»,
+         «Выключить», ответ на вопрос) страница возвращается с тем же поиском.
+   Чистые функции (fold, words, matches) проверяет scripts/test_poisk_adminki.py. #}
+<script>
+(function () {
+  'use strict';
+
+  function fold(text) {
+    return String(text).toLowerCase().normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/đ/g, 'd')
+      .replace(/ı/g, 'i').replace(/ß/g, 'ss').replace(/æ/g, 'ae');
+  }
+
+  function words(query) {
+    return fold(query).split(/\s+/).filter(Boolean);
+  }
+
+  function matches(text, ws) {
+    var folded = fold(text);
+    return ws.every(function (w) { return folded.indexOf(w) !== -1; });
+  }
+
+  window.poisk = { fold: fold, words: words, matches: matches };
+  if (typeof document === 'undefined') { return; }
+
+  // неизменный текст строки считаем один раз; значения полей — каждый раз
+  function staticText(el) {
+    if (el._poiskText === undefined) {
+      var out = [el.getAttribute('data-poisk-text') || ''];
+      var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+        acceptNode: function (node) {
+          return node.parentElement.closest('button, select, script, [data-poisk-skip]')
+            ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      while (walker.nextNode()) { out.push(walker.currentNode.nodeValue); }
+      el._poiskText = out.join(' ');
+    }
+    return el._poiskText;
+  }
+
+  function rowText(el) {
+    var text = staticText(el);
+    el.querySelectorAll('input[type=text]').forEach(function (input) {
+      text += ' ' + input.value;
+    });
+    return text;
+  }
+
+  function setup(box) {
+    var items = Array.prototype.slice.call(
+      document.querySelectorAll(box.getAttribute('data-poisk')));
+    var count = document.querySelector('[data-poisk-count]');
+    var empty = document.querySelector('[data-poisk-empty]');
+    var total = count ? count.textContent : '';
+
+    function run() {
+      var ws = words(box.value), shown = 0;
+      items.forEach(function (el) {
+        var ok = !ws.length || matches(rowText(el), ws);
+        el.style.display = ok ? '' : 'none';
+        if (ok) { shown += 1; }
+      });
+      if (count) {
+        count.textContent = ws.length
+          ? 'найдено ' + shown + ' из ' + items.length : total;
+      }
+      if (empty) { empty.style.display = (ws.length && !shown) ? '' : 'none'; }
+
+      // П4: запрос — в адрес и в поля «куда вернуться» у кнопок строк
+      var url = new URL(window.location.href);
+      if (box.value.trim()) { url.searchParams.set('q', box.value.trim()); }
+      else { url.searchParams.delete('q'); }
+      window.history.replaceState(null, '', url);
+      var here = url.pathname + url.search;
+      document.querySelectorAll('input[type=hidden][name=back]').forEach(function (i) {
+        if (i.value.split('?')[0] === url.pathname) { i.value = here; }
+      });
+    }
+
+    box.addEventListener('input', run);
+    // Enter ничего не отправляет: список уже сужен. Исключение — поле внутри
+    // формы с другими фильтрами («Источники»): там Enter = «Показать».
+    box.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !box.form) { e.preventDefault(); }
+    });
+    if (box.value) { run(); }
+  }
+
+  document.querySelectorAll('input[data-poisk]').forEach(setup);
+})();
+</script>
