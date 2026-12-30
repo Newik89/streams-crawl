@@ -562,8 +562,12 @@
       "name": "AC Guaratingueta U20",
       "country": null,
       "aliases": [
+        "AC Guaratingueta -20",
+        "AC Guaratingueta -20",
+        "AC Guaratingueta Sub-20",
         "Γκουαρατινγκουέτα U20",
         "АК Гуаратингета U20",
+        "АК Гуаратінгета U20",
         "Гуаратингета U20"
       ]
     },
@@ -5870,6 +5874,7 @@
         "Nizozemska liga: Ajax",
         "Άγιαξ",
         "Άγιαξ",
+        "Άγιαξ (Ολλ)",
         "Аякс",
         "Аякс",
         "Аякс",
@@ -8704,6 +8709,7 @@
       "aliases": [
         "AL TAAWOUN",
         "AL TAAWOUN FC",
+        "Al Taaswoun",
         "Al Taawoun",
         "Al-Taawon",
         "Al-Taawon",
@@ -13541,6 +13547,14 @@
       ]
     },
     {
+      "name": "Amadense U20",
+      "country": null,
+      "aliases": [
+        "Αμαντένσε U20",
+        "Амаденсе U20"
+      ]
+    },
+    {
       "name": "Amadike C.",
       "country": null,
       "aliases": [
@@ -16240,6 +16254,8 @@
       "name": "Annecy",
       "country": null,
       "aliases": [
+        "Annecy",
+        "Annecy FC",
         "Annecy FC",
         "FC Annecy",
         "Ανεσί",
@@ -22191,9 +22207,14 @@
       "name": "Atletico GO U20",
       "country": null,
       "aliases": [
+        "Atletico GO -20",
+        "Atletico GO -20",
+        "Atletico-GO U20",
+        "Atlético-GO Sub-20",
         "Γκοϊανιένσε U20",
         "Атлетико ГО U20",
-        "Атлетико Гойаниенсе U20"
+        "Атлетико Гойаниенсе U20",
+        "Атлетіку Гояніенсе U20"
       ]
     },
     {
@@ -22527,6 +22548,14 @@
         "Атлетико Минейро (Ж)",
         "Атлетико-МГ W",
         "Атлетіку Мінейру Ж"
+      ]
+    },
+    {
+      "name": "Atletico-PI",
+      "country": null,
+      "aliases": [
+        "Ατλέτικο Πιοϊένσε",
+        "Атлетико-ПИ"
       ]
     },
     {
@@ -31769,6 +31798,9 @@
       "name": "Batalhao U20",
       "country": null,
       "aliases": [
+        "Batalhao -20",
+        "Batalhao -20",
+        "Batalhao Sub-20",
         "Μπαταλάο U20",
         "Батальян U20",
         "Баталяо U20"
@@ -32502,6 +32534,7 @@
         "Μπάγερν",
         "Μπάγερν Μονάχου",
         "Μπάγερν Μονάχου",
+        "Μπάγερν Μονάχου (Γερ)",
         "Μπάγερν Μονάχου (Ζ)",
         "Бавария",
         "Бавария",
@@ -45489,9 +45522,13 @@
       "name": "Brasiliense U20",
       "country": null,
       "aliases": [
+        "Brasiliense -20",
+        "Brasiliense -20",
+        "Brasiliense Sub-20",
         "Μπραζιλιένσε U20",
         "Бразилиензе U20",
-        "Бразильенсе U20"
+        "Бразильенсе U20",
+        "Бразільєнсе U20"
       ]
     },
     {
@@ -46476,6 +46513,13 @@
       "country": null,
       "aliases": [
         "Бретнашер Ж./Гайяр Д."
+      ]
+    },
+    {
+      "name": "Brewton Parker",
+      "country": null,
+      "aliases": [
+        "Μπριούτον Πάρκερ"
       ]
     },
     {
@@ -55017,6 +55061,9 @@
       "name": "Campo Grande U20",
       "country": null,
       "aliases": [
+        "Campo Grande -20",
+        "Campo Grande -20",
+        "Campo Grande Sub-20",
         "Κάμπο Γκράντε U20",
         "Кампо Гранде U20",
         "Кампу-Гранде U20",
@@ -55903,6 +55950,14 @@
         "Capitanio U. G./Τσιτσιπάς Π.",
         "Capitanio U. G./Циципас П.",
         "Капітаніо У. Дж./Ціціпас П."
+      ]
+    },
+    {
+      "name": "Capitao Poco",
+      "country": null,
+      "aliases": [
+        "Καπιτάο Πόκο",
+        "Капитао Поко"
       ]
     },
     {
@@ -59116,6 +59171,7 @@
       "name": "Celta Vigo B",
       "country": null,
       "aliases": [
+        "Celta Vigo B",
         "Celta de Vigo B",
         "Celta de Vigo B",
         "RC Celta B",
@@ -59687,9 +59743,13 @@
       "name": "Centro Olimpico U20",
       "country": null,
       "aliases": [
+        "Centro Olimpico -20",
+        "Centro Olimpico -20",
+        "Centro Olimpico Sub-20",
         "Σέντρο Ολίμπικο U20",
         "Сентро Олимпико U20",
-        "Сентро Олимпико U20"
+        "Сентро Олимпико U20",
+        "Сентру Олімпіку U20"
       ]
     },
     {
@@ -66153,6 +66213,14 @@
       ]
     },
     {
+      "name": "Cianorte",
+      "country": null,
+      "aliases": [
+        "Τσιανόρτε",
+        "Сианорте"
+      ]
+    },
+    {
       "name": "Ciaschetti D.",
       "country": null,
       "aliases": [
@@ -72116,9 +72184,13 @@
       "name": "Cosmopolitano Sports U20",
       "country": null,
       "aliases": [
+        "Cosmopolitano Sports -20",
+        "Cosmopolitano Sports -20",
+        "Cosmopolitano Sports Sub-20",
         "Κοσμοπολιτάνο Σπορτς U20",
         "Космополитано Спортс U20",
-        "Космополитано Спортс U20"
+        "Космополитано Спортс U20",
+        "Космополітано Спортс U20"
       ]
     },
     {
@@ -100615,6 +100687,14 @@
       ]
     },
     {
+      "name": "Fast Clube U20",
+      "country": null,
+      "aliases": [
+        "Φαστ Κλούμπ U20",
+        "Фаст Клубе U20"
+      ]
+    },
+    {
       "name": "Fatic",
       "country": null,
       "aliases": [
@@ -102282,6 +102362,13 @@
         "Феровиария W",
         "Ферровиария (Ж)",
         "Ферровіарія Ж"
+      ]
+    },
+    {
+      "name": "Ferroviario",
+      "country": null,
+      "aliases": [
+        "Феровиарио"
       ]
     },
     {
@@ -104583,9 +104670,13 @@
       "name": "Fluminense de Feira U20",
       "country": null,
       "aliases": [
+        "Fluminense de Feira -20",
+        "Fluminense de Feira -20",
+        "Fluminense de Feira Sub-20",
         "Φλουμινένσε ντε Φέιρια U20",
         "Флуминензе де Фейра U20",
-        "Флуминенсе де Фейра U20"
+        "Флуминенсе де Фейра U20",
+        "Флуміненсе де Фейра U20"
       ]
     },
     {
@@ -108814,7 +108905,11 @@
       "name": "GAS U20",
       "country": null,
       "aliases": [
+        "GAS -20",
+        "GAS -20",
+        "GAS Sub-20",
         "Γκρέμιο Ατλέτικο Σαμπάιο U20",
+        "ГАС U20",
         "ГАС U20"
       ]
     },
@@ -125118,6 +125213,7 @@
       "country": null,
       "aliases": [
         "HAPOEL JERUSALEM",
+        "HAPOEL MIDTOWN JERUSALEM",
         "Hapoel",
         "Hapoel Jerusalem",
         "Χάποελ Ιερ",
@@ -136908,7 +137004,11 @@
       "name": "Independencia U20",
       "country": null,
       "aliases": [
+        "Independencia -20",
+        "Independencia -20",
+        "Independencia Sub-20",
         "Ιντεπεντέντσια U20",
+        "Індепенденсія U20",
         "Индепенденсиа U20"
       ]
     },
@@ -138336,6 +138436,9 @@
       "name": "Internacional U20",
       "country": null,
       "aliases": [
+        "Internacional -20",
+        "Internacional -20",
+        "Internacional Sub-20",
         "Ιντερνασιονάλ U20",
         "Інтернасьйонал U20",
         "Интернасионал U20",
@@ -140629,7 +140732,11 @@
       "name": "Itaquaquecetuba U20",
       "country": null,
       "aliases": [
+        "Itaquaquecetuba -20",
+        "Itaquaquecetuba -20",
+        "Itaquaquecetuba Sub-20",
         "Ιτακουακουετσετουμπά U20",
+        "Ітакуакесетуба U20",
         "Итакуакесетуба U20",
         "Итакуакесетуба U20"
       ]
@@ -144328,8 +144435,12 @@
       "name": "Ji-Parana U20",
       "country": null,
       "aliases": [
+        "Ji-Parana -20",
+        "Ji-Parana -20",
+        "Ji-Parana Sub-20",
         "Γι-Παρανά U20",
-        "Жи-Парана U20"
+        "Жи-Парана U20",
+        "Жі-Парана U20"
       ]
     },
     {
@@ -146611,7 +146722,11 @@
       "name": "Juventude U20",
       "country": null,
       "aliases": [
+        "Juventude -20",
+        "Juventude -20",
+        "Juventude Sub-20",
         "Γιουβεντούντε U20",
+        "Жувентуде U20",
         "Жувентуде U20"
       ]
     },
@@ -199765,8 +199880,12 @@
       "name": "Nacional SP U20",
       "country": null,
       "aliases": [
+        "Nacional SP -20",
+        "Nacional SP -20",
+        "Nacional SP Sub-20",
         "Νασιονάλ ΣΠ U20",
         "Насионал СП U20",
+        "Насьйонал СП U20",
         "Насьональ U20"
       ]
     },
@@ -220779,9 +220898,14 @@
       "name": "Patriotas U20",
       "country": null,
       "aliases": [
+        "Patriotas -20",
+        "Patriotas -20",
+        "Patriotas FC U20",
+        "Patriotas Sub-20",
         "Πατριόταζ U20",
         "Патриотас U20",
-        "Патриотас U20"
+        "Патриотас U20",
+        "Патріотас U20"
       ]
     },
     {
@@ -229307,9 +229431,13 @@
       "name": "Porto Vitoria U20",
       "country": null,
       "aliases": [
+        "Porto Vitoria -20",
+        "Porto Vitoria -20",
+        "Porto Vitoria Sub-20",
         "Πόρτο Βιτόρια U20",
         "Порто Витория U20",
-        "Порту Витория U20"
+        "Порту Витория U20",
+        "Порту Віторія U20"
       ]
     },
     {
@@ -229803,6 +229931,9 @@
       "name": "Portuguesa U20",
       "country": null,
       "aliases": [
+        "Portuguesa -20",
+        "Portuguesa -20",
+        "Portuguesa Sub-20",
         "Πορτουγκέσα U20",
         "Португеза U20",
         "Португеза U20",
@@ -233752,8 +233883,12 @@
       "name": "Quixada U20",
       "country": null,
       "aliases": [
+        "Quixada -20",
+        "Quixada -20",
+        "Quixada Sub-20",
         "Κουισάδα U20",
-        "Кишада U20"
+        "Кишада U20",
+        "Кішада U20"
       ]
     },
     {
@@ -237091,6 +237226,8 @@
       "name": "Rayo Majadahonda",
       "country": null,
       "aliases": [
+        "CF Rayo Majadahonda",
+        "RAYO MAJADAHONDA",
         "Rayo Majadahonda",
         "Ράγιο Μαϊανταχόντα",
         "Райо Махадаонда",
@@ -240819,9 +240956,13 @@
       "name": "Rio Grande RN U20",
       "country": null,
       "aliases": [
+        "Rio Grande RN -20",
+        "Rio Grande RN -20",
+        "Rio Grande RN Sub-20",
         "Ρίο Γκράντε ΡΝ U20",
         "Рио Гранде РН U20",
-        "Рио-Гранди РН U20"
+        "Рио-Гранди РН U20",
+        "Ріо-Гранде РН U20"
       ]
     },
     {
@@ -251954,7 +252095,11 @@
       "name": "Sao Bernardo FC U20",
       "country": null,
       "aliases": [
+        "Sao Bernardo FC -20",
+        "Sao Bernardo FC -20",
+        "Sao Bernardo FC Sub-20",
         "Σάο Μπερνάρντο U20",
+        "Сан-Бернарду ФК U20",
         "Сао Бернардо ФК U20",
         "ФК Сан-Бернардо U20"
       ]
@@ -252109,6 +252254,10 @@
       "name": "Sao Jose EC U20",
       "country": null,
       "aliases": [
+        "Sao Jose EC -20",
+        "Sao Jose EC -20",
+        "Sao Jose EC Sub-20",
+        "São José EC U20",
         "Σάο Ζοσέ EC U20",
         "Сан-Жозе U20",
         "Сао Жозе ЕК U20"
@@ -252299,7 +252448,11 @@
       "name": "Sao Paulo-AP U20",
       "country": null,
       "aliases": [
+        "Sao Paulo-AP -20",
+        "Sao Paulo-AP -20",
+        "Sao Paulo-AP Sub-20",
         "Σάο Πάουλο-ΑΠ U20",
+        "Сан-Паулу АП U20",
         "Сао Пауло-АП U20"
       ]
     },
@@ -252402,7 +252555,11 @@
       "name": "Sao-Carlense U20",
       "country": null,
       "aliases": [
+        "Sao-Carlense -20",
+        "Sao-Carlense -20",
+        "Sao-Carlense Sub-20",
         "Σαο-Καρλένσε U20",
+        "Сан-Карленсе U20",
         "Сан-Карленсе U20",
         "Сао-Карлензе U20"
       ]
@@ -256675,6 +256832,14 @@
         "Серпа",
         "Серпа",
         "Серпа"
+      ]
+    },
+    {
+      "name": "Serra",
+      "country": null,
+      "aliases": [
+        "Σέρα",
+        "Сера"
       ]
     },
     {
@@ -264211,6 +264376,9 @@
       "name": "Sobradinho U20",
       "country": null,
       "aliases": [
+        "Sobradinho -20",
+        "Sobradinho -20",
+        "Sobradinho Sub-20",
         "Σομπραντίνο U20",
         "Собрадиньо U20",
         "Собрадиньо U20",
@@ -268264,6 +268432,14 @@
         "Σπορτ Σεμπάκο",
         "Спорт Себако",
         "Спорт Себако"
+      ]
+    },
+    {
+      "name": "Sport Sinop",
+      "country": null,
+      "aliases": [
+        "Σπορτ Σινόπ",
+        "Спорт Синоп"
       ]
     },
     {
@@ -277264,7 +277440,11 @@
       "name": "Tailandia PA U20",
       "country": null,
       "aliases": [
-        "Таиландия ПА U20"
+        "Tailandia PA -20",
+        "Tailandia PA -20",
+        "Tailandia PA Sub-20",
+        "Таиландия ПА U20",
+        "Тайландія ПА U20"
       ]
     },
     {
@@ -279044,7 +279224,11 @@
       "name": "Taubate U20",
       "country": null,
       "aliases": [
+        "Taubate -20",
+        "Taubate -20",
+        "Taubate Sub-20",
         "Τομπάτε U20",
+        "Таубате U20",
         "Таубате U20"
       ]
     },
@@ -280111,7 +280295,11 @@
       "name": "Terceiro Milenio U20",
       "country": null,
       "aliases": [
-        "Терсейру Милениу U20"
+        "Terceiro Milenio -20",
+        "Terceiro Milenio -20",
+        "Terceiro Milenio Sub-20",
+        "Терсейру Милениу U20",
+        "Терсейру Міленіу U20"
       ]
     },
     {
@@ -285266,6 +285454,16 @@
         "Трезе (Бра)",
         "Трезе ПБ",
         "Трезе ПБ"
+      ]
+    },
+    {
+      "name": "Treze PB U20",
+      "country": null,
+      "aliases": [
+        "Treze U20",
+        "Treze U20",
+        "Τρέτζε U20",
+        "Трезе ПБ U20"
       ]
     },
     {
@@ -291210,6 +291408,14 @@
       ]
     },
     {
+      "name": "Uniao Carmolandense",
+      "country": null,
+      "aliases": [
+        "Ουνιάο Καρμολαντένσε",
+        "Униао Кармоландензе"
+      ]
+    },
+    {
       "name": "Uniao Carmolandense U20",
       "country": null,
       "aliases": [
@@ -291350,6 +291556,9 @@
       "name": "Uniao Sao Joao U20",
       "country": null,
       "aliases": [
+        "Uniao Sao Joao -20",
+        "Uniao Sao Joao -20",
+        "Uniao Sao Joao Sub-20",
         "Ουνιάο Σάο Πάολο U20",
         "Униао Сао Жоао U20",
         "Униау Сан-Жоау U20",
@@ -298738,11 +298947,25 @@
       "name": "Vila Nova FC U20",
       "country": null,
       "aliases": [
+        "Vila Nova -20",
+        "Vila Nova -20",
+        "Vila Nova Sub-20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
+        "Vila Nova U20",
         "Vila Nova U20",
         "Vila Nova U20",
         "Βίλα Νόβα U20",
         "Вила Нова U20",
-        "Вила Нова ФК U20"
+        "Вила Нова ФК U20",
+        "Віла-Нова U20"
       ]
     },
     {
@@ -316254,6 +316477,8 @@
       "sport": "B",
       "country": null,
       "aliases": [
+        "ASIEN: WASL - Gulf League",
+        "ASYA: WASL - Körfez Ligi",
         "AZIJA: WASL - Gulf League",
         "ΑΣΙΑ: WASL - Πρωτάθλημα Κόλπου",
         "АЗИЯ: Суперлига Западной Азии - Лига Персидского залива"
@@ -317131,7 +317356,9 @@
         "United Cup: Chorwacja - Kazachstan",
         "United Cup: Czechy - Grecja",
         "United Cup: Czechy - Węgry",
+        "United Cup: Francja - Australia",
         "United Cup: Francja - Wielka Brytania",
+        "United Cup: Grecja - Węgry",
         "United Cup: Hiszpania - Argentyna",
         "United Cup: Kanada - Włochy",
         "United Cup: Niemcy - Szwajcaria",
@@ -332493,6 +332720,16 @@
       ]
     },
     {
+      "name": "EUROPE: Champions League - Qualification - Winners stage",
+      "slug": "europe-champions-league-qualification-winners-stage",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "EUROPA: Champions League - Kvalifikacije - Stupanj pobjednika",
+        "ΕΥΡΩΠΗ: Τσάμπιονς Λιγκ - Προκριματικά - Επίπεδο Νικητών"
+      ]
+    },
+    {
       "name": "EUROPE: Champions League - Qualification 1",
       "slug": "europe-champions-league-qualification-1",
       "sport": "B",
@@ -333017,6 +333254,16 @@
       ]
     },
     {
+      "name": "EUROPE: EuroCup Women - Play Offs",
+      "slug": "europe-eurocup-women-play-offs",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "EUROPA: EuroCup Women - Playoff",
+        "ΕΥΡΩΠΗ: ΓιούροΚαπ Γυναικών - Πλέι Οφς"
+      ]
+    },
+    {
       "name": "EUROPE: EuroCup Women - Qualification",
       "slug": "europe-eurocup-women-qualification",
       "sport": "B",
@@ -333310,6 +333557,16 @@
         "EUROPA: FIBA Europe Cup - Kvalifikacije",
         "ΕΥΡΩΠΗ: FIBA Europe Cup - Προκριματικά",
         "ЕВРОПА: FIBA Кубок Европы - Квалификация"
+      ]
+    },
+    {
+      "name": "EUROPE: FIBA Europe Cup - Second stage",
+      "slug": "europe-fiba-europe-cup-second-stage",
+      "sport": "B",
+      "country": null,
+      "aliases": [
+        "EUROPA: FIBA Europe Cup - Druga faza",
+        "ΕΥΡΩΠΗ: FIBA Europe Cup - Δεύτερη φάση"
       ]
     },
     {
@@ -357901,6 +358158,7 @@
         "PORTUGALSKO: Ligový pohár",
         "PORTUGALSKO: Ligový pohár",
         "PORTUGÁLIA: Ligakupa",
+        "Taca da Liga",
         "ΠΟΡΤΟΓΑΛΙΑ: Λιγκ Καπ",
         "ПОРТУГАЛІЯ: Кубок ліги",
         "ПОРТУГАЛИЯ: Кубок лиги",
@@ -357973,6 +358231,18 @@
         "ПОРТУГАЛИЯ: Liga Next Gen U23",
         "ПОРТУГАЛИЯ: Liga Next Gen U23",
         "ПОРТУГАЛИЯ: Лига нового поколения U23"
+      ]
+    },
+    {
+      "name": "PORTUGAL: Liga Next Gen U23 - Championship Group",
+      "slug": "portugal-liga-next-gen-u23-championship-group",
+      "sport": "F",
+      "country": null,
+      "aliases": [
+        "PORTUGAL: Liga Next Gen U23 - Championship - Playoff",
+        "PORTUGÁLIA: Liga Next Gen U23 - Bajnokság Play-Off",
+        "ΠΟΡΤΟΓΑΛΙΑ: Λίγκα Νεξτ Τζεν U23 - Πλέι-Οφς Πρωταθλήματος",
+        "ПОРТУГАЛИЯ: Liga Next Gen U23 - Шампионска група"
       ]
     },
     {
@@ -364720,11 +364990,25 @@
       "country": null,
       "aliases": [
         "TFF Sueper Kupa",
+        "TURCHIA: Supercoppa",
+        "TURCIA: Super Cupa",
+        "TURCJA: Superpuchar",
+        "TURECKO: Superpohár",
+        "TURECKO: Superpohár",
+        "TURKIET: Super Cup",
+        "TURKIJE: Super Beker",
+        "TURQUIA: Supertaça",
+        "TURQUIE: Super Coupe",
+        "TURQUÍA: Supercopa",
         "TURSKA: Super Cup",
+        "TYRKIET: Super Cup",
         "Turski Superkup",
         "TÖRÖKORSZÁG: Szuperkupa",
+        "TÜRKEI: Super Cup",
         "TÜRKİYE: Cumhurbaşkanlığı Kupası",
+        "TÜRKİYE: Süper Kupa",
         "ΤΟΥΡΚΙΑ: Σούπερ Κύπελλο",
+        "ТУРЕЧЧИНА: Суперкубок",
         "ТУРЦИЯ: Суперкубок",
         "ТУРЦИЯ: Суперкупа"
       ]
@@ -368291,11 +368575,14 @@
       "sport": "T",
       "country": null,
       "aliases": [
+        "United Cup",
         "United Cup: Australia - Wielka Brytania",
         "United Cup: Chorwacja - Kazachstan",
         "United Cup: Czechy - Grecja",
         "United Cup: Czechy - Węgry",
+        "United Cup: Francja - Australia",
         "United Cup: Francja - Wielka Brytania",
+        "United Cup: Grecja - Węgry",
         "United Cup: Kanada - Włochy",
         "United Cup: Niemcy - Szwajcaria",
         "United Cup: Polska - Niemcy",
@@ -378397,7 +378684,6 @@
     "Feirense": "F",
     "Felgueiras": "F",
     "Felgueiras U23": "F",
-    "Fenerbahce": "B",
     "Fenerbahce W": "B",
     "Feng S./Yuan Y.": "T",
     "Ferencvaros": "F",
@@ -379417,7 +379703,7 @@
     "Namibia": "F",
     "Namungo": "F",
     "Namur W": "B",
-    "Nancy": "B",
+    "Nancy": "F",
     "Nanterre": "B",
     "Nantes": "F",
     "Nantes W": "F",
@@ -380373,7 +380659,6 @@
     "Tottenham W": "F",
     "Toulouse": "F",
     "Trabzon FK": "F",
-    "Trabzonspor": "B",
     "Tractor": "F",
     "Traiskirchen Lions": "B",
     "Tranmere": "F",
@@ -381923,7 +382208,7 @@
       "team": null,
       "source_domain": "tvarenasport.ba",
       "led_to": "Borac Banja Luka | Borac Mozzart | Borac Zemun",
-      "truth": "Borac Mozzart",
+      "truth": "Borac Zemun",
       "note": "вид спорта F",
       "answered_by": "программа",
       "seen_with": []
@@ -387683,7 +387968,7 @@
       "team": null,
       "source_domain": "novasports.gr",
       "led_to": "Olympiacos | Olympiacos Piraeus | Cedevita Olimpija | Ol. Nicosia",
-      "truth": "Olympiacos Piraeus",
+      "truth": "Ol. Nicosia",
       "note": "вид спорта B",
       "answered_by": "программа",
       "seen_with": []
@@ -399722,6 +400007,20 @@
       ]
     },
     {
+      "alias": "Aquila Basket",
+      "lang": "el",
+      "class": "лишнее перед хозяевами",
+      "team": null,
+      "source_domain": "epg.cyta.com.cy",
+      "led_to": "Aquila Basket Trento - Napoli",
+      "truth": "Trento - Napoli",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "trento"
+      ]
+    },
+    {
       "alias": "Arriva LOTTO Twarde Pierniki",
       "lang": "pl",
       "class": "лишнее перед хозяевами",
@@ -401526,6 +401825,20 @@
       ]
     },
     {
+      "alias": "United Cup",
+      "lang": "ro",
+      "class": "лишнее после гостей",
+      "team": null,
+      "source_domain": "programetv.ro",
+      "led_to": "Croatia - Kazahstan United Cup",
+      "truth": "Croatia - Kazahstan",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "kazahstan"
+      ]
+    },
+    {
       "alias": "United FC",
       "lang": "pl",
       "class": "лишнее после гостей",
@@ -401537,6 +401850,20 @@
       "answered_by": "программа",
       "seen_with": [
         "leeds"
+      ]
+    },
+    {
+      "alias": "VOLI Podgorica",
+      "lang": "de",
+      "class": "лишнее после гостей",
+      "team": null,
+      "source_domain": "magentatv.de",
+      "led_to": "NINERS Chemnitz - Buducnost VOLI Podgorica",
+      "truth": "NINERS Chemnitz - Buducnost",
+      "note": "срезано у пары, раз за сбор: 1",
+      "answered_by": "программа",
+      "seen_with": [
+        "buducnost"
       ]
     },
     {
@@ -401606,6 +401933,7 @@
       "note": "срезано у пары, раз за сбор: 2",
       "answered_by": "программа",
       "seen_with": [
+        "chorwacja",
         "dania",
         "kazachstan",
         "niemcy",
