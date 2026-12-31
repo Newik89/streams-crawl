@@ -186,6 +186,15 @@
     "fotbalului"
    ],
    "турниры": [
+    "fizz liga",
+    "nemzetek ligája",
+    "vokietijos taurė",
+    "גביע הולנדי",
+    "קונפרנס ליג",
+    "uefa",
+    "уефа",
+    "laliga",
+    "mc:",
     "chance liga",
     "otp bank liga",
     "κυπριακό πρωτάθλημα",
@@ -293,6 +302,7 @@
     "basquet"
    ],
    "турниры": [
+    "el:",
     "g-league",
     "g league",
     "גביע ווינר",
@@ -347,6 +357,14 @@
     "теннисе"
    ],
    "турниры": [
+    "mutua madrid open",
+    "copa davis",
+    "coupe davis",
+    "puchar davisa",
+    "coppa davis",
+    "кубок дэвиса",
+    "кубок девіса",
+    "купа дейвис",
     "גביע דיוויס",
     "davis cup",
     "atp",
@@ -387,6 +405,9 @@
   "другие": {
    "_": "Другие виды спорта ПО ВИДАМ (03.10, владелец: «нам могут понадобиться и другие виды спорта, если будем делать API для flashscore»). Сейчас все они — «чужие»: строка отсеивается молча, вопрос владельцу не задаётся. Когда вид спорта понадобится — его список переезжает в основные буквы, код не меняется. Слово ищется целиком (регулярка _pattern), поэтому склоняемые формы перечислены отдельно.",
    "хоккей": [
+    "iihf",
+    "pasaulio u20 čempionatas",
+    "kloten",
     "ullh",
     "nhl",
     "ahl",
@@ -508,6 +529,7 @@
     "grizzlys wolfsburg"
    ],
    "волейбол": [
+    "cev",
     "lentopallo",
     "vôlei",
     "volejbola",
@@ -551,6 +573,7 @@
     "volleyboll"
    ],
    "гандбол": [
+    "golden league",
     "asobal",
     "ehf",
     "ehf european league",
@@ -590,6 +613,7 @@
     "handebol"
    ],
    "плавание": [
+    "tuffi",
     "úszó",
     "úszás",
     "úszóverseny",
@@ -627,6 +651,10 @@
     "прыжки в воду"
    ],
    "велоспорт": [
+    "terepkerékpár",
+    "wielerzesdaagse",
+    "zesdaagse",
+    "ciklokrossz",
     "ciclocross",
     "cyclocross",
     "cyklokros",
@@ -709,6 +737,18 @@
     "трейлраннинг"
    ],
    "единоборства": [
+    "vívó",
+    "párbajtőr",
+    "fekting",
+    "fäktning",
+    "fægtning",
+    "miekkailu",
+    "eskrim",
+    "scrimă",
+    "ξιφασκία",
+    "סיף",
+    "фехтовка",
+    "mačevanje",
     "küzdősport",
     "küzdősportok",
     "bojové sporty",
@@ -882,6 +922,7 @@
     "sportovní akrobacie"
    ],
    "конный спорт": [
+    "pferdesport",
     "csio",
     "csi barcelona",
     "concurso de saltos",
@@ -962,6 +1003,25 @@
     "purjehdus"
    ],
    "зимние": [
+    "curling",
+    "curlingu",
+    "kērlings",
+    "kerlingas",
+    "кёрлинг",
+    "керлінг",
+    "кърлинг",
+    "קרלינג",
+    "freestyle",
+    "freeski",
+    "combinata nordica",
+    "salto con gli sci",
+    "bob a 2",
+    "bob a 4",
+    "monobob",
+    "discesa femminile",
+    "discesa maschile",
+    "gyorskorcsolya",
+    "winter sports world cup",
     "freeride",
     "fwt",
     "ski",
@@ -1037,6 +1097,7 @@
     "lumilautailu"
    ],
    "автоспорт": [
+    "racing team",
     "f4",
     "formula 4",
     "fórmula 4",
@@ -1210,6 +1271,7 @@
     "нарды"
    ],
    "крикет и бейсбол": [
+    "wbsc",
     "kriket",
     "krikett",
     "the hundred",
@@ -1329,6 +1391,8 @@
     "inline hockey"
    ],
    "стрельба и тяжёлая атлетика": [
+    "tiro a segno",
+    "tiro a volo",
     "shooting",
     "archery",
     "łucznictwo",
@@ -1517,11 +1581,27 @@
     "мини-футболе"
    ],
    "гольф": [
+    "let:",
+    "ladies european tour",
     "golf",
     "golfe",
     "голф"
    ],
    "сёрфинг и вода": [
+    "pallanuoto",
+    "υδατοσφαίριση",
+    "υδατοσφαίρισης",
+    "vannpolo",
+    "vandpolo",
+    "vattenpolo",
+    "wasserball",
+    "vodní pólo",
+    "vodné pólo",
+    "piłka wodna",
+    "водное поло",
+    "водне поло",
+    "ватерпол",
+    "כדורמים",
     "surf",
     "vela",
     "nuoto",
@@ -1536,6 +1616,9 @@
     "polo aquático"
    ],
    "ракетки": [
+    "fip finals",
+    "cupra fip",
+    "frontón",
     "падел",
     "padel tour",
     "padel",
@@ -1584,6 +1667,11 @@
     "pöytätennis"
    ],
    "регби": [
+    "investec champions cup",
+    "6 naciones",
+    "seis naciones",
+    "six nations",
+    "sei nazioni",
     "nations championship",
     "me xv",
     "rugby europe",
@@ -1635,6 +1723,16 @@
   },
   "сезоны": {
    "_": "Теннисные турниры, у которых свои месяцы. Строка с таким турниром не в его месяц — запись, а не матч: Eurosport крутит финалы Australian Open в октябре (очередь 06.10, #2075/#2095). `app/sport.py`, правило 1. «месяцы» — номера месяцев (1–12), когда турнир идёт; «написания» — как его зовут сайты, слово ищется целиком. Фразы из «кроме» → «T» («AFC Wimbledon», «US Open Cup») сюда не попадают.",
+   "Mutua Madrid Open": {
+    "месяцы": [
+     4,
+     5
+    ],
+    "написания": [
+     "mutua madrid open",
+     "madrid open"
+    ]
+   },
    "Australian Open": {
     "месяцы": [
      1,
