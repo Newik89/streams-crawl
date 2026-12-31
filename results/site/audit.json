@@ -1,11 +1,18 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-30 04:06",
- "подозрений": 1,
+ "собрано": "2026-12-31 04:06",
+ "подозрений": 3,
  "разделы": [
+  {
+   "название": "6. Помеченный эфир прошёл отсев и пропал",
+   "строки": [
+    "sportklub.hr: 4 строк(и) с пометкой эфира прошли отсев и пропали — 03.01 03:00 Sport Klub 2 «Tenis: WTA 500 + ATP 250 Brisbane — tournament»; 03.01 07:00 Sport Klub 2 «Tenis: WTA 500 & ATP 250 Brisbane — tournament»; 03.01 04:00 Sport Klub 4 «Tenis: WTA 500 + ATP 250 Brisbane — tournament»; 03.01 07:00 Sport Klub 4 «Tenis: WTA 500 & ATP 250 Brisbane — tournament»"
+   ]
+  },
   {
    "название": "7. Кличка: вторая команда сошлась, эта — нет",
    "строки": [
+    "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 02.01 19:30 «Tofas — Bursa» ↔ эталон «Tofas — Bursaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
     "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 02.01 12:00 «Erok — Denizli» ↔ эталон «Esenler Erokspor — Denizli Basket» (TURKEY: Super Lig; у сайта лига «Turska liga»)"
    ]
   }
