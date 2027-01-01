@@ -1,12 +1,12 @@
 {
  "прогон": "raw_live",
- "собрано": "2026-12-31 20:16",
+ "собрано": "2027-01-01 08:02",
  "подозрений": 72,
  "разделы": [
   {
    "название": "1/9. Признак эфира или повтора есть, а разбор его не читает",
    "строки": [
-    "vsetv.com: в данных class:onair ×6 (~0.5 на страницу — похоже на «идёт сейчас»), честного эфира 0 — проверить и внести в KNOWN_NOT_FLAGS"
+    "vsetv.com: в данных class:onair ×4 (~0.3 на страницу — похоже на «идёт сейчас»), честного эфира 0 — проверить и внести в KNOWN_NOT_FLAGS"
    ]
   },
   {
@@ -14,13 +14,7 @@
    "строки": [
     "dr.dk: расписание есть (6 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?",
     "tv-program.aktuality.sk: расписание есть (1 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?",
-    "tv8.com.tr: расписание есть (4 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?"
-   ]
-  },
-  {
-   "название": "6. Помеченный эфир прошёл отсев и пропал",
-   "строки": [
-    "primaplay.ro: 1 строк(и) с пометкой эфира прошли отсев и пропали — 31.12 12:00 Prima Sport 4 «TENIS ATP — tournament»"
+    "tv8.com.tr: расписание есть (3 стр.), игр 0 — строк разбор не дал вовсе — разметка или настройка источника?"
    ]
   },
   {
@@ -28,10 +22,12 @@
    "строки": [
     "magentatv.de: «Bahcesehir College Istanbul» ≠ «Bahcesehir Kol.»? — 06.01 17:50 «Bahcesehir College Istanbul — ratiopharm ulm» ↔ эталон «Bahcesehir Kol. — Ulm» (EUROPE: Eurocup; у сайта лига «Hauptrunde»)",
     "movistarplus.es: «Real Sporting» ≠ «Gijon»? — 03.01 22:00 «RCD Mallorca — Real Sporting» ↔ эталон «Mallorca — Gijon» (SPAIN: LaLiga2; у сайта лига «LALIGA HYPERMOTION») — канон узнаёт пару через местное имя flashscore, а сверка разбора (английские имена) — нет — эфир угадан: сверка с эталоном СНИМЕТ строку",
+    "movistarplus.es: «USK Prahia W» ≠ «USK Prague W»? — 06.01 19:55 «USK Prahia W — Valencia Basket W» ↔ эталон «USK Prague W — Valencia W» (EUROPE: Euroleague Women - Second stage; у сайта лига «Euroliga femenina») — эфир угадан: сверка с эталоном СНИМЕТ строку",
     "port.hu: «Real Racing Club» ≠ «Racing Santander»? — 03.01 19:25 «Real Racing Club — Athletic Club» ↔ эталон «Racing Santander — Ath Bilbao» (SPAIN: LaLiga; у сайта лига «Labdarúgás: La Liga»)",
     "sportklub.hr: «Bursa» ≠ «Bursaspor»? — 02.01 19:30 «Tofas — Bursa» ↔ эталон «Tofas — Bursaspor» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
     "sportklub.hr: «Erok» ≠ «Esenler Erokspor»? — 02.01 12:00 «Erok — Denizli» ↔ эталон «Esenler Erokspor — Denizli Basket» (TURKEY: Super Lig; у сайта лига «Turska liga»)",
     "sporttv.pt: «CLUB ESPORTIU EUROPA» ≠ «CE Europa»? — 06.01 21:55 «CLUB ESPORTIU EUROPA — REAL MADRID» ↔ эталон «CE Europa — Real Madrid» (SPAIN: Copa del Rey; у сайта лига «TAÇA DO REI - FUTEBOL»)",
+    "sporttv.pt: «SEVILHA» ≠ «Sevilla»? — 07.01 20:55 «TENERIFE — SEVILHA» ↔ эталон «Tenerife — Sevilla» (SPAIN: Copa del Rey; у сайта лига «TAÇA DO REI - FUTEBOL»)",
     "teleman.pl: «Bahcesehir College Stambuł» ≠ «Bahcesehir Kol.»? — 06.01 17:55 «Bahcesehir College Stambuł — Ratiopharm Ulm» ↔ эталон «Bahcesehir Kol. — Ulm» (EUROPE: Eurocup; у сайта лига «Koszykówka mężczyzn: EuroCup»)",
     "tv3.lt: «Jonavos Hipocredit» ≠ «Jonava»? — 02.01 19:00 «Jonavos Hipocredit — Gargždų Gargždai» ↔ эталон «Jonava — Gargzdai» (LITHUANIA: King Mindaugas Cup - Play Offs; у сайта лига «Citadelė KMT») — эфир угадан: сверка с эталоном СНИМЕТ строку"
    ]
@@ -39,13 +35,14 @@
   {
    "название": "10. Одна страница на разные дни или каналы",
    "строки": [
-    "movistarplus.es: 4 запрос(ов) впустую — 3 одинаковых (дни 2026-12-31…2027-01-03) — www.movistarplus.es__programacion-tv_multi6_2026-12-31.html; 3 одинаковых (дни 2027-01-01…2027-01-05) — www.movistarplus.es__programacion-tv_multi6_2027-01-01.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
-    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2026-12-31…2027-01-05) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2026-12-31.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
+    "movistarplus.es: 3 запрос(ов) впустую — 4 одинаковых (дни 2027-01-02…2027-01-05) — www.movistarplus.es__programacion-tv_multi6_2027-01-02.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу",
+    "rtp.pt: 32 запрос(ов) впустую — 33 одинаковых (дни 2027-01-01…2027-01-06) — www.rtp.pt__EPG_json_rtp-channels-page_list-grid_tv_3_2027-01-01.html. Параметр дня сайт не слышит или адрес канала отдаёт чужую страницу"
    ]
   },
   {
    "название": "13. Сайт показал матч эталона в эфир, а канала у игры на витрине нет",
    "строки": [
+    "movistarplus.es: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «угаданный эфир не на ровной минуте» ×1 — 02.01 21:48 DAZN 1 «Ligue 1 (T26/27): Mónaco-Niza» = эталон Monaco — Nice 22:00 (z7DCMIde) [снято фильтром «угаданный эфир не на ровной минуте»: эфир угадан, начало не на :00/:05/…/:55 и не заставка перед матчем — запись]",
     "primaplay.ro: 1 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: отсев: нет маркера прямого эфира ×1 — 03.01 13:00 Prima Sport 3 «Baschet M - ABA: Mega Belgrad - UBT Cluj» = эталон Mega Basket — Cluj-Napoca 13:00 (M1ntkyNq) [отсев: нет маркера прямого эфира]",
     "skysports.com: 28 матч(а/ей) эталона сайт показал в эфир, а канала у игры на витрине нет — шаги: снято фильтром «мультикаст: канал сайта показывает несколько игр разом» ×28 — 01.01 17:00 Sky Sports+ «AFC Wimbledon vs Peterborough United» = эталон AFC Wimbledon — Peterborough 17:00 (zqPJhfcn) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 28 игр в 01.01 17:00]; 01.01 17:00 Sky Sports+ «Barnsley vs Notts County» = эталон Barnsley — Notts County 17:00 (8dNRjYRb) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 28 игр в 01.01 17:00]; 01.01 17:00 Sky Sports+ «Birmingham City vs Portsmouth» = эталон Birmingham — Portsmouth 17:00 (vkqMt6lo) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 28 игр в 01.01 17:00]; 01.01 17:00 Sky Sports+ «Blackpool vs Doncaster Rovers» = эталон Blackpool — Doncaster 17:00 (GMQZlCdB) [снято фильтром «мультикаст: канал сайта показывает несколько игр разом»: «Sky Sports+» у skysports.com: 28 игр в 01.01 17:00]"
    ]
@@ -64,7 +61,7 @@
     "sport5.co.il: 1 строк(и) турнира «United Cup» со стороной «טניס יונייטד קאפ» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 11:00 «טניס יונייטד קאפ — United Cup»",
     "sport5.co.il: 1 строк(и) турнира «United Cup» со стороной «לינדה נוסקובה» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 08:30 «לינדה נוסקובה — מריה סקארי»",
     "sport5.co.il: 1 строк(и) турнира «United Cup» со стороной «מריה סקארי» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 08:30 «לינדה נוסקובה — מריה סקארי»",
-    "teleman.pl: 3 строк(и) турнира «United Cup» со стороной «Aleksandr Szewczenko» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 04:00 «Dino Prižmić — Aleksandr Szewczenko»; 02.01 13:00 «Ben Shelton — Aleksandr Szewczenko»; 02.01 13:00 «Ben Shelton — Aleksandr Szewczenko»",
+    "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Aleksandr Szewczenko» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 13:00 «Ben Shelton — Aleksandr Szewczenko»; 02.01 13:00 «Ben Shelton — Aleksandr Szewczenko»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Alexander Blockx» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 01:30 «Alexander Blockx — Tomas Martin Etcheverry»; 03.01 01:30 «Alexander Blockx — Tomas Martin Etcheverry»; 06.01 03:30 «Alexander Blockx — Rafael Jodar»; 06.01 03:30 «Alexander Blockx — Rafael Jodar»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Anna Bondar» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 04.01 03:30 «Linda Noskova — Anna Bondar»; 04.01 03:30 «Linda Noskova — Anna Bondar»; 05.01 01:30 «Maria Sakkari — Anna Bondar»; 05.01 01:30 «Maria Sakkari — Anna Bondar»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Arthur Fery» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 03:30 «Arthur Fils — Arthur Fery»; 02.01 03:30 «Arthur Fils — Arthur Fery»; 03.01 10:30 «Rinky Hijikata — Arthur Fery»; 03.01 10:30 «Rinky Hijikata — Arthur Fery»",
@@ -75,8 +72,6 @@
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Coco Gauff» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 11:00 «Coco Gauff — Julija Putincewa»; 04.01 13:00 «Donna Vekić — Coco Gauff»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Diane Parry» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 01:30 «Diane Parry — Emma Raducanu»; 02.01 01:30 «Diane Parry — Emma Raducanu»; 05.01 08:30 «Diane Parry — Talia Gibson»; 05.01 08:30 «Diane Parry — Talia Gibson»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Dino Prizmić» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 04.01 11:00 «Ben Shelton — Dino Prizmić»",
-    "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Dino Prižmić» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 04:00 «Dino Prižmić — Aleksandr Szewczenko»",
-    "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Donna Vekic» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 06:00 «Donna Vekic — Julia Putincewa»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Donna Vekić» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 04.01 13:00 «Donna Vekić — Coco Gauff»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Elisabetta Cocciaretto» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 04:00 «Elisabetta Cocciaretto — Clara Tauson»; 03.01 11:00 «Victoria Mboko — Elisabetta Cocciaretto»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Elise Mertens» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 03:30 «Elise Mertens — Solana Sierra»; 03.01 03:30 «Elise Mertens — Solana Sierra»; 06.01 01:30 «Elise Mertens — Paula Badosa»; 06.01 01:30 «Elise Mertens — Paula Badosa»",
@@ -88,7 +83,6 @@
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Hubert Hurkacz» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 13:00 «Hubert Hurkacz — Jérôme Kym»; 04.01 04:00 «Hubert Hurkacz — Yannick Hanfmann»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Jerome Kym» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 04:00 «Jerome Kym — Yannick Hanfmann»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Jiri Lehecka» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 10:30 «Jiri Lehecka — Stefanos Tsitsipas»; 02.01 10:30 «Jiri Lehecka — Stefanos Tsitsipas»; 04.01 01:30 «Jiri Lehecka — Fabian Marozsan»; 04.01 01:30 «Jiri Lehecka — Fabian Marozsan»",
-    "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Julia Putincewa» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 06:00 «Donna Vekic — Julia Putincewa»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Julija Putincewa» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 11:00 «Coco Gauff — Julija Putincewa»",
     "teleman.pl: 1 строк(и) турнира «United Cup» со стороной «Jérôme Kym» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 01.01 13:00 «Hubert Hurkacz — Jérôme Kym»",
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Linda Noskova» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 08:30 «Linda Noskova — Maria Sakkari»; 02.01 08:30 «Linda Noskova — Maria Sakkari»; 04.01 03:30 «Linda Noskova — Anna Bondar»; 04.01 03:30 «Linda Noskova — Anna Bondar»",
@@ -104,6 +98,7 @@
     "teleman.pl: 4 строк(и) турнира «United Cup» со стороной «Tomas Martin Etcheverry» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 01:30 «Alexander Blockx — Tomas Martin Etcheverry»; 03.01 01:30 «Alexander Blockx — Tomas Martin Etcheverry»; 04.01 10:30 «Rafael Jodar — Tomas Martin Etcheverry»; 04.01 10:30 «Rafael Jodar — Tomas Martin Etcheverry»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Victoria Mboko» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 11:00 «Victoria Mboko — Elisabetta Cocciaretto»; 05.01 11:00 «Victoria Mboko — Clara Tauson»",
     "teleman.pl: 2 строк(и) турнира «United Cup» со стороной «Yannick Hanfmann» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 03.01 04:00 «Jerome Kym — Yannick Hanfmann»; 04.01 04:00 «Hubert Hurkacz — Yannick Hanfmann»",
+    "tv.orf.at: 1 строк(и) турнира «Davis Cup» со стороной «Tennis Herren Davis Cup 2025 Qualifikation Österreich» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 06.01 07:24 «Tennis Herren Davis Cup 2025 Qualifikation Österreich — Finnland»",
     "tv.orf.at: 1 строк(и) турнира «Davis Cup» со стороной «Tennis Herren Einzel Davis Cup 2025 Qualifikation Österreich» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 05.01 08:34 «Tennis Herren Einzel Davis Cup 2025 Qualifikation Österreich — Finnland»",
     "tvsporten.dk: 1 строк(и) турнира «United Cup» со стороной «Felix Auger-Aliassime» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 05.01 06:00 «Holger Rune — Felix Auger-Aliassime»",
     "tvsporten.dk: 1 строк(и) турнира «United Cup» со стороной «Flavio Cobolli» — не страна и не «соперник не объявлен»: новое написание — в rival_unknown (data/markers.json), страна на новом языке — в data/countries.json — 02.01 06:00 «Holger Rune — Flavio Cobolli»",
@@ -112,38 +107,52 @@
   }
  ],
  "справка": [
-  "mediaklikk.hu class:elo ×500 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
+  "mediaklikk.hu class:elo ×531 — проверено: «Élő» спрятана (`display:none`) у всех, кроме идущей сейчас (06.10)",
   "mediaklikk.hu class:live ×6 — проверено: плеер прямого эфира канала, не передача (06.10)",
-  "skai.gr class:live-img ×100 — проверено: LIVE — эфир канала в этот час, не матч (skai_gr.py)",
+  "skai.gr class:live-img ×102 — проверено: LIVE — эфир канала в этот час, не матч (skai_gr.py)",
   "skai.gr class:live ×6 — проверено: пункт меню «Live» сайта (06.10)",
   "unian.tv class:tv-item__now ×1 — проверено: «Зараз в ефірі» — идёт сейчас (unian_tv.py)",
-  "allente.no: угаданных эфиров снято 71 (повтор / нет в эталоне)",
-  "dagenstv.com: угаданных эфиров снято 7 (повтор / нет в эталоне)",
+  "allente.no: угаданных эфиров снято 75 (повтор / нет в эталоне)",
+  "dagenstv.com: угаданных эфиров снято 8 (повтор / нет в эталоне)",
   "digisport.ro: угаданных эфиров снято 1 (повтор / нет в эталоне)",
   "ert.gr: угаданных эфиров снято 2 (повтор / нет в эталоне)",
-  "ipko.tv: угаданных эфиров снято 193 (повтор / нет в эталоне)",
-  "mediaklikk.hu: угаданных эфиров снято 13 (повтор / нет в эталоне)",
-  "movistarplus.es: угаданных эфиров снято 120 (повтор / нет в эталоне)",
-  "oneplaysport.cz: угаданных эфиров снято 36 (повтор / нет в эталоне)",
-  "port.hu: угаданных эфиров снято 10 (повтор / нет в эталоне)",
-  "programetv.ro: угаданных эфиров снято 3 (повтор / нет в эталоне)",
+  "ipko.tv: угаданных эфиров снято 151 (повтор / нет в эталоне)",
+  "mediaklikk.hu: угаданных эфиров снято 12 (повтор / нет в эталоне)",
+  "movistarplus.es: угаданных эфиров снято 95 (повтор / нет в эталоне)",
+  "oneplaysport.cz: угаданных эфиров снято 37 (повтор / нет в эталоне)",
+  "port.hu: угаданных эфиров снято 9 (повтор / нет в эталоне)",
+  "programetv.ro: угаданных эфиров снято 4 (повтор / нет в эталоне)",
   "programme-tv.net: помеченных эфиром снято фильтром «вторая строка того же канала у той же игры» — 1",
   "programme-tv.net: угаданных эфиров снято 1 (повтор / нет в эталоне)",
-  "raiplay.it: угаданных эфиров снято 1 (повтор / нет в эталоне)",
   "skysports.com: помеченных эфиром снято фильтром «мультикаст: канал сайта показывает несколько игр разом» — 28",
+  "sport1.maariv.co.il: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 1",
   "sport5.co.il: помеченных эфиром снято фильтром «повтор: матч сыгран несколько дней назад» — 2",
   "sport5.co.il: помеченных эфиром снято фильтром «вторая строка того же канала у той же игры» — 1",
   "sports.kz: угаданных эфиров снято 4 (повтор / нет в эталоне)",
   "trt.net.tr: угаданных эфиров снято 5 (повтор / нет в эталоне)",
   "trtspor.com.tr: угаданных эфиров снято 1 (повтор / нет в эталоне)",
-  "tv.orf.at: угаданных эфиров снято 1 (повтор / нет в эталоне)",
-  "tv3.lt: угаданных эфиров снято 93 (повтор / нет в эталоне)",
-  "tvpassport.com: угаданных эфиров снято 21 (повтор / нет в эталоне)",
+  "tv.orf.at: угаданных эфиров снято 2 (повтор / нет в эталоне)",
+  "tv3.lt: угаданных эфиров снято 86 (повтор / нет в эталоне)",
+  "tvarenasport.com: помеченных эфиром снято фильтром «повтор по flashscore: матч уже сыгран» — 1",
+  "tvpassport.com: угаданных эфиров снято 17 (повтор / нет в эталоне)",
   "webtv.sk: угаданных эфиров снято 1 (повтор / нет в эталоне)",
+  "sportklub.hr: «Trabzon» ≠ «Trabzonspor» — проверено, в словарь не кладём: есть и «1461 Trabzon» — одно слово сводило бы оба клуба (06.10)",
   "oneplay.cz: 3 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
-  "skysports.com: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)"
+  "skysports.com: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
+  "tv24.co.uk: 1 честн. строк(и) не сходятся с английскими именами эталона, но канон сведёт их по местным (не подозрение)",
+  "sport1.maariv.co.il: 1 пар(ы) на письме без гласных сервер сведёт сам — один матч лиги в окне эфира, обе стороны похожи (книга 199; не подозрение)"
  ],
  "показано_нет": [
+  {
+   "сайт": "movistarplus.es",
+   "канал": "DAZN 1",
+   "показ": "2027-01-02T21:48",
+   "подпись": "Ligue 1 (T26/27): Mónaco-Niza",
+   "fs_id": "z7DCMIde",
+   "эталон": "Monaco — Nice",
+   "начало": "2027-01-02T22:00",
+   "шаг": "снято фильтром «угаданный эфир не на ровной минуте»: эфир угадан, начало не на :00/:05/…/:55 и не заставка перед матчем — запись"
+  },
   {
    "сайт": "primaplay.ro",
    "канал": "Prima Sport 3",
