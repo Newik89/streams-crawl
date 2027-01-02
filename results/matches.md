@@ -1,55 +1,15 @@
 # Матчи с живого обхода
 
-Игр: **515** (строк с сайтов: 2135). Время киевское.
+Игр: **512** (строк с сайтов: 2237). Время киевское.
 
 | Когда | Матч | Лига | Каналы |
 |---|---|---|---|
-| 01.01 00:00 | Barcelona — Real Madrid | İspanya LaLiga | S Sport |
-| 01.01 03:00 | Oklahoma — Miami | NBA | Magenta Sport 4, Arena Premium 1 |
-| 01.01 03:30 | United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard | Go3 Sport 3, SPORT.TV2 |
-| 01.01 04:00 | Kroatien — Kasachstan | TEAMS - MIX: United Cup (Australia), hard | Sky Sport Tennis, Digi Sport 2, MAX Sport 2, Sky Sport Top Event |
-| 01.01 07:55 | Newcastle Jets W — Wellington Phoenix W | A-League Women | TNT Sports 2 |
-| 01.01 10:00 | Western Sydney Wanderers FC — Macarthur FC | A-League Men | TNT Sports 1 |
-| 01.01 10:59 | United Cup — tournament | United Cup | SPORT.TV2, Go3 Sport 3 |
-| 01.01 11:00 | Polonia — Švýcarsko | TEAMS - MIX: United Cup (Australia), hard | Digi Sport 2, MAX Sport 2, Premier Sport 1, TV 2 Sport, Sky Sport Tennis, Sky Sport Top Event |
-| 01.01 14:20 | Millwall FC — Wolverhampton | EFL Championship | V sport 2 HD, SPORT.TV3, Sport1 1, Nova Sport 4, Sky Sport Premier League, Sky Sport Top Event, Digi Sport 1, Arena Sport 1, Arena Premium 1, Match4, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi, Viaplay TV (FI) |
-| 01.01 14:30 | Μίλγουολ — Γουλβς |  | Magenta Sport 1, Magenta Sport Start |
-| 01.01 14:30 | Милуол — Уулвърхямптън Уондърърс | Чемпиъншип | Diema Sport 2 |
-| 01.01 15:54 | Neom SC — AL AHLI | LIGA ARÁBIA SAUDITA | SPORT.TV1, Spíler1 TV, Sportdigital FUSSBALL, Sport Klub 1 |
-| 01.01 16:50 | Wrexham FC — BOLTON WANDERERS | EFL Championship | V sport 2 HD, SPORT.TV3, Sport1 1, Nova Sport 3, Sky Sport Premier League, Sky Sport Top Event, Digi Sport 1, Arena Sport 1, Arena Premium 1, Match4, V Sport 2 Suomi |
-| 01.01 16:55 | Accrington — Shrewsbury | League Two | Nova Sport 4, Arena Premium 1, Arena Sport 2, Arena Sport 8, Viaplay TV (FI) |
-| 01.01 17:00 | Ρέξαμ — Μπόλτον |  | Magenta Sport 1 |
-| 01.01 17:00 | Άκρινγκτον — Σριούσμπερι |  | Magenta Sport 2 |
-| 01.01 17:00 | Рексъм — Болтън Уондърърс | Чемпиъншип | Diema Sport 2 |
-| 01.01 17:00 | Акрингтън Станли — Шрюсбъри Таун | Лига 2 на Англия | Diema Sport 3 |
-| 01.01 17:00 | Wycombe Wanderers — Leicester City | League 1 | Sky Sports+ |
-| 01.01 17:00 | Bristol City — West Ham | Championship | TV3 Max, V Sport Premium, V Sport Premium FI |
-| 01.01 17:00 | Middlesbrough FC — Preston North End | Championship | V Sport Football, V Sport Football FI |
-| 01.01 17:00 | Watford FC — Queens Park Rangers | Championship | V Sport Extra |
-| 01.01 17:00 | West Bromwich Albion — Stoke City | Championship | V Sport 1, V Sport 1 FI |
-| 01.01 17:00 | الأهلي — م. السويس بتروجت | Egypt Cup | ON Sport |
-| 01.01 18:00 | Korfez — Bandirma | Turska liga | Sport Klub 2 |
-| 01.01 18:24 | Al-Nassr FC — AL HILAL | LIGA ARÁBIA SAUDITA | SPORT.TV1, M+ Liga de Campeones, M+ Vamos, Sportdigital FUSSBALL, MAX Sport 1, Prima Sport 1, Sport Klub 1, SuperSport 2, Polsat Sport 3, Spíler1 TV |
-| 01.01 19:00 | Iowa — Notre Dame | CFP Quarterfinal at the Goodyear Cotton Bowl Classic | TSN1, TSN3, TSN4 |
-| 01.01 19:20 | Burnley FC — Sheffield United | EFL Championship | V sport 2 HD, SPORT.TV2, Sport1 1, Nova Sport 4, Sky Sport Premier League, Sky Sport Top Event, Diema Sport 3, Digi Sport 1, Sky Sports Football, Arena Sport 1, Arena Premium 1, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
-| 01.01 19:30 | Μπέρνλι — Σέφιλντ Γιουνάιτεντ |  | Magenta Sport 1 |
-| 01.01 19:30 | Burnley — Sheff Utd |  | SuperSport 3 |
-| 01.01 21:50 | Leeds United FC — FC Everton | Premier League | DAZN 1, Sport1 1, Sky Sport Premier League, Sky Sport Top Event, V sport Premier League HD, CANAL+ Extra 1, Diema Sport 2, SuperSport 2 Digitalb, diemasport 2, Sky Sports Premier League, Sky Sports Main Event, Arena Sport 1, Arena Premium 1, Match4, Novasports Premier League, SuperSport 2, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
-| 01.01 22:00 | וטצ'סטר — אוסאולה | ליגת הפיתוח NBA - GLEAGUE | ערוץ הספורט, ספורט מובייל |
-| 01.01 23:58 | WASHINGTON WIZARDS — SAN ANTONIO SPURS | NBA | SPORT.TV1, ערוץ הספורט, ספורט מובייל |
 | 02.01 00:00 | Ουάσινγκτον Ουίζαρντς — Σαν Αντόνιο Σπερς |  | Magenta Sport 4 |
-| 02.01 01:00 | United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard | Go3 Sport 3, SPORT.TV2, Polsat Sport 2 |
-| 02.01 01:30 | Diane Parry — Emma Raducanu | United Cup: Francja - Wielka Brytania | Eleven Sports 2, Polsat Sport 2, ספורט 5+ |
-| 02.01 01:30 | Francie — Velká Británie | TEAMS - MIX: United Cup (Australia), hard | Premier Sport 1 |
+| 02.01 01:00 | United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard | Go3 Sport 3, SPORT.TV2 |
 | 02.01 02:30 | Detroit — Orlando | NBA | Arena Premium 1 |
-| 02.01 02:30 | Toronto Raptors — LA Clippers | NBA Basketball | TSN4, TSN5 |
-| 02.01 03:00 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl | TSN1, TSN3, TSN4, TSN5 |
-| 02.01 03:30 | Houston Rockets — Dallas Mavericks | NBA | DAZN Baloncesto, S Sport, Sport Klub 1, ערוץ הספורט, ספורט מובייל, Go3 Sport 1, Sport 1 |
-| 02.01 03:30 | Arthur Fils — Arthur Fery | United Cup: Francja - Wielka Brytania | Eleven Sports 2, Polsat Sport 2 |
-| 02.01 04:00 | Italien — Danmark | TEAMS - MIX: United Cup (Australia), hard | Polsat Sport Premium 1, Polsat Sport 1, TV 2 Sport |
-| 02.01 04:00 | Elisabetta Cocciaretto — Clara Tauson | United Cup: Włochy - Dania | Eleven Sports 1, TV 2 Sport |
-| 02.01 06:00 | Flavio Cobolli — Holger Rune | United Cup: Włochy - Dania | Eleven Sports 1, TV 2 Sport |
-| 02.01 06:00 | Wellington Phoenix — Newcastle Jets | A-League Men | TNT Sports 1 |
+| 02.01 03:30 | Dallas Mavericks — Houston Rockets | NBA | S Sport, Sport Klub 1, Go3 Sport 1, Sport 1 |
+| 02.01 03:30 | Francie — Velká Británie | TEAMS - MIX: United Cup (Australia), hard | Premier Sport 1 |
+| 02.01 06:00 | Holger Rune — Flavio Cobolli | United Cup | TV 2 Sport |
 | 02.01 07:45 | Sydney FC W — Brisbane Roar FC W | A-League Women | TNT Sports 2 |
 | 02.01 08:00 | Canberra United W — Melbourne Victory W | A-League Women | TNT Sports 1 |
 | 02.01 08:25 | אילווארה הוקס — קיירנס טייפאנס | NBL - ליגה אוסטרלית בכדורסל | ערוץ הספורט |
@@ -66,32 +26,32 @@
 | 02.01 12:00 | Erok — Denizli | Turska liga | Sport Klub 1 |
 | 02.01 13:00 | Ben Shelton — Aleksandr Szewczenko | United Cup: USA - Kazachstan | Eleven Sports 1, Polsat Sport 2 |
 | 02.01 13:00 | Brighton & Hove Albion FC — Manchester United FC | Premier League | TNT Sports 1, DAZN 1, M+ Liga de Campeones, Spíler1 TV, Sky Sport Premier League, Sky Sport Top Event, Sport1 1, V sport Premier League HD, Canal+, CANAL+ Extra 1, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 1, ספורט 1, SuperSport 3, V Sport 2 Suomi, Viaplay TV (FI), TNT Sports 4 |
-| 02.01 13:24 | CAGLIARI — Genoa | SERIE A | SPORT.TV1, Eleven Sports 3, Ziggo Sport 2, Tring Sport 1, Digi Sport 1, Azam Sports 3 HD, STC TV, Prima Sport 1, S Sport2, Arena Premium 2, Arena Sport 2, Sport 1, TV4 Fotboll, MTV Urheilu 1 |
+| 02.01 13:24 | CAGLIARI — Genoa | SERIE A | SPORT.TV1, Eleven Sports 3, Ziggo Sport 2, Tring Sport 1, Digi Sport 1, Azam Sports 3 HD, STC TV, Prima Sport 1, S Sport2, Arena Premium 2, Arena Sport 2, Arena Sport 8, Sport 1, TV4 Fotboll, MTV Urheilu 1 |
 | 02.01 13:25 | Кальяри — Дженоа | Чемпионат Италии | МАТЧ! Футбол 1 (HD), MAX Sport 3 |
 | 02.01 13:30 | Κάλιαρι — Τζένοα |  | Magenta Sport 1 |
+| 02.01 13:30 | Cagliari — Janov | Serie A | Sport1 CZ, Sport1 SK, Sport 1, Sport1 |
 | 02.01 13:30 | Górnik Zamek Książ Wałbrzych — Energa Czarni Słupsk | PGE Basket Liga | Polsat Sport Extra 4 |
-| 02.01 13:30 | Cagliari — Janov | Serie A | Sport 1, Sport1 |
-| 02.01 14:24 | FC Dundee — DUNDEE UNITED | LIGA ESCOCESA | SPORT.TV3, ערוץ הספורט, ספורט מובייל, Sportdigital FUSSBALL, Magenta Sport 3, Digi Sport 4, Футбол, Arena Sport 1, Arena Premium 5, Sport Klub 3, Match4, Sport 4 |
+| 02.01 14:24 | FC Dundee — DUNDEE UNITED | LIGA ESCOCESA | SPORT.TV3, ערוץ הספורט, ספורט מובייל, Sportdigital FUSSBALL, Magenta Sport 3, Digi Sport 4, Футбол, Sky Sports Main Event, Sky Sports Football, Arena Sport 1, Arena Premium 5, Sport Klub 3, Match4, Sport 4 |
 | 02.01 14:25 | Fenerbahce — Galatasaray | Чемпионат Турции | СТАРТ HD, Старт Баскет, Sport1 3, Arena Sport 2, Arena Premium 4, Sport Klub 2 |
 | 02.01 14:30 | Φενέρμπαχτσε — Γαλατασαράι |  | Magenta Sport 4 |
 | 02.01 14:30 | Μπράιτον — Μάντσεστερ Γ. | Premier League | Novasports Premier League |
-| 02.01 14:40 | מכבי חיפה — הפועל קרית שמונה | ליגת ווינר | Sport1 5, ספורט 4 |
+| 02.01 14:40 | מכבי חיפה — הפועל ק"ש | ליגת ווינר | Sport1 5 |
 | 02.01 14:45 | Vallecano — Atletico de Madrid | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, Беларусь 5, Go3 Sport 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 2 (HD), Spíler2 TV, Nova Sport 4, Digi Sport 2, SuperSport 2 Digitalb, MAX Sport 4, DAZN LALIGA, Prima Sport 2, S Sport, Arena Premium 3, Sport Klub 1, Sport 3, SuperSport 2 |
 | 02.01 14:55 | Dubai United — Al Ain | UAE Pro League | Abu Dhabi Sports 1 |
 | 02.01 15:00 | Ράγιο Βαγιεκάνο — Ατλέτικο Μαδρίτης |  | Magenta Sport 3 League |
 | 02.01 15:00 | Namungo — Singida Black Stars | Tanzania Premier League | Azam Sports HD |
 | 02.01 15:00 | SD Eibar — Real Sociedad B | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION |
-| 02.01 15:49 | FIORENTINA — SS Lazio | SERIE A | SPORT.TV1, Eleven Sports 2, Ziggo Sport 2, Sport1 6, Tring Sport 1, TV 2 Sport, Digi Sport 1, Prima Sport 1, S Sport2, Arena Premium 2, Arena Sport 3, ספורט 6, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
+| 02.01 15:49 | FIORENTINA — SS Lazio | SERIE A | SPORT.TV1, Eleven Sports 2, Ziggo Sport 2, Sport1 6, Tring Sport 1, TV 2 Sport, Digi Sport 1, Prima Sport 1, Sport1 CZ, Sport1 SK, S Sport2, Arena Premium 2, Arena Sport 3, Arena Sport 2, ספורט 6, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
 | 02.01 15:50 | Фиорентина — Лацио | Италия Чемпионаты 17 тур | Телеканал «Qazsport», МАТЧ! Футбол 1 (HD), Magenta Sport 1, Magenta Sport Start, MAX Sport 3 |
 | 02.01 15:50 | Torino FC — Venezia FC | Serie A | Go3 Sport 2, SPORT.TV4, Eleven Sports 3, МАТЧ! Футбол 3 (HD), Tring Sport 2, Magenta Sport 5, Digi Sport 3, Prima Sport 3, Arena Premium 5, Arena Sport 3, Arena Sport 6, Sport 2, TV4 Sportkanalen, MTV Max |
 | 02.01 15:55 | Toruń — Dziki Warszawa | PGE Basket Liga | Polsat Sport Extra 4 |
 | 02.01 16:00 | Utenos Juventus — Kauno Žalgiris | Citadelė KMT | LNK |
-| 02.01 16:50 | FC Arsenal — Ipswich Town FC | Premier League | V sport Premier League 1 HD, DAZN 1, Sky Sport 1, CANAL+ Extra 1, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 5, Match4, SuperSport 3, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
-| 02.01 16:50 | FC Brentford — Crystal Palace | Premier League | V sport Premier League 2 HD, DAZN 4, Sky Sport 3, SuperSport 5 Digitalb, Arena Sport 4, Arena Sport 1, Arena Sport 7, SuperSport 5, Viaplay Sport News DK |
+| 02.01 16:50 | FC Arsenal — Ipswich Town FC | Premier League | V sport Premier League 1 HD, DAZN 1, Sky Sport 1, CANAL+ Extra 1, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 5, Arena Sport 1, Match4, SuperSport 3, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
+| 02.01 16:50 | FC Brentford — Crystal Palace | Premier League | V sport Premier League 2 HD, DAZN 4, Sky Sport 3, SuperSport 5 Digitalb, Arena Sport 4, Arena Sport 1, Arena Sport 7, Arena Sport 3, SuperSport 5, Viaplay Sport News DK |
 | 02.01 16:50 | Nottingham — FC Fulham | Premier League | V sport Premier League 3 HD, DAZN 3, Sky Sport 2, Diema Sport, SuperSport 6 Digitalb, diemasport, Arena Sport 5, Arena Premium 5, Arena Sport 8, ΝovasportsStart, TV3 Sport, V Sport Extra |
-| 02.01 16:50 | Sunderland — Hull | Premier League | V sport Premier League 4 HD, Sky Sport 4, Supersport 7 Digitalb, Arena Sport 1, Arena Sport 2, SuperSport 7, V Sport 1, V Sport 1 FI |
+| 02.01 16:50 | Sunderland — Hull | Premier League | V sport Premier League 4 HD, Sky Sport 4, Supersport 7 Digitalb, Arena Sport 1, Arena Sport 2, Arena Sport 4, SuperSport 7, V Sport 1, V Sport 1 FI |
 | 02.01 16:50 | Pardubice — USK Praha | Maxa NBL | ČT sport |
-| 02.01 16:50 | FC Liverpool — Coventry | Premier League | DAZN 2, Sport1 4, Sky Sport Mix, V sport Premier League HD, CANAL+ Extra 3, Spíler1 TV, Diema Sport 3, SuperSport 4 Digitalb, diemasport 3, Arena Sport 3, Arena Premium 4, Arena Sport 4, ספורט 3, SuperSport 4, TV3 Plus, V Sport Football, V Sport Football FI, V Sport 1 Suomi |
+| 02.01 16:50 | FC Liverpool — Coventry | Premier League | DAZN 2, Sport1 4, Sky Sport Mix, V sport Premier League HD, CANAL+ Extra 3, Spíler1 TV, Diema Sport 3, SuperSport 4 Digitalb, diemasport 3, Arena Sport 3, Arena Premium 4, Arena Sport 4, Arena Sport 8, ספורט 3, SuperSport 4, TV3 Plus, V Sport Football, V Sport Football FI, V Sport 1 Suomi |
 | 02.01 16:50 | Άρσεναλ — איפסוויץ | Premier League | Sport1 3, ספורט 2, Novasports Premier League |
 | 02.01 16:55 | Turk Telekom — Bahcesehir | Чемпионат Турции | СТАРТ ТРИУМФ HD, Старт Баскет, Arena Sport 6, Arena Sport 4, Sport Klub 2 |
 | 02.01 17:00 | UD Levante — Valencia CF | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, Go3 Sport 1, CANAL+ Sport, Ziggo Sport 3, Spíler2 TV, Nova Sport 4, Digi Sport 2, SuperSport 2 Digitalb, DAZN LALIGA 2, Prima Sport 2, S Sport, Arena Premium 3, Sport Klub 1, Sport 3, SuperSport 2 |
@@ -105,49 +65,44 @@
 | 02.01 17:05 | Леванте — Валенсия | Чемпионат Испании | Беларусь 5, МАТЧ! Футбол 2 (HD), MAX Sport 4 |
 | 02.01 17:15 | Λεβάντε — Βαλένθια |  | Magenta Sport 4 League |
 | 02.01 17:15 | Girona FC — CE Sabadell | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION |
-| 02.01 17:20 | מכבי נתניה — הפועל רמת גן | ליגת ווינר | Sport1 5, ספורט 4 |
-| 02.01 17:40 | הפועל ירושלים — עירוני דורות טבריה | ליגת העל ווינר בכדורגל | ספורט 5 Live |
-| 02.01 17:40 | בני סכנין — הפועל חיפה | ליגת העל ווינר בכדורגל | ספורט 5 Stars |
+| 02.01 17:20 | מכבי נתניה — הפועל ר"ג | ליגת ווינר | Sport1 5 |
 | 02.01 17:54 | Stade Brest — Olympique Marseille | LIGA FRANCESA | SPORT.TV2, Eleven Sports 2, ספורט 5+, Nova Sport 2, Arena Premium 4, Arena Sport 3, Sport 4, Viaplay Sport |
 | 02.01 17:55 | ארמני מילאנו — וארזה | כדורסל איטלקי | Sport1 6 |
 | 02.01 18:00 | Πάφος — ΑΕΚ Λάρνακας |  | Magenta Sport 3 |
 | 02.01 18:00 | Dodoma Jiji — Tabora United | Tanzania Premier League | Azam Sports HD |
-| 02.01 18:15 | הפועל באר שבע/דימונה — מכבי תל אביב | ליגת העל בכדורסל | ערוץ הספורט, ספורט מובייל |
 | 02.01 18:15 | Al Qadsiah — Al Khaleej | Saudi League Soccer | Fox Soccer Plus, M+ Liga de Campeones, M+ Vamos, Sportdigital FUSSBALL |
 | 02.01 18:20 | Gimnàstic — Rayo Majadahonda | Primera Federación | Esport 3 |
 | 02.01 18:20 | Savoia — Picerno | Serie C | Rai Sport |
 | 02.01 18:25 | Ostrów Wielkopolski — WKS Śląsk Wrocław | PGE Basket Liga | Polsat Sport 2, Polsat Sport Extra 4 |
 | 02.01 18:30 | Ilirija — Laško | Slovenska liga | Sport Klub 6 |
 | 02.01 18:45 | ball : All Star Game LNB — Basket | Ball all Star Game lnb | L'Equipe |
-| 02.01 18:49 | AS ROMA — FROSINONE | SERIE A | SPORT.TV1, Go3 Sport 2, Eleven Sports 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 1 (HD), Sport1 3, Tring Sport 1, TV 2 Sport, DAZN 2, Magenta Sport 1, Digi Sport 1, STC TV, MAX Sport 3, Prima Sport 1, S Sport2, Arena Premium 2, Arena Sport 2, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 02.01 18:49 | AS ROMA — FROSINONE | SERIE A | SPORT.TV1, Go3 Sport 2, Eleven Sports 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 1 (HD), Sport1 3, Tring Sport 1, TV 2 Sport, DAZN 2, Magenta Sport 1, Digi Sport 1, STC TV, MAX Sport 3, Prima Sport 1, Sport1 CZ, Sport1 SK, S Sport2, Arena Premium 2, Arena Sport 2, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 02.01 18:50 | Sopron Basket W — ETO Basket W | Tippmix női kosárlabda NBI | M4 Sport |
-| 02.01 18:50 | Borac — Budućnost | ABA | TVCG 2, Arena Sport 2, Arena Premium 5, Arena Sport 4 |
+| 02.01 18:50 | Borac — Budućnost | ABA | TVCG 2, Arena Sport 2, Arena Premium 5, Arena Sport 4, Arena Sport 3 |
 | 02.01 18:50 | BC Prievidza — MBK Baník Handlová |  | JOJ Šport 2 |
 | 02.01 18:51 | Obradoiro — Valencia Basket | Liga Endesa | DAZN Baloncesto 3, Arena Premium 4 |
 | 02.01 19:00 | Обрадойро — Валенсия | Лига Ендеса | Diema Sport, diemasport |
 | 02.01 19:00 | Monbus — Valencia | Španjolska liga | Sport Klub 4 |
-| 02.01 19:00 | מכבי ראשון לציון — הפועל ירושלים | ליגת העל בכדורסל | 5MAX |
 | 02.01 19:00 | Jonavos Hipocredit — Gargždų Gargždai | Citadelė KMT | LNK |
 | 02.01 19:15 | Real Sociedad — CA Osasuna | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, M+ LALIGA, Беларусь 5, M+ LALIGA HDR, CANAL+ Sport, Ziggo Sport 2, МАТЧ! Футбол 2 (HD), Spíler2 TV, Nova Sport 4, Magenta Sport 3 League, Digi Sport 2, SuperSport 2 Digitalb, MAX Sport 4, Prima Sport 2, S Sport, Arena Premium 3, Sport Klub 1, Sport 2, SuperSport 2, Ziggo Sport 1, Ziggo Sport Kanaal 14 |
-| 02.01 19:20 | Bournemouth — Aston Villa FC | Premier League | DAZN 1, Sport1 1, Sky Sport Premier League, Sky Sport Top Event, V sport Premier League HD, CANAL+ Extra 1, Spíler1 TV, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Arena Premium 1, Arena Sport 1, Novasports Premier League, SuperSport 3, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
+| 02.01 19:20 | Bournemouth — Aston Villa FC | Premier League | DAZN 1, Sport1 1, Sky Sport Premier League, Sky Sport Top Event, V sport Premier League HD, CANAL+ Extra 1, Spíler1 TV, Diema Sport 2, SuperSport 3 Digitalb, diemasport 2, Sky Sports Main Event, Sky Sports Premier League, Arena Premium 1, Arena Sport 1, Arena Sport 8, Novasports Premier League, SuperSport 3, TV3 Max, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
 | 02.01 19:25 | מכבי פ"ת — בית"ר ירושלים | ליגת ווינר | Sport1 4 |
 | 02.01 19:30 | Real Valladolid CF — Burgos | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION |
 | 02.01 19:30 | Tofas — Bursaspor | Turska liga | Arena Sport 3, Arena Sport 1 |
 | 02.01 19:30 | Tofas — Bursa | Turska liga | Sport Klub 2 |
-| 02.01 19:30 | מכבי פתח תקוה — בית''ר ירושלים | ליגת העל ווינר בכדורגל | ספורט 3 |
-| 02.01 19:55 | CLEVELAND — CHARLOTTE | NBA | Tring Sport 2, Sky Sport 1, Eurosport Norge HD, Eurosport 1, Sport Klub 3, Sport2, Sport 3, 6'eren, Nova Sport 6, Sky Sport Top Event, S Sport |
+| 02.01 19:55 | CLEVELAND — CHARLOTTE | NBA | Tring Sport 2, Sky Sport 1, Eurosport Norge HD, Eurosport 1, Sport2 HU, Sport Klub 3, Sport2, Sport 3, 6'eren, Nova Sport 6, Sky Sport Top Event, S Sport |
 | 02.01 20:00 | Шарлът Хорнетс — Кливланд Кавалиърс | NBA - ליגת הכדורסל האמריקאית | Magenta Sport 4, Diema Sport 3, diemasport 3, ספורט 5+ |
 | 02.01 20:00 | מוטור סיטי — מיין | ליגת הפיתוח NBA - GLEAGUE | ספורט 5 Gold |
 | 02.01 20:21 | Unicaja — Bilbao | Liga Endesa | DAZN Baloncesto 2, СТАРТ HD, Arena Sport 1, Arena Sport 3, Sport Klub 5 |
-| 02.01 20:55 | Росток — Бонн | Чемпионат Германии | Старт Баскет, ספורט 5 Stars, Sport 2 |
-| 02.01 21:00 | FMP — Slovan | ABA | Arena Sport 2, Arena Premium 5 |
-| 02.01 21:30 | AC Monza — AC Milan | Serie A Football | TNT Sports 2, SPORT.TV2, M+ Vamos, Go3 Sport 2, DAZN 2, Eleven Sports 1, Ziggo Sport 2, Sport1 3, Tring Sport 1, TV 2 Sport X, Digi Sport 2, STC TV, Prima Sport 2, S Sport2, Arena Premium 2, Arena Sport 1, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 02.01 20:55 | Росток — Бонн | Чемпионат Германии | Старт Баскет, ספורט 5 Stars |
+| 02.01 21:00 | FMP — Slovan | ABA | Arena Sport 2, Arena Premium 5, Arena Sport 3 |
+| 02.01 21:30 | AC Monza — AC Milan | Serie A Football | TNT Sports 2, SPORT.TV2, M+ Vamos, Go3 Sport 2, DAZN 2, Eleven Sports 1, Ziggo Sport 2, Sport1 3, Tring Sport 1, TV 2 Sport X, Digi Sport 2, STC TV, Prima Sport 2, Sport1 CZ, Sport1 SK, S Sport2, Arena Premium 2, Arena Sport 1, Arena Sport 8, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 02.01 21:40 | Монца — Милан | Чемпионат Италии | МАТЧ! Футбол 1 (HD), MAX Sport 3 |
 | 02.01 21:45 | Μόντσα — Μίλαν |  | Magenta Sport 1 |
 | 02.01 21:45 | RCD Espanyol de Barcelona — FC Barcelona | Чемпионат Испании | Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 2 (HD), Беларусь 5, Go3 Sport 1, Nova Sport 4, TV 2 Sport 1 HD, TV 2 Sport 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, Spíler2 TV, Magenta Sport 3 League, Digi Sport 1, SuperSport 2 Digitalb, MAX Sport 4, DAZN LALIGA, Prima Sport 1, S Sport, Arena Premium 3, Arena Premium 1, Sport Klub 1, ערוץ One, Sport 2, SuperSport 2 |
 | 02.01 21:51 | Real Madrid — Tenerife | Liga Endesa | DAZN Baloncesto, СТАРТ ТРИУМФ HD, Sport1 5, Diema Sport, diemasport, SportKlub, Arena Premium 4, Arena Premium 3, Sport Klub 2 |
 | 02.01 21:54 | Es Troyes Ac — RENNES | LIGA FRANCESA | SPORT.TV4, Nova Sport 5, Arena Sport 5, Arena Sport 2, Arena Sport 4, V Sport 1, V Sport 1 FI |
-| 02.01 21:54 | AS Monaco — NICE | LIGA FRANCESA | SPORT.TV3, Eleven Sports 2, ספורט 5+, Nova Sport 3, SuperSport 3 Digitalb, Arena Premium 1, Arena Premium 4, Arena Sport 5, Sport 4, SuperSport 3, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
+| 02.01 21:54 | AS Monaco — NICE | LIGA FRANCESA | SPORT.TV3, Eleven Sports 2, ספורט 5+, Nova Sport 3, SuperSport 3 Digitalb, Arena Premium 1, Arena Premium 4, Arena Sport 5, Arena Sport 2, Sport 4, SuperSport 3, V Sport Premium, V Sport Premium FI, V Sport 2 Suomi |
 | 02.01 21:55 | Toulouse FC — Angers SCO | Liga francuska | Eleven Sports 4, Arena Sport 4, Arena 1X2, Arena Sport 7, V Sport Football, V Sport Football FI |
 | 02.01 22:00 | Ρεάλ Μαδρίτης — Τενερίφη |  | Magenta Sport 5 |
 | 02.01 22:00 | Монако — Ница | Лига 1 на Франция | Diema Sport 2, diemasport 2 |
@@ -156,12 +111,13 @@
 | 02.01 22:00 | Lorient — Auxerre | Francuska liga | Arena Sport 3, Arena Sport 1, Arena Sport 6, Sport 5 |
 | 02.01 22:18 | SPORTING CP — CD Santa Clara | LIGA PORTUGAL BETCLIC | SPORT.TV1, DAZN 3, Eleven Sports 3, МАТЧ! Футбол 3 (HD), Sport1 4, Sportdigital FUSSBALL, Digi Sport 3, Arena Sport 1, Arena Sport 3, Kanal1 Sport, TV4 Sportkanalen |
 | 02.01 22:30 | Σπόρτινγκ Λισαβόνας — Σάντα Κλάρα |  | Magenta Sport 2 |
+| 02.01 23:00 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl | TSN2 |
 | 02.01 23:58 | DENVER NUGGETS — New York | NBA | SPORT.TV3, DAZN Baloncesto 3, TVP Sport, Arena Premium 1, ערוץ הספורט, ספורט מובייל |
 | 03.01 01:29 | United Cup — tournament | United Cup | SPORT.TV2, 9gem Sydney |
 | 03.01 01:30 | Alexander Blockx — Tomas Martin Etcheverry | United Cup: Belgia - Argentyna | Eleven Sports 2, Polsat Sport 2 |
 | 03.01 01:30 | Belgie — Argentina | TEAMS - MIX: United Cup (Australia), hard | Premier Sport 1 |
 | 03.01 02:30 | אטלנטה — דאלאס | NBA | ערוץ הספורט |
-| 03.01 03:00 | Tenis: WTA 500 + ATP 250 Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard | Eleven Sports 3, Eleven Sports 4, Sport Klub 2, Sport Klub 4, SPORT.TV1, Ziggo Sport 4, TV4 Sport Live 1, TV4 Tennis, MTV Urheilu 1 |
+| 03.01 03:00 | Tenis: WTA 500 + ATP 250 Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard | Eleven Sports 3, Eleven Sports 4, Sport Klub 2, Sport Klub 4, SPORT.TV1, Ziggo Sport 4, Go3 Sport Open, TV4 Sport Live 1, TV4 Tennis, MTV Urheilu 1 |
 | 03.01 03:00 | Chicago — LA Lakers | NBA liga | Sport Klub 1 |
 | 03.01 03:30 | Elise Mertens — Solana Sierra | United Cup: Belgia - Argentyna | Eleven Sports 2, Polsat Sport 2 |
 | 03.01 03:30 | גולדן סטייט — ברוקלין | NBA | ספורט 5 Stars |
@@ -218,7 +174,6 @@
 | 03.01 16:25 | FC St. Mirren — FC Aberdeen | Scottish Premiership | ספורט 5 Live, Sportdigital FUSSBALL, Футбол, Match4 |
 | 03.01 16:30 | Σεντ Μίρεν — Αμπερντίν |  | Magenta Sport 5 |
 | 03.01 16:45 | Real — Getafe CF | Spanish Primera Division Soccer | TSN4, TV 2 Sport Premium HD, TV 2 Sport Premium, Go3 Sport 1, M+ LALIGA, M+ LALIGA 3, M+ LALIGA HDR, CANAL+ Sport, Spíler2 TV, Nova Sport 4, Digi Sport 1, SuperSport 2 Digitalb, Prima Sport 1, S Sport, Arena Premium 3, Ziggo Sport 1, Ziggo Sport Kanaal 14, Sport Klub 1, ערוץ One, SuperSport 2 |
-| 03.01 16:50 | אליצור נתניה U19 — הפועל כפ״ס U19 | ליגת העל לנוער בכדורסל | ערוץ הספורט, ספורט מובייל |
 | 03.01 16:55 | Трабзонспор — Чайырова | Чемпионат Турции | СТАРТ ТРИУМФ HD, Старт Баскет |
 | 03.01 17:00 | SÃO JOÃO VER — PAÇOS FERREIRA | Liga 3 Placard | Canal 11 |
 | 03.01 17:00 | VIANENSE — VARZIM SC | Liga 3 Placard | Canal 11 |
@@ -234,11 +189,9 @@
 | 03.01 18:00 | UNIÃO SANTARÉM — LOULETANO | Liga 3 Placard | Canal 11 |
 | 03.01 18:00 | Cibona — Crvena zvezda | ABA | Arena Sport 1, Arena Premium 2, Arena Sport 2 |
 | 03.01 18:00 | Lancement Manchester City — Tottenham Hotspur FC | Premier League | Sky Sport Premier League, Sky Sport Top Event, Canal+, DAZN 1, Sport1 1, V sport ultra HD, V sport Premier League HD, CANAL+ Extra 1, SuperSport 3 Digitalb, Arena Premium 1, Arena Sport 1, ספורט 1, Match4, SuperSport 3, See, Viasat Ultra HD, V Sport Premium, V Ultra HD, V Sport Premium FI, V Sport Ultra HD FI, V Sport 2 Suomi |
-| 03.01 18:05 | בנות אשדוד W — מכבי חיפה W | ליגת העל בכדורסל נשים | ספורט 5+ |
 | 03.01 18:08 | LILLE — RC Strasbourg | LIGA FRANCESA | SPORT.TV6, Eleven Sports 2, ספורט 5 Stars, Nova Sport 2, Diema Sport, diemasport, Arena Premium 4, Arena Sport 2, Arena Sport 4, Sport 3, Viaplay Sport, V Sport 1 Suomi |
 | 03.01 18:09 | PARIS FC — Le Havre AC | LIGA FRANCESA | SPORT.TV3, Eleven Sports 3, Nova Sport 3, Arena Premium 5, Arena Sport 3, Arena Sport 6, Sport 4, V Sport Football, V Sport Football FI |
 | 03.01 18:15 | ФК Париж — Льо Авър | Лига 1 на Франция | Diema Sport 3, diemasport 3 |
-| 03.01 18:15 | הפועל גליל עליון — בני הרצליה | ליגת העל בכדורסל | 5MAX, ערוץ הספורט, ספורט מובייל |
 | 03.01 18:25 | Bydgoszcz — King Szczecin | PGE Basket Liga | Polsat Sport Extra 4, Polsat Sport 2 |
 | 03.01 18:30 | Манчестър Сити — Тотнъм Хотспър | Висша лига | Diema Sport 2, diemasport 2 |
 | 03.01 18:30 | Μάντσεστερ Σίτι — Τότεναμ | Premier League | Novasports Premier League |
@@ -247,7 +200,6 @@
 | 03.01 18:54 | Parma Calcio — Napoli | SERIE A | SPORT.TV2, BBC ALBA, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 4, Tring Sport 1, TV 2 Sport X, Magenta Sport 1, Digi Sport 3, STC TV, MAX Sport 3, Prima Sport 2, S Sport2, Arena Premium 2, Arena Premium 4, Arena Sport 3, Sport1, Sport 1, TV4 Fotboll, MTV Urheilu 1 |
 | 03.01 18:55 | Джена — Альба | Чемпионат Германии | Старт Баскет |
 | 03.01 19:00 | Απόλλων Λεμεσού — Ομόνοια |  | Magenta Sport 2 |
-| 03.01 19:00 | Йена — Альба Берлин | Чемпионат Германии | Sport 1 |
 | 03.01 19:00 | Šiaulių Šiauliai — Panevėžio Lietkabelis | Citadelė KMT | LNK |
 | 03.01 19:05 | Sant Andreu — Jaén | Primera Federación | Esport 3 |
 | 03.01 19:15 | Racing — Athletic Bilbao | LaLiga EA Sports | TV 2 Sport Premium HD, TV 2 Sport Premium, Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 3 (HD), M+ LALIGA 2, M+ LALIGA 2 HDR, M+ LALIGA 3, Spíler2 TV, Nova Sport 4, Digi Sport 2, SuperSport 2 Digitalb, Prima Sport 1, S Sport, Arena Premium 3, Ziggo Sport 1, Ziggo Sport Kanaal 14, Sport Klub 2, Magenta Sport 4 League, MAX Sport 4, SuperSport 2 |
@@ -259,14 +211,13 @@
 | 03.01 19:30 | Real Oviedo — CD Castellón | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION 2, PPV2 |
 | 03.01 19:48 | GIL VICENTE FC — SC BRAGA | TAÇA DE PORTUGAL | SPORT.TV1, JOJ Šport 2, Sport Klub 6 |
 | 03.01 19:55 | Жил Висенте — Брага | Кубок Португалии | СТАРТ HD |
-| 03.01 19:55 | הפועל באר שבע — הפועל פתח תקווה | ליגת ווינר | Sport1 3, ספורט 2 |
+| 03.01 19:55 | הפועל ב"ש — הפועל פ"ת | ליגת ווינר | Sport1 3 |
 | 03.01 20:00 | LEÇA FC — TROFENSE | Liga 3 Placard | Canal 11 |
 | 03.01 20:00 | LSU W — Vanderbilt W | Women's College Basketball | TSN4 |
 | 03.01 20:15 | מיין — לונג איילנד | ליגת הפיתוח NBA - GLEAGUE | ספורט 5 Stars |
 | 03.01 20:30 | SL BENFICA W — VITÓRIA SC W | Liga BPI | Canal 11 |
 | 03.01 20:30 | Široki — Krka | ABA | Arena Sport 1, Arena Sport 2, Arena Sport 6 |
 | 03.01 20:40 | Zielona Góra — MKS Dąbrowa Górnicza | PGE Basket Liga | Polsat Sport Extra 4 |
-| 03.01 20:40 | הפועל תל אביב — מכבי רמת גן | ליגת העל בכדורסל | ערוץ הספורט, ספורט מובייל |
 | 03.01 20:55 | Panathinaikos — Olympiakos | Чемпионат Греции | Старт Баскет, Sport1 5, MAX Sport 1, Arena Sport 4, Arena Premium 1, Sport Klub 1, ΣΚΑΪ, Sport 1 |
 | 03.01 21:30 | Bologna FC — Juventus FC | Serie A Football | TNT Sports 1, SPORT.TV2, Матч ТВ, Телеканал «Матч ТВ», МАТЧ! Футбол 1 (HD), Go3 Sport 1, Eleven Sports 1, Ziggo Sport 1, Ziggo Sport Kanaal 14, Tring Sport 1, TV 2 Sport X, Digi Sport 1, STC TV, MAX Sport 3, Prima Sport 1, S Sport2, Arena Premium 2, Arena Premium 3, Arena Sport 1, Match4, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 1 |
 | 03.01 21:35 | RC Lens — PARIS SAINT-GERMAIN | Ligue 1 | M+ Vamos, Go3 Sport 2, SPORT.TV3, V sport ultra HD, Eleven Sports 2, ספורט 5+, Nova Sport 3, Diema Sport 2, SuperSport 2 Digitalb, diemasport 2, Arena Premium 1, Arena Premium 4, Arena Sport 3, Sport 3, SuperSport 2, TV3 Max, Viasat Ultra HD, V Sport Premium, V Ultra HD, V Sport Premium FI, V Sport Ultra HD FI, V Sport 2 Suomi, Viaplay TV (FI) |
@@ -275,6 +226,7 @@
 | 03.01 21:50 | Сельта — Депортиво | Чемпионат Испании | Беларусь 5, МАТЧ! Футбол 2 (HD), MAX Sport 4 |
 | 03.01 22:00 | Θέλτα — Ντεπορτίβο λα Κορούνια |  | Magenta Sport 3 League |
 | 03.01 22:00 | RCD Mallorca — Real Sporting | LALIGA HYPERMOTION | LALIGA TV HYPERMOTION, LALIGA TV HYPERMOTION 2 |
+| 03.01 22:00 | Celta Vigo — Elche | LA LIGA | Prima Sport 2 |
 | 03.01 22:00 | Texas W — South Carolina W | Women's College Basketball | TSN4 |
 | 03.01 22:18 | VITÓRIA SC — RIO AVE FC | LIGA PORTUGAL BETCLIC | SPORT.TV1, Magenta Sport 2 |
 | 03.01 22:30 | CD MAFRA — UD OLIVEIRENSE | Liga 3 Placard | Canal 11 |
@@ -294,7 +246,7 @@
 | 04.01 04:00 | Polska — Deutschland | TEAMS - MIX: United Cup (Australia), hard | Eleven Sports 1, Polsat Sport 1, Polsat Sport Premium 1, Sky Sport Tennis, Sky Sport Top Event |
 | 04.01 06:00 | Maja Chwalińska — Tamara Korpatsch | United Cup: Polska - Niemcy | Eleven Sports 1 |
 | 04.01 06:30 | סיבוב 1 — 2 משחקים | ATP 250 | ספורט 5 Live, ספורט 5 Stars |
-| 04.01 07:30 | ATP Hong Kong — tournament |  | MTV Max |
+| 04.01 07:29 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14, MTV Max |
 | 04.01 08:25 | Badosa — Sierra | United Cup | Teledeporte |
 | 04.01 08:30 | Hiszpania — Argentyna | TEAMS - MIX: United Cup (Australia), hard | Eleven Sports 2, Polsat Sport 2, Premier Sport 1 |
 | 04.01 10:25 | Сидней Кингз — Тасмания Джекджамперс | Чемпионат Австралии Сидней | СТАРТ HD, Старт Баскет |
@@ -359,8 +311,8 @@
 | 05.01 06:00 | טניס: טורניר בריסביין (נשים) 4.1 (1) — tournament | טניס: טורניר בריסביין (נשים) | Sport1 5 |
 | 05.01 06:00 | Holger Rune — Felix Auger-Aliassime | United Cup | TV 2 Sport |
 | 05.01 06:30 | סיבוב 1 — משחק 1 | ATP 250 | ספורט 5 Live |
+| 05.01 07:29 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14, MTV Max |
 | 05.01 07:30 | סיבוב 1 — 2 משחקים | ATP 250 | ספורט 5 Stars |
-| 05.01 07:30 | ATP Hong Kong — tournament |  | MTV Max |
 | 05.01 08:30 | Diane Parry — Talia Gibson | United Cup: Francja - Australia | Polsat Sport 2, Eleven Sports 2 |
 | 05.01 08:30 | Francie — Austrálie | TEAMS - MIX: United Cup (Australia), hard | Premier Sport 1 |
 | 05.01 10:30 | ATP 250: Бризбън — tournament |  | MAX Sport 1 |
@@ -429,7 +381,7 @@
 | 06.01 05:00 | Denver Nuggets — Phoenix Suns | NBA | Eurosport 4, Sky Sport 2, Sky Sport Top Event |
 | 06.01 05:00 | סיבוב 2 — 2 משחקים | ATP 250 | ספורט 5 Stars, ספורט 5 Live |
 | 06.01 06:00 | טניס: טורניר בריסביין (נשים) 5.1 (1) — tournament | טניס: טורניר בריסביין (נשים) | Sport1 4 |
-| 06.01 07:29 | ATP Hong Kong — tournament |  | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14, MTV Max, SPORT.TV3 |
+| 06.01 07:29 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14, MTV Max, SPORT.TV3 |
 | 06.01 08:30 | Melbourne City FC W — Western Sydney Wanderers FC W | A-League Women | TNT Sports 3 |
 | 06.01 10:30 | ATP/WTA Popodnevna sesija, dan 2 — tournament | ATP/WTA | Arena Tenis |
 | 06.01 12:00 | ATP 250: Бризбън — tournament |  | MAX Sport 1 |
@@ -484,232 +436,104 @@
 | 06.01 22:05 | SPORTING CP — FC FAMALICÃO | ALLIANZ CUP | SPORT.TV1, Sportdigital FUSSBALL, ΕΡΤ2 ΣΠΟΡ |
 | 06.01 22:15 | Лийдс Юнайтед — Манчестър Сити | Висша лига | Diema Sport 2, diemasport 2 |
 | 06.01 22:15 | Λιντς — Μάντσεστερ Σίτι | Premier League | Novasports Premier League |
-| 07.01 02:00 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard | Digi Sport 2 |
+| 07.01 02:00 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard | Digi Sport 2, Sport1 |
 | 07.01 02:00 | WTA: ASB Classic — tournament |  | Ziggo Sport 2 |
+| 07.01 02:00 | Tennessee — Auburn | Basketbols: NCAA | Go3 Sport 3 |
+| 07.01 02:30 | Philadelphia 76ers — Oklahoma City Thunder | NBA | Magenta Sport 4, DAZN Baloncesto, Arena Premium 1, ערוץ הספורט, ספורט מובייל, TSN4, Go3 Sport 1 |
 | 07.01 02:30 | Филаделфия Севънтисиксърс — Оклахома Сити Тъндър |  | Diema Sport 3, diemasport 3 |
-| 07.01 02:30 | Philadelphia 76ers — Oklahoma City Thunder | NBA | DAZN Baloncesto, TSN4 |
 | 07.01 03:00 | ATP 250: Бризбън — tournament |  | MAX Sport 1 |
-| 07.01 03:00 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard | SPORT.TV3, TV4 Sport Live 1, TV4 Tennis, MTV Urheilu 2, Ziggo Sport 3 |
-| 07.01 03:00 | NEW ORLEANS PELICANS — PORTLAND TRAIL BLAZERS | NBA | SPORT.TV2 |
+| 07.01 03:00 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard | SPORT.TV3, TV4 Sport Live 1, TV4 Tennis, MTV Urheilu 2, Ziggo Sport 3, MTV Urheilu 1 |
+| 07.01 03:00 | NEW ORLEANS PELICANS — PORTLAND TRAIL BLAZERS | NBA | SPORT.TV2, ספורט 5 Stars |
 | 07.01 03:00 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard | Eleven Sports 4, Ziggo Sport 5, Sky Sport 2, Sky Sport Tennis, Беларусь 5, Sky Sport Top Event, Eleven Sports 3, Sky Sport 1 |
-| 07.01 05:00 | Golden State Warriors — New York Knicks | NBA | DAZN Baloncesto 2, SPORT.TV1 |
+| 07.01 03:00 | ATP/WTA Prepodnevna sesija, dan 3 — tournament | ATP/WTA | Arena Tenis |
+| 07.01 03:00 | סיבוב 2 — 2 משחקים | ATP 250 | ספורט 5 Live |
+| 07.01 03:00 | טניס: טורניר בריסביין (נשים) 6.1 — tournament | טניס: טורניר בריסביין (נשים) | Sport1 3 |
+| 07.01 05:00 | Golden State Warriors — New York Knicks | NBA | DAZN Baloncesto 2, SPORT.TV1, ערוץ הספורט, ספורט מובייל, Go3 Sport 2 |
+| 07.01 06:00 | טניס: טורניר בריסביין (נשים) 6.1 — tournament | טניס: טורניר בריסביין (נשים) | Sport1 3 |
 | 07.01 06:30 | WTA: ASB Classic — tournament |  | Ziggo Sport 2 |
-| 07.01 07:30 | ATP Hong Kong — tournament |  | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14 |
-| 07.01 08:00 | United Cup — tournament | United Cup | TSN5, SPORT.TV2 |
+| 07.01 06:30 | סיבוב 2 — משחק 1 | ATP 250 | ספורט 5 Stars |
+| 07.01 07:30 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14, TV4 Sport Live 1, TV4 Tennis, MTV Max |
+| 07.01 07:30 | סיבוב 2 — 2 משחקים | ATP 250 | ספורט 5 Live |
+| 07.01 08:00 | United Cup — tournament | United Cup | TSN5, SPORT.TV2, TV 2 Sport |
 | 07.01 10:30 | ATP 250: Бризбън — tournament |  | MAX Sport 1 |
-| 07.01 10:30 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard | SPORT.TV3, Sky Sport 1 |
+| 07.01 10:30 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard | SPORT.TV3, Ziggo Sport 3, MTV Urheilu 1, Sky Sport 1 |
+| 07.01 10:30 | ATP/WTA Popodnevna sesija, dan 3 — tournament | ATP/WTA | Arena Tenis |
+| 07.01 10:30 | סיבוב 2 — משחק 1 | ATP 250 | ספורט 5 Stars, ספורט 5 Live |
 | 07.01 17:05 | Al-Kholood — Al-Ittihad | Saudi Pro League | Sportdigital FUSSBALL2 |
-| 07.01 18:25 | Al-Fateh SC — Al-Nassr FC | LIGA ARÁBIA SAUDITA | SPORT.TV1, Sportdigital FUSSBALL, MAX Sport 4, Prima Sport 1, Polsat Sport 3 |
-| 07.01 19:05 | Maccabi Rapyd Tel Aviv — Panathinaikos | EuroLeague | Sport 2 - myTeamTV |
-| 07.01 19:15 | Anadolu Efes Istanbul — Fenerbahce | EuroLeague | Sport 3 - myTeamTV, MAX Sport 2 |
-| 07.01 19:25 | SASSUOLO — UDINESE | SERIE A | SPORT.TV3, Eleven Sports 1, Digi Sport 2, STC TV, MAX Sport 3, Prima Sport 2 |
-| 07.01 19:45 | Zalgiris Kaunas — Paris Basketball | EuroLeague | Sport 4 - myTeamTV |
-| 07.01 19:55 | CD Castellon — Real Betis Balompie | TAÇA DO REI | SPORT.TV2, Eleven Sports 3 |
+| 07.01 18:15 | Al-Fateh SC — Al-Nassr FC | Saudi League Soccer | Fox Soccer Plus, M+ Liga de Campeones, M+ Vamos, SPORT.TV1, Spíler1 TV, Sportdigital FUSSBALL, MAX Sport 4, Prima Sport 1, SuperSport 2, Polsat Sport 3 |
+| 07.01 18:50 | DVTK Huntherm W — Cimsa CBK Mersin W | Női kosárlabda Eurokupa | M4 Sport |
+| 07.01 18:55 | בשיקטאש W — אליצור רמלה W | יורוקאפ נשים | ספורט 5 Stars |
+| 07.01 19:05 | Maccabi Tel Aviv — Panathinaikos | Eurolygos rungtynės | Go3 Sport Open, Sport 2 - myTeamTV, Arena Premium 2, ערוץ הספורט, ספורט מובייל, Novasports4HD |
+| 07.01 19:15 | Anadolu Efes — Fenerbahce | Eurolygos rungtynės | Go3 Sport 2, Sport 3 - myTeamTV, Oneplay Sport 1, Oneplay Sport 4, 5MAX, MAX Sport 2, M+ Vamos 2, Arena Premium 4 |
+| 07.01 19:25 | SASSUOLO — UDINESE | SERIE A | SPORT.TV3, Eleven Sports 1, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 3, Magenta Sport 2, Magenta Sport Start, Digi Sport 2, STC TV, MAX Sport 3, Prima Sport 2, Arena Premium 3, Sport 1, Sport1, TV4 Fotboll, MTV Urheilu 2 |
+| 07.01 19:30 | Αναντολού Εφές — Φενέρμπαχτσε | EuroLeague | Novasports5HD |
+| 07.01 19:45 | CD Castellón — Real Betis | Labdarúgás: Spanyol Kupa | Sport1, M+ LALIGA 2, SPORT.TV2, Eleven Sports 3, Ziggo Sport 1, Ziggo Sport Kanaal 14, МАТЧ! Футбол 2 (HD), Sport1 4, Arena 1X2 |
+| 07.01 19:45 | Zalgiris — Paris Basketball | Eurolygos rungtynės | Go3 Sport 1, TV3, Sport 4 - myTeamTV, ספורט 5 Gold, Arena Premium 5, ΝovasportsStart |
 | 07.01 19:55 | Anwil Włocławek — PGE Start Lublin | PGE Basket Liga | Polsat Sport Extra 4 |
-| 07.01 19:55 | CD Tenerife — Sevilla FC | Puchar Hiszpanii | Eleven Sports 4 |
-| 07.01 20:55 | TENERIFE — SEVILHA | TAÇA DO REI | SPORT.TV7 |
-| 07.01 21:15 | Valencia Basket — Partizan Mozzart Bet Belgrad | EuroLeague | Sport 5 - myTeamTV |
-| 07.01 21:15 | Armani Olimpia Mailand — Hapoel IBI Tel Aviv | EuroLeague | Sport 6 - myTeamTV |
-| 07.01 21:30 | Manchester United FC — Newcastle United FC | Premier League | Sky Sport Premier League, Sky Sport Top Event, CANAL+ Extra 1, SuperSport 2 Digitalb |
-| 07.01 21:30 | Real Madrid — OLYMPIACOS | EuroLeague | Sport 7 - myTeamTV, SPORT.TV4, Polsat Sport Extra 4 |
-| 07.01 21:40 | Napoli — CAGLIARI | SERIE A | SPORT.TV3, Eleven Sports 2, Digi Sport 2, STC TV, Prima Sport 2 |
-| 07.01 21:45 | Наполи — Каляри | Серия А | MAX Sport 3 |
-| 07.01 21:55 | SP. GIJÓN — BARCELONA | TAÇA DO REI | SPORT.TV2 |
-| 07.01 21:55 | VALENCIA — ALAVÉS | TAÇA DO REI | SPORT.TV6 |
-| 07.01 21:55 | Sporting Gijon — FC Barcelona | Puchar Hiszpanii | Eleven Sports 1, Digi Sport 1, Prima Sport 1 |
-| 07.01 22:00 | Манчестър Юнайтед — Нюкасъл Юнайтед | Висша лига | Diema Sport 2 |
-| 07.01 22:00 | Спортинг Хихон — Барселона | Купа на Краля | MAX Sport 4 |
+| 07.01 19:55 | CD Tenerife — Sevilla FC | Puchar Hiszpanii | Eleven Sports 4, M+ LALIGA 3, Arena Sport 2 |
+| 07.01 20:55 | TENERIFE — SEVILHA | TAÇA DO REI | SPORT.TV7, МАТЧ! Футбол 3 (HD) |
+| 07.01 21:15 | Valencia — Partizan | Basketbols: Eirolīga | Go3 Sport 3, Sport 5 - myTeamTV, ספורט 5 Stars, Arena Premium 1 |
+| 07.01 21:15 | Milano — Hapoel Tel Aviv | EuroLeague | Sport 6 - myTeamTV, ערוץ הספורט, ספורט מובייל, Arena Premium 4, Novasports2HD |
+| 07.01 21:30 | Βαλένθια — Παρτίζαν | EuroLeague | Novasports3HD |
+| 07.01 21:30 | Manchester United FC — Newcastle United FC | Premier League | Sky Sport Premier League, Sky Sport Top Event, DAZN 1, Spíler1 TV, V sport ultra HD, V sport Premier League HD, CANAL+ Extra 1, Arena Premium 3, SuperSport 3, See, Viasat Ultra HD, V Sport Premium, V Ultra HD, V Sport Premium FI, V Sport Ultra HD FI, V Sport 2 Suomi |
+| 07.01 21:30 | Real — Olympiacos | EuroLeague | Sport 7 - myTeamTV, Go3 Sport Open, SPORT.TV4, Polsat Sport Extra 4, Oneplay Sport 1, Oneplay Sport 4, 5MAX, M+ Vamos, Arena Premium 2, Novasports Prime |
+| 07.01 21:40 | Napoli — CAGLIARI | SERIE A | SPORT.TV3, Eleven Sports 2, Ziggo Sport 2, МАТЧ! Футбол 1 (HD), Sport1 3, TV 2 Sport X, Magenta Sport 1, Digi Sport 2, STC TV, MAX Sport 3, Prima Sport 2, Arena Sport 1, Sport 1, Go3 Sport 2, Sport1, TV4 Fotboll, MTV Urheilu 1 |
+| 07.01 21:50 | Sporting de Gijón — FC Barcelona | Copa del Rey Mapfre | M+ LALIGA, Матч ТВ, Телеканал «Матч ТВ», Eleven Sports 1, Ziggo Sport 1, Ziggo Sport 3, Ziggo Sport Kanaal 14, Sport1 5, SPORT.TV2, Digi Sport 1, MAX Sport 4, Prima Sport 1, Arena Premium 5, Sport1, SuperSport 2 |
+| 07.01 21:50 | Valencia CF — ALAVÉS | Copa del Rey Mapfre | M+ Liga de Campeones, SPORT.TV6, Ziggo Sport 5, Sport1 4, Arena 1X2, Sport2 |
+| 07.01 21:50 | מנ' יונייטד — ניוקאסל | הליגה האנגלית | Sport1 1 |
+| 07.01 21:55 | Валенсия — Алавес | Кубок Испании | МАТЧ! Футбол 2 (HD) |
+| 07.01 22:00 | Манчестър Юнайтед — Нюкасъл Юнайтед | Висша лига | Diema Sport 2, diemasport 2 |
+| 07.01 22:00 | Μάντσεστερ Γ. — Νιούκαστλ | Premier League | Novasports Premier League |
+| 08.01 00:30 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard | Sport1, Digi Sport 2 |
+| 08.01 02:00 | WTA: ASB Classic — tournament |  | Ziggo Sport 2 |
+| 08.01 02:00 | Washington Wizards — Oklahoma City Thunder | NBA Basketball | TSN2 |
+| 08.01 03:00 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard | Eleven Sports 3, Ziggo Sport 5, TV4 Sportkanalen, Sky Sport 1, Sky Sport Tennis, Sky Sport Top Event, Eleven Sports 4, Беларусь 5 |
+| 08.01 04:30 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard | SPORT.TV2, TV4 Sport Live 1, TV4 Tennis, MTV Urheilu 2, Polsat Sport 2, Ziggo Sport 3 |
+| 08.01 05:00 | Los Angeles Lakers — Boston Celtics | NBA | TVP Sport |
+| 08.01 05:00 | Теннис. WTA. Брисбен. Окленд. 1/4 финала. Прямая трансляция — tournament | WTA | Беларусь 5 |
+| 08.01 06:30 | WTA: ASB Classic — tournament |  | Ziggo Sport 2 |
+| 08.01 07:30 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard | SPORT.TV1, Ziggo Sport 1, Ziggo Sport 4, Ziggo Sport Kanaal 14 |
+| 08.01 07:30 | Tenis: Turniej ATP w Hongkongu — tournament | Turniej ATP w Hongkongu | Polsat Sport 3 |
+| 08.01 08:30 | United Cup — tournament | United Cup | SPORT.TV3 |
+| 08.01 09:00 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard | Беларусь 5 |
+| 08.01 10:35 | Central Coast Mariners — Western Sydney Wanderers | A-League | Sportdigital FUSSBALL |
+| 08.01 12:00 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard | SPORT.TV2, Polsat Sport 2, Sky Sport 1 |
+| 08.01 15:30 | AL FAISALY — AL HILAL | LIGA ARÁBIA SAUDITA | SPORT.TV2 |
+| 08.01 17:45 | Dubai Basketball — FC Bayern München | EuroLeague | Sport 18 - myTeamTV |
+| 08.01 18:55 | AL AHLI — AL DIRIYAH | LIGA ARÁBIA SAUDITA | SPORT.TV1, Sportdigital FUSSBALL |
+| 08.01 18:55 | Bydgoszcz — MKS Dąbrowa Górnicza | PGE Basket Liga | Polsat Sport Extra 4 |
+| 08.01 20:30 | Borussia Dortmund — Mainz | Bundesliga | Sky Sport Bundesliga, Sky Sport Bundesliga 1, Sky Sport News, Sky Sport Top Event, Eleven Sports 1, Digi Sport 1 |
+| 08.01 20:45 | Roter Stern Meridianbet Belgrad — ASVEL Villeurbanne | EuroLeague | Sport 8 - myTeamTV |
+| 08.01 20:55 | FC Twente Enschede — Fortuna Sittard | Eredivisie | Sportdigital FUSSBALL2, ESPN 2 Netherlands |
+| 08.01 21:10 | Gdynia — Arriva LOTTO Twarde Pierniki Toruń | PGE Basket Liga | Polsat Sport 2, Polsat Sport Extra 4 |
+| 08.01 21:15 | Kosner Baskonia Vitoria-Gasteiz — Virtus Bologna | EuroLeague | Sport 9 - myTeamTV |
+| 08.01 21:25 | WOLVERHAMPTON — EVERTON | TAÇA DE INGLATERRA | SPORT.TV3 |
+| 08.01 21:30 | Улвърхямптън Уондърърс — Евертън | ФА Къп | Diema Sport |
+| 08.01 21:30 | Борусия Дортмунд — Майнц | Бундеслига | Diema Sport 3 |
+| 08.01 21:40 | Bradford City AFC — Arsenal FC | TAÇA DE INGLATERRA | SPORT.TV2, TVP Sport |
+| 08.01 21:45 | Брадфорд Сити — Арсенал | ФА Къп | Diema Sport 2 |
+| 08.01 21:45 | US Marseille Endoume — Olympique Lyon | Coupe de France (Sechzehntelfinale) | Sportdigital FUSSBALL, Sportdigital1+ |
+| 08.01 21:50 | Эльче — Хетафе | Чемпионат Испании | Беларусь 5 |
+| 08.01 21:55 | Elche CF — Getafe CF | Liga hiszpańska | CANAL+ Sport, Digi Sport 2 |
+| 08.01 22:05 | ACADÉMICA — SC FARENSE | LIGA PORTUGAL 2 | SPORT.TV1 |
 
 ## Строки по сайтам
 
 | Когда | Сайт | Канал | Матч | Лига |
 |---|---|---|---|---|
-| 01.01 00:00 | ssport.tv | S Sport | Barcelona — Real Madrid | İspanya LaLiga |
-| 01.01 03:00 | cosmotetv.gr | Magenta Sport 4 | Οκλαχόμα Σίτι Θάντερ — Μαϊάμι Χιτ |  |
-| 01.01 03:00 | tvarenasport.ba | Arena Premium 1 | Oklahoma — Miami | NBA |
-| 01.01 03:00 | tvarenasport.com | Arena Premium 1 | Oklahoma — Miami | NBA |
-| 01.01 03:30 | tv3.lt | Go3 Sport 3 | WTA United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard |
-| 01.01 03:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 01.01 04:00 | magentatv.de | Sky Sport Tennis | Kroatien — Kasachstan | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 05:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 01.01 06:00 | digisport.ro | Digi Sport 2 | Croatia — Kazahstan | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 06:00 | maxsport.live | MAX Sport 2 | Хърватия — Казахстан | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 06:45 | magentatv.de | Sky Sport Top Event | Kroatien — Kasachstan | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 07:55 | tv24.co.uk | TNT Sports 2 | Newcastle Jets W — Wellington Phoenix W | A-League Women |
-| 01.01 08:00 | maxsport.live | MAX Sport 2 | Хърватия — Казахстан | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 10:00 | tv24.co.uk | TNT Sports 1 | Western Sydney Wanderers FC — Macarthur FC | A-League Men |
-| 01.01 10:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 01.01 11:00 | digisport.ro | Digi Sport 2 | Polonia — Elvetia | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:00 | maxsport.live | MAX Sport 2 | Полша — Швейцария | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:00 | programetv.ro | Digi Sport 2 | Polonia — Elvetia | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:00 | oneplay.cz | Premier Sport 1 | Polsko — Švýcarsko | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:00 | tvtid.tv2.dk | TV 2 Sport | Polen — Schweiz | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:00 | magentatv.de | Sky Sport Tennis | Polen — Schweiz | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:00 | magentatv.de | Sky Sport Top Event | Polen — Schweiz | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 11:30 | tv3.lt | Go3 Sport 3 | WTA United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard |
-| 01.01 12:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 01.01 13:00 | maxsport.live | MAX Sport 2 | Полша — Швейцария | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 14:20 | allente.no | V sport 2 HD | Millwall — Wolverhampton | EFL Championship |
-| 01.01 14:24 | sporttv.pt | SPORT.TV3 | MILLWALL — WOLVERHAMPTON | EFL CHAMPIONSHIP |
-| 01.01 14:25 | sport1.maariv.co.il | Sport1 1 | מילוול — וולבס | צ'מפיונשיפ |
-| 01.01 14:25 | oneplay.cz | Nova Sport 4 | Millwall FC — Wolverhampton Wanderers |  |
-| 01.01 14:25 | magentatv.de | Sky Sport Premier League | FC Millwall — Wolverhampton Wanderers | EFL |
-| 01.01 14:25 | magentatv.de | Sky Sport Top Event | FC Millwall — Wolverhampton Wanderers | EFL |
-| 01.01 14:30 | cosmotetv.gr | Magenta Sport 1 | Μίλγουολ — Γουλβς |  |
-| 01.01 14:30 | cosmotetv.gr | Magenta Sport Start | Μίλγουολ — Γουλβς |  |
-| 01.01 14:30 | diemaxtra.nova.bg | Diema Sport 2 | Милуол — Уулвърхямптън Уондърърс | Чемпиъншип |
-| 01.01 14:30 | digisport.ro | Digi Sport 1 | Millwall — Wolverhampton | digisport Championship |
-| 01.01 14:30 | programetv.ro | Digi Sport 1 | Millwall — Wolverhampton | Championship |
-| 01.01 14:30 | tvarenasport.ba | Arena Sport 1 | Millwall — Wolverhampton | Championship |
-| 01.01 14:30 | tvarenasport.com | Arena Premium 1 | Millwall — Wolverhampton | CHAMPIONSHIP |
-| 01.01 14:30 | tvarenasport.hr | Arena Sport 1 | MILLWALL — WOLVES | CHAMPIONSHIP |
-| 01.01 14:30 | tvarenasport.si | Arena Sport 1 | Millwall — Wolverhampton | EFL Championship |
-| 01.01 14:30 | port.hu | Match4 | Millwall — Wolverhampton | Labdarúgás: Angol másodosztály |
-| 01.01 14:30 | tvsporten.dk | TV3 Max | Millwall FC — Wolverhampton Wanderers | Championship |
-| 01.01 14:30 | tvmatchen.nu | V Sport Premium | Millwall FC — Wolverhampton Wanderers | Championship |
-| 01.01 14:30 | tvmatsit.com | V Sport Premium FI | Millwall — Wolverhampton | Championship |
-| 01.01 14:30 | tvmatsit.com | V Sport 2 Suomi | Millwall — Wolverhampton | Championship |
-| 01.01 14:30 | tvmatsit.com | Viaplay TV (FI) | Millwall — Wolverhampton | Championship |
-| 01.01 14:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 01.01 15:00 | maxsport.live | MAX Sport 2 | Полша — Швейцария | TEAMS - MIX: United Cup (Australia), hard |
-| 01.01 15:30 | digisport.ro | Digi Sport 1 | Millwall — Wolverhampton | digisport Championship |
-| 01.01 15:54 | sporttv.pt | SPORT.TV1 | NEOM — AL AHLI | LIGA ARÁBIA SAUDITA |
-| 01.01 15:55 | port.hu | Spíler1 TV | Neom — Al Ahli | Labdarúgás: Roshn Saudi League |
-| 01.01 15:55 | start.sportdigital.de | Sportdigital FUSSBALL | Neom SC — Al-Ahli | Saudi Pro League |
-| 01.01 16:00 | sportklub.hr | Sport Klub 1 | Neom — Ahli | Saudijska liga |
-| 01.01 16:50 | allente.no | V sport 2 HD | Wrexham — Bolton | EFL Championship |
-| 01.01 16:54 | sporttv.pt | SPORT.TV3 | WREXHAM — BOLTON WANDERERS | EFL CHAMPIONSHIP |
-| 01.01 16:55 | sport1.maariv.co.il | Sport1 1 | רקסהאם — בולטון | צ'מפיונשיפ |
-| 01.01 16:55 | oneplay.cz | Nova Sport 3 | Wrexham FC — Bolton Wanderers |  |
-| 01.01 16:55 | oneplay.cz | Nova Sport 4 | Accrington Stanley — Shrewsbury Town |  |
-| 01.01 16:55 | magentatv.de | Sky Sport Premier League | AFC Wrexham — Bolton Wanderers | EFL |
-| 01.01 16:55 | magentatv.de | Sky Sport Top Event | AFC Wrexham — Bolton Wanderers | EFL |
-| 01.01 17:00 | cosmotetv.gr | Magenta Sport 1 | Ρέξαμ — Μπόλτον |  |
-| 01.01 17:00 | cosmotetv.gr | Magenta Sport 2 | Άκρινγκτον — Σριούσμπερι |  |
-| 01.01 17:00 | diemaxtra.nova.bg | Diema Sport 2 | Рексъм — Болтън Уондърърс | Чемпиъншип |
-| 01.01 17:00 | diemaxtra.nova.bg | Diema Sport 3 | Акрингтън Станли — Шрюсбъри Таун | Лига 2 на Англия |
-| 01.01 17:00 | digisport.ro | Digi Sport 1 | Wrexham — Bolton Wanderers | digisport Championship |
-| 01.01 17:00 | programetv.ro | Digi Sport 1 | Wrexham — Bolton Wanderers | Championship |
-| 01.01 17:00 | skysports.com | Sky Sports+ | Wycombe Wanderers — Leicester City | League 1 |
-| 01.01 17:00 | tvarenasport.ba | Arena Premium 1 | Accrington — Shrewsbury | League Two |
-| 01.01 17:00 | tvarenasport.ba | Arena Sport 1 | Wrexham — Bolton | Championship |
-| 01.01 17:00 | tvarenasport.com | Arena Premium 1 | Wrexham — Bolton | CHAMPIONSHIP |
-| 01.01 17:00 | tvarenasport.hr | Arena Sport 1 | WREXHAM — BOLTON | CHAMPIONSHIP |
-| 01.01 17:00 | tvarenasport.hr | Arena Sport 2 | ACCRINGTON — SHREWSBURY | LEAGUE TWO |
-| 01.01 17:00 | tvarenasport.si | Arena Sport 8 | Accrington Stanley — Shrewsbury Town | EFL League Two |
-| 01.01 17:00 | tvarenasport.si | Arena Sport 1 | Wrexham — Bolton | EFL Championship |
-| 01.01 17:00 | port.hu | Match4 | Wrexham — Bolton | Labdarúgás: Angol másodosztály |
-| 01.01 17:00 | tvsporten.dk | TV3 Max | Bristol City — West Ham United | Championship |
-| 01.01 17:00 | tvmatchen.nu | V Sport Premium | Bristol City — West Ham United | Championship |
-| 01.01 17:00 | tvmatchen.nu | V Sport Football | Middlesbrough FC — Preston North End | Championship |
-| 01.01 17:00 | tvmatchen.nu | V Sport Extra | Watford FC — Queens Park Rangers | Championship |
-| 01.01 17:00 | tvmatchen.nu | V Sport 1 | West Bromwich Albion — Stoke City | Championship |
-| 01.01 17:00 | tvmatsit.com | Viaplay TV (FI) | Accrington Stanley — Shrewsbury Town | League Two |
-| 01.01 17:00 | tvmatsit.com | V Sport Premium FI | Bristol City — West Ham | Championship |
-| 01.01 17:00 | tvmatsit.com | V Sport Football FI | Middlesbrough — Preston | Championship |
-| 01.01 17:00 | tvmatsit.com | V Sport 1 FI | West Bromwich Albion — Stoke | Championship |
-| 01.01 17:00 | tvmatsit.com | V Sport 2 Suomi | Wrexham — Bolton Wanderers | Championship |
-| 01.01 17:00 | yallakora.com | ON Sport | الأهلي — م. السويس بتروجت | Egypt Cup |
-| 01.01 18:00 | digisport.ro | Digi Sport 1 | Wrexham — Bolton Wanderers | digisport Championship |
-| 01.01 18:00 | sportklub.hr | Sport Klub 2 | Korfez — Bandirma | Turska liga |
-| 01.01 18:24 | sporttv.pt | SPORT.TV1 | AL NASSR — AL HILAL | LIGA ARÁBIA SAUDITA |
-| 01.01 18:25 | movistarplus.es | M+ Liga de Campeones | Al Nassr — Al Hilal | Liga Saudí |
-| 01.01 18:25 | movistarplus.es | M+ Vamos | Al Nassr — Al Hilal | Liga Saudí |
-| 01.01 18:25 | start.sportdigital.de | Sportdigital FUSSBALL | Al-Nassr — Al-Hilal | Saudi Pro League |
-| 01.01 18:30 | maxsport.live | MAX Sport 1 | Ал Насър — Ал Хилал | Саудитска Професионална Лига |
-| 01.01 18:30 | programetv.ro | Prima Sport 1 | Al Nassr — Al Hilal | ARABIA SAUDITĂ |
-| 01.01 18:30 | sportklub.hr | Sport Klub 1 | Nassr — Hilal | Saudijska liga |
-| 01.01 18:30 | ipko.tv | SuperSport 2 | Al Nassr — Al Hilal |  |
-| 01.01 19:00 | tvpassport.com | TSN1 | Iowa — Notre Dame | CFP Quarterfinal at the Goodyear Cotton Bowl Classic |
-| 01.01 19:00 | tvpassport.com | TSN3 | Iowa — Notre Dame | CFP Quarterfinal at the Goodyear Cotton Bowl Classic |
-| 01.01 19:00 | tvpassport.com | TSN4 | Iowa — Notre Dame | CFP Quarterfinal at the Goodyear Cotton Bowl Classic |
-| 01.01 19:20 | allente.no | V sport 2 HD | Burnley — Sheffield United | EFL Championship |
-| 01.01 19:24 | sporttv.pt | SPORT.TV2 | BURNLEY — SHEFFIELD UNITED | EFL CHAMPIONSHIP |
-| 01.01 19:25 | teleman.pl | Polsat Sport 3 | Al-Nassr FC — Al-Hilal SFC | Liga saudyjska |
-| 01.01 19:25 | sport1.maariv.co.il | Sport1 1 | ברנלי — שפילד יונייטד | צ'מפיונשיפ |
-| 01.01 19:25 | port.hu | Spíler1 TV | Al Nassr — Al Hilal | Labdarúgás: Roshn Saudi League |
-| 01.01 19:25 | oneplay.cz | Nova Sport 4 | Burnley FC — Sheffield United |  |
-| 01.01 19:25 | magentatv.de | Sky Sport Premier League | FC Burnley — Sheffield United | EFL |
-| 01.01 19:25 | magentatv.de | Sky Sport Top Event | FC Burnley — Sheffield United | EFL |
-| 01.01 19:30 | cosmotetv.gr | Magenta Sport 1 | Μπέρνλι — Σέφιλντ Γιουνάιτεντ |  |
-| 01.01 19:30 | diemaxtra.nova.bg | Diema Sport 3 | Бърнли — Шефилд Юнайтед | Чемпиъншип |
-| 01.01 19:30 | digisport.ro | Digi Sport 1 | Burnley — Sheffield United | digisport Championship |
-| 01.01 19:30 | programetv.ro | Digi Sport 1 | Burnley — Sheffield United | Championship |
-| 01.01 19:30 | skysports.com | Sky Sports Football | Burnley — Sheffield United | Championship |
-| 01.01 19:30 | tvarenasport.ba | Arena Sport 1 | Burnley — Sheffield Utd | Championship |
-| 01.01 19:30 | tvarenasport.com | Arena Premium 1 | Burnley — Sheffield United | CHAMPIONSHIP |
-| 01.01 19:30 | tvarenasport.hr | Arena Sport 1 | BURNLEY — SHEFFIELD UTD | CHAMPIONSHIP |
-| 01.01 19:30 | tvarenasport.si | Arena Sport 1 | Burnley — Sheffield United | EFL Championship |
-| 01.01 19:30 | ipko.tv | SuperSport 3 | Burnley — Sheff Utd |  |
-| 01.01 19:30 | tvsporten.dk | TV3 Max | Burnley FC — Sheffield United | Championship |
-| 01.01 19:30 | tvmatchen.nu | V Sport Premium | Burnley FC — Sheffield United | Championship |
-| 01.01 19:30 | tvmatsit.com | V Sport Premium FI | Burnley — Sheffield United | Championship |
-| 01.01 19:30 | tvmatsit.com | V Sport 2 Suomi | Burnley — Sheffield United | Championship |
-| 01.01 20:30 | digisport.ro | Digi Sport 1 | Burnley — Sheffield United | digisport Championship |
-| 01.01 21:50 | movistarplus.es | DAZN 1 | Leeds — Everton | Premier League |
-| 01.01 21:50 | sport1.maariv.co.il | Sport1 1 | לידס — אברטון | הליגה האנגלית |
-| 01.01 21:50 | magentatv.de | Sky Sport Premier League | Leeds United — FC Everton | Premier League |
-| 01.01 21:50 | magentatv.de | Sky Sport Top Event | Leeds United — FC Everton | Premier League |
-| 01.01 21:55 | allente.no | V sport Premier League HD | Leeds — Everton | Premier League |
-| 01.01 21:55 | teleman.pl | CANAL+ Extra 1 | Leeds United FC — Everton FC | Liga angielska |
-| 01.01 22:00 | diemaxtra.nova.bg | Diema Sport 2 | Лийдс Юнайтед — Евертън | Висша лига |
-| 01.01 22:00 | livesoccertv.com | SuperSport 2 Digitalb | Leeds United — Everton | Premier League |
-| 01.01 22:00 | nova.bg | diemasport 2 | Лийдс Юнайтед — Евертън | Висша лига |
-| 01.01 22:00 | skysports.com | Sky Sports Premier League | Leeds United — Everton | Premier League |
-| 01.01 22:00 | skysports.com | Sky Sports Main Event | Leeds United — Everton | Premier League |
-| 01.01 22:00 | tvarenasport.ba | Arena Sport 1 | Leeds — Everton | Engleska liga |
-| 01.01 22:00 | tvarenasport.com | Arena Premium 1 | Leeds — Everton | ENGLESKA LIGA |
-| 01.01 22:00 | tvarenasport.hr | Arena Sport 1 | LEEDS — EVERTON | PREMIER LEAGUE |
-| 01.01 22:00 | tvarenasport.si | Arena Sport 1 | Leeds United — Everton | Premier League |
-| 01.01 22:00 | sport5.co.il | ערוץ הספורט | וטצ'סטר — אוסאולה | ליגת הפיתוח NBA - GLEAGUE |
-| 01.01 22:00 | sport5.co.il | ספורט מובייל | וטצ'סטר — אוסאולה | ליגת הפיתוח NBA - GLEAGUE |
-| 01.01 22:00 | port.hu | Match4 | Leeds — Everton | Labdarúgás: Premier League |
-| 01.01 22:00 | novasports.gr | Novasports Premier League | Λιντς — Έβερτον | Premier League |
-| 01.01 22:00 | ipko.tv | SuperSport 2 | Leeds — Everton |  |
-| 01.01 22:00 | tvsporten.dk | TV3 Max | Leeds United — Everton FC | Premier League |
-| 01.01 22:00 | tvmatchen.nu | V Sport Premium | Leeds United — Everton FC | Premier League |
-| 01.01 22:00 | tvmatsit.com | V Sport Premium FI | Leeds United — Everton | Valioliiga |
-| 01.01 22:00 | tvmatsit.com | V Sport 2 Suomi | Leeds United — Everton | Valioliiga |
-| 01.01 23:58 | sporttv.pt | SPORT.TV1 | WASHINGTON WIZARDS — SAN ANTONIO SPURS | NBA |
 | 02.01 00:00 | cosmotetv.gr | Magenta Sport 4 | Ουάσινγκτον Ουίζαρντς — Σαν Αντόνιο Σπερς |  |
-| 02.01 00:00 | sport5.co.il | ערוץ הספורט | וושינגטון — סן אנטוניו | NBA - ליגת הכדורסל האמריקאית |
-| 02.01 00:00 | sport5.co.il | ספורט מובייל | וושינגטון — סן אנטוניו | NBA - ליגת הכדורסל האמריקאית |
 | 02.01 01:00 | tv3.lt | Go3 Sport 3 | WTA United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard |
 | 02.01 01:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 02.01 01:30 | teleman.pl | Eleven Sports 2 | Diane Parry — Emma Raducanu | United Cup: Francja - Wielka Brytania |
-| 02.01 01:30 | teleman.pl | Polsat Sport 2 | Diane Parry — Emma Raducanu | United Cup: Francja - Wielka Brytania |
-| 02.01 01:30 | sport5.co.il | ספורט 5+ | דיאן פארי — אמה רדוקאנו | טניס - יונייטד קאפ - United Cup |
-| 02.01 01:30 | oneplay.cz | Premier Sport 1 | Francie — Velká Británie | TEAMS - MIX: United Cup (Australia), hard |
 | 02.01 02:30 | tvarenasport.ba | Arena Premium 1 | Detroit — Orlando | NBA |
 | 02.01 02:30 | tvarenasport.com | Arena Premium 1 | Detroit — Orlando | NBA |
-| 02.01 02:30 | tvpassport.com | TSN4 | Toronto Raptors — LA Clippers | NBA Basketball |
-| 02.01 02:30 | tvpassport.com | TSN5 | Toronto Raptors — LA Clippers | NBA Basketball |
-| 02.01 03:00 | tvpassport.com | TSN1 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl |
-| 02.01 03:00 | tvpassport.com | TSN3 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl |
 | 02.01 03:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 02.01 03:30 | movistarplus.es | DAZN Baloncesto | Houston Rockets — Dallas Mavericks | NBA |
 | 02.01 03:30 | ssport.tv | S Sport | Dallas Mavericks — Houston Rockets | NBA |
-| 02.01 03:30 | teleman.pl | Eleven Sports 2 | Arthur Fils — Arthur Fery | United Cup: Francja - Wielka Brytania |
-| 02.01 03:30 | teleman.pl | Polsat Sport 2 | Arthur Fils — Arthur Fery | United Cup: Francja - Wielka Brytania |
 | 02.01 03:30 | sportklub.hr | Sport Klub 1 | Houston — Dallas | NBA liga |
-| 02.01 03:30 | sport5.co.il | ערוץ הספורט | יוסטון — דאלאס | NBA - ליגת הכדורסל האמריקאית |
-| 02.01 03:30 | sport5.co.il | ספורט מובייל | יוסטון — דאלאס | NBA - ליגת הכדורסל האמריקאית |
 | 02.01 03:30 | tv3.lt | Go3 Sport 1 | Mavericks — Rockets | NBA rungtynės |
 | 02.01 03:30 | oneplay.cz | Premier Sport 1 | Francie — Velká Británie | TEAMS - MIX: United Cup (Australia), hard |
 | 02.01 03:30 | ipko.tv | Sport 1 | Houston — Dallas |  |
-| 02.01 04:00 | teleman.pl | Polsat Sport Premium 1 | Włochy — Dania | TEAMS - MIX: United Cup (Australia), hard |
-| 02.01 04:00 | teleman.pl | Eleven Sports 1 | Elisabetta Cocciaretto — Clara Tauson | United Cup: Włochy - Dania |
-| 02.01 04:00 | teleman.pl | Polsat Sport 1 | Włochy — Dania | TEAMS - MIX: United Cup (Australia), hard |
-| 02.01 04:00 | tvtid.tv2.dk | TV 2 Sport | Italien — Danmark | TEAMS - MIX: United Cup (Australia), hard |
-| 02.01 04:00 | tvsporten.dk | TV 2 Sport | Elisabetta Cocciaretto — United Cup - Clara Tauson | United Cup |
-| 02.01 05:00 | tv3.lt | Go3 Sport 3 | WTA United Cup — tournament | WTA - SINGLES: United Cup (Australia), hard |
 | 02.01 05:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 02.01 05:30 | teleman.pl | Polsat Sport 2 | United Cup — tournament | United Cup |
 | 02.01 05:30 | oneplay.cz | Premier Sport 1 | Francie — Velká Británie | TEAMS - MIX: United Cup (Australia), hard |
-| 02.01 05:30 | tvpassport.com | TSN4 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl |
-| 02.01 05:30 | tvpassport.com | TSN5 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl |
-| 02.01 06:00 | teleman.pl | Eleven Sports 1 | Flavio Cobolli — Holger Rune | United Cup: Włochy - Dania |
-| 02.01 06:00 | tv24.co.uk | TNT Sports 1 | Wellington Phoenix — Newcastle Jets | A-League Men |
 | 02.01 06:00 | tvsporten.dk | TV 2 Sport | Holger Rune — Flavio Cobolli | United Cup |
 | 02.01 07:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 02.01 07:45 | tv24.co.uk | TNT Sports 2 | Sydney FC W — Brisbane Roar FC W | A-League Women |
@@ -754,11 +578,14 @@
 | 02.01 13:30 | primaplay.ro | Prima Sport 1 | Cagliari — Genoa |  |
 | 02.01 13:30 | programetv.ro | Digi Sport 1 | Cagliari — Genoa | Serie A |
 | 02.01 13:30 | programetv.ro | Prima Sport 1 | Cagliari — Genoa | SERIE A |
+| 02.01 13:30 | sport1tv.cz | Sport1 CZ | Cagliari — Janov | Serie A |
+| 02.01 13:30 | sport1tv.cz | Sport1 SK | Cagliari — Janov | Serie A |
 | 02.01 13:30 | ssport.tv | S Sport2 | Cagliari — Genoa | İtalya Serie A |
 | 02.01 13:30 | teleman.pl | Polsat Sport Extra 4 | Górnik Zamek Książ Wałbrzych — Energa Czarni Słupsk | PGE Basket Liga |
 | 02.01 13:30 | tvarenasport.ba | Arena Premium 2 | Cagliari — Genoa | Italijanska liga |
 | 02.01 13:30 | tvarenasport.com | Arena Premium 2 | Cagliari — Genoa | ITALIJANSKA LIGA |
 | 02.01 13:30 | tvarenasport.hr | Arena Sport 2 | CAGLIARI — GENOA | TALIJANSKA LIGA |
+| 02.01 13:30 | tvarenasport.si | Arena Sport 8 | Cagliari — Genoa | Serie A |
 | 02.01 13:30 | webtv.sk | Sport 1 | Cagliari — Janov |  |
 | 02.01 13:30 | oneplay.cz | Sport1 | Cagliari — Janov | Serie A |
 | 02.01 13:30 | ipko.tv | Sport 1 | Cagliari — Genoa |  |
@@ -789,6 +616,8 @@
 | 02.01 14:30 | livesoccertv.com | SuperSport 3 Digitalb | Brighton & Hove Albion — Manchester United | Premier League |
 | 02.01 14:30 | nova.bg | diemasport 2 | Брайтън & Хоув Албиън — Манчестър Юнайтед | Висша лига |
 | 02.01 14:30 | programetv.ro | Digi Sport 4 | Dundee — Dundee United | Scotia Premiership |
+| 02.01 14:30 | skysports.com | Sky Sports Main Event | Dundee — Dundee United | Scottish Premiership |
+| 02.01 14:30 | skysports.com | Sky Sports Football | Dundee — Dundee United | Scottish Premiership |
 | 02.01 14:30 | tvarenasport.ba | Arena Premium 1 | Brighton — Manchester Utd | Engleska liga |
 | 02.01 14:30 | tvarenasport.ba | Arena Sport 1 | Dundee — Dundee Utd | Škotska liga |
 | 02.01 14:30 | tvarenasport.ba | Arena Sport 2 | Fenerbahce — Galatasaray | Turska liga |
@@ -796,6 +625,7 @@
 | 02.01 14:30 | tvarenasport.com | Arena Premium 4 | Fenerbahce — Galatasaray | TURSKA LIGA |
 | 02.01 14:30 | tvarenasport.com | Arena Premium 5 | Dundee — Dundee United | ŠKOTSKA LIGA |
 | 02.01 14:30 | tvarenasport.hr | Arena Sport 1 | BRIGHTON — MANCHESTER UNITED | PREMIER LEAGUE |
+| 02.01 14:30 | tvarenasport.si | Arena Sport 1 | Brighton — Manchester United | Premier League |
 | 02.01 14:30 | sportklub.hr | Sport Klub 2 | Fenerbahce — Galatasaray | Turska liga |
 | 02.01 14:30 | sportklub.hr | Sport Klub 3 | Dundee — Dundee United | Škotski Premiership |
 | 02.01 14:30 | sport5.co.il | ספורט 1 | ברייטון — מנצ'סטר יונייטד | פרמייר ליג |
@@ -831,7 +661,6 @@
 | 02.01 15:00 | tvarenasport.ba | Arena Premium 3 | Rayo Vallecano — Atletico Madrid | Španska liga |
 | 02.01 15:00 | tvarenasport.com | Arena Premium 3 | Rayo Vallecano — Atletico Madrid | ŠPANSKA LIGA |
 | 02.01 15:00 | sportklub.hr | Sport Klub 1 | Rayo Vallecano — Atletico Madrid | Španjolska liga |
-| 02.01 15:00 | sport5.co.il | ספורט 4 | מכבי חיפה — הפועל קרית שמונה | ליגת העל ווינר בכדורגל |
 | 02.01 15:00 | ipko.tv | Sport 3 | Rayo Vallecano — Atletico Madrid |  |
 | 02.01 15:00 | ipko.tv | SuperSport 2 | Vallecano — Atl Madrid |  |
 | 02.01 15:49 | sporttv.pt | SPORT.TV1 | FIORENTINA — LAZIO | SERIE A |
@@ -862,6 +691,8 @@
 | 02.01 16:00 | programetv.ro | Digi Sport 3 | Torino — Venezia | Serie A |
 | 02.01 16:00 | programetv.ro | Prima Sport 1 | Fiorentina — Lazio | SERIE A |
 | 02.01 16:00 | programetv.ro | Prima Sport 3 | Torino — Venezia | Serie A |
+| 02.01 16:00 | sport1tv.cz | Sport1 CZ | Fiorentina — Lazio | Serie A |
+| 02.01 16:00 | sport1tv.cz | Sport1 SK | Fiorentina — Lazio | Serie A |
 | 02.01 16:00 | ssport.tv | S Sport2 | Fiorentina — Lazio | İtalya Serie A |
 | 02.01 16:00 | tvarenasport.ba | Arena Premium 2 | Fiorentina — Lazio | Italijanska liga |
 | 02.01 16:00 | tvarenasport.ba | Arena Premium 5 | Torino — Venezia | Italijanska liga |
@@ -869,6 +700,7 @@
 | 02.01 16:00 | tvarenasport.com | Arena Sport 3 | Torino — Venezia | ITALIJANSKA LIGA |
 | 02.01 16:00 | tvarenasport.hr | Arena Sport 3 | FIORENTINA — LAZIO | TALIJANSKA LIGA |
 | 02.01 16:00 | tvarenasport.hr | Arena Sport 6 | TORINO — VENEZIA | TALIJANSKA LIGA |
+| 02.01 16:00 | tvarenasport.si | Arena Sport 2 | Fiorentina — Lazio | Serie A |
 | 02.01 16:00 | sport5.co.il | ספורט 6 | פיורנטינה — לאציו | ליגה איטלקית |
 | 02.01 16:00 | webtv.sk | Sport 1 | Fiorentina — Lazio |  |
 | 02.01 16:00 | tv3.lt | LNK | Utenos Juventus — Kauno Žalgiris | Citadelė KMT |
@@ -919,6 +751,11 @@
 | 02.01 17:00 | nova.bg | diemasport 2 | Арсенал — Ипсуич Таун | Висша лига |
 | 02.01 17:00 | nova.bg | diemasport 3 | Ливърпул — Ковънтри Сити | Висша лига |
 | 02.01 17:00 | nova.bg | nova sport | Брентфорд — Кристъл Палас | Висша лига |
+| 02.01 17:00 | skysports.com | Sky Sports+ | Cambridge United — Mansfield Town | League 1 |
+| 02.01 17:00 | skysports.com | Sky Sports+ | Gillingham — Exeter City | League 2 |
+| 02.01 17:00 | skysports.com | Sky Sports+ | Northampton Town — Bristol Rovers | League 2 |
+| 02.01 17:00 | skysports.com | Sky Sports+ | Plymouth Argyle — Luton Town | League 1 |
+| 02.01 17:00 | skysports.com | Sky Sports+ | Stockport County — Burton Albion | League 1 |
 | 02.01 17:00 | tv2.no | TV 2 Sport Premium | Levante — Valencia | LaLiga EA Sports |
 | 02.01 17:00 | tvarenasport.ba | Arena Premium 1 | Arsenal — Ipswich | Engleska liga |
 | 02.01 17:00 | tvarenasport.ba | Arena Sport 1 | Sunderland — Hull | Engleska liga |
@@ -941,6 +778,10 @@
 | 02.01 17:00 | tvarenasport.hr | Arena Sport 5 | ARSENAL — IPSWICH | PREMIER LEAGUE |
 | 02.01 17:00 | tvarenasport.hr | Arena Sport 7 | BRENTFORD — CRYSTAL PALACE | PREMIER LEAGUE |
 | 02.01 17:00 | tvarenasport.hr | Arena Sport 8 | NOTTINGHAM — FULHAM | PREMIER LEAGUE |
+| 02.01 17:00 | tvarenasport.si | Arena Sport 8 | Liverpool — Coventry City | Premier League |
+| 02.01 17:00 | tvarenasport.si | Arena Sport 1 | Arsenal — Ipswich Town | Premier League |
+| 02.01 17:00 | tvarenasport.si | Arena Sport 3 | Brentford — Crystal Palace | Premier League |
+| 02.01 17:00 | tvarenasport.si | Arena Sport 4 | Sunderland — Hull City | Premier League |
 | 02.01 17:00 | ziggosport.nl | Ziggo Sport 1 | Fiorentina — Lazio |  |
 | 02.01 17:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | Fiorentina — Lazio |  |
 | 02.01 17:00 | sportklub.hr | Sport Klub 2 | Turk Telekom — Bahcesehir | Turska liga |
@@ -993,9 +834,6 @@
 | 02.01 17:15 | ipko.tv | Sport 3 | Levante — Valencia |  |
 | 02.01 17:15 | ipko.tv | SuperSport 2 | Levante — Valencia |  |
 | 02.01 17:20 | sport1.maariv.co.il | Sport1 5 | מכבי נתניה — הפועל ר"ג | ליגת ווינר |
-| 02.01 17:30 | sport5.co.il | ספורט 4 | מכבי נתניה — הפועל רמת גן | ליגת העל ווינר בכדורגל |
-| 02.01 17:40 | sport5.co.il | ספורט 5 Live | הפועל ירושלים — עירוני דורות טבריה | ליגת העל ווינר בכדורגל |
-| 02.01 17:40 | sport5.co.il | ספורט 5 Stars | בני סכנין — הפועל חיפה | ליגת העל ווינר בכדורגל |
 | 02.01 17:54 | sporttv.pt | SPORT.TV2 | BREST — MARSELHA | LIGA FRANCESA |
 | 02.01 17:55 | teleman.pl | Eleven Sports 2 | Stade Brestois 29 — Olympique Marsylia | Liga francuska |
 | 02.01 17:55 | sport5.co.il | ספורט 5+ | ברסט — מארסיי | ליגה צרפתית |
@@ -1009,8 +847,6 @@
 | 02.01 18:00 | tvarenasport.hr | Arena Sport 3 | BREST — MARSEILLE | FRANCUSKA LIGA |
 | 02.01 18:00 | ipko.tv | Sport 4 | Brest — Marseille |  |
 | 02.01 18:00 | tvmatchen.nu | Viaplay Sport | Stade Brest — Olympique Marseille | Ligue 1 |
-| 02.01 18:15 | sport5.co.il | ערוץ הספורט | הפועל באר שבע/דימונה — מכבי תל אביב | ליגת העל בכדורסל |
-| 02.01 18:15 | sport5.co.il | ספורט מובייל | הפועל באר שבע/דימונה — מכבי תל אביב | ליגת העל בכדורסל |
 | 02.01 18:15 | tvpassport.com | Fox Soccer Plus | Al Qadsiah — Al Khaleej | Saudi League Soccer |
 | 02.01 18:20 | movistarplus.es | Esport 3 | Gimnàstic — Rayo Majadahonda | Primera Federación |
 | 02.01 18:20 | raiplay.it | Rai Sport | Savoia — Picerno | Serie C |
@@ -1046,6 +882,8 @@
 | 02.01 19:00 | primaplay.ro | Prima Sport 1 | Roma — Frosinone |  |
 | 02.01 19:00 | programetv.ro | Digi Sport 1 | Roma — Frosinone | Serie A |
 | 02.01 19:00 | programetv.ro | Prima Sport 1 | Roma — Frosinone | SERIE A |
+| 02.01 19:00 | sport1tv.cz | Sport1 CZ | Řím — Frosinone | Serie A |
+| 02.01 19:00 | sport1tv.cz | Sport1 SK | Řím — Frosinone | Serie A |
 | 02.01 19:00 | ssport.tv | S Sport2 | Roma — Frosinone | İtalya Serie A |
 | 02.01 19:00 | tvarenasport.ba | Arena Premium 2 | AS Roma — Frosinone | Italijanska liga |
 | 02.01 19:00 | tvarenasport.ba | Arena Sport 2 | Borac — Budućnost | ABA |
@@ -1054,8 +892,9 @@
 | 02.01 19:00 | tvarenasport.com | Arena Premium 5 | Borac — Budućnost | ABA LIGA |
 | 02.01 19:00 | tvarenasport.hr | Arena Sport 2 | ROMA — FROSINONE | TALIJANSKA LIGA |
 | 02.01 19:00 | tvarenasport.hr | Arena Sport 4 | BORAC — BUDUĆNOST | ABA LIGA |
+| 02.01 19:00 | tvarenasport.si | Arena Sport 2 | Roma — Frosinone | Serie A |
+| 02.01 19:00 | tvarenasport.si | Arena Sport 3 | Borac Mozzart — Budućnost VOLI | ABA Liga |
 | 02.01 19:00 | sportklub.hr | Sport Klub 4 | Monbus — Valencia | Španjolska liga |
-| 02.01 19:00 | sport5.co.il | 5MAX | מכבי ראשון לציון — הפועל ירושלים | ליגת העל בכדורסל |
 | 02.01 19:00 | port.hu | Match4 | Roma — Frosinone | Labdarúgás: Olasz Bajnokság Serie A |
 | 02.01 19:00 | webtv.sk | Sport 1 | Řím — Frosinone |  |
 | 02.01 19:00 | tv3.lt | LNK | Jonavos Hipocredit — Gargždų Gargždai | Citadelė KMT |
@@ -1093,6 +932,8 @@
 | 02.01 19:30 | primaplay.ro | Prima Sport 2 | Real Sociedad — Osasuna |  |
 | 02.01 19:30 | programetv.ro | Digi Sport 2 | Real Sociedad — Osasuna | La Liga |
 | 02.01 19:30 | programetv.ro | Prima Sport 2 | Real Sociedad — Osasuna | LA LIGA |
+| 02.01 19:30 | skysports.com | Sky Sports Main Event | Bournemouth — Aston Villa | Premier League |
+| 02.01 19:30 | skysports.com | Sky Sports Premier League | Bournemouth — Aston Villa | Premier League |
 | 02.01 19:30 | ssport.tv | S Sport | Real Sociedad — Osasuna | İspanya LaLiga |
 | 02.01 19:30 | tvarenasport.ba | Arena Premium 1 | Bournemouth — Aston Villa | Engleska liga |
 | 02.01 19:30 | tvarenasport.ba | Arena Premium 3 | Real Sociedad — Osasuna | Španska liga |
@@ -1101,9 +942,9 @@
 | 02.01 19:30 | tvarenasport.com | Arena Premium 3 | Real Sociedad — Osasuna | ŠPANSKA LIGA |
 | 02.01 19:30 | tvarenasport.com | Arena Sport 1 | Tofas — Bursaspor | TURSKA LIGA |
 | 02.01 19:30 | tvarenasport.hr | Arena Sport 1 | BOURNEMOUTH — ASTON VILLA | PREMIER LEAGUE |
+| 02.01 19:30 | tvarenasport.si | Arena Sport 8 | Bournemouth — Aston Villa | Premier League |
 | 02.01 19:30 | sportklub.hr | Sport Klub 1 | Sociedad — Osasuna | Španjolska liga |
 | 02.01 19:30 | sportklub.hr | Sport Klub 2 | Tofas — Bursa | Turska liga |
-| 02.01 19:30 | sport5.co.il | ספורט 3 | מכבי פתח תקוה — בית''ר ירושלים | ליגת העל ווינר בכדורגל |
 | 02.01 19:30 | novasports.gr | Novasports Premier League | Μπόρνμουθ — Άστον Βίλα | Premier League |
 | 02.01 19:30 | ipko.tv | Sport 2 | Real Sociedad — Osasuna |  |
 | 02.01 19:30 | ipko.tv | SuperSport 2 | Sociedad — Osasuna |  |
@@ -1120,6 +961,7 @@
 | 02.01 20:00 | diemaxtra.nova.bg | Diema Sport 3 | Шарлът Хорнетс — Кливланд Кавалиърс |  |
 | 02.01 20:00 | digisport.ro | Digi Sport 1 | Roma — Frosinone | serie a Serie A |
 | 02.01 20:00 | nova.bg | diemasport 3 | Шарлът Хорнетс — Кливланд Кавалиърс |  |
+| 02.01 20:00 | sport1tv.hu | Sport2 HU | Charlotte Hornets — Cleveland Cavaliers | NBA |
 | 02.01 20:00 | sportklub.hr | Sport Klub 3 | Charlotte — Cleveland | NBA liga |
 | 02.01 20:00 | sport5.co.il | ספורט 5+ | שארלוט — קליבלנד | NBA - ליגת הכדורסל האמריקאית |
 | 02.01 20:00 | sport5.co.il | ספורט 5 Gold | מוטור סיטי — מיין | ליגת הפיתוח NBA - GLEAGUE |
@@ -1134,10 +976,10 @@
 | 02.01 20:30 | sportklub.hr | Sport Klub 5 | Unicaja — Bilbao | Španjolska liga |
 | 02.01 20:55 | ntvplus.tv | Старт Баскет | Росток — Бонн | Чемпионат Германии |
 | 02.01 20:55 | sport5.co.il | ספורט 5 Stars | רוסטוק סיוולבס — בון | ליגה גרמנית בכדורסל |
-| 02.01 21:00 | poverkhnost.tv | Sport 2 | Росток — Бонн | Чемпионат Германии |
 | 02.01 21:00 | tvarenasport.ba | Arena Sport 2 | FMP — Slovan | ABA |
 | 02.01 21:00 | tvarenasport.com | Arena Premium 5 | FMP — Slovan | ABA LIGA |
 | 02.01 21:00 | tvarenasport.hr | Arena Sport 2 | FMP — SLOVAN | ABA LIGA |
+| 02.01 21:00 | tvarenasport.si | Arena Sport 3 | FMP — Slovan Bratislava | ABA Liga |
 | 02.01 21:00 | ziggosport.nl | Ziggo Sport 1 | Real Sociedad — Osasuna |  |
 | 02.01 21:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | Real Sociedad — Osasuna |  |
 | 02.01 21:30 | tv24.co.uk | TNT Sports 2 | Monza — AC Milan | Serie A Football |
@@ -1159,10 +1001,13 @@
 | 02.01 21:45 | primaplay.ro | Prima Sport 2 | Monza — Milan |  |
 | 02.01 21:45 | programetv.ro | Digi Sport 2 | Monza — Milan | Serie A |
 | 02.01 21:45 | programetv.ro | Prima Sport 2 | Monza — Milan | SERIE A |
+| 02.01 21:45 | sport1tv.cz | Sport1 CZ | Monza — Milán | Serie A |
+| 02.01 21:45 | sport1tv.cz | Sport1 SK | Monza — Milán | Serie A |
 | 02.01 21:45 | ssport.tv | S Sport2 | Monza — Milan | İtalya Serie A |
 | 02.01 21:45 | tvarenasport.ba | Arena Premium 2 | Monza — AC Milan | Italijanska liga |
 | 02.01 21:45 | tvarenasport.com | Arena Premium 2 | Monza — Milan | ITALIJANSKA LIGA |
 | 02.01 21:45 | tvarenasport.hr | Arena Sport 1 | MONZA — MILAN | TALIJANSKA LIGA |
+| 02.01 21:45 | tvarenasport.si | Arena Sport 8 | Monza — Milan | Serie A |
 | 02.01 21:45 | ntvplus.tv | Матч ТВ | Эспаньол — Барселона | Чемпионат Испании |
 | 02.01 21:45 | ntvplus.tv | Телеканал «Матч ТВ» | Эспаньол — Барселона | Чемпионат Испании |
 | 02.01 21:45 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Эспаньол — Барселона | Чемпионат Испании |
@@ -1227,6 +1072,7 @@
 | 02.01 22:00 | tvarenasport.hr | Arena Sport 5 | MONACO — NICE | FRANCUSKA LIGA |
 | 02.01 22:00 | tvarenasport.hr | Arena Sport 6 | LORIENT — AUXERRE | FRANCUSKA LIGA |
 | 02.01 22:00 | tvarenasport.hr | Arena Sport 7 | TOULOUSE — ANGERS | FRANCUSKA LIGA |
+| 02.01 22:00 | tvarenasport.si | Arena Sport 2 | Monaco — Nice | Ligue 1 |
 | 02.01 22:00 | sportklub.hr | Sport Klub 1 | Espanyol — Barcelona | Španjolska liga |
 | 02.01 22:00 | sportklub.hr | Sport Klub 2 | Real Madrid — Tenerife | Španjolska liga |
 | 02.01 22:00 | sport5.co.il | ערוץ One | אספניול — ברצלונה | ליגה ספרדית |
@@ -1256,6 +1102,7 @@
 | 02.01 22:30 | webtv.sk | Kanal1 Sport | Sporting CP — Santa Clara |  |
 | 02.01 22:30 | tvmatchen.nu | TV4 Sportkanalen | Sporting CP — Cd Santa Clara | Portugisiska ligan |
 | 02.01 23:00 | digisport.ro | Digi Sport 1 | Espanyol — Barcelona | la liga La Liga |
+| 02.01 23:00 | tvpassport.com | TSN2 | Texas — Wake Forest | CFP Quarterfinal at the Rose Bowl |
 | 02.01 23:58 | sporttv.pt | SPORT.TV3 | DENVER NUGGETS — NEW YORK KNICKS | NBA |
 | 03.01 00:00 | movistarplus.es | DAZN Baloncesto 3 | Denver Nuggets — New York Knicks | NBA |
 | 03.01 00:00 | ssport.tv | S Sport | Cleveland Cavaliers — Charlotte Hornets | NBA |
@@ -1293,6 +1140,7 @@
 | 03.01 06:00 | teleman.pl | Eleven Sports 1 | Tamara Korpatsch — Belinda Bencic | United Cup: Niemcy - Szwajcaria |
 | 03.01 06:00 | ziggosport.nl | Ziggo Sport 4 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 03.01 06:00 | sport5.co.il | ספורט 5 Stars | סיבוב 1 — 2 משחקים | ATP 250 |
+| 03.01 06:00 | tv3.lt | Go3 Sport Open | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 03.01 06:00 | tvmatchen.nu | TV4 Sport Live 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 03.01 06:00 | tvmatchen.nu | TV4 Tennis | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 03.01 06:00 | tvmatsit.com | MTV Urheilu 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
@@ -1363,6 +1211,8 @@
 | 03.01 13:30 | maxsport.live | MAX Sport 3 | Интер — Сасуоло | Серия А |
 | 03.01 13:30 | nova.bg | diemasport 3 | Андора — Бургос | Лига Ендеса |
 | 03.01 13:30 | primaplay.ro | Prima Sport 1 | Inter — Sassuolo |  |
+| 03.01 13:30 | programetv.ro | Digi Sport 1 | Inter — Sassuolo | Serie A |
+| 03.01 13:30 | programetv.ro | Prima Sport 1 | Inter — Sassuolo | SERIE A |
 | 03.01 13:30 | ssport.tv | S Sport2 | Inter — Sassuolo | İtalya Serie A |
 | 03.01 13:30 | teleman.pl | Polsat Sport 1 | Energa Trefl Sopot — Anwil Włocławek | PGE Basket Liga |
 | 03.01 13:30 | teleman.pl | Polsat Sport Extra 4 | Energa Trefl Sopot — Anwil Włocławek | PGE Basket Liga |
@@ -1386,6 +1236,7 @@
 | 03.01 14:00 | digisport.ro | Digi Sport 3 | Rangers — Celtic | digisport Scotia Premiership |
 | 03.01 14:00 | football-tv.ru | Футбол | Рейнджерс — Селтик | SPFL |
 | 03.01 14:00 | livesoccertv.com | SuperSport 1 Digitalb | Rangers — Celtic | Scottish Premiership |
+| 03.01 14:00 | programetv.ro | Digi Sport 3 | Rangers — Celtic | Scotia Premiership |
 | 03.01 14:00 | tvarenasport.ba | Arena Premium 1 | Rangers — Celtic | Škotska liga |
 | 03.01 14:00 | tvarenasport.ba | Arena Sport 1 | Cedevita Olimpija — Igokea | ABA |
 | 03.01 14:00 | tvarenasport.com | Arena Premium 1 | Rangers — Celtic | ŠKOTSKA LIGA |
@@ -1418,6 +1269,7 @@
 | 03.01 15:00 | maxsport.live | MAX Sport 4 | Виляреал — Севиля | Ла Лига |
 | 03.01 15:00 | movistarplus.es | LALIGA TV HYPERMOTION | Córdoba CF — FC Andorra | LALIGA HYPERMOTION |
 | 03.01 15:00 | primaplay.ro | Prima Sport 2 | Villarreal — Sevilla |  |
+| 03.01 15:00 | programetv.ro | Digi Sport 4 | Villarreal — Sevilla | La Liga |
 | 03.01 15:00 | ssport.tv | S Sport | Villarreal — Sevilla | İspanya LaLiga |
 | 03.01 15:00 | tvarenasport.ba | Arena Premium 3 | Villarreal — Sevilla | Španska liga |
 | 03.01 15:00 | tvarenasport.com | Arena Premium 3 | Villarreal — Sevilla | ŠPANSKA LIGA |
@@ -1468,6 +1320,9 @@
 | 03.01 16:00 | nova.bg | diemasport 3 | Льо Ман — Лион | Лига 1 на Франция |
 | 03.01 16:00 | primaplay.ro | Prima Sport 3 | Como — Lecce |  |
 | 03.01 16:00 | primaplay.ro | PPV1 | Udinese — Atalanta |  |
+| 03.01 16:00 | programetv.ro | Digi Sport 2 | Como — Lecce | Serie A |
+| 03.01 16:00 | programetv.ro | Digi Sport 3 | Udinese — Atalanta | Serie A |
+| 03.01 16:00 | programetv.ro | Prima Sport 3 | Como — Lecce | Serie A |
 | 03.01 16:00 | ssport.tv | S Sport2 | Como — Lecce | İtalya Serie A |
 | 03.01 16:00 | tvarenasport.ba | Arena Premium 1 | Chelsea — Newcastle | Engleska liga |
 | 03.01 16:00 | tvarenasport.ba | Arena Premium 2 | Como — Lecce | Italijanska liga |
@@ -1511,8 +1366,6 @@
 | 03.01 16:30 | football-tv.ru | Футбол | Сент-Миррен — Абердин | SPFL |
 | 03.01 16:30 | port.hu | Match4 | St. Mirren — Aberdeen | Labdarúgás: Skót bajnokság |
 | 03.01 16:45 | tvpassport.com | TSN4 | Real Madrid — Getafe CF | Spanish Primera Division Soccer |
-| 03.01 16:50 | sport5.co.il | ערוץ הספורט | אליצור נתניה U19 — הפועל כפ״ס U19 | ליגת העל לנוער בכדורסל |
-| 03.01 16:50 | sport5.co.il | ספורט מובייל | אליצור נתניה U19 — הפועל כפ״ס U19 | ליגת העל לנוער בכדורסל |
 | 03.01 16:55 | ntvplus.tv | СТАРТ ТРИУМФ HD | Трабзонспор — Чайырова | Чемпионат Турции |
 | 03.01 16:55 | ntvplus.tv | Старт Баскет | Трабзонспор — Чайырова | Чемпионат Турции |
 | 03.01 17:00 | allente.no | TV 2 Sport Premium HD | Real Madrid — Getafe | LaLiga EA Sports |
@@ -1542,6 +1395,8 @@
 | 03.01 17:15 | maxsport.live | MAX Sport 4 | Реал Мадрид — Хетафе | Ла Лига |
 | 03.01 17:15 | movistarplus.es | LALIGA TV HYPERMOTION | Cádiz CF — Albacete BP | LALIGA HYPERMOTION |
 | 03.01 17:15 | primaplay.ro | Prima Sport 1 | Real Madrid — Getafe |  |
+| 03.01 17:15 | programetv.ro | Digi Sport 1 | Real Madrid — Getafe | La Liga |
+| 03.01 17:15 | programetv.ro | Prima Sport 1 | Real Madrid — Getafe | LA LIGA |
 | 03.01 17:15 | ssport.tv | S Sport | Real Madrid — Getafe | İspanya LaLiga |
 | 03.01 17:15 | tvarenasport.ba | Arena Premium 3 | Real Madrid — Getafe | Španska liga |
 | 03.01 17:15 | tvarenasport.com | Arena Premium 3 | Real Madrid — Getafe | ŠPANSKA LIGA |
@@ -1564,7 +1419,6 @@
 | 03.01 18:00 | sportklub.hr | Sport Klub 7 | Joventut — Coruna | Španjolska liga |
 | 03.01 18:00 | magentatv.de | Sky Sport Premier League | Manchester City — Tottenham Hotspur | Premier League |
 | 03.01 18:00 | magentatv.de | Sky Sport Top Event | Manchester City — Tottenham Hotspur | Premier League |
-| 03.01 18:05 | sport5.co.il | ספורט 5+ | בנות אשדוד W — מכבי חיפה W | ליגת העל בכדורסל נשים |
 | 03.01 18:08 | sporttv.pt | SPORT.TV6 | LILLE — ESTRASBURGO | LIGA FRANCESA |
 | 03.01 18:09 | programme-tv.net | Canal+ | Lancement Manchester City — Tottenham Hotspur | the Match |
 | 03.01 18:09 | sporttv.pt | SPORT.TV3 | PARIS FC — LE HAVRE | LIGA FRANCESA |
@@ -1584,7 +1438,6 @@
 | 03.01 18:15 | tvarenasport.com | Arena Sport 3 | Paris — Le Havre | FRANCUSKA LIGA |
 | 03.01 18:15 | tvarenasport.hr | Arena Sport 4 | LILLE — STRASBOURG | FRANCUSKA LIGA |
 | 03.01 18:15 | tvarenasport.hr | Arena Sport 6 | PARIS FC — LE HAVRE | FRANCUSKA LIGA |
-| 03.01 18:15 | sport5.co.il | 5MAX | הפועל גליל עליון — בני הרצליה | ליגת העל בכדורסל |
 | 03.01 18:15 | ipko.tv | Sport 3 | Lille — Strasbourg |  |
 | 03.01 18:15 | ipko.tv | Sport 4 | Paris FC — Le Havre |  |
 | 03.01 18:15 | tvmatchen.nu | Viaplay Sport | Lille — Racing Strasbourg | Ligue 1 |
@@ -1633,8 +1486,8 @@
 | 03.01 19:00 | digisport.ro | Digi Sport 3 | Parma — Napoli | serie a Serie A Episodul 17 |
 | 03.01 19:00 | livesoccertv.com | STC TV | Parma — Napoli | Serie A |
 | 03.01 19:00 | maxsport.live | MAX Sport 3 | Парма — Наполи | Серия А |
-| 03.01 19:00 | poverkhnost.tv | Sport 1 | Йена — Альба Берлин | Чемпионат Германии |
 | 03.01 19:00 | primaplay.ro | Prima Sport 2 | Parma — Napoli |  |
+| 03.01 19:00 | programetv.ro | Prima Sport 2 | Parma — Napoli | SERIE A |
 | 03.01 19:00 | ssport.tv | S Sport2 | Parma — Napoli | İtalya Serie A |
 | 03.01 19:00 | tvarenasport.ba | Arena Premium 2 | Parma — Napoli | Italijanska liga |
 | 03.01 19:00 | tvarenasport.com | Arena Premium 4 | Parma — Napoli | ITALIJANSKA LIGA |
@@ -1676,6 +1529,10 @@
 | 03.01 19:30 | primaplay.ro | Prima Sport 3 | Malaga — Elche |  |
 | 03.01 19:30 | primaplay.ro | PPV1 | Las Palmas — Tenerife |  |
 | 03.01 19:30 | primaplay.ro | PPV2 | Oviedo — Castellon |  |
+| 03.01 19:30 | programetv.ro | Digi Sport 2 | Racing Santander — Athletic Bilbao | La Liga |
+| 03.01 19:30 | programetv.ro | Digi Sport 4 | Malaga — Elche | La Liga |
+| 03.01 19:30 | programetv.ro | Prima Sport 1 | Racing Santander — Athletic Bilbao | LA LIGA |
+| 03.01 19:30 | programetv.ro | Prima Sport 3 | Malaga — Elche | La Liga |
 | 03.01 19:30 | ssport.tv | S Sport | Racing Santander — Athletic Bilbao | İspanya LaLiga |
 | 03.01 19:30 | tvarenasport.ba | Arena Premium 3 | Racing — Ath. Bilbao | Španska liga |
 | 03.01 19:30 | tvarenasport.ba | Arena Sport 3 | Malaga — Elche | Španska liga |
@@ -1685,8 +1542,6 @@
 | 03.01 19:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | Racing Santander — Athletic Club |  |
 | 03.01 19:30 | sportklub.hr | Sport Klub 2 | Racing — Bilbao | Španjolska liga |
 | 03.01 19:30 | sportklub.hr | Sport Klub 5 | Malaga — Elche | Španjolska liga |
-| 03.01 19:30 | sport5.co.il | ערוץ הספורט | הפועל גליל עליון — בני הרצליה | ליגת העל בכדורסל |
-| 03.01 19:30 | sport5.co.il | ספורט מובייל | הפועל גליל עליון — בני הרצליה | ליגת העל בכדורסל |
 | 03.01 19:30 | sport5.co.il | ערוץ One | מלאגה — אלצ'ה | ליגה ספרדית |
 | 03.01 19:30 | ipko.tv | Sport 5 | Malaga — Elche |  |
 | 03.01 19:30 | ipko.tv | SuperSport 2 | Santander — Ath Bilbao |  |
@@ -1708,15 +1563,12 @@
 | 03.01 20:00 | sportklub.hr | Sport Klub 6 | Gil Vicente — Braga | Nogomet - Portugalski kup |
 | 03.01 20:00 | tvpassport.com | TSN4 | LSU W — Vanderbilt W | Women's College Basketball |
 | 03.01 20:15 | sport5.co.il | ספורט 5 Stars | מיין — לונג איילנד | ליגת הפיתוח NBA - GLEAGUE |
-| 03.01 20:15 | sport5.co.il | ספורט 2 | הפועל באר שבע — הפועל פתח תקווה | ליגת העל ווינר בכדורגל |
 | 03.01 20:25 | programme-tv.net | Canal+ | Débrief Manchester City — Tottenham | the Match |
 | 03.01 20:30 | canal11.pt | Canal 11 | SL BENFICA W — VITÓRIA SC W | Liga BPI |
 | 03.01 20:30 | tvarenasport.ba | Arena Sport 1 | Široki — Krka | ABA |
 | 03.01 20:30 | tvarenasport.com | Arena Sport 2 | Široki — Krka | ABA LIGA |
 | 03.01 20:30 | tvarenasport.hr | Arena Sport 6 | ŠIROKI — KRKA | ABA LIGA |
 | 03.01 20:40 | teleman.pl | Polsat Sport Extra 4 | Zielona Góra — MKS Dąbrowa Górnicza | PGE Basket Liga |
-| 03.01 20:40 | sport5.co.il | ערוץ הספורט | הפועל תל אביב — מכבי רמת גן | ליגת העל בכדורסל |
-| 03.01 20:40 | sport5.co.il | ספורט מובייל | הפועל תל אביב — מכבי רמת גן | ליגת העל בכדורסל |
 | 03.01 20:55 | ntvplus.tv | Старт Баскет | Панатинаикос — Олимпиакос | Чемпионат Греции |
 | 03.01 20:55 | sport1.maariv.co.il | Sport1 5 | פנאתינייקוס — אולימפיאקוס | כדורסל יווני |
 | 03.01 21:00 | maxsport.live | MAX Sport 1 | Панатинайкос — Олимпиакос | Баскет лига - Гърция |
@@ -1753,6 +1605,8 @@
 | 03.01 21:45 | maxsport.live | MAX Sport 3 | Болоня — Ювентус | Серия А |
 | 03.01 21:45 | nova.bg | diemasport 2 | Ланс — Пари Сен Жермен | Лига 1 на Франция |
 | 03.01 21:45 | primaplay.ro | Prima Sport 1 | Bologna — Juventus |  |
+| 03.01 21:45 | programetv.ro | Digi Sport 1 | Juventus — Bologna | Serie A |
+| 03.01 21:45 | programetv.ro | Prima Sport 1 | Bologna — Juventus | SERIE A |
 | 03.01 21:45 | ssport.tv | S Sport2 | Bologna — Juventus | İtalya Serie A |
 | 03.01 21:45 | tvarenasport.ba | Arena Premium 1 | Lens — PSG | Francuska liga |
 | 03.01 21:45 | tvarenasport.ba | Arena Premium 2 | Bologna — Juventus | Italijanska liga |
@@ -1796,6 +1650,8 @@
 | 03.01 22:00 | movistarplus.es | LALIGA TV HYPERMOTION | RCD Mallorca — Real Sporting | LALIGA HYPERMOTION |
 | 03.01 22:00 | movistarplus.es | LALIGA TV HYPERMOTION 2 | RCD Mallorca — Real Sporting | LALIGA HYPERMOTION |
 | 03.01 22:00 | primaplay.ro | Prima Sport 2 | Celta Vigo — La Coruna |  |
+| 03.01 22:00 | programetv.ro | Digi Sport 2 | Celta Vigo — Deportivo | La Liga |
+| 03.01 22:00 | programetv.ro | Prima Sport 2 | Celta Vigo — Elche | LA LIGA |
 | 03.01 22:00 | ssport.tv | S Sport | Celta Vigo — Deportivo | İspanya LaLiga |
 | 03.01 22:00 | tvarenasport.ba | Arena Premium 3 | Celta Vigo — Deportivo | Španska liga |
 | 03.01 22:00 | tvarenasport.com | Arena Sport 1 | Celta — Deportivo | ŠPANSKA LIGA |
@@ -1813,6 +1669,7 @@
 | 04.01 00:00 | digisport.ro | Digi Sport 2 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
 | 04.01 00:00 | movistarplus.es | DAZN Baloncesto 3 | Denver Nuggets — Detroit Pistons | NBA |
 | 04.01 00:00 | nova.bg | diemasport 3 | Денвър Нъгетс — Детройт Пистънс |  |
+| 04.01 00:00 | programetv.ro | Digi Sport 2 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
 | 04.01 00:00 | tvarenasport.ba | Arena Premium 1 | Denver — Detroit | NBA |
 | 04.01 00:00 | tvarenasport.com | Arena Premium 1 | Denver — Detroit | NBA |
 | 04.01 00:00 | sportklub.hr | Sport Klub 1 | Denver — Detroit | NBA liga |
@@ -1869,10 +1726,17 @@
 | 04.01 06:35 | magentatv.de | Sky Sport Top Event | Deutschland — Polen | TEAMS - MIX: United Cup (Australia), hard |
 | 04.01 07:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 04.01 07:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 04.01 07:29 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 04.01 07:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 04.01 07:30 | tvguidetonight.com.au | 9gem Sydney | United Cup — tournament | United Cup |
+| 04.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 04.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 04.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 04.01 07:30 | sport5.co.il | ספורט 5 Stars | סיבוב 1 — 2 משחקים | ATP 250 |
-| 04.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament |  |
+| 04.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 04.01 08:00 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 04.01 08:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 04.01 08:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 04.01 08:25 | movistarplus.es | Teledeporte | Badosa — Sierra | United Cup |
 | 04.01 08:30 | teleman.pl | Eleven Sports 2 | Hiszpania — Argentyna | TEAMS - MIX: United Cup (Australia), hard |
 | 04.01 08:30 | teleman.pl | Polsat Sport 2 | Hiszpania — Argentyna | TEAMS - MIX: United Cup (Australia), hard |
@@ -1880,6 +1744,7 @@
 | 04.01 08:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 04.01 09:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 04.01 09:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 04.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 04.01 10:00 | tvguidetonight.com.au | 9gem Sydney | United Cup — tournament | United Cup |
 | 04.01 10:25 | ntvplus.tv | СТАРТ HD | Кингз — Тасмания Джекджамперс | Чемпионат Австралии Сидней |
 | 04.01 10:28 | sporttv.pt | SPORT.TV3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
@@ -1901,6 +1766,8 @@
 | 04.01 11:00 | tvtid.tv2.dk | TV 2 Sport | USA — Kroatien | TEAMS - MIX: United Cup (Australia), hard |
 | 04.01 11:25 | ntvplus.tv | МАТЧ! ИГРА (HD) | Динамо — УНИКС | Единая лига ВТБ |
 | 04.01 11:25 | ntvplus.tv | МАТЧ! СТРАНА HD | Динамо — УНИКС | Единая лига ВТБ |
+| 04.01 11:59 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 04.01 12:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 04.01 12:00 | sport5.co.il | ספורט 5 Stars | סיבוב 1 — משחק 1 | ATP 250 |
 | 04.01 12:50 | ntvplus.tv | МАТЧ ПРЕМЬЕР HD | Спартак — Футбол. Сделано в России. Чемпионат России-1999. "Зенит | Сделано в России Чемпионат России |
 | 04.01 12:59 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
@@ -2029,15 +1896,23 @@
 | 05.01 06:30 | tvmatsit.com | MTV Urheilu 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 05.01 07:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 05.01 07:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 05.01 07:29 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 05.01 07:30 | tvguidetonight.com.au | 9gem Sydney | United Cup — tournament | United Cup |
+| 05.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 05.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 05.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 05.01 07:30 | sport5.co.il | ספורט 5 Stars | סיבוב 1 — 2 משחקים | ATP 250 |
-| 05.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament |  |
+| 05.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 05.01 08:00 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 05.01 08:00 | ziggosport.nl | Ziggo Sport 3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 05.01 08:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 05.01 08:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 05.01 08:30 | teleman.pl | Polsat Sport 2 | Diane Parry — Talia Gibson | United Cup: Francja - Australia |
 | 05.01 08:30 | teleman.pl | Eleven Sports 2 | Diane Parry — Talia Gibson | United Cup: Francja - Australia |
 | 05.01 08:30 | oneplay.cz | Premier Sport 1 | Francie — Austrálie | TEAMS - MIX: United Cup (Australia), hard |
 | 05.01 08:30 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 05.01 09:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 05.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 05.01 10:28 | sporttv.pt | SPORT.TV3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 05.01 10:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 05.01 10:30 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
@@ -2052,6 +1927,8 @@
 | 05.01 11:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 05.01 11:00 | teleman.pl | Eleven Sports 1 | Victoria Mboko — Clara Tauson | United Cup: Kanada - Dania |
 | 05.01 11:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 05.01 11:59 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 05.01 12:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 05.01 12:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 05.01 12:00 | sport5.co.il | ספורט 5 Stars | סיבוב 1 — משחק 1 | ATP 250 |
 | 05.01 12:00 | sport1.maariv.co.il | Sport1 5 | טניס: טורניר בריסביין (נשים) 5.1 (2) — tournament | טניס: טורניר בריסביין (נשים) |
@@ -2302,23 +2179,23 @@
 | 06.01 06:59 | sporttv.pt | SPORT.TV3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 06.01 07:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 06.01 07:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 06.01 07:29 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament |  |
+| 06.01 07:29 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 07:29 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
-| 06.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament |  |
-| 06.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament |  |
-| 06.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament |  |
+| 06.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 06.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 06.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 07:30 | sport5.co.il | ספורט 5 Live | סיבוב 2 — 2 משחקים | ATP 250 |
-| 06.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament |  |
-| 06.01 08:00 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament |  |
+| 06.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 06.01 08:00 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 08:00 | ziggosport.nl | Ziggo Sport 3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 06.01 08:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament |  |
+| 06.01 08:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 08:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 06.01 08:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament |  |
+| 06.01 08:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 08:00 | tvtid.tv2.dk | TV 2 Sport | United Cup — tournament | United Cup |
 | 06.01 08:30 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 06.01 08:30 | tv24.co.uk | TNT Sports 3 | Melbourne City FC W — Western Sydney Wanderers FC W | A-League Women |
 | 06.01 09:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 06.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament |  |
+| 06.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 09:30 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 06.01 10:30 | tvarenasport.com | Arena Tenis | ATP/WTA Popodnevna sesija, dan 2 — tournament | ATP/WTA |
 | 06.01 11:00 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
@@ -2326,9 +2203,9 @@
 | 06.01 11:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 06.01 11:00 | tvtid.tv2.dk | TV 2 Sport | United Cup — tournament | United Cup |
 | 06.01 12:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
-| 06.01 12:00 | sporttv.pt | SPORT.TV3 | ATP Hong Kong — tournament |  |
+| 06.01 12:00 | sporttv.pt | SPORT.TV3 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 12:00 | ziggosport.nl | Ziggo Sport 3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 06.01 12:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament |  |
+| 06.01 12:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 06.01 12:00 | sport5.co.il | ספורט 5 Stars | סיבוב 2 — משחק 1 | ATP 250 |
 | 06.01 12:00 | tvmatchen.nu | TV4 Sport Live 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 06.01 12:00 | tvmatchen.nu | TV4 Tennis | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
@@ -2572,328 +2449,347 @@
 | 06.01 23:45 | ziggosport.nl | Ziggo Sport Kanaal 14 | Europa FC — Real Madrid |  |
 | 07.01 02:00 | digisport.ro | Digi Sport 2 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
 | 07.01 02:00 | ziggosport.nl | Ziggo Sport 2 | WTA: ASB Classic — tournament |  |
+| 07.01 02:00 | tv3.lt | Go3 Sport 3 | Tennessee — Auburn | Basketbols: NCAA |
+| 07.01 02:00 | oneplay.cz | Sport1 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
+| 07.01 02:30 | cosmotetv.gr | Magenta Sport 4 | Φιλαδέλφεια 76ερς — Οκλαχόμα Σίτι Θάντερ |  |
 | 07.01 02:30 | diemaxtra.nova.bg | Diema Sport 3 | Филаделфия Севънтисиксърс — Оклахома Сити Тъндър |  |
 | 07.01 02:30 | movistarplus.es | DAZN Baloncesto | Philadelphia 76ers — Oklahoma City Thunder | NBA |
 | 07.01 02:30 | nova.bg | diemasport 3 | Филаделфия Севънтисиксърс — Оклахома Сити Тъндър |  |
+| 07.01 02:30 | tvarenasport.com | Arena Premium 1 | Philadelphia — Oklahoma City | NBA |
+| 07.01 02:30 | sport5.co.il | ערוץ הספורט | פילדלפיה — אוקלהומה סיטי | NBA |
+| 07.01 02:30 | sport5.co.il | ספורט מובייל | פילדלפיה — אוקלהומה סיטי | NBA |
 | 07.01 02:30 | tvpassport.com | TSN4 | Philadelphia 76ers — Oklahoma City Thunder | NBA Basketball |
+| 07.01 02:30 | tv3.lt | Go3 Sport 1 | Thunder — 76ers | NBA rungtynės |
 | 07.01 03:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 07.01 03:00 | sporttv.pt | SPORT.TV3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 03:00 | sporttv.pt | SPORT.TV2 | NEW ORLEANS PELICANS — PORTLAND TRAIL BLAZERS | NBA |
 | 07.01 03:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 03:00 | tvarenasport.com | Arena Tenis | ATP/WTA Prepodnevna sesija, dan 3 — tournament | ATP/WTA |
 | 07.01 03:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 03:00 | sport5.co.il | ספורט 5 Live | סיבוב 2 — 2 משחקים | ATP 250 |
+| 07.01 03:00 | sport5.co.il | ספורט 5 Stars | ניו אורלינס — פורטלנד | NBA |
+| 07.01 03:00 | sport1.maariv.co.il | Sport1 3 | טניס: טורניר בריסביין (נשים) 6.1 — tournament | טניס: טורניר בריסביין (נשים) |
 | 07.01 03:00 | tvmatchen.nu | TV4 Sport Live 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 03:00 | tvmatchen.nu | TV4 Tennis | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 03:00 | tvmatsit.com | MTV Urheilu 2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 03:00 | magentatv.de | Sky Sport 2 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 03:00 | magentatv.de | Sky Sport Tennis | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 04:00 | oneplay.cz | Sport1 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
 | 07.01 05:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 07.01 05:00 | movistarplus.es | DAZN Baloncesto 2 | Golden State Warriors — New York Knicks | NBA |
 | 07.01 05:00 | sporttv.pt | SPORT.TV3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 05:00 | sporttv.pt | SPORT.TV1 | GOLDEN STATE WARRIORS — NEW YORK KNICKS | NBA |
 | 07.01 05:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 05:00 | sport5.co.il | ערוץ הספורט | גולדן סטייט — ניו יורק | NBA |
+| 07.01 05:00 | sport5.co.il | ספורט מובייל | גולדן סטייט — ניו יורק | NBA |
 | 07.01 05:00 | news.by | Беларусь 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 05:00 | tv3.lt | Go3 Sport 2 | Knicks — Warriors | NBA rungtynės |
 | 07.01 05:30 | magentatv.de | Sky Sport Top Event | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 06:00 | ziggosport.nl | Ziggo Sport 3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 06:00 | sport1.maariv.co.il | Sport1 3 | טניס: טורניר בריסביין (נשים) 6.1 — tournament | טניס: טורניר בריסביין (נשים) |
+| 07.01 06:00 | oneplay.cz | Sport1 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
 | 07.01 06:30 | ziggosport.nl | Ziggo Sport 2 | WTA: ASB Classic — tournament |  |
+| 07.01 06:30 | sport5.co.il | ספורט 5 Stars | סיבוב 2 — משחק 1 | ATP 250 |
+| 07.01 06:30 | tvmatsit.com | MTV Urheilu 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 07:00 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 07.01 07:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 07:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 07.01 07:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament |  |
-| 07.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament |  |
-| 07.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament |  |
-| 07.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament |  |
+| 07.01 07:00 | oneplay.cz | Sport1 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
+| 07.01 07:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 07:30 | sport5.co.il | ספורט 5 Live | סיבוב 2 — 2 משחקים | ATP 250 |
+| 07.01 07:30 | tvmatchen.nu | TV4 Sport Live 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 07:30 | tvmatchen.nu | TV4 Tennis | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 07:30 | tvmatsit.com | MTV Max | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 08:00 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 08:00 | ziggosport.nl | Ziggo Sport 2 | WTA: ASB Classic — tournament |  |
+| 07.01 08:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 08:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 08:00 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 07.01 08:00 | tvpassport.com | TSN5 | United Cup — tournament | United Cup |
 | 07.01 08:30 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
+| 07.01 08:30 | tvtid.tv2.dk | TV 2 Sport | United Cup — tournament | United Cup |
 | 07.01 09:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 09:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 07.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament |  |
+| 07.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
 | 07.01 10:30 | maxsport.live | MAX Sport 1 | ATP 250: Бризбън — tournament |  |
 | 07.01 10:30 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 07.01 10:30 | sporttv.pt | SPORT.TV3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 10:30 | tvarenasport.com | Arena Tenis | ATP/WTA Popodnevna sesija, dan 3 — tournament | ATP/WTA |
+| 07.01 10:30 | ziggosport.nl | Ziggo Sport 3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 10:30 | sport5.co.il | ספורט 5 Stars | סיבוב 2 — משחק 1 | ATP 250 |
+| 07.01 10:30 | tvmatsit.com | MTV Urheilu 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 10:30 | magentatv.de | Sky Sport 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 11:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
-| 07.01 12:00 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament |  |
+| 07.01 12:00 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 12:00 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 07.01 12:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 07.01 12:00 | sport5.co.il | ספורט 5 Live | סיבוב 2 — משחק 1 | ATP 250 |
 | 07.01 12:00 | news.by | Беларусь 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 12:30 | sporttv.pt | SPORT.TV2 | United Cup — tournament | United Cup |
 | 07.01 12:30 | magentatv.de | Sky Sport 1 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
 | 07.01 17:05 | start.sportdigital.de | Sportdigital FUSSBALL2 | Al-Kholood — Al-Ittihad | Saudi Pro League |
+| 07.01 18:15 | tvpassport.com | Fox Soccer Plus | Al Fateh — Al Nassr | Saudi League Soccer |
+| 07.01 18:25 | movistarplus.es | M+ Liga de Campeones | Al Fateh — Al Nasser | Liga Saudí |
+| 07.01 18:25 | movistarplus.es | M+ Vamos | Al Fateh — Al Nasser | Liga Saudí |
 | 07.01 18:25 | sporttv.pt | SPORT.TV1 | AL FATEH — AL NASSR | LIGA ARÁBIA SAUDITA |
+| 07.01 18:25 | port.hu | Spíler1 TV | Al Fateh — Al Nassr | Labdarúgás: Roshn Saudi League |
 | 07.01 18:25 | start.sportdigital.de | Sportdigital FUSSBALL | Al-Fateh — Al-Nassr | Saudi Pro League |
 | 07.01 18:30 | maxsport.live | MAX Sport 4 | Ал Фатех — Ал Насър | Саудитска Професионална Лига |
 | 07.01 18:30 | primaplay.ro | Prima Sport 1 | Al Fateh — Al Nassr |  |
+| 07.01 18:30 | ipko.tv | SuperSport 2 | Al Fateh — Al Nassr |  |
+| 07.01 18:45 | webtv.sk | JOJ Šport | BC Prievidza — MBK Baník Handlová |  |
+| 07.01 18:50 | mediaklikk.hu | M4 Sport | DVTK Huntherm W — Cimsa CBK Mersin W | Női kosárlabda Eurokupa |
+| 07.01 18:50 | port.hu | M4 Sport | DVTK Huntherm W — Cimsa CBK Mersin W | Női kosárlabda Eurokupa |
+| 07.01 18:55 | sport5.co.il | ספורט 5 Stars | בשיקטאש W — אליצור רמלה W | יורוקאפ נשים |
+| 07.01 19:05 | tv3.lt | Go3 Sport Open | Maccabi — Panathinaikos | Eurolygos rungtynės |
 | 07.01 19:05 | magentatv.de | Sport 2 - myTeamTV | Maccabi Rapyd Tel Aviv — Panathinaikos | EuroLeague |
+| 07.01 19:15 | tv3.lt | Go3 Sport 2 | Anadolu Efes — Fenerbahce | Eurolygos rungtynės |
 | 07.01 19:15 | magentatv.de | Sport 3 - myTeamTV | Anadolu Efes Istanbul — Fenerbahce | EuroLeague |
+| 07.01 19:20 | tvarenasport.com | Arena Premium 2 | Maccabi Tel Aviv — Panathinaikos | EVROLIGA |
+| 07.01 19:20 | sport5.co.il | ערוץ הספורט | מכבי תל אביב — פנאתינייקוס | יורוליג |
+| 07.01 19:20 | sport5.co.il | ספורט מובייל | מכבי תל אביב — פנאתינייקוס | יורוליג |
+| 07.01 19:20 | novasports.gr | Novasports4HD | Μακάμπι Τελ Αβίβ — Παναθηναϊκός | EuroLeague |
 | 07.01 19:25 | sporttv.pt | SPORT.TV3 | SASSUOLO — UDINESE | SERIE A |
 | 07.01 19:25 | teleman.pl | Polsat Sport 3 | Al-Fateh SC — Al-Nassr FC | Liga saudyjska |
 | 07.01 19:25 | teleman.pl | Eleven Sports 1 | US Sassuolo Calcio — Udinese Calcio | Liga włoska |
+| 07.01 19:25 | ziggosport.nl | Ziggo Sport 2 | Sassuolo — Udinese |  |
+| 07.01 19:25 | ntvplus.tv | МАТЧ! Футбол 1 (HD) | Сассуоло — Удинезе | Чемпионат Италии |
+| 07.01 19:25 | oneplaysport.cz | Oneplay Sport 1 | Anadolu Efes Istanbul — Fenerbahce Istanbul | EL |
+| 07.01 19:25 | oneplaysport.cz | Oneplay Sport 4 | Anadolu Efes Istanbul — Fenerbahce Istanbul | EL |
+| 07.01 19:25 | sport5.co.il | 5MAX | אנאדולו אפס — פנרבחצ׳ה | יורוליג |
+| 07.01 19:25 | sport1.maariv.co.il | Sport1 3 | סאסואולו — אודינזה | ליגה איטלקית |
+| 07.01 19:25 | oneplay.cz | Oneplay Sport 1 | Anadolu Efes Istanbul — Fenerbahce Istanbul | EL |
+| 07.01 19:25 | oneplay.cz | Oneplay Sport 4 | Anadolu Efes Istanbul — Fenerbahce Istanbul | EL |
+| 07.01 19:30 | cosmotetv.gr | Magenta Sport 2 | Σασουόλο — Ουντινέζε |  |
+| 07.01 19:30 | cosmotetv.gr | Magenta Sport Start | Σασουόλο — Ουντινέζε |  |
 | 07.01 19:30 | digisport.ro | Digi Sport 2 | Sassuolo — Udinese | serie a Serie A |
 | 07.01 19:30 | livesoccertv.com | STC TV | Sassuolo — Udinese | Serie A |
 | 07.01 19:30 | maxsport.live | MAX Sport 2 | Анадолу Ефес — Фенербахче | Евролига |
 | 07.01 19:30 | maxsport.live | MAX Sport 3 | Сасуоло — Удинезе | Серия А |
+| 07.01 19:30 | movistarplus.es | M+ Vamos 2 | Efes — Fenerbahce | Euroliga de baloncesto |
 | 07.01 19:30 | primaplay.ro | Prima Sport 2 | Sassuolo — Udinese |  |
+| 07.01 19:30 | tvarenasport.com | Arena Premium 3 | Sassuolo — Udinese | ITALIJANSKA LIGA |
+| 07.01 19:30 | tvarenasport.com | Arena Premium 4 | Efes — Fenerbahce | EVROLIGA |
+| 07.01 19:30 | webtv.sk | Sport 1 | Sassuolo — Udinese |  |
+| 07.01 19:30 | novasports.gr | Novasports5HD | Αναντολού Εφές — Φενέρμπαχτσε | EuroLeague |
+| 07.01 19:30 | oneplay.cz | Sport1 | Sassuolo — Udinese | Serie A |
+| 07.01 19:30 | tvmatchen.nu | TV4 Fotboll | Sassuolo — Udinese | Serie A |
+| 07.01 19:30 | tvmatsit.com | MTV Urheilu 2 | Sassuolo — Udinese | Serie A |
+| 07.01 19:45 | port.hu | Sport1 | Castellón — Betis | Labdarúgás: Spanyol Kupa |
+| 07.01 19:45 | tv3.lt | Go3 Sport 1 | Kauno „Žalgiris“ — Paryžiaus „Paris Basketball“ | Eurolygos rungtynės |
+| 07.01 19:45 | tv3.lt | TV3 | Kauno „Žalgiris“ — Paryžiaus „Paris Basketball“ | Eurolygos rungtynės |
 | 07.01 19:45 | magentatv.de | Sport 4 - myTeamTV | Zalgiris Kaunas — Paris Basketball | EuroLeague |
+| 07.01 19:50 | movistarplus.es | M+ LALIGA 2 | CD Castellón — Real Betis | Copa del Rey Mapfre |
 | 07.01 19:55 | sporttv.pt | SPORT.TV2 | CASTELLÓN — BETIS | TAÇA DO REI |
 | 07.01 19:55 | teleman.pl | Polsat Sport Extra 4 | Anwil Włocławek — PGE Start Lublin | PGE Basket Liga |
 | 07.01 19:55 | teleman.pl | Eleven Sports 3 | CD Castellon — Real Betis Balompie | Puchar Hiszpanii |
 | 07.01 19:55 | teleman.pl | Eleven Sports 4 | CD Tenerife — Sevilla FC | Puchar Hiszpanii |
+| 07.01 19:55 | ziggosport.nl | Ziggo Sport 1 | Castellón — Real Betis |  |
+| 07.01 19:55 | ziggosport.nl | Ziggo Sport Kanaal 14 | Castellón — Real Betis |  |
+| 07.01 19:55 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Кастельон — Бетис | Кубок Испании |
+| 07.01 19:55 | sport5.co.il | ספורט 5 Gold | ז׳לגיריס קובנה — פריז | יורוליג |
+| 07.01 19:55 | sport1.maariv.co.il | Sport1 4 | קאסטיון — ריאל בטיס | הגביע הספרדי |
+| 07.01 20:00 | tvarenasport.com | Arena Premium 5 | Zalgiris — Paris | EVROLIGA |
+| 07.01 20:00 | tvarenasport.com | Arena 1X2 | Castellon — Betis | ŠPANSKI KUP |
+| 07.01 20:00 | novasports.gr | ΝovasportsStart | Ζάλγκιρις Κάουνας — Παρί | EuroLeague |
+| 07.01 20:05 | sport5.co.il | ספורט 5+ | מכבי אשדוד W — מכבי חיפה W | גביע המדינה בכדורסל לנשים |
+| 07.01 20:50 | movistarplus.es | M+ LALIGA 3 | CD Tenerife — Sevilla FC | Copa del Rey Mapfre |
 | 07.01 20:55 | sporttv.pt | SPORT.TV7 | TENERIFE — SEVILHA | TAÇA DO REI |
+| 07.01 20:55 | ntvplus.tv | МАТЧ! Футбол 3 (HD) | Тенерифе — Севилья | Кубок Испании |
+| 07.01 21:00 | tvarenasport.com | Arena Sport 2 | Tenerife — Sevilla | ŠPANSKI KUP |
+| 07.01 21:15 | tv3.lt | Go3 Sport 3 | Valencia — Partizan | Basketbols: Eirolīga |
 | 07.01 21:15 | magentatv.de | Sport 5 - myTeamTV | Valencia Basket — Partizan Mozzart Bet Belgrad | EuroLeague |
 | 07.01 21:15 | magentatv.de | Sport 6 - myTeamTV | Armani Olimpia Mailand — Hapoel IBI Tel Aviv | EuroLeague |
+| 07.01 21:20 | sport5.co.il | ערוץ הספורט | מילאנו — הפועל תל אביב | יורוליג |
+| 07.01 21:20 | sport5.co.il | ספורט מובייל | מילאנו — הפועל תל אביב | יורוליג |
+| 07.01 21:25 | sport5.co.il | ספורט 5 Stars | ולנסיה — פרטיזן בלגרד | יורוליג |
+| 07.01 21:30 | tvarenasport.com | Arena Premium 1 | Valencia — Partizan | EVROLIGA |
+| 07.01 21:30 | tvarenasport.com | Arena Premium 4 | Milano — Hapoel Tel Aviv | EVROLIGA |
+| 07.01 21:30 | novasports.gr | Novasports2HD | Αρμάνι Μιλάνο — Χάποελ Τελ Αβίβ | EuroLeague |
+| 07.01 21:30 | novasports.gr | Novasports3HD | Βαλένθια — Παρτίζαν | EuroLeague |
 | 07.01 21:30 | magentatv.de | Sky Sport Premier League | Manchester United — Newcastle United | Premier League |
 | 07.01 21:30 | magentatv.de | Sky Sport Top Event | Manchester United — Newcastle United | Premier League |
 | 07.01 21:30 | magentatv.de | Sport 7 - myTeamTV | Real Madrid — Olympiakos Piräus | EuroLeague |
+| 07.01 21:35 | tv3.lt | Go3 Sport Open | Real — Olympiacos | Eurolygos rungtynės |
 | 07.01 21:40 | sporttv.pt | SPORT.TV4 | REAL MADRID — OLYMPIACOS | EUROLIGA |
 | 07.01 21:40 | sporttv.pt | SPORT.TV3 | NÁPOLES — CAGLIARI | SERIE A |
 | 07.01 21:40 | teleman.pl | Eleven Sports 2 | SSC Napoli — Cagliari Calcio | Liga włoska |
 | 07.01 21:40 | teleman.pl | Polsat Sport Extra 4 | Real Madryt — Olympiacos Pireus | Euroliga |
+| 07.01 21:40 | ziggosport.nl | Ziggo Sport 2 | Napoli — Cagliari |  |
+| 07.01 21:40 | ntvplus.tv | МАТЧ! Футбол 1 (HD) | Наполи — Кальяри | Чемпионат Италии |
+| 07.01 21:40 | oneplaysport.cz | Oneplay Sport 1 | Real Madrid — Olympiakos Pireus | EL |
+| 07.01 21:40 | oneplaysport.cz | Oneplay Sport 4 | Real Madrid — Olympiakos Pireus | EL |
+| 07.01 21:40 | sport5.co.il | 5MAX | ריאל מדריד — אולימפיאקוס | יורוליג |
+| 07.01 21:40 | sport1.maariv.co.il | Sport1 3 | נאפולי — קליארי | ליגה איטלקית |
+| 07.01 21:40 | oneplay.cz | Oneplay Sport 1 | Real Madrid — Olympiakos Pireus | EL |
+| 07.01 21:40 | oneplay.cz | Oneplay Sport 4 | Real Madrid — Olympiakos Pireus | EL |
+| 07.01 21:40 | tvtid.tv2.dk | TV 2 Sport X | Napoli — Cagliari | Serie A |
+| 07.01 21:45 | cosmotetv.gr | Magenta Sport 1 | Νάπολι — Κάλιαρι |  |
 | 07.01 21:45 | digisport.ro | Digi Sport 2 | Napoli — Cagliari | serie a Serie A |
 | 07.01 21:45 | livesoccertv.com | STC TV | Napoli — Cagliari | Serie A |
 | 07.01 21:45 | maxsport.live | MAX Sport 3 | Наполи — Каляри | Серия А |
+| 07.01 21:45 | movistarplus.es | M+ Vamos | Real Madrid — Olympiacos | Euroliga de baloncesto |
 | 07.01 21:45 | primaplay.ro | Prima Sport 2 | Napoli — Cagliari |  |
+| 07.01 21:45 | tvarenasport.com | Arena Premium 2 | Real Madrid — Olympiacos | EVROLIGA |
+| 07.01 21:45 | tvarenasport.com | Arena Sport 1 | Napoli — Cagliari | ITALIJANSKA LIGA |
+| 07.01 21:45 | webtv.sk | Sport 1 | Neapol — Cagliari |  |
+| 07.01 21:45 | novasports.gr | Novasports Prime | Ρεάλ Μαδρίτης — Ολυμπιακός | EuroLeague |
+| 07.01 21:45 | tv3.lt | Go3 Sport 2 | Napoli — Cagliari | Serie A |
+| 07.01 21:45 | oneplay.cz | Sport1 | Neapol — Cagliari | Serie A |
+| 07.01 21:45 | tvsporten.dk | TV 2 Sport X | Napoli — Cagliari | Serie A |
+| 07.01 21:45 | tvmatchen.nu | TV4 Fotboll | Napoli — Cagliari | Serie A |
+| 07.01 21:45 | tvmatsit.com | MTV Urheilu 1 | Napoli — Cagliari | Serie A |
+| 07.01 21:50 | movistarplus.es | DAZN 1 | Manchester Utd — Newcastle | Premier League |
+| 07.01 21:50 | movistarplus.es | M+ LALIGA | Sporting de Gijón — Barcelona | Copa del Rey Mapfre |
+| 07.01 21:50 | movistarplus.es | M+ Liga de Campeones | Valencia — Deportivo Alavés | Copa del Rey Mapfre |
+| 07.01 21:50 | ntvplus.tv | Матч ТВ | Спортинг — Барселона | Кубок Испании 1/8 финала |
+| 07.01 21:50 | ntvplus.tv | Телеканал «Матч ТВ» | Спортинг — Барселона | Кубок Испании 1/8 финала |
+| 07.01 21:50 | sport1.maariv.co.il | Sport1 1 | מנ' יונייטד — ניוקאסל | הליגה האנגלית |
+| 07.01 21:50 | port.hu | Spíler1 TV | Manchester United — Newcastle United | Labdarúgás: Premier League |
+| 07.01 21:55 | allente.no | V sport ultra HD | Manchester United — Newcastle | Premier League |
+| 07.01 21:55 | allente.no | V sport Premier League HD | Manchester United — Newcastle | Premier League |
 | 07.01 21:55 | sporttv.pt | SPORT.TV2 | SP. GIJÓN — BARCELONA | TAÇA DO REI |
 | 07.01 21:55 | sporttv.pt | SPORT.TV6 | VALENCIA — ALAVÉS | TAÇA DO REI |
 | 07.01 21:55 | teleman.pl | Eleven Sports 1 | Real Sporting Gijon — FC Barcelona | Puchar Hiszpanii |
 | 07.01 21:55 | teleman.pl | CANAL+ Extra 1 | Manchester United FC — Newcastle United FC | Liga angielska |
+| 07.01 21:55 | ziggosport.nl | Ziggo Sport 1 | Sporting Gijón — FC Barcelona |  |
+| 07.01 21:55 | ziggosport.nl | Ziggo Sport 3 | Sporting Gijón — FC Barcelona |  |
+| 07.01 21:55 | ziggosport.nl | Ziggo Sport 5 | Valencia CF — Alavés |  |
+| 07.01 21:55 | ziggosport.nl | Ziggo Sport Kanaal 14 | Sporting Gijón — FC Barcelona |  |
+| 07.01 21:55 | ntvplus.tv | МАТЧ! Футбол 2 (HD) | Валенсия — Алавес | Кубок Испании |
+| 07.01 21:55 | sport1.maariv.co.il | Sport1 4 | ולנסיה — אלאבס | הגביע הספרדי |
+| 07.01 21:55 | sport1.maariv.co.il | Sport1 5 | ספורטינג חיחון — ברצלונה | הגביע הספרדי |
 | 07.01 22:00 | diemaxtra.nova.bg | Diema Sport 2 | Манчестър Юнайтед — Нюкасъл Юнайтед | Висша лига |
 | 07.01 22:00 | digisport.ro | Digi Sport 1 | Sporting Gijon — Barcelona | digisport Cupa Spaniei |
 | 07.01 22:00 | livesoccertv.com | SuperSport 2 Digitalb | Manchester United — Newcastle United | Premier League |
 | 07.01 22:00 | maxsport.live | MAX Sport 4 | Спортинг Хихон — Барселона | Купа на Краля |
+| 07.01 22:00 | nova.bg | diemasport 2 | Манчестър Юнайтед — Нюкасъл Юнайтед | Висша лига |
 | 07.01 22:00 | primaplay.ro | Prima Sport 1 | Sporting Gijon — Barcelona |  |
+| 07.01 22:00 | tvarenasport.com | Arena Premium 3 | Manchester United — Newcastle | ENGLESKA LIGA |
+| 07.01 22:00 | tvarenasport.com | Arena Premium 5 | Sporting — Barcelona | ŠPANSKI KUP |
+| 07.01 22:00 | tvarenasport.com | Arena 1X2 | Valencia — Alaves | ŠPANSKI KUP |
+| 07.01 22:00 | port.hu | Sport1 | Sporting Gijón — Barcelona | Labdarúgás: Spanyol Kupa |
+| 07.01 22:00 | port.hu | Sport2 | Valencia — Alavés | Labdarúgás: Spanyol Kupa |
+| 07.01 22:00 | novasports.gr | Novasports Premier League | Μάντσεστερ Γ. — Νιούκαστλ | Premier League |
+| 07.01 22:00 | ipko.tv | SuperSport 2 | Gijon — Barcelona |  |
+| 07.01 22:00 | ipko.tv | SuperSport 3 | Man Utd — Newcastle |  |
+| 07.01 22:00 | tvsporten.dk | See | Manchester United — Newcastle United | Premier League |
+| 07.01 22:00 | tvsporten.dk | Viasat Ultra HD | Manchester United — Newcastle United | Premier League |
+| 07.01 22:00 | tvmatchen.nu | V Sport Premium | Manchester United — Newcastle United | Premier League |
+| 07.01 22:00 | tvmatchen.nu | V Ultra HD | Manchester United — Newcastle United | Premier League |
+| 07.01 22:00 | tvmatsit.com | V Sport Premium FI | Manchester United — Newcastle | Valioliiga |
+| 07.01 22:00 | tvmatsit.com | V Sport Ultra HD FI | Manchester United — Newcastle | Valioliiga |
+| 07.01 22:00 | tvmatsit.com | V Sport 2 Suomi | Manchester United — Newcastle | Valioliiga |
+| 08.01 00:00 | port.hu | Sport2 | Tenerife — Sevilla | Labdarúgás: Spanyol Kupa |
+| 08.01 00:30 | oneplay.cz | Sport1 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
+| 08.01 02:00 | digisport.ro | Digi Sport 2 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
+| 08.01 02:00 | ziggosport.nl | Ziggo Sport 2 | WTA: ASB Classic — tournament |  |
+| 08.01 02:00 | tvpassport.com | TSN2 | Washington Wizards — Oklahoma City Thunder | NBA Basketball |
+| 08.01 03:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 03:00 | ziggosport.nl | Ziggo Sport 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 03:00 | tvmatchen.nu | TV4 Sportkanalen | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 03:00 | magentatv.de | Sky Sport 1 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 03:00 | magentatv.de | Sky Sport Tennis | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 04:30 | sporttv.pt | SPORT.TV2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 04:30 | tvmatchen.nu | TV4 Sport Live 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 04:30 | tvmatchen.nu | TV4 Tennis | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 04:30 | tvmatsit.com | MTV Urheilu 2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 05:00 | teleman.pl | TVP Sport | Los Angeles Lakers — Boston Celtics | NBA |
+| 08.01 05:00 | news.by | Беларусь 5 | Теннис. WTA. Брисбен. Окленд. 1/4 финала. Прямая трансляция — tournament | WTA |
+| 08.01 05:00 | magentatv.de | Sky Sport Top Event | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 06:30 | sporttv.pt | SPORT.TV2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 06:30 | teleman.pl | Polsat Sport 2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 06:30 | ziggosport.nl | Ziggo Sport 2 | WTA: ASB Classic — tournament |  |
+| 08.01 06:30 | ziggosport.nl | Ziggo Sport 3 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 07:00 | teleman.pl | Eleven Sports 3 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 07:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 07:30 | teleman.pl | Polsat Sport 3 | Tenis: Turniej ATP w Hongkongu — tournament | Turniej ATP w Hongkongu |
+| 08.01 07:30 | ziggosport.nl | Ziggo Sport 1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 07:30 | ziggosport.nl | Ziggo Sport 4 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 07:30 | ziggosport.nl | Ziggo Sport Kanaal 14 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 08:30 | sporttv.pt | SPORT.TV3 | United Cup — tournament | United Cup |
+| 08.01 09:00 | sporttv.pt | SPORT.TV2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 09:00 | teleman.pl | Eleven Sports 4 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 09:00 | news.by | Беларусь 5 | WTA Auckland — tournament | WTA - SINGLES: Auckland (New Zealand) - Qualification, hard |
+| 08.01 09:30 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 09:30 | teleman.pl | Polsat Sport 3 | Tenis: Turniej ATP w Hongkongu — tournament | Turniej ATP w Hongkongu |
+| 08.01 10:30 | sporttv.pt | SPORT.TV3 | United Cup — tournament | United Cup |
+| 08.01 10:30 | news.by | Беларусь 5 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 10:30 | magentatv.de | Sky Sport 1 | WTA Brisbane — tournament | WTA - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 10:35 | start.sportdigital.de | Sportdigital FUSSBALL | Central Coast Mariners — Western Sydney Wanderers | A-League |
+| 08.01 12:00 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 12:00 | sporttv.pt | SPORT.TV2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 12:00 | teleman.pl | Polsat Sport 3 | Tenis: Turniej ATP w Hongkongu — tournament | Turniej ATP w Hongkongu |
+| 08.01 12:00 | teleman.pl | Polsat Sport 2 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 12:30 | sporttv.pt | SPORT.TV3 | United Cup — tournament | United Cup |
+| 08.01 12:30 | magentatv.de | Sky Sport 1 | ATP Brisbane — tournament | ATP - SINGLES: Brisbane (Australia) - Qualification, hard |
+| 08.01 14:00 | sporttv.pt | SPORT.TV1 | ATP Hong Kong — tournament | ATP - DOUBLES: Hong Kong (Hong Kong), hard |
+| 08.01 14:00 | teleman.pl | Polsat Sport 3 | Tenis: Turniej ATP w Hongkongu — tournament | Turniej ATP w Hongkongu |
+| 08.01 15:30 | sporttv.pt | SPORT.TV2 | AL FAISALY — AL HILAL | LIGA ARÁBIA SAUDITA |
+| 08.01 17:45 | magentatv.de | Sport 18 - myTeamTV | Dubai Basketball — FC Bayern München | EuroLeague |
+| 08.01 18:55 | sporttv.pt | SPORT.TV1 | AL AHLI — AL DIRIYAH | LIGA ARÁBIA SAUDITA |
+| 08.01 18:55 | teleman.pl | Polsat Sport Extra 4 | Bydgoszcz — MKS Dąbrowa Górnicza | PGE Basket Liga |
+| 08.01 18:55 | start.sportdigital.de | Sportdigital FUSSBALL | Al-Ahli — Al-Diriyah | Saudi Pro League |
+| 08.01 20:30 | magentatv.de | Sky Sport Bundesliga | Borussia Dortmund — 1. FSV Mainz 05 | Bundesliga |
+| 08.01 20:30 | magentatv.de | Sky Sport Bundesliga 1 | Borussia Dortmund — 1. FSV Mainz 05 | Bundesliga |
+| 08.01 20:30 | magentatv.de | Sky Sport News | Borussia Dortmund — 1. FSV Mainz 05 | Bundesliga |
+| 08.01 20:30 | magentatv.de | Sky Sport Top Event | Borussia Dortmund — 1. FSV Mainz 05 | Bundesliga |
+| 08.01 20:45 | magentatv.de | Sport 8 - myTeamTV | Roter Stern Meridianbet Belgrad — ASVEL Villeurbanne | EuroLeague |
+| 08.01 20:55 | start.sportdigital.de | Sportdigital FUSSBALL2 | FC Twente Enschede — Fortuna Sittard | Eredivisie |
+| 08.01 21:00 | livesoccertv.com | ESPN 2 Netherlands | Twente — Fortuna Sittard | Eredivisie |
+| 08.01 21:10 | teleman.pl | Polsat Sport 2 | Gdynia — Arriva LOTTO Twarde Pierniki Toruń | PGE Basket Liga |
+| 08.01 21:10 | teleman.pl | Polsat Sport Extra 4 | Gdynia — Arriva LOTTO Twarde Pierniki Toruń | PGE Basket Liga |
+| 08.01 21:15 | magentatv.de | Sport 9 - myTeamTV | Kosner Baskonia Vitoria-Gasteiz — Virtus Bologna | EuroLeague |
+| 08.01 21:20 | teleman.pl | Eleven Sports 1 | Borussia Dortmund — 1. FSV Mainz 05 | Liga niemiecka |
+| 08.01 21:25 | sporttv.pt | SPORT.TV3 | WOLVERHAMPTON — EVERTON | TAÇA DE INGLATERRA |
+| 08.01 21:30 | diemaxtra.nova.bg | Diema Sport | Улвърхямптън Уондърърс — Евертън | ФА Къп |
+| 08.01 21:30 | diemaxtra.nova.bg | Diema Sport 3 | Борусия Дортмунд — Майнц | Бундеслига |
+| 08.01 21:30 | digisport.ro | Digi Sport 1 | Borussia Dortmund — Mainz | bundesliga Bundesliga |
+| 08.01 21:40 | sporttv.pt | SPORT.TV2 | BRADFORD CITY — ARSENAL | TAÇA DE INGLATERRA |
+| 08.01 21:40 | teleman.pl | TVP Sport | Bradford City AFC — Arsenal FC | Puchar Anglii |
+| 08.01 21:45 | diemaxtra.nova.bg | Diema Sport 2 | Брадфорд Сити — Арсенал | ФА Къп |
+| 08.01 21:45 | start.sportdigital.de | Sportdigital FUSSBALL | US Marseille Endoume — Olympique Lyon | Coupe de France (Sechzehntelfinale) |
+| 08.01 21:50 | news.by | Беларусь 5 | Эльче — Хетафе | Чемпионат Испании |
+| 08.01 21:55 | teleman.pl | CANAL+ Sport | Elche CF — Getafe CF | Liga hiszpańska |
+| 08.01 21:55 | start.sportdigital.de | Sportdigital1+ | US Marseille Endoume — Olympique Lyon | Coupe de France (Sechzehntelfinale) |
+| 08.01 22:00 | digisport.ro | Digi Sport 2 | Elche — Getafe | la liga La Liga |
+| 08.01 22:05 | sporttv.pt | SPORT.TV1 | ACADÉMICA — SC FARENSE | LIGA PORTUGAL 2 |
+| 08.01 22:30 | digisport.ro | Digi Sport 1 | Borussia Dortmund — Mainz | bundesliga Bundesliga |
 
 ## Снято фильтрами повторов
 
 | Когда | Сайт | Канал | Заголовок | Фильтр | Почему |
 |---|---|---|---|---|---|
-| 2027-01-01 00:15 | tv3.lt | Go3 Sport Open | Škotijos Premier lyga. "Hearts" - "Hibernian" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Celta - Atlético | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:00 | ipko.tv | SuperSport 2 | Finlande-Shqiperi | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:00 | tv3.lt | Go3 Sport 1 | Krepšinis: ACB league 2023/24. "Baskonia" - "Breogán" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:03 | mediaklikk.hu | M4 Sport | Labdarúgó MOL Magyar Kupa, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:05 | ipko.tv | Tring Sport 1 | PARIS SG vs ROMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:05 | ipko.tv | Tring Sport 2 | MONZA vs UDINESE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:05 | ipko.tv | Tring Sport 3 | PHILADELPHIA vs NEW YORK | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 01:30 | ipko.tv | Sport 2 | Basketboll: NBA Oklahoma City - Houston | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 02:05 | tv3.lt | Go3 Sport Open | Europos taurė. "Ulm" - "Lietkabelis" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 02:15 | port.hu | Match4 | Labdarúgás: Premier League: Manchester United - Sunderland | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 02:20 | ipko.tv | Sport 1 | Futboll: Serie A Genoa - Udinese | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 02:40 | ipko.tv | Sport 3 | Futboll: Conference League Panathinaikos - Brighton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 03:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Alavés - Elche | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 03:00 | ipko.tv | Tring Sport 1 | REAL MADRID vs PSV | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 03:00 | ipko.tv | Tring Sport 2 | FIORENTINA vs FROSINONE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 03:00 | tv3.lt | Go3 Sport 1 | Škotijos Premier lyga. "Kilmarnock" - "Rangers" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 03:00 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Tenerife" - "Bilbao Basket" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:10 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. Belgrado „Partizan“ - Kauno „Žalgiris“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:15 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Golden Eagle Ylli - Vellaznimi | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:15 | port.hu | Match4 | Labdarúgás: Skót bajnokság: Dundee United - Celtic | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:21 | mediaklikk.hu | M4 Sport | Férfi kosárlabda Magyar Kupa, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:30 | ipko.tv | Sport 1 | Futboll: La Liga Valencia - Espanyol | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:35 | ipko.tv | Tring Sport 3 | HOUSTON vs SAN ANTONIO | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:50 | ipko.tv | Sport 3 | Futboll: Conference League Trabzonspor - Jablonec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 04:55 | ipko.tv | Tring Sport 1 | SLOVAN BRATISLAVA vs SHAKHTAR | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Rayo Vallecano - Málaga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 05:00 | ipko.tv | Tring Sport 2 | INTER vs MONZA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 05:00 | tv3.lt | Go3 Sport 1 | Škotijos Premier lyga. "Hearts" - "Hibernian" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 05:00 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "Hornets" - "Heat" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 05:30 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Mónaco - Lincoln Red Imps | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 06:16 | mediaklikk.hu | M4 Sport | Férfi kosárlabda NB I, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 06:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Rahoveci - Peja | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 06:45 | ipko.tv | Sport 1 | Futboll: Superliga e Turqise Trabzonspor - Kocaelispor | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 06:55 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Roma - Sporting | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Deportivo - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:00 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. SL Benfica - SC Braga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:00 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Barcelona" - "Real" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:05 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Málaga CF - Real Sociedad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:25 | ipko.tv | Tring Sport 2 | TORINO vs MILAN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Jagiellonia Bialystok - Crystal Palace | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:40 | ipko.tv | Tring Sport 1 | VIKING vs BAYERN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 07:50 | ipko.tv | Tring Sport 3 | MINNESOTA vs OKLAHOMA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 08:00 | maxsport.live | MAX Sport 2 | United Cup: Хърватия - Казахстан | вторая строка того же канала у той же игры | «MAX Sport 2» у maxsport.live уже стоит у этой игры: строка 01.01 06:00 |
-| 2027-01-01 08:20 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. "Hapoel" - "Maccabi" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 08:55 | trt.net.tr | Tabii Spor | UEFA AVRUPA KONFERANS LİGİ FUTBOL KARŞILAŞMASI KAUONO ZALGIRIS - FREIBURG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:00 | ipko.tv | Sport 1 | Futboll: Superliga e Turqise Trabzonspor - Galatasaray | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:00 | ipko.tv | Sport 3 | Futboll: Conference League Ajax - Getafe | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:00 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Rahoveci - Golden Eagle Ylli | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:00 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Rayo Vallecano - Elche CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:00 | tv3.lt | Sport 1 | Prancūzijos futbolo taurė. Lannion - Le Mans | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:05 | tv3.lt | Go3 Sport 1 | Europos taurė. "Rīgas Zeļļi" - "San Pablo Burgos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:20 | ipko.tv | Tring Sport 2 | LEIPZIG vs E.FRANKFURT | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Salzburgo - Sparta Praga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 09:40 | ipko.tv | Tring Sport 1 | ROMA vs REAL MADRID | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:00 | allente.no | V sport Premier League HD | Premier League: Crystal Palace - Bournemouth | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:00 | movistarplus.es | M+ Vamos 2 | Nitto ATP Finals 2026 (T2026): Zverev - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:00 | movistarplus.es | M+ Vamos 3 | Euroliga femenina (T25/26): Fenerbahçe - Galatasaray | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:30 | programetv.ro | M4 Sport | UEFA Európa Liga: SC Freiburg - Aston Villa FC döntő | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:31 | mediaklikk.hu | M4 Sport | UEFA Európa Liga: SC Freiburg - Aston Villa FC döntő, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:40 | allente.no | Eurosport Norge HD | Basketball: NBA: Denver Nuggets - Minnesota Timberwolves | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 10:55 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Dortmund - Inter | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:00 | tv3.lt | Sport 1 | Prancūzijos futbolo taurė. Milizac - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:00 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "76ers" - "Suns" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:05 | trt.net.tr | Tabii Spor | UEFA AVRUPA KONFERANS LİGİ FUTBOL KARŞILAŞMASI AJAX - GETAFE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:10 | ipko.tv | Sport 1 | Futboll: La Liga Betis - Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:10 | ipko.tv | Tring Sport 2 | NAPOLI vs LAZIO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:15 | ipko.tv | Sport 3 | Futboll: Conference League Atalanta - Mjallby | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:15 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Bora - Peja | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:20 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 11:35 | ipko.tv | Tring Sport 1 | MAN.CITY vs PARIS SG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 12:01 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): FC Barcelona - Deportivo Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 12:15 | allente.no | V sport Premier League HD | Premier League: Coventry - Brentford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 12:20 | ipko.tv | Tring Sport 3 | DALLAS vs CLEVELAND | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 12:40 | tv3.lt | Go3 Sport Open | Europos taurė. "Rīgas Zeļļi" - "San Pablo Burgos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 12:55 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Barcelona - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:00 | maxsport.live | MAX Sport 2 | United Cup: Полша - Швейцария | вторая строка того же канала у той же игры | «MAX Sport 2» у maxsport.live уже стоит у этой игры: строка 01.01 11:00 |
-| 2027-01-01 13:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Athletic Club - Real Sociedad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:00 | tv3.lt | Sport 1 | Prancūzijos LNB krepšinio lyga. Le Mans - Cholet | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:05 | ipko.tv | Tring Sport 2 | MAINZ vs LEVERKUSEN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:10 | trt.net.tr | Tabii Spor | UEFA AVRUPA KONFERANS LİGİ FUTBOL KARŞILAŞMASI LUGANO - ST. TRUIDENSE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:15 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Efes - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:20 | ipko.tv | Sport 1 | Futboll: Serie A Inter - Como | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:30 | ipko.tv | Sport 3 | Futboll: Conference League Ylli i Kuq - Trabzonspor | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:30 | ipko.tv | Tring Sport 1 | BAYERN vs SLAVIA PRAGUE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 13:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Bashkimi - Vëllaznimi | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:09 | mediaklikk.hu | M4 Sport | FIFA labdarúgó világbajnokság, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:15 | dagenstv.com | Eurosport 2 | Basket: Denver Nuggets – Minnesota Timberwolves | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:23 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Atlético de Madrid - FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:30 | allente.no | V sport Premier League HD | Premier League: Manchester United - Sunderland | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:30 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): S. Bratislava - Shakhtar | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:35 | tv3.lt | Go3 Sport Open | Europos taurė. "Napoli" - "Neptūnas" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:45 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Boston Celtics - Miami Heat | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:55 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Napoli - Club Brugge | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 14:55 | dagenstv.com | Eurosport 1 | Basket: Boston Celtics – Miami Heat | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Athletic - Real Betis | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:00 | maxsport.live | MAX Sport 2 | United Cup: Полша - Швейцария | вторая строка того же канала у той же игры | «MAX Sport 2» у maxsport.live уже стоит у этой игры: строка 01.01 11:00 |
-| 2027-01-01 15:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Valencia CF - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:00 | tv3.lt | Sport 1 | Vokietijos BBL lyga. Hamburg Towers - Alba Berlin | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:01 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Panama U20 vs. Canada U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:05 | ipko.tv | Tring Sport 2 | GENOA vs MILAN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:10 | movistarplus.es | M+ Deportes | Torneo de Tokio (T2026): Alcaraz - Lehecka | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:15 | trt.net.tr | Tabii Spor | UEFA AVRUPA KONFERANS LİGİ FUTBOL KARŞILAŞMASI PANATHINAIKOS - BRIGHTON | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:25 | ipko.tv | Tring Sport 1 | STUTTGART vs ATL.MADRID | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:30 | digisport.ro | Digi Sport 1 | Championship: Millwall-Wolverhampton | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 01.01 14:30 |
-| 2027-01-01 15:30 | ipko.tv | Sport 1 | Futboll: Serie A Juventus - Napoli | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:30 | ipko.tv | Tring Sport 3 | INDIANA vs PHILADELPHIA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:45 | ipko.tv | Sport 3 | Futboll: Conference League Midtjylland - Hajduk Split | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 15:45 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Trepca - Sigal Prishtina | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:00 | movistarplus.es | M+ Vamos | Nitto ATP Finals 2026 (T2026): Zverev - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:25 | movistarplus.es | M+ Vamos 2 | Euroliga de baloncesto (T26/27): Panathinaikos - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:30 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Rockets" - "Lakers" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:30 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:45 | allente.no | V sport Premier League HD | Premier League: Ipswich - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:52 | movistarplus.es | DAZN 1 | Premier League (T26/27): Everton - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:55 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Manchester United - Leipzig | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 16:55 | programetv.ro | M4 Sport | Fölszállott a hattyú - Egy trónfosztás története | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Barcelona - Real Sociedad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Real Betis - FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:00 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Baskonia - Valencia Basket | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:00 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. Olympiacos - Mykonos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:01 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: Panama vs. Curaçao | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:05 | ipko.tv | Tring Sport 2 | DORTMUND vs WERDER BREMEN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:13 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): R. Racing Club - Real Sociedad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 17:20 | ipko.tv | Tring Sport 1 | ASTON VILLA vs PARIS SG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 18:00 | digisport.ro | Digi Sport 1 | Championship: Wrexham-Bolton Wanderers | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 01.01 17:00 |
-| 2027-01-01 18:00 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve PSV Eindhoven - Atletico Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 18:00 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Peja - Bashkimi | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 18:30 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 18:37 | mediaklikk.hu | M4 Sport | M4 Csatorna ID-k, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 18:50 | tv3.lt | Go3 Sport Open | NBA rungtynės. "76ers" - "Suns" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Valencia - Espanyol | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | allente.no | V sport Premier League HD | Premier League: Fulham - Arsenal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Atlético de Madrid - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. FC Porto - Nacional | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. "Hapoel" - "Maccabi" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:00 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: USA vs. Haiti | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:05 | ipko.tv | Tring Sport 2 | FIORENTINA vs JUVENTUS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:08 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Nemzetek Ligája, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:15 | ipko.tv | Tring Sport 1 | COMO vs MAN.UNITED | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:30 | allente.no | V sport ultra HD | Premier League: Everton - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 19:32 | movistarplus.es | DAZN 1 | Premier League (T26/27): Aston Villa - Liverpool | лига есть в нескольких видах спорта, пары нет в эталоне ни одного из них | название лиги есть в видах B, F; эталон этой пары не знает ни в одном |
-| 2027-01-01 19:58 | movistarplus.es | M+ Vamos 2 | SuperCup Abu Dhabi: Olympiacos - Real Madrid | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:02 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Elche CF - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve LASK - Liverpool | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:15 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Golden Eagle Ylli - Trepça | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:15 | ipko.tv | Tring Sport 3 | MILWAUKEE vs PHILADELPHIA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:30 | digisport.ro | Digi Sport 1 | Championship: Burnley-Sheffield United | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 01.01 19:30 |
-| 2027-01-01 20:50 | raiplay.it | Rai Sport | Basket: Supercoppa A2A 2026 - Finale: Umana Reyer Venezia - Famila Wuber Schio | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:57 | mediaklikk.hu | M4 Sport | M4 Csatorna ID-k, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 20:59 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: Canada vs. Guatemala | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Viking - Feyenoord | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Osasuna - Villarreal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:00 | ipko.tv | Tring Sport 2 | AUGSBURG vs BAYERN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): FC Barcelona - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:00 | oneplaysport.cz | Oneplay Sport 1 | EL: Anadolu Efes Istanbul-FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:00 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. AEK Athens - Olympiacos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:05 | ipko.tv | Tring Sport 1 | FEYENOORD vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:20 | trt.net.tr | Tabii Spor | UEFA AVRUPA KONFERANS LİGİ FUTBOL KARŞILAŞMASI MONACO - LINCOLN RED IMPS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:20 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. Belgrado „Partizan“ - Kauno „Žalgiris“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 21:50 | ipko.tv | Sport 1 | Futboll: Superliga e Turqisë Besiktas - Galatasaray | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 22:00 | allente.no | V sport ultra HD | Premier League: Hull - Liverpool | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 22:00 | movistarplus.es | M+ Vamos 3 | FIBA Women's Basketball World Cup. Alemania 2026 (T2026): España - Alemania | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 22:28 | movistarplus.es | Esport 3 | Liga de Campeones F (T25/26): Barcelona - OL Lyonnes | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 22:30 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Manchester United - Roma | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 22:30 | ipko.tv | Sport 2 | Basketboll: Procredit Superliga Vellaznimi - Rahoveci | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 22:32 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): FC Barcelona - RC Celta | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Lens - Bodø/Glimt | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Sevilla - Racing | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): FC Barcelona - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:00 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. Maritimo - SC Braga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:02 | tvpassport.com | OneSoccer | CONCACAF Nations League Soccer: Mexico vs. Jamaica | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:05 | ipko.tv | Tring Sport 1 | LILLE vs BAYERN | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:05 | ipko.tv | Tring Sport 2 | INTER vs COMO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:05 | movistarplus.es | M+ Vamos 2 | Torneo de París (T2026): Shelton - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:05 | tv3.lt | Go3 Sport 2 | Eurolygos rungtynės. "Anadolu Efes" - "Barcelona" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:40 | tv3.lt | Go3 Sport 1 | Europos taurė. "Ulm" - "Lietkabelis" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-01 23:45 | oneplaysport.cz | Oneplay Sport 1 | CHL: 1.FC Slovácko-FK Jablonec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:15 | allente.no | Eurosport Norge HD | Basketball: NBA: Denver Nuggets - Minnesota Timberwolves | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 00:15 | port.hu | Match4 | Labdarúgás: Angol másodosztály: Wrexham - Bolton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:15 | port.hu | Match4 | Labdarúgás: Angol másodosztály: Wrexham - Bolton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:18 | movistarplus.es | DAZN 1 | Premier League (T26/27): Ipswich - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:30 | dagenstv.com | Eurosport 2 | Basket: Los Angeles Lakers – Houston Rockets | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Milan - Sunderland | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:35 | trtspor.com.tr | TRT SPOR | TENİS 2026 DERLEME | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:40 | ipko.tv | Sport 1 | Futboll: La Liga Deportivo A Coruna - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:40 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Slovan Bratislava - Shakhtar | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:45 | ipko.tv | Sport 2 | Basketboll: ProCredit Superliga Sigal Prishtina - Bora | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 00:59 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Canada vs. Mexico | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 01:05 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Osasuna - Villarreal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 01:05 | ipko.tv | Tring Sport 1 | INTER vs SHAKHTAR | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 01:05 | ipko.tv | Tring Sport 2 | KOLN vs M’GLADBACH | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 01:05 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Atlético de Madrid - Real Betis | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 01:10 | tv3.lt | Go3 Sport 2 | Europos taurė. "Rīgas Zeļļi" - "San Pablo Burgos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 01:35 | tv3.lt | Go3 Sport 1 | Europos taurė. "Napoli" - "Neptūnas" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 01:53 | movistarplus.es | M+ Vamos | Next Gen ATP Finals (T2026): Landaluce - Blanch | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 02:00 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Timberwolves" - "Nuggets" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 02:10 | ipko.tv | Tring Sport 3 | DALLAS vs CLEVELAND | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 02:15 | movistarplus.es | M+ Deportes | Torneo de París (T2026): Fritz - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 02:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Hapoel Beer Sheva - Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 02:45 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Aston Villa - Viking | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 03:00 | ipko.tv | Sport 2 | Basketboll: NBA Miami - Boston | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 03:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: USA vs. Jamaica | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 03:05 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Valencia - Espanyol | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 03:05 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Baskonia" - "Breogán" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 03:10 | ipko.tv | Tring Sport 2 | FIORENTINA vs ATALANTA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 03:30 | ipko.tv | Tring Sport 1 | BAYERN vs ARSENAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 03:30 | oneplay.cz | Premier Sport 1 | United Cup 2027: Francie-Velká Británie | вторая строка того же канала у той же игры | «Premier Sport 1» у oneplay.cz уже стоит у этой игры: строка 02.01 01:30 |
-| 2027-01-02 03:41 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Sevilla FC - Málaga CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 03:45 | port.hu | Match4 | Labdarúgás: Premier League: Leeds - Everton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 03:45 | port.hu | Match4 | Labdarúgás: Premier League: Leeds - Everton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 04:11 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Efes - FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 04:15 | sports.kz | Телеканал «Qazsport» | Футбол. УЕФА Ұлттар Лигасы. Португалия — Дания | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 04:16 | mediaklikk.hu | M4 Sport | Női labdarúgó Simple Kupa: Budapest Honvéd FC - FTC-Telekom döntő, műsor, élő ad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 04:25 | programetv.ro | M4 Sport | Női labdarúgó Simple Kupa: Budapest Honvéd FC - FTC-Telekom döntő | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 04:40 | tv3.lt | Sport 1 | Prancūzijos futbolo taurė. Lannion - Le Mans | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 04:40 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Heat" - "Mavericks" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 04:50 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Roma - Slovan Bratislava | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Sevilla - Racing | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 05:00 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Obradoiro" - "Murcia" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 05:01 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Final: Jamaica vs. Canada | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 05:30 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Kauno Žalgiris - Friburgo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 05:30 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Kauno Žalgiris - Friburgo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 05:30 | oneplay.cz | Premier Sport 1 | United Cup 2027: Francie-Velká Británie | вторая строка того же канала у той же игры | «Premier Sport 1» у oneplay.cz уже стоит у этой игры: строка 02.01 01:30 |
+| 2027-01-02 05:30 | oneplay.cz | Premier Sport 1 | United Cup 2027: Francie-Velká Británie | вторая строка того же канала у той же игры | «Premier Sport 1» у oneplay.cz уже стоит у этой игры: строка 02.01 03:30 |
 | 2027-01-02 05:45 | ipko.tv | Sport 2 | Basketboll: NBA San Antonio - New York | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 05:55 | ipko.tv | Tring Sport 2 | FROSINONE vs LECCE | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 06:03 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Málaga CF - FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 06:03 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Málaga CF - FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 06:07 | movistarplus.es | M+ Vamos | Premier League (T26/27): Fulham - Arsenal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 06:07 | movistarplus.es | M+ Vamos | Premier League (T26/27): Fulham - Arsenal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 06:14 | mediaklikk.hu | M4 Sport | Férfi kosárlabda NB I, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 06:15 | ipko.tv | Sport 1 | Futboll: La Liga Rayo Vallecano - Malaga | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -2906,6 +2802,7 @@
 | 2027-01-02 07:40 | tv3.lt | Go3 Sport Open | Europos taurė. "Ulm" - "Lietkabelis" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 07:49 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): Real Madrid - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 07:50 | ipko.tv | Tring Sport 2 | ROMA vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 08:00 | tvsporten.dk | TV 2 Sport | Danmark - Italien | повтор: матч сыгран несколько дней назад | память сборов: Italy - Denmark 02.01 04:00 (fs_id zk06WNS1) |
 | 2027-01-02 08:10 | ipko.tv | Tring Sport 3 | BOSTON vs ORLANDO | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 08:50 | tv3.lt | Sport 1 | Portugalijos "Primeira" futbolo lyga. Sporting CP - Estoril | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 08:55 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Liverpool - Porto | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -2918,19 +2815,19 @@
 | 2027-01-02 09:20 | ipko.tv | Tring Sport 1 | DORTMUND vs VILLARREAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 09:25 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): FC Barcelona - Real Sociedad | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 09:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Bayer Leverkusen - Besiktas | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 09:30 | raiplay.it | Rai Sport | Basket: Supercoppa A2A 2026 - Finale: Umana Reyer Venezia - Famila Wuber Schio | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 09:35 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. Belgrado „Partizan“ - Kauno „Žalgiris“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 09:50 | ipko.tv | Tring Sport 2 | HOFFENHEIM vs HAMBURG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:00 | oneplaysport.cz | Oneplay Sport 1 | EL: Paris Basketball-Crvena Zvezda Bělehrad | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:00 | oneplaysport.cz | Oneplay Sport 4 | EL: Anadolu Efes Istanbul-FC Barcelona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 10:05 | mediaklikk.hu | M4 Sport | M4 Csatorna ID-k, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:05 | programetv.ro | M4 Sport | UEFA Konferencia-liga: Crystal Palace FC - Rayo Vallecano döntő | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:07 | mediaklikk.hu | M4 Sport | UEFA Konferencia-liga: Crystal Palace FC - Rayo Vallecano döntő, műsor, élő adás | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:15 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:30 | allente.no | Eurosport Norge HD | Basketball: NBA: Boston Celtics - Cleveland Cavaliers | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 10:40 | movistarplus.es | M+ Vamos | Liga Saudí (T26/27): Al Nassr - Al Hilal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 10:50 | tv3.lt | Sport 1 | Vokietijos BBL lyga. Ludwigsburg Baskets - Frankfurt Skyliners | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 11:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Arsenal - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 11:00 | movistarplus.es | LALIGA TV HYPERMOTION | LALIGA HYPERMOTION (T26/27): CE Sabadell - UD Las Palmas | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 11:02 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Canada U20 vs. Jamaica U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 11:15 | ipko.tv | Sport 1 | Futboll: Serie A Roma - Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 11:15 | ipko.tv | Sport 3 | Futboll: Liga e Kampioneve Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 11:20 | ipko.tv | Tring Sport 1 | NAPOLI vs ARSENAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -2942,6 +2839,7 @@
 | 2027-01-02 11:55 | tv3.lt | Go3 Sport Open | Eurolygos rungtynės. "Anadolu Efes" - "Barcelona" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 12:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: AC Sparta Praha-1. FC Slovácko | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 12:01 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): RC Celta - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 12:05 | mediaklikk.hu | M4 Sport | M4 Csatorna ID-k, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 12:35 | ipko.tv | Tring Sport 3 | BOSTON vs MILWAUKEE | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 13:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Bodø/Glimt - Lille | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 13:00 | movistarplus.es | LALIGA TV HYPERMOTION | LALIGA HYPERMOTION (T26/27): CD Castellón - Granada CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -2956,6 +2854,7 @@
 | 2027-01-02 15:00 | allente.no | V sport 2 HD | EFL Championship: Millwall - Wolverhampton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 15:05 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Manchester United - Roma | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 15:13 | tvpassport.com | OneSoccer | CONCACAF U-20 Championship Soccer: Final: USA U20 vs. Mexico U20 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 15:15 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI REAL BETIS - COMO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 15:30 | oneplaysport.cz | Oneplay Sport 1 | CHL: FK Mladá Boleslav-SK Sigma Olomouc | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 15:30 | oneplaysport.cz | Oneplay Sport 4 | CHL: FK Teplice-AC Sparta Praha | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 16:00 | ipko.tv | Tring Sport 3 | PORTLAND vs UTAH | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -2966,13 +2865,20 @@
 | 2027-01-02 16:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: FC Zlín-FC Viktoria Plzeň | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 17:00 | allente.no | V sport 2 HD | EFL Championship: Wrexham - Bolton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 17:00 | digisport.ro | Digi Sport 1 | Serie A: Fiorentina-Lazio | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 02.01 16:00 |
+| 2027-01-02 17:00 | skysports.com | Sky Sports+ | Cambridge United vs Mansfield Town | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 5 игр в 02.01 17:00 |
+| 2027-01-02 17:00 | skysports.com | Sky Sports+ | Gillingham vs Exeter City | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 5 игр в 02.01 17:00 |
+| 2027-01-02 17:00 | skysports.com | Sky Sports+ | Northampton Town vs Bristol Rovers | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 5 игр в 02.01 17:00 |
+| 2027-01-02 17:00 | skysports.com | Sky Sports+ | Plymouth Argyle vs Luton Town | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 5 игр в 02.01 17:00 |
+| 2027-01-02 17:00 | skysports.com | Sky Sports+ | Stockport County vs Burton Albion | мультикаст: канал сайта показывает несколько игр разом | «Sky Sports+» у skysports.com: 5 игр в 02.01 17:00 |
 | 2027-01-02 17:05 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Galatasaray - Stuttgart | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 17:20 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI LIVERPOOL - PORTO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 17:25 | movistarplus.es | M+ Vamos 2 | FIBA Women's Basketball World Cup. Alemania 2026 (T2026): España - USA | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 18:05 | ipko.tv | Tring Sport 2 | UDINESE vs ROMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 18:05 | tv3.lt | Go3 Sport Open | Europos taurė. "Rīgas Zeļļi" - "San Pablo Burgos" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 18:30 | oneplaysport.cz | Oneplay Sport 1 | EL: Hapoel Tel Aviv-Maccabi Tel Aviv | повтор: матч сыгран несколько дней назад | память сборов: Hapoel Tel Aviv - Maccabi Tel Aviv 29.12 21:00 (fs_id nJYGKgZq) |
 | 2027-01-02 19:04 | movistarplus.es | M+ Deportes | Nitto ATP Finals 2026 (T2026): Zverev - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 19:05 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Inter - Shakhtar | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 19:25 | trt.net.tr | Tabii Spor | UEFA ŞAMPİYONLAR LİGİ FUTBOL KARŞILAŞMASI AEK - GALATASARAY | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 19:30 | allente.no | V sport ultra HD | Premier League: Aston Villa - Liverpool | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 20:00 | digisport.ro | Digi Sport 1 | Serie A: Roma-Frosinone | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 02.01 19:00 |
 | 2027-01-02 20:15 | movistarplus.es | M+ Vamos 3 | Euroliga femenina (T25/26): Galatasaray - Casademont Zaragoza | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -2980,7 +2886,8 @@
 | 2027-01-02 20:30 | movistarplus.es | M+ Liga de Campeones | UEFA Champions League (T26/27): Barcelona - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 21:15 | port.hu | M4 Sport+ | OTP Bank Liga: Ferencvárosi TC - ETO FC mérkőzés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 21:15 | port.hu | M4 Sport+ | OTP Bank Liga: Ferencvárosi TC - ETO FC mérkőzés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-02 21:18 | mediaklikk.hu | M4 Sport+ | Fizz Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 21:17 | mediaklikk.hu | M4 Sport+ | Fizz Liga, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-02 21:20 | trt.net.tr | Tabii Spor | LASK - Fenerbahçe | UEFA Şampiyonlar Ligi Grup Maçları | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 21:35 | port.hu | Spíler1 TV | Labdarúgás: Premier League: Brentford - Crystal Palace | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-02 21:48 | movistarplus.es | DAZN 1 | Ligue 1 (T26/27): Mónaco-Niza | угаданный эфир не на ровной минуте | эфир угадан, начало не на :00/:05/…/:55 и не заставка перед матчем — запись |
 | 2027-01-02 22:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Sigma Olomouc-SK Artis Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3025,6 +2932,7 @@
 | 2027-01-03 03:05 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Real Sociedad - Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 03:15 | ipko.tv | Sport 3 | Basketboll: NBA Cleveland - Charlotte | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 03:30 | sport5.co.il | ספורט 5 Stars | NBA - ליגת הכדורסל האמריקאית: גולדן סטייט - ברוקלין | вторая строка того же канала у той же игры | «ספורט 5 Stars» у sport5.co.il уже стоит у этой игры: строка 03.01 03:30 |
+| 2027-01-03 03:35 | movistarplus.es | M+ Vamos | Liga Saudí (T26/27): Al Nassr - Al Hilal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 03:55 | ipko.tv | Tring Sport 3 | PORTLAND vs UTAH | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 04:15 | ipko.tv | Tring Sport 2 | ROMA vs GENOA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 04:15 | port.hu | Match4 | Labdarúgás: Olasz Bajnokság Serie A: Monza - Milan | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3049,6 +2957,7 @@
 | 2027-01-03 06:45 | ipko.tv | Sport 2 | Basketboll: Euroleague Dubai - Panathinaikos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 07:00 | sports.kz | Телеканал «Qazsport» | Футбол. УЕФА Ұлттар Лигасы. Испания — Англия | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 07:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Canada vs. Mexico | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-03 07:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Canada vs. Mexico | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 07:10 | tv3.lt | Go3 Sport 2 | LaLiga. "Rayo Vallecano" - "Atlético" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 07:25 | ipko.tv | Tring Sport 1 | GALATASARAY vs STUTTGART | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Hapoel Beer Sheva - Juventus | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3070,7 +2979,7 @@
 | 2027-01-03 10:00 | tv3.lt | Go3 Sport Open | LaLiga. "Espanyol" - "Barcelona" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 10:00 | tv3.lt | Sport 1 | Šiaurės Europos krepšinio lyga. Brystol Flyers - BC Hipocredit Jonava | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 10:05 | ipko.tv | Tring Sport 2 | UDINESE vs ROMA | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-03 10:11 | mediaklikk.hu | M4 Sport | Tippmix női kosárlabda NBI, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-03 10:10 | mediaklikk.hu | M4 Sport | Tippmix női kosárlabda NBI, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 10:16 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): Real Sociedad - CA Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 10:30 | movistarplus.es | LALIGA TV HYPERMOTION | LALIGA HYPERMOTION (T26/27): Real Valladolid CF - Burgos | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 10:30 | oneplay.cz | Premier Sport 1 | United Cup 2027: Austrálie-Velká Británie | вторая строка того же канала у той же игры | «Premier Sport 1» у oneplay.cz уже стоит у этой игры: строка 03.01 08:30 |
@@ -3094,6 +3003,7 @@
 | 2027-01-03 12:55 | movistarplus.es | M+ Vamos 2 | LF Endesa (T26/27): Valencia Basket - Spar Girona | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 13:00 | allente.no | V sport Premier League HD | Premier League: Brighton - Manchester United | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 13:00 | oneplaysport.cz | Oneplay Sport 4 | CHL: FC Slovan Liberec-FC Zbrojovka Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-03 13:00 | programetv.ro | Prima Sport 3 | Mega Belgrad – U Cluj | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 13:00 | tvpassport.com | OneSoccer | 2026 CONCACAF W Championship: Panama vs. Haiti | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 13:50 | ipko.tv | Tring Sport 2 | ROMA vs SASSUOLO | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-03 14:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: FK Teplice-FC Slovan Liberec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3198,6 +3108,7 @@
 | 2027-01-04 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Ajax - Getafe | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-04 07:35 | ipko.tv | Tring Sport 2 | PADERBORN vs HOFFENHEIM | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-04 07:40 | ipko.tv | Tring Sport 1 | DORTMUND vs VILLARREAL | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-04 07:57 | mediaklikk.hu | M4 Sport | M4 Csatorna ID-k, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-04 08:14 | movistarplus.es | M+ Vamos | Liga Saudí (T26/27): Al Nassr - Al Hilal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-04 08:15 | tv3.lt | Go3 Sport Open | NBA rungtynės. Detroito „Pistons“ - Denverio „Nuggets“ | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-04 08:55 | tv3.lt | Go3 Sport 2 | Krepšinis: ACB league 2023/24. "Barcelona" - "Baskonia" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3378,7 +3289,6 @@
 | 2027-01-05 18:30 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Real Sociedad - Torreense | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 18:50 | ipko.tv | Tring Sport 2 | MILAN vs INTER | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 19:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Manchester United - Leipzig | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
-| 2027-01-05 19:00 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Indiana Pacers - Chicago Bulls | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 19:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Sigma Olomouc-SK Artis Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 19:15 | movistarplus.es | M+ Deportes | Torneo de Viena (T2026): De Miñaur - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 19:20 | movistarplus.es | DAZN 1 | Premier League (T26/27): Arsenal - Ipswich | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3386,6 +3296,7 @@
 | 2027-01-05 19:30 | livesoccertv.com | STC TV | Venezia vs Roma | мультикаст: канал сайта показывает несколько игр разом | «STC TV» у livesoccertv.com: 2 игр в 05.01 19:30 |
 | 2027-01-05 19:30 | livesoccertv.com | STC TV | Genoa vs Monza | мультикаст: канал сайта показывает несколько игр разом | «STC TV» у livesoccertv.com: 2 игр в 05.01 19:30 |
 | 2027-01-05 20:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο Σάλας | Α’ Εθνική | Κορυδαλλός – Ολυμπιακός Σαλαμίνας | 14η Αγωνιστικ | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-05 20:05 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Indiana Pacers - Chicago Bulls | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 20:30 | digisport.ro | Digi Sport 1 | Serie A: Venezia-Roma | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 05.01 19:30 |
 | 2027-01-05 20:45 | ipko.tv | Tring Sport 2 | FIORENTINA vs JUVENTUS | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-05 21:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Viking - Feyenoord | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
@@ -3500,15 +3411,128 @@
 | 2027-01-06 23:45 | tv3.lt | Go3 Sport 1 | Europos taurė. "Šiauliai" - "Umana" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-06 23:45 | tv3.lt | Go3 Sport 2 | Europos taurė. "Le Mans" - "Riga Zelli" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-07 00:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 00:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 00:20 | port.hu | Spíler1 TV | Labdarúgás: Premier League: Arsenal - Brentford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-07 00:20 | port.hu | Spíler1 TV | Labdarúgás: Premier League: Arsenal - Brentford | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-07 00:30 | port.hu | Match4 | Labdarúgás: Premier League: Crystal Palace - Chelsea | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (06.01 21:30): 06.01 21:30 |
+| 2027-01-07 00:30 | port.hu | Match4 | Labdarúgás: Premier League: Crystal Palace - Chelsea | показ пары дальше от матча, чем другой показ у сайта | у сайта есть показ ближе к началу матча (06.01 21:30): 06.01 21:30 |
+| 2027-01-07 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Alavés - Elche | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 01:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Alavés - Elche | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-07 01:00 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): FC Barcelona - Besiktas | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 01:24 | mediaklikk.hu | M4 Sport | Tippmix férfi kosárlabda NBI, műsor, élő adásban | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 02:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 02:30 | oneplaysport.cz | Oneplay Sport 1 | CHL: FC Slovan Liberec-FC Zbrojovka Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 02:30 | port.hu | Match4 | Labdarúgás: Premier League: Sunderland - Liverpool | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 03:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Deportivo - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-07 03:45 | movistarplus.es | M+ Liga de Campeones | UEFA Europa League (T26/27): Milan - Sunderland | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 04:00 | webtv.sk | Sport 2 | Fotbal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 05:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Athletic - Real Betis | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 05:00 | tv3.lt | Go3 Sport 1 | Serie A. "Frosinone" - "Bologna" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
 | 2027-01-07 05:10 | movistarplus.es | M+ Vamos | Euroliga femenina (T26/27): USK Prahia - Valencia Basket | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 05:45 | movistarplus.es | M+ LALIGA | LALIGA EA SPORTS (T26/27): RC Celta - RC Deportivo | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 07:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Rayo Vallecano - Atlético | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 07:00 | allente.no | Eurosport 1 HD (N) | Basketball: NBA: Indiana Pacers - Chicago Bulls | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 07:00 | tv3.lt | Go3 Sport 1 | NBA rungtynės. "Bulls" - "Pacers" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 07:00 | tv3.lt | Sport 1 | Vokietijos BBL krepšinio taurė. Würzburg Baskets - FC Bayern München | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 07:30 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Mónaco - Lincoln Red Imps | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 07:30 | movistarplus.es | M+ Vamos | EuroCup (T26/27): Manresa - Lietkabelis | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 08:30 | tv3.lt | Go3 Sport Open | Krepšinis: ACB league 2023/24. "Valencia" - "Real" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 09:00 | allente.no | TV 2 Sport 1 HD | LaLiga EA Sports: Levante - Valencia | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 09:00 | movistarplus.es | M+ LALIGA | LALIGA HYPERMOTION (T26/27): CD Leganés - RC Celta B | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 09:30 | movistarplus.es | M+ Deportes | Nitto ATP Finals 2026 (T2026): Zverev - Alcaraz | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 10:00 | allente.no | V sport Premier League HD | Premier League: Leeds - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 10:00 | oneplaysport.cz | Oneplay Sport 1 | EL: FC Barcelona-Besiktas Istanbul | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 10:00 | oneplaysport.cz | Oneplay Sport 3 | EL: Paris Basketball-Crvena Zvezda Bělehrad | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 11:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Liverpool - Porto | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 11:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Ποδόσφαιρο Σάλας | Α’ Εθνική | Κορυδαλλός – Ολυμπιακός Σαλαμίνας | 14η Αγωνιστικ | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 12:00 | tv3.lt | Sport 1 | Prancūzijos LNB krepšinio lyga. Le Mans - Cholet | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 12:15 | allente.no | V sport Premier League HD | Premier League: Crystal Palace - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 12:30 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Dubai | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 12:30 | tv3.lt | Go3 Sport Open | Serie A. "Atalanta" - "Como" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 12:40 | sport5.co.il | ערוץ הספורט | מעקבדיה: ניו אורלינס - פורטלנד (מוקלט) | очередь: матч уже сыгран | эталон: New Orleans Pelicans - Portland Trail Blazers 07.01 03:00 (fs_id zmD4Qofl) |
+| 2027-01-07 12:40 | sport5.co.il | ספורט מובייל | מעקבדיה: ניו אורלינס - פורטלנד (מוקלט) | очередь: матч уже сыгран | эталон: New Orleans Pelicans - Portland Trail Blazers 07.01 03:00 (fs_id zmD4Qofl) |
+| 2027-01-07 13:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Dortmund - Inter | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 13:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): RCD Espanyol de Barcelona - FC Barcelona | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 13:05 | movistarplus.es | M+ LALIGA | LALIGA HYPERMOTION (T26/27): RCD Mallorca - Real Sporting | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 13:24 | movistarplus.es | M+ Vamos | Euroliga de baloncesto (T26/27): FC Barcelona - Besiktas | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 13:35 | tv3.lt | Go3 Sport 1 | Eurolygos rungtynės. "Barcelona" - "Besiktas" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:00 | movistarplus.es | DAZN 1 | Premier League (T26/27): Ipswich - Coventry | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:00 | tv3.lt | Sport 1 | Vokietijos BBL lyga. Hamburg Towers - Alba Berlin | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:15 | movistarplus.es | M+ Liga de Campeones | Liga Saudí (T26/27): Al Nassr - Al Hilal | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:30 | allente.no | V sport Premier League HD | Premier League: Fulham - Tottenham | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:30 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): FC Barcelona - Besiktas | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:30 | oneplaysport.cz | Oneplay Sport 3 | CHL: FK Jablonec-Bohemians Praha 1905 | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 14:30 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Thunder" - "76ers" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 15:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Arsenal - Real Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 15:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Real Betis - Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 15:00 | oneplaysport.cz | Oneplay Sport 4 | CHL: FC Hradec Králové-FC Zbrojovka Brno | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 15:30 | oneplaysport.cz | Oneplay Sport 1 | CHL: SK Slavia Praha-FC Slovan Liberec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 15:45 | tv3.lt | Go3 Sport 1 | Serie A. "Venezia" - "Roma" | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 16:00 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. Olympiacos - Mykonos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 16:30 | allente.no | V sport + HD | EFL Championship: Millwall - Wolverhampton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 16:30 | movistarplus.es | DAZN 1 | Premier League (T26/27): Leeds - Manchester City | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 16:45 | allente.no | V sport Premier League HD | Premier League: Ipswich - Coventry | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 16:45 | tv3.lt | Go3 Sport Open | NBA rungtynės. "Knicks" - "Warriors" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 17:00 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Aston Villa - PSG | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 17:00 | ert.gr | ΕΡΤ2 ΣΠΟΡ | Copa Sudamericana | Τελικός| Ατλέτικο Μινέϊρο – Μπόκα Τζούνιορς | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 17:30 | oneplaysport.cz | Oneplay Sport 1 | CHL: FK Mladá Boleslav-FC Baník Ostrava | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 18:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Real Betis - Deportivo Alavés | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 18:00 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. Panathinaikos - Olympiacos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 18:30 | allente.no | V sport + HD | EFL Championship: Burnley - Sheffield United | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 18:45 | webtv.sk | JOJ Šport | Basketbal - Tipos SBL | повтор: матч сыгран несколько дней назад | память сборов: BC Prievidza - MBK Handlova 02.01 19:00 (fs_id hIh3TqRP) |
+| 2027-01-07 20:00 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Levante UD - Valencia CF | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 20:05 | sport5.co.il | ספורט 5+ | גביע המדינה בכדורסל לנשים: מכבי אשדוד - מכבי חיפה, רבע גמר | повтор: матч сыгран несколько дней назад | память сборов: Maccabi Ashdod W - Maccabi Haifa W 03.01 18:15 (fs_id xzpqkXBU) |
+| 2027-01-07 20:30 | allente.no | V sport + HD | EFL Championship: Wrexham - Bolton | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 21:00 | allente.no | TV 2 Sport Premium HD | LaLiga EA Sports: Real Sociedad - Osasuna | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 21:00 | mediaklikk.hu | M4 Sport | UEFA Labdarúgó Nemzetek Ligája, műsor, élő adásban | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 21:00 | movistarplus.es | M+ Deportes | NCAA (T26/27): North Carolina - Louisville | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 21:30 | dagenstv.com | Eurosport 2 | Basket: Houston Rockets – Minnesota Timberwolves | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 22:00 | livesoccertv.com | SuperSport 2 Digitalb | Manchester United vs Newcastle United | полная программа канала у другого сайта: в это время там другое | у ipko.tv сплошная программа «SuperSport 2 Digitalb», а игра у него на другом канале |
+| 2027-01-07 22:00 | tv3.lt | Sport 1 | Graikijos krepšinio lyga. Aris - Iraklis | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 22:15 | tv3.lt | Go3 Sport 1 | NBA rungtynės. "Knicks" - "Warriors" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 23:05 | allente.no | TV 2 Sport 1 HD | UEFA Champions League: Lens - Bodø/Glimt | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 23:20 | allente.no | Eurosport Norge HD | Basketball: NBA: Houston Rockets - Minnesota Timberwolves | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 23:30 | movistarplus.es | DAZN LALIGA | LALIGA EA SPORTS (T26/27): Rayo Vallecano - Atlético de Madrid | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 23:45 | tv3.lt | Go3 Sport 2 | NBA rungtynės. "Thunder" - "76ers" | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-07 23:50 | movistarplus.es | DAZN 1 | Premier League (T26/27): Crystal Palace - Chelsea | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-08 00:00 | oneplaysport.cz | Oneplay Sport 1 | CHL: 1.FC Slovácko-FK Jablonec | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-08 00:00 | port.hu | Sport2 | Labdarúgás: Spanyol Kupa: Tenerife - Sevilla, nyolcaddöntő | поздний повтор: пара была раньше у другого сайта | та же пара раньше: 07.01 19:55 [Eleven Sports 4, M+ LALIGA 3, Arena Sport 2] |
+| 2027-01-08 01:50 | movistarplus.es | M+ Deportes | Euroliga de baloncesto (T26/27): Real Madrid - Olympiacos | угаданный эфир без эталона (баскет/теннис) | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-08 04:30 | movistarplus.es | M+ Vamos | Premier League (T26/27): Sunderland - Liverpool | лига есть в нескольких видах спорта, пары нет в эталоне ни одного из них | название лиги есть в видах B, F; эталон этой пары не знает ни в одном |
+| 2027-01-08 05:30 | movistarplus.es | M+ Liga de Campeones | UEFA Conference League (T26/27): Ajax - Getafe | угаданный эфир без эталона | эфир угадан, а пары нет в эталоне в ±3 ч — запись |
+| 2027-01-08 22:30 | digisport.ro | Digi Sport 1 | Bundesliga: Borussia Dortmund-Mainz | вторая строка того же канала у той же игры | «Digi Sport 1» у digisport.ro уже стоит у этой игры: строка 08.01 21:30 |
 
 ## Не разобрано
 
-- epg.cyta.com.cy сетка: не открылась — ConnectTimeout: HTTPSConnectionPool(host='epg.cyta.com.cy', port=443): Max retries exceeded with url: /api/mediacatalog/fetchLiveSports?language=en&offset=0&count=200 (Caused by ConnectTimeoutError(<HTTPSConnection(host='epg.cyta.com.cy', port=443) at 0x7f98dc8130e0>, 'Connection to epg.cyta.com.cy timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+- bnt.bg сетка: не открылась — ConnectTimeout: HTTPSConnectionPool(host='bnt.bg', port=443): Max retries exceeded with url: /program/bnt3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bnt.bg', port=443) at 0x7f29953814f0>, 'Connection to bnt.bg timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://bnt.bg/program/bnt3", waiting until "domcontentloaded"
+
+- epg.cyta.com.cy сетка: не открылась — ConnectTimeout: HTTPSConnectionPool(host='epg.cyta.com.cy', port=443): Max retries exceeded with url: /api/mediacatalog/fetchLiveSports?language=en&offset=0&count=200 (Caused by ConnectTimeoutError(<HTTPSConnection(host='epg.cyta.com.cy', port=443) at 0x7f2995381220>, 'Connection to epg.cyta.com.cy timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://epg.cyta.com.cy/api/mediacatalog/fetchLiveSports?language=en&offset=0&count=200", waiting until "domcontentloaded"
+
+- poverkhnost.tv Sport 1: не открылась — ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=135 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.poverkhnost.tv', port=443) at 0x7f2994704440>, 'Connection to www.poverkhnost.tv timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.poverkhnost.tv/pages/index.php?c=10&s=135", waiting until "domcontentloaded"
+
+- poverkhnost.tv Sport 2: не открылась — ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=121 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.poverkhnost.tv', port=443) at 0x7f29948eba10>, 'Connection to www.poverkhnost.tv timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.poverkhnost.tv/pages/index.php?c=10&s=121", waiting until "domcontentloaded"
+
+- poverkhnost.tv Sport 3: не открылась — ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=161 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.poverkhnost.tv', port=443) at 0x7f29948ecf80>, 'Connection to www.poverkhnost.tv timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.poverkhnost.tv/pages/index.php?c=10&s=161", waiting until "domcontentloaded"
+
+- poverkhnost.tv Sport 4: не открылась — ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=124 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.poverkhnost.tv', port=443) at 0x7f29948865a0>, 'Connection to www.poverkhnost.tv timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.poverkhnost.tv/pages/index.php?c=10&s=124", waiting until "domcontentloaded"
+
+- poverkhnost.tv Sport 5: не открылась — ConnectTimeout: HTTPSConnectionPool(host='www.poverkhnost.tv', port=443): Max retries exceeded with url: /pages/index.php?c=10&s=168 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.poverkhnost.tv', port=443) at 0x7f2994170530>, 'Connection to www.poverkhnost.tv timed out. (connect timeout=30)')); браузер: браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.poverkhnost.tv/pages/index.php?c=10&s=168", waiting until "domcontentloaded"
+
+- kanal1sport.sk сетка: не открылась — браузер: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.kanal1sport.sk/tv-program/", waiting until "domcontentloaded"
 
